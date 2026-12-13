@@ -1,21 +1,32 @@
 // Responsive photography from data/media.json, plus the shared gallery with filters and lightbox.
 // A media item is { id, src, alt, credit, creditUrl, tags, focus } where src is either a local
-// path (assets/images/x.webp) or an Unsplash photo id (photo-123…), served through its image CDN.
+// path with widths (self-hosted WebP set), a single local file, or an Unsplash photo id (served through its CDN).
 import { $, $$, esc } from './format.js';
 
 const WIDTHS = [480, 800, 1200, 1600, 2200];
-const isCdn = (src) => /^photo-/.test(src);
 const cdn = (src, w, q = 72) => `https://images.unsplash.com/${src}?auto=format&fit=crop&w=${w}&q=${q}`;
 
-/** <img> markup with srcset for one media item. */
+/** { src, srcset } for an item: a self-hosted set (src + widths → src-480.webp …), an Unsplash id, or one file. */
+export function sources(item) {
+  if (Array.isArray(item.widths) && item.widths.length) {
+    const ws = [...item.widths].sort((a, b) => a - b);
+    const file = (w) => `${item.src}-${w}.webp`;
+    return { src: file(ws.find((w) => w >= 1200) ?? ws.at(-1)), srcset: ws.map((w) => `${file(w)} ${w}w`).join(', ') };
+  }
+  if (/^photo-/.test(item.src)) return { src: cdn(item.src, 1200), srcset: WIDTHS.map((w) => `${cdn(item.src, w)} ${w}w`).join(', ') };
+  return { src: item.src, srcset: '' };
+}
+
+/** <img> markup with srcset for one media item (same output as the build's [[img]]). */
 export function img(item, { sizes = '100vw', eager = false, className = '', alt } = {}) {
   if (!item) return '';
   const a = esc(alt ?? item.alt);
   const pos = item.focus ? ` style="object-position:${esc(item.focus)}"` : '';
   const load = eager ? 'fetchpriority="high"' : 'loading="lazy"';
-  if (!isCdn(item.src)) return `<img class="${className}" src="${esc(item.src)}" alt="${a}" ${load} decoding="async"${pos}>`;
-  const srcset = WIDTHS.map((w) => `${cdn(item.src, w)} ${w}w`).join(', ');
-  return `<img class="${className}" src="${cdn(item.src, 1200)}" srcset="${srcset}" sizes="${esc(sizes)}" alt="${a}" ${load} decoding="async"${pos}>`;
+  const dim = item.width && item.height ? ` width="${item.width}" height="${item.height}"` : '';
+  const { src, srcset } = sources(item);
+  const set = srcset ? ` srcset="${esc(srcset)}" sizes="${esc(sizes)}"` : '';
+  return `<img class="${className}" src="${esc(src)}"${set}${dim} alt="${a}" ${load} decoding="async"${pos}>`;
 }
 
 /** Replaces every <… data-media="id" data-sizes="…"> placeholder with its photo. */

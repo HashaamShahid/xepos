@@ -78,7 +78,7 @@ Only the guest's first name and booking details are kept in localStorage, never 
 
 Smash District: product images are SVG illustrations generated from menu data (`art.js`), so the template is complete with no stock photos. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
 
-The Signature: photographs are free-licence Unsplash images listed in `data/media.json` with photographer credit links, currently served from the Unsplash image CDN. Each entry can point at a local file instead.
+The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 
 ## Deploy
 

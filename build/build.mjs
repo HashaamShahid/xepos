@@ -80,14 +80,28 @@ function restaurantJsonLd(config, locations) {
 // [[img media-id sizes="50vw" eager class="x"]] → responsive <img> from data/media.json.
 // Mirrors shared/js/media.js so photos are in the HTML (no JavaScript needed to see them).
 const MEDIA_WIDTHS = [480, 800, 1200, 1600, 2200];
+// Three kinds of src: a self-hosted set (src + widths → src-480.webp …), an Unsplash photo id, or one plain file.
+function mediaSources(item, amp = '&amp;') {
+  if (Array.isArray(item.widths) && item.widths.length) {
+    const ws = [...item.widths].sort((a, b) => a - b);
+    const file = (w) => `${item.src}-${w}.webp`;
+    return { src: file(ws.find((w) => w >= 1200) ?? ws.at(-1)), srcset: ws.map((w) => `${file(w)} ${w}w`).join(', ') };
+  }
+  if (/^photo-/.test(item.src)) {
+    const url = (w) => `https://images.unsplash.com/${item.src}?auto=format${amp}fit=crop${amp}w=${w}${amp}q=72`;
+    return { src: url(1200), srcset: MEDIA_WIDTHS.map((w) => `${url(w)} ${w}w`).join(', ') };
+  }
+  return { src: item.src, srcset: '' };
+}
 function mediaImg(item, { sizes = '100vw', eager = false, cls = '', alt } = {}) {
   const a = esc(alt ?? item.alt);
   const pos = item.focus ? ` style="object-position:${esc(item.focus)}"` : '';
   const load = eager ? 'fetchpriority="high"' : 'loading="lazy"';
   const c = cls ? ` class="${esc(cls)}"` : '';
-  if (!/^photo-/.test(item.src)) return `<img${c} src="${esc(item.src)}" alt="${a}" ${load} decoding="async"${pos}>`;
-  const url = (w) => `https://images.unsplash.com/${item.src}?auto=format&amp;fit=crop&amp;w=${w}&amp;q=72`;
-  return `<img${c} src="${url(1200)}" srcset="${MEDIA_WIDTHS.map((w) => `${url(w)} ${w}w`).join(', ')}" sizes="${esc(sizes)}" alt="${a}" ${load} decoding="async"${pos}>`;
+  const dim = item.width && item.height ? ` width="${item.width}" height="${item.height}"` : '';
+  const { src, srcset } = mediaSources(item);
+  const set = srcset ? ` srcset="${srcset}" sizes="${esc(sizes)}"` : '';
+  return `<img${c} src="${esc(src)}"${set}${dim} alt="${a}" ${load} decoding="async"${pos}>`;
 }
 function renderMedia(str, media, file) {
   return str.replace(/\[\[img\s+([\w-]+)([^\]]*)\]\]/g, (_, id, rest) => {

@@ -5,6 +5,7 @@ body{margin:0;min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiase
 h1,h2,h3,h4,p,figure,blockquote,dl,dd,ul,ol{margin:0}
 ul[role="list"],ol[role="list"]{list-style:none;padding:0}
 img,picture,svg,video{display:block;max-width:100%}
+img{height:auto}
 input,button,textarea,select{font:inherit;color:inherit}
 button{cursor:pointer}
 a{color:inherit}

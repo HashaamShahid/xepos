@@ -29,7 +29,7 @@ Also: `{{{navLeft}}}`, `{{{navRight}}}` (split navigation by each item's `group`
 
 ## Photographs
 
-List photos once in `data/media.json` (`id`, `src` as an Unsplash photo id or a local path, `alt`, `tags`, `credit`, optional `focus`). In a page write `[[img room-lamps sizes="100vw" eager class="hero__img"]]`; the build outputs a responsive `<img>` with `srcset`, width, height and alt text. In JavaScript, `img(item, { sizes })` from `shared/js/media.js` produces the same markup.
+List photos once in `data/media.json` (`id`, `src`, `alt`, `tags`, `credit`, optional `focus`). `src` is either a self-hosted set (`assets/images/photos/<id>` plus `widths`, `width` and `height`, for files named `<id>-<width>.webp`), a single local file, or an Unsplash photo id served through its CDN. In a page write `[[img room-lamps sizes="100vw" eager class="hero__img"]]`; the build outputs a responsive `<img>` with `srcset`, width, height and alt text. In JavaScript, `img(item, { sizes })` from `shared/js/media.js` produces the same markup.
 
 ## Reservations
 
