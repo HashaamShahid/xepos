@@ -1,0 +1,63 @@
+{
+  "sample": true,
+  "locations": [
+    {
+      "id": "manchester-nq",
+      "name": "Northern Quarter",
+      "city": "Manchester",
+      "flagship": true,
+      "address": ["Unit 3, Smithfield Yard", "Oak Street", "Manchester", "M4 5JD"],
+      "telephone": "0161 496 0726",
+      "telephoneHref": "+441614960726",
+      "collection": true,
+      "delivery": true,
+      "deliveryPostcodes": ["M1", "M2", "M3", "M4", "M8", "M13", "M15", "M40", "M60"],
+      "prepMinutes": { "collection": 12, "delivery": 30 },
+      "seats": 38,
+      "note": "Our first griddle. Counter seating and a window bar.",
+      "hours": [
+        { "days": "Mon–Thu", "dayIndexes": [1, 2, 3, 4], "open": "11:30", "close": "22:00" },
+        { "days": "Fri–Sat", "dayIndexes": [5, 6], "open": "11:30", "close": "23:30" },
+        { "days": "Sun", "dayIndexes": [0], "open": "12:00", "close": "21:30" }
+      ]
+    },
+    {
+      "id": "leeds-call-lane",
+      "name": "Call Lane",
+      "city": "Leeds",
+      "address": ["42 Call Lane", "Leeds", "LS1 6DT"],
+      "telephone": "0113 496 0381",
+      "telephoneHref": "+441134960381",
+      "collection": true,
+      "delivery": true,
+      "deliveryPostcodes": ["LS1", "LS2", "LS3", "LS6", "LS7", "LS9", "LS10", "LS11"],
+      "prepMinutes": { "collection": 15, "delivery": 35 },
+      "seats": 24,
+      "note": "Late-night griddle, open until midnight at weekends.",
+      "hours": [
+        { "days": "Mon–Thu", "dayIndexes": [1, 2, 3, 4], "open": "12:00", "close": "22:30" },
+        { "days": "Fri–Sat", "dayIndexes": [5, 6], "open": "12:00", "close": "00:00" },
+        { "days": "Sun", "dayIndexes": [0], "open": "12:00", "close": "21:00" }
+      ]
+    },
+    {
+      "id": "liverpool-bold-st",
+      "name": "Bold Street",
+      "city": "Liverpool",
+      "address": ["117 Bold Street", "Liverpool", "L1 4JA"],
+      "telephone": "0151 496 0154",
+      "telephoneHref": "+441514960154",
+      "collection": true,
+      "delivery": false,
+      "deliveryPostcodes": [],
+      "prepMinutes": { "collection": 15, "delivery": 0 },
+      "seats": 0,
+      "note": "Collection-only hatch. Order ahead and skip the queue.",
+      "hours": [
+        { "days": "Mon–Thu", "dayIndexes": [1, 2, 3, 4], "open": "11:30", "close": "21:30" },
+        { "days": "Fri–Sat", "dayIndexes": [5, 6], "open": "11:30", "close": "22:30" },
+        { "days": "Sun", "dayIndexes": [0], "open": "12:00", "close": "21:00" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "sample": true,
+  "offers": [
+    {
+      "id": "lunch",
+      "kicker": "Mon–Fri · 12–3pm",
+      "title": "Lunch deal £8.95",
+      "body": "Classic Smash, skin-on fries and a can. Collection and dine-in only.",
+      "cta": "Order the lunch deal",
+      "productId": "meal-lunch",
+      "style": "yellow"
+    },
+    {
+      "id": "double-tuesday",
+      "kicker": "Every Tuesday",
+      "title": "Double up for £1",
+      "body": "Make any single burger a double for £1 instead of £2. Applied automatically at checkout on Tuesdays.",
+      "cta": "Pick your burger",
+      "productId": "burger-classic",
+      "style": "black"
+    },
+    {
+      "id": "first-order",
+      "kicker": "First app order",
+      "title": "10% off with SMASH10",
+      "body": "Enter SMASH10 at checkout on your first order. One use per customer.",
+      "cta": "Start your order",
+      "href": "order.html",
+      "style": "red"
+    },
+    {
+      "id": "family",
+      "kicker": "Feeds four",
+      "title": "Family Box £34.95",
+      "body": "Four burgers, two large sides and four drinks. Mix and match inside the box.",
+      "cta": "Build the box",
+      "productId": "meal-family",
+      "style": "paper"
+    },
+    {
+      "id": "student",
+      "kicker": "Show your student ID",
+      "title": "15% off for students",
+      "body": "In-store and collection orders, Sunday to Thursday. Valid UK student ID required.",
+      "cta": "Find your nearest",
+      "href": "locations.html",
+      "style": "paper"
+    }
+  ],
+  "reviews": [
+    { "name": "Priya S.", "location": "Northern Quarter", "rating": 5, "text": "The edges on the District are properly crispy. Collected in twelve minutes on a Friday night, which felt like a magic trick.", "source": "Google" },
+    { "name": "Callum R.", "location": "Call Lane", "rating": 5, "text": "Best smash burger in Leeds and it's not close. The hot honey one is dangerous.", "source": "Google" },
+    { "name": "Aisha M.", "location": "Bold Street", "rating": 4, "text": "Love that everything is halal. Loaded fries are a meal on their own. Wish the Liverpool site delivered!", "source": "Tripadvisor" },
+    { "name": "Tom W.", "location": "Northern Quarter", "rating": 5, "text": "Plant Smash is the first vegan burger my mates couldn't tell apart. Salted caramel shake, every time.", "source": "Google" },
+    { "name": "Hannah L.", "location": "Call Lane", "rating": 5, "text": "Ordered through the site, tracked it, and it turned up hot. That's all I want from a Saturday.", "source": "App Store" }
+  ],
+  "process": [
+    { "title": "Ball", "body": "Two ounces of aged chuck and brisket, minced fresh every morning and rolled into balls. Nothing added but salt." },
+    { "title": "Smash", "body": "Pressed flat onto a 250°C griddle in one hard push so the whole surface caramelises." },
+    { "title": "Flip", "body": "Scraped up with every crispy edge intact, flipped, cheese on, and into a toasted potato bun in under three minutes." }
+  ],
+  "faqs": [
+    { "q": "Is your meat halal?", "a": "Yes. All our beef and chicken is HMC-certified halal. Bacon is the only pork product we serve, and it's cooked on a separate griddle plate." },
+    { "q": "Do you cater for allergies?", "a": "Our full allergen chart lists the 14 major allergens for every item. Tell the team about any allergy when you order, as we handle all 14 in the same kitchen." },
+    { "q": "How long does delivery take?", "a": "Usually 30–40 minutes from our Manchester and Leeds kitchens. You'll see a live estimate when you enter your postcode." },
+    { "q": "Can I order for a group or event?", "a": "For orders over 20 burgers, call your nearest site at least 24 hours ahead and we'll schedule a dedicated griddle slot." },
+    { "q": "How does Smash Club work?", "a": "Collect a stamp for every burger you order online or in the app. Eight stamps unlock a free burger of your choice." }
+  ],
+  "loyalty": {
+    "programme": "Smash Club",
+    "stampsRequired": 8,
+    "demoMember": { "firstName": "Sam", "stamps": 5, "points": 640, "memberSince": "March 2025" },
+    "rewards": [
+      { "id": "free-fries", "title": "Free skin-on fries", "cost": "3 stamps", "available": true },
+      { "id": "free-shake", "title": "Free thick shake", "cost": "5 stamps", "available": true },
+      { "id": "free-burger", "title": "Any burger, on us", "cost": "8 stamps", "available": false },
+      { "id": "birthday", "title": "Birthday double-up", "cost": "Free in your birthday month", "available": true }
+    ]
+  }
+}

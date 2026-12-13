@@ -1,0 +1,25 @@
+<header class="hdr" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="40" height="40">
+      <span class="brand__name">{{config.business.name}}</span>
+    </a>
+    <nav class="hdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul>{{{nav}}}</ul>
+      <a class="btn btn--primary hdr__navcta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </nav>
+    <div class="hdr__actions">
+      <a class="hdr__account" href="account.html" aria-label="Your account">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a class="hdr__basket" href="order.html#basket" aria-label="Basket">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <b class="hdr__count" data-basket-count hidden>0</b>
+      </a>
+      <a class="btn btn--primary hdr__cta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

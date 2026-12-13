@@ -1,0 +1,12 @@
+{
+  "name": "foodos-websites",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FoodOS front-end website templates: shared ordering architecture and configurable restaurant templates.",
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "dev": "node build/serve.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,29 @@
+<!--page {"id":"account","title":"Your account","description":"Your Smash District orders, Smash Club stamps and preferences.","active":"account"} -->
+<h1 class="sr-only">Your account</h1>
+<section class="section" data-account-out>
+  <div class="wrap" style="max-width:640px;text-align:center">
+    <h2 class="h2">Log in to your account</h2>
+    <p class="lede" style="margin:14px auto 24px">Log in to see your orders, reorder favourites and check your Smash Club stamps.</p>
+    <a class="btn btn--primary" href="login.html">Log in</a>
+  </div>
+</section>
+<section class="section" data-account-in hidden>
+  <div class="wrap">
+    <div class="section__head"><h2 class="h2">Hi, <span data-member>Sam</span></h2><button class="btn btn--ghost btn--sm" type="button" data-logout>Log out</button></div>
+    <div class="dash">
+      <div class="dash__card"><p class="eyebrow">Smash Club</p><p class="dash__big" data-member-stamps>5/8</p><p class="muted">stamps collected</p><a class="link small" href="loyalty.html">View rewards</a></div>
+      <div class="dash__card"><p class="eyebrow">Saved address</p><p style="margin-top:8px;font-weight:600">Flat 4, 12 Sample Street<br>Manchester M4 1HN</p><p class="muted small">Sample address</p></div>
+      <div class="dash__card"><p class="eyebrow">Favourite</p><p style="margin-top:8px;font-weight:700;font-size:1.2rem">The District + loaded fries</p><button class="btn btn--sm btn--primary" type="button" data-order-product="burger-district" style="margin-top:10px">Order again</button></div>
+    </div>
+    <div class="split" style="margin-top:28px">
+      <section class="cblock"><h2 class="cblock__title">Recent orders</h2><ul class="basket__lines" role="list" data-orders></ul></section>
+      <form class="cblock form-grid" data-prefs>
+        <h2 class="cblock__title">Marketing preferences</h2>
+        <label class="check"><input type="checkbox" name="email" checked><span>Email: deals and new burgers</span></label>
+        <label class="check"><input type="checkbox" name="sms"><span>Text messages: deals</span></label>
+        <label class="check"><input type="checkbox" name="push" checked><span>App notifications: order updates</span></label>
+        <button class="btn" type="submit">Save preferences</button>
+      </form>
+    </div>
+  </div>
+</section>

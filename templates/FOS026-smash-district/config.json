@@ -1,0 +1,86 @@
+{
+  "templateId": "FOS026",
+  "templateName": "Smash District",
+  "category": "Burgers",
+  "layoutFamily": "quick-service",
+  "version": "1.0.0",
+  "business": {
+    "name": "Smash District",
+    "tagline": "Smashed thin. Seared hard.",
+    "description": "Smash burgers, loaded fries and thick shakes in Manchester, Leeds and Liverpool. Order online for collection or delivery.",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0161 496 0726",
+    "telephoneHref": "+441614960726",
+    "email": "hello@smashdistrict.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "tiktok": "#",
+      "facebook": "#"
+    }
+  },
+  "theme": {
+    "primaryColor": "#121212",
+    "secondaryColor": "#FFC61A",
+    "accentColor": "#E5322D",
+    "backgroundColor": "#F7F5EE",
+    "headingFont": "Big Shoulders Display",
+    "bodyFont": "Schibsted Grotesk",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap",
+    "buttonRadius": "999px",
+    "cardRadius": "18px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": false,
+    "loyalty": true,
+    "giftCards": false,
+    "customerAccounts": true,
+    "appDownload": true,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 2.49,
+    "freeDeliveryOver": 25,
+    "minimumDeliveryOrder": 12,
+    "serviceFee": 0.5,
+    "serviceFeeAppliesTo": ["delivery"],
+    "tips": [0, 1, 2, 3],
+    "prepMinutes": { "collection": 15, "delivery": 35 },
+    "slotMinutes": 15,
+    "demoDiscountCodes": { "SMASH10": { "type": "percent", "value": 10, "label": "10% off your order" } },
+    "loyaltyReward": { "id": "free-fries", "label": "Free skin-on fries", "value": 3.45 }
+  },
+  "homepage": {
+    "heroStyle": "split-product-stack",
+    "menuStyle": "product-grid",
+    "headerStyle": "header-quick",
+    "footerStyle": "footer-quick",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Menu", "href": "menu.html" },
+    { "id": "offers", "label": "Meal deals", "href": "offers.html" },
+    { "id": "loyalty", "label": "Smash Club", "href": "loyalty.html" },
+    { "id": "locations", "label": "Locations", "href": "locations.html" },
+    { "id": "app", "label": "Get the app", "href": "app.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Start your order", "href": "order.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true },
+    { "id": "account", "label": "Account", "href": "account.html", "icon": "user" }
+  ],
+  "seo": {
+    "titleSuffix": "Smash District | Smash burgers & online ordering",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

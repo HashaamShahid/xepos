@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page.title}} | {{config.seo.titleSuffix}}</title>
+  <meta name="description" content="{{page.description}}">
+  <meta name="robots" content="{{robots}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{page.title}} | {{config.business.name}}">
+  <meta property="og:description" content="{{page.description}}">
+  <meta property="og:image" content="{{config.seo.ogImage}}">
+  <meta name="theme-color" content="{{config.theme.primaryColor}}">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{{config.theme.fontsUrl}}">
+  <link rel="stylesheet" href="{{shared}}/css/reset.css">
+  <link rel="stylesheet" href="{{shared}}/css/base.css">
+  <link rel="stylesheet" href="{{shared}}/css/components.css">
+  <link rel="stylesheet" href="{{shared}}/css/ordering.css">
+  <style>{{{themeCss}}}</style>
+  <link rel="stylesheet" href="assets/css/theme.css">
+  {{{jsonld}}}
+  <script type="module" src="assets/js/template.js"></script>
+</head>
+<body class="{{page.bodyClass}}" data-page="{{page.id}}" data-template="{{config.templateId}}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="demo-bar">Demo website: {{config.business.name}} is fictional. Menu, prices, reviews and business details are sample content.</p>
+  {{{header}}}
+  <main id="main" tabindex="-1">
+{{{content}}}
+  </main>
+  {{{footer}}}
+  {{{bar}}}
+  <div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+</body>
+</html>

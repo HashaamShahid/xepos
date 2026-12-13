@@ -1,0 +1,41 @@
+<!--page {"id":"contact","title":"Contact us","description":"Get in touch with Smash District about an order, feedback, events or large group orders.","active":"contact"} -->
+<section class="phero">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Talk to us</h1>
+    <p class="lede">About an order placed in the last hour? Call the restaurant directly. It's the quickest way to fix it.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <form class="formcard form-grid" data-contact novalidate>
+        <h2 class="h3" style="font-size:2rem">Send a message</h2>
+        <label class="field"><span>Name <em aria-hidden="true">*</em></span><input class="input" name="fullname" autocomplete="name" required><p class="field__error" hidden>Enter your name</p></label>
+        <label class="field"><span>Email <em aria-hidden="true">*</em></span><input class="input" name="email" type="email" autocomplete="email" required><p class="field__error" hidden>Enter an email address, for example name@example.com</p></label>
+        <label class="field"><span>What's it about?</span><select class="select" name="topic"><option>An order</option><option>Feedback</option><option>Group or event order</option><option>Working with us</option><option>Something else</option></select></label>
+        <label class="field"><span>Message <em aria-hidden="true">*</em></span><textarea class="textarea" name="message" required></textarea><p class="field__error" hidden>Write a short message</p></label>
+        <button class="btn btn--primary" type="submit">Send message</button>
+        <p class="small muted">Demo form: nothing is sent or stored.</p>
+      </form>
+      <div class="formcard" data-contact-done tabindex="-1" hidden>
+        <h2 class="h3" style="font-size:2rem">Message sent</h2>
+        <p style="margin-top:8px">Thanks, we'll reply within one working day. (Demo: nothing was actually sent.)</p>
+      </div>
+    </div>
+    <div>
+      <ul class="contact-list" role="list">
+        <li><strong>General enquiries</strong><br><a class="link" href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a> · <a class="link" href="mailto:{{config.business.email}}">{{config.business.email}}</a></li>
+        <li><strong>Group orders (20+ burgers)</strong><br>Call your nearest site at least 24 hours ahead. <a class="link" href="locations.html">Find a site</a></li>
+        <li><strong>Allergies</strong><br>See the <a class="link" href="allergens.html">allergen chart</a> and tell the team when you order.</li>
+      </ul>
+      <h2 class="h3" style="font-size:2rem;margin:36px 0 8px">Questions</h2>
+      <div class="acc">
+        <details><summary>Is your meat halal?</summary><div><p>Yes. All our beef and chicken is HMC-certified halal. Bacon is the only pork product we serve, and it's cooked on a separate griddle plate.</p></div></details>
+        <details><summary>How long does delivery take?</summary><div><p>Usually 30–40 minutes from our Manchester and Leeds kitchens. You'll see a live estimate when you enter your postcode.</p></div></details>
+        <details><summary>Something's wrong with my order</summary><div><p>Call the restaurant you ordered from with your order number and we'll put it right.</p></div></details>
+        <details><summary>Do you do refunds?</summary><div><p>If something's missing or not right, we'll refund or replace it. Contact us within 24 hours with your order number.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,124 @@
+<!--page {"id":"home","title":"Smash burgers in Manchester, Leeds & Liverpool","description":"Smash burgers, loaded fries and thick shakes. Order online for collection or delivery from Smash District.","active":"home","jsonld":true} -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="eyebrow mark">Manchester · Leeds · Liverpool</p>
+      <h1 class="hero__title" id="hero-title"><span>Smashed</span><span class="mark">thin.</span><span class="out">Seared</span><span>hard.</span></h1>
+      <p class="hero__lede">Aged beef pressed flat on a 250°C griddle until the edges go crisp and lacy. Order ahead for collection, or get it delivered.</p>
+      <form class="starter" data-start-order novalidate aria-label="Start your order">
+        <div class="starter__row">
+          <div class="seg" role="radiogroup" aria-label="Order type">
+            <label><input type="radio" name="mode" value="collection" checked><span>Collection</span></label>
+            <label><input type="radio" name="mode" value="delivery"><span>Delivery</span></label>
+          </div>
+          <label class="starter__pc" data-pc hidden><span class="sr-only">Your postcode</span><input class="input" name="postcode" autocomplete="postal-code" placeholder="Postcode, e.g. M4 5JD"></label>
+          <button class="btn" type="submit" data-go>Choose a restaurant</button>
+        </div>
+        <p class="starter__msg" data-msg role="alert" hidden></p>
+      </form>
+      <ul class="hero__facts">
+        <li>Halal beef &amp; chicken</li>
+        <li>Collection in about 15 min</li>
+        <li>Free delivery over £25</li>
+      </ul>
+    </div>
+    <div class="hero__art">
+      <div class="hero__plate" aria-hidden="true"></div>
+      <div class="hero__burger" data-hero-burger></div>
+      <p class="hero__price"><b>£8.95</b><small>The District<br>double smash</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="lineup-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="lineup-title">The line-up</h2>
+      <p class="lede">Six we'd order every time. Tap one to choose your patties, extras and sides.</p>
+    </div>
+    <div class="pgrid pgrid--3" data-featured></div>
+    <p style="margin-top:28px"><a class="btn" href="order.html">See the full menu &amp; order</a></p>
+  </div>
+</section>
+
+<section class="section yolk" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="process-title">How a smash burger happens</h2>
+      <p class="lede">Every patty, every order, in under three minutes.</p>
+    </div>
+    <ol class="steps" data-process></ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="deals-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="deals-title">Deals worth the walk</h2>
+      <a class="link" href="offers.html">All meal deals →</a>
+    </div>
+    <div class="deals">
+      <article class="deal deal--yellow">
+        <p class="deal__kicker">Mon–Fri · 12–3pm</p>
+        <h3 class="deal__title">Lunch deal £8.95</h3>
+        <p>Classic Smash, skin-on fries and a can.</p>
+        <button class="btn" type="button" data-order-product="meal-lunch">Order the lunch deal</button>
+      </article>
+      <article class="deal deal--black">
+        <p class="deal__kicker">Feeds four</p>
+        <h3 class="deal__title">Family Box £34.95</h3>
+        <p>Four burgers, two large sides, four drinks.</p>
+        <button class="btn btn--primary" type="button" data-order-product="meal-family">Build the box</button>
+      </article>
+      <article class="deal deal--red">
+        <p class="deal__kicker">First app order</p>
+        <h3 class="deal__title">10% off</h3>
+        <p>Use code SMASH10 at checkout.</p>
+        <a class="btn btn--primary" href="app.html">Get the app</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section ink" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="reviews-title">Said with <span class="mark">sauce</span> on their chin</h2>
+      <p class="lede">Sample reviews for this demo website.</p>
+    </div>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="locs-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="locs-title">Three griddles, three cities</h2>
+      <a class="link" href="locations.html">Opening hours &amp; delivery areas →</a>
+    </div>
+    <div class="locs" data-locations></div>
+  </div>
+</section>
+
+<section class="section yolk" aria-labelledby="app-title">
+  <div class="wrap appband">
+    <div>
+      <p class="eyebrow">Smash Club</p>
+      <h2 id="app-title">Eight stamps. One free burger.</h2>
+      <p class="lede" style="margin-top:14px">Collect a stamp with every burger you order in the app or on this website. Reorder your usual in two taps.</p>
+      <div class="stores">
+        <a class="btn" href="loyalty.html">How Smash Club works</a>
+        <a class="btn btn--ghost" href="app.html">Download the app</a>
+      </div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="phone__screen">
+        <div class="phone__top">Smash District</div>
+        <div class="phone__card"><b>Smash Club</b>5 of 8 stamps<div class="phone__stamps"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div>
+        <div class="phone__row"><span>The District</span><span>£8.95</span></div>
+        <div class="phone__row"><span>Loaded fries</span><span>£6.45</span></div>
+        <div class="phone__btn">Reorder · £15.40</div>
+      </div>
+    </div>
+  </div>
+</section>

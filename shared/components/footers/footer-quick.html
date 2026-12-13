@@ -1,0 +1,45 @@
+<footer class="ftr">
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.tiktok}}">TikTok</a></li>
+        <li><a href="{{config.business.social.facebook}}">Facebook</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Order">
+      <h2>Order</h2>
+      <ul>
+        <li><a href="order.html">Order online</a></li>
+        <li><a href="menu.html">Full menu</a></li>
+        <li><a href="offers.html">Meal deals</a></li>
+        <li><a href="allergens.html">Allergens</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Smash District">
+      <h2>Us</h2>
+      <ul>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="loyalty.html">Smash Club</a></li>
+        <li><a href="app.html">Get the app</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col">
+      <h2>Talk to us</h2>
+      <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <p class="ftr__hours">{{flagship.name}}, {{flagship.city}}<br>Open daily from 11:30</p>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). All business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="allergens.html">Allergens</a></li>
+    </ul>
+  </div>
+  <p class="ftr__giant" aria-hidden="true">{{config.business.name}}</p>
+</footer>

@@ -1,0 +1,101 @@
+// Basket state + price calculation. Pure functions for maths, one small store for state.
+// State lives in localStorage (demo basket only; no personal or payment data).
+
+const listeners = new Set();
+let key = 'foodos:basket';
+let ctxKey = 'foodos:order-context';
+
+export function initBasket(templateId) {
+  key = `foodos:${templateId}:basket`;
+  ctxKey = `foodos:${templateId}:order-context`;
+  window.addEventListener('storage', (e) => { if (e.key === key || e.key === ctxKey) emit(); });
+}
+
+const read = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } };
+const write = (k, v) => { localStorage.setItem(k, JSON.stringify(v)); emit(); };
+function emit() { const s = getState(); listeners.forEach((fn) => fn(s)); }
+
+export const onChange = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
+export const getLines = () => read(key, []);
+export const getContext = () => read(ctxKey, { mode: null, locationId: null, postcode: null, time: 'asap' });
+export const setContext = (patch) => write(ctxKey, { ...getContext(), ...patch });
+export const getState = () => ({ lines: getLines(), context: getContext() });
+export const count = (lines = getLines()) => lines.reduce((n, l) => n + l.qty, 0);
+
+/* ---------- pricing ---------- */
+
+/** Price of one unit of a product with the chosen modifiers.
+ *  selections: { [groupId]: { [optionId]: qty } } */
+export function unitPrice(product, selections = {}) {
+  let total = product.promoPrice ?? product.price;
+  for (const group of product.modifierGroups || []) {
+    const chosen = selections[group.id] || {};
+    for (const opt of group.options) total += (chosen[opt.id] || 0) * (opt.price || 0);
+  }
+  return round(total);
+}
+
+/** Validates a selection against required/min/max rules. Returns { ok, errors: {groupId: message} }. */
+export function validateSelections(product, selections = {}) {
+  const errors = {};
+  for (const g of product.modifierGroups || []) {
+    const n = Object.values(selections[g.id] || {}).reduce((a, b) => a + b, 0);
+    const min = g.required ? Math.max(1, g.minSelections || 0) : (g.minSelections || 0);
+    if (n < min) errors[g.id] = g.minSelections === g.maxSelections && g.maxSelections > 1 ? `Choose ${g.maxSelections} (${n} chosen)` : (g.maxSelections === 1 ? 'Choose one' : `Choose at least ${min}`);
+    else if (g.maxSelections && n > g.maxSelections) errors[g.id] = `Choose up to ${g.maxSelections}`;
+  }
+  return { ok: Object.keys(errors).length === 0, errors };
+}
+
+/** Readable modifier summary for basket lines and order summaries. */
+export function describeSelections(product, selections = {}) {
+  const out = [];
+  for (const g of product.modifierGroups || []) {
+    const chosen = selections[g.id] || {};
+    for (const opt of g.options) {
+      const q = chosen[opt.id] || 0;
+      if (!q) continue;
+      if (opt.default && !opt.price && g.maxSelections === 1) continue; // "Single", "Regular" etc. go unsaid
+      out.push({ name: q > 1 ? `${q} × ${opt.name}` : opt.name, price: round((opt.price || 0) * q) });
+    }
+  }
+  return out;
+}
+
+/* ---------- mutations ---------- */
+export function addLine(product, selections, qty = 1, notes = '') {
+  const lines = getLines();
+  const sig = JSON.stringify([product.id, selections, notes]);
+  const existing = lines.find((l) => l.sig === sig);
+  if (existing) existing.qty = Math.min(99, existing.qty + qty);
+  else lines.push({
+    id: Math.random().toString(36).slice(2, 10), sig, productId: product.id, name: product.name,
+    selections, modifiers: describeSelections(product, selections), unitPrice: unitPrice(product, selections), qty, notes
+  });
+  write(key, lines);
+}
+export function updateLine(id, patch) {
+  write(key, getLines().map((l) => (l.id === id ? { ...l, ...patch } : l)).filter((l) => l.qty > 0));
+}
+export const removeLine = (id) => write(key, getLines().filter((l) => l.id !== id));
+export const clearBasket = () => write(key, []);
+
+/* ---------- order totals ---------- */
+/** Order calculation → FoodOS order calculation endpoint (the server must re-price; this is display only). */
+export function totals(lines, context, ordering, { tip = 0, discount = null, reward = null } = {}) {
+  const subtotal = round(lines.reduce((s, l) => s + l.unitPrice * l.qty, 0));
+  const isDelivery = context.mode === 'delivery';
+  const delivery = isDelivery && subtotal < ordering.freeDeliveryOver ? ordering.deliveryFee : 0;
+  const service = ordering.serviceFeeAppliesTo?.includes(context.mode) ? ordering.serviceFee : 0;
+  let discountAmt = 0;
+  if (discount?.type === 'percent') discountAmt = round(subtotal * discount.value / 100);
+  if (discount?.type === 'fixed') discountAmt = Math.min(subtotal, discount.value);
+  const rewardAmt = reward ? Math.min(reward.value, subtotal - discountAmt) : 0;
+  const tipAmt = isDelivery ? tip : 0;
+  const total = round(Math.max(0, subtotal - discountAmt - rewardAmt) + delivery + service + tipAmt);
+  const belowMinimum = isDelivery && subtotal < ordering.minimumDeliveryOrder;
+  return { subtotal, delivery, service, discount: discountAmt, reward: rewardAmt, tip: tipAmt, total, belowMinimum,
+    toFreeDelivery: isDelivery && delivery ? round(ordering.freeDeliveryOver - subtotal) : 0 };
+}
+
+const round = (n) => Math.round(n * 100) / 100;

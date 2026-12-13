@@ -1,0 +1,106 @@
+/* FoodOS base: design tokens, type, layout primitives, buttons, forms.
+   Templates override the tokens in their theme.css; nothing here names a brand. */
+:root{
+  --color-primary:#171717;
+  --color-secondary:#e8bb53;
+  --color-accent:#d64532;
+  --color-background:#ffffff;
+  --color-surface:#f5f5f5;
+  --color-text:#222222;
+  --color-muted:#5f5f5f;
+  --color-border:#e2e2e2;
+  --color-on-primary:#ffffff;
+  --color-on-secondary:#171717;
+  --color-success:#2f7d32;
+  --color-danger:#b3261e;
+  --color-focus:#1a5fd0;
+
+  --font-heading:system-ui,sans-serif;
+  --font-body:system-ui,sans-serif;
+  --font-size-base:16px;
+  --heading-weight:800;
+  --heading-case:none;
+  --heading-tracking:0;
+
+  --button-radius:8px;
+  --card-radius:12px;
+  --field-radius:10px;
+  --section-spacing:clamp(56px,8vw,104px);
+  --container-width:1280px;
+  --gutter:clamp(16px,4vw,40px);
+  --header-h:72px;
+  --mbar-h:0px;
+  --shadow-card:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.06);
+}
+
+html{font-size:var(--font-size-base);scroll-padding-top:calc(var(--header-h) + 16px)}
+body{font-family:var(--font-body);color:var(--color-text);background:var(--color-background);overflow-x:clip}
+
+h1,h2,h3,h4,.h1,.h2,.h3{font-family:var(--font-heading);font-weight:var(--heading-weight);text-transform:var(--heading-case);letter-spacing:var(--heading-tracking);line-height:.95;text-wrap:balance}
+.h1,h1{font-size:clamp(2.75rem,8vw,6.5rem)}
+.h2,h2{font-size:clamp(2.1rem,5vw,3.75rem)}
+.h3,h3{font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.05}
+p{text-wrap:pretty}
+.lede{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:56ch;color:var(--color-muted)}
+.eyebrow{font-family:var(--font-body);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.muted{color:var(--color-muted)}
+.small{font-size:.875rem}
+
+.wrap{width:100%;max-width:var(--container-width);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--section-spacing)}
+.section__head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-bottom:clamp(28px,4vw,48px)}
+.section__head p{max-width:48ch}
+.stack>*+*{margin-top:var(--stack,16px)}
+.grid{display:grid;gap:var(--grid-gap,24px)}
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:10px 16px;background:var(--color-primary);color:var(--color-on-primary);border-radius:8px;font-weight:700;text-decoration:none}
+.skip-link:focus{top:12px}
+:focus-visible{outline:3px solid var(--color-focus);outline-offset:3px}
+main:focus{outline:none}
+
+/* Buttons */
+.btn{--btn-bg:var(--color-primary);--btn-fg:var(--color-on-primary);--btn-bd:var(--btn-bg);
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;
+  border:2px solid var(--btn-bd);border-radius:var(--button-radius);background:var(--btn-bg);color:var(--btn-fg);
+  font-family:var(--font-body);font-weight:700;font-size:1rem;line-height:1.1;text-decoration:none;white-space:nowrap;
+  transition:transform .15s ease,background-color .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+.btn--primary{--btn-bg:var(--color-secondary);--btn-fg:var(--color-on-secondary)}
+.btn--accent{--btn-bg:var(--color-accent);--btn-fg:#fff}
+.btn--ghost{--btn-bg:transparent;--btn-fg:currentColor;--btn-bd:currentColor}
+.btn--block{width:100%}
+.btn--sm{min-height:38px;padding:8px 16px;font-size:.9rem}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;transform:none}
+.btn.is-loading{position:relative;color:transparent!important}
+.btn.is-loading::after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;border:3px solid var(--btn-fg);border-right-color:transparent;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.link{font-weight:700;text-underline-offset:4px;text-decoration-thickness:2px}
+
+/* Forms */
+.field{display:grid;gap:6px}
+.field>span,.field>label,.label{font-weight:600;font-size:.95rem}
+.field em{color:var(--color-danger);font-style:normal}
+.input,.select,.textarea{width:100%;min-height:50px;padding:12px 14px;border:2px solid var(--color-border);border-radius:var(--field-radius);background:#fff;color:#171717;font-size:1rem}
+.textarea{min-height:110px;resize:vertical}
+.input:focus,.select:focus,.textarea:focus{border-color:var(--color-primary);outline:3px solid color-mix(in srgb,var(--color-focus) 35%,transparent);outline-offset:0}
+.field.is-invalid .input,.field.is-invalid .select,.field.is-invalid .textarea{border-color:var(--color-danger)}
+.field__error{color:var(--color-danger);font-size:.875rem;font-weight:600}
+.field__hint{color:var(--color-muted);font-size:.85rem}
+.check{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--color-primary)}
+.form-grid{display:grid;gap:18px}
+@media (min-width:640px){.form-grid--2{grid-template-columns:1fr 1fr}.form-grid .span-2{grid-column:1/-1}}
+
+/* Segmented control (order type, tabs) */
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:var(--color-surface);border:2px solid var(--color-border)}
+.seg button,.seg label{min-height:42px;padding:8px 18px;border:0;border-radius:999px;background:none;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px}
+.seg [aria-pressed="true"],.seg [aria-selected="true"],.seg input:checked+span{background:var(--color-primary);color:var(--color-on-primary)}
+.seg label{padding:0}
+.seg label span{display:block;padding:10px 18px;border-radius:999px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:focus-visible) span{outline:3px solid var(--color-focus);outline-offset:2px}
+
+@media (max-width:719px){:root{--header-h:64px;--mbar-h:68px}}
