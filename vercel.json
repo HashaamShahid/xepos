@@ -1,7 +1,6 @@
 {
   "buildCommand": "node build/build.mjs",
   "outputDirectory": "dist",
-  "cleanUrls": true,
   "headers": [
     { "source": "/templates/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },
     { "source": "/(.*)\\.(svg|png|webp|avif|jpg|woff2)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
