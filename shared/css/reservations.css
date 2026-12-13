@@ -1,0 +1,147 @@
+/* FoodOS reservations, enquiries, gift cards and gallery. Shared by premium and casual templates;
+   everything reads theme tokens so each template restyles it without new structure. */
+
+/* ---------- error summary & success panels ---------- */
+.err-summary{padding:18px 20px;border:2px solid var(--color-danger);border-radius:var(--card-radius);margin-bottom:22px}
+.err-summary h2{font-family:var(--font-body);font-size:1.05rem;font-weight:600;margin-bottom:8px}
+.err-summary ul{margin:0;padding-left:18px}
+.err-summary a{color:inherit;text-underline-offset:3px}
+.success{padding:clamp(24px,4vw,40px);border:1px solid var(--color-secondary);border-radius:var(--card-radius)}
+.success:focus{outline:none}
+.success h2,.success h3{margin-bottom:10px}
+
+/* ---------- booking bar (sentence form) ---------- */
+.bbar{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25em .4em;font-family:var(--font-heading);font-size:clamp(1.35rem,2.6vw,2.1rem);line-height:1.35}
+.bbar__sel{position:relative;display:inline-grid}
+.bbar select{appearance:none;width:calc(var(--chars,6) * .47em + 1.3em);max-width:100%;padding:0 1.1em 0 .05em;border:0;border-bottom:1px solid var(--color-secondary);border-radius:0;background:transparent;color:var(--color-secondary);font:inherit;font-style:italic;cursor:pointer}
+.bbar select option{background:var(--color-primary);color:var(--color-on-primary);font-style:normal;font-size:1rem}
+.bbar__sel::after{content:"";position:absolute;right:.2em;top:50%;width:.32em;height:.32em;border-right:1.5px solid var(--color-secondary);border-bottom:1.5px solid var(--color-secondary);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.bbar button{margin-left:.4em;font-size:1rem;align-self:center}
+
+/* ---------- progress ---------- */
+.progress{list-style:none;display:flex;gap:6px;margin:0 0 clamp(24px,3vw,36px);padding:0;counter-reset:step}
+.progress li{flex:1;padding-top:12px;border-top:2px solid var(--color-border);font-size:.85rem;color:var(--color-muted);counter-increment:step}
+.progress li::before{content:counter(step) ". "}
+.progress li[aria-current],.progress li.is-done{border-color:var(--color-secondary);color:var(--color-text)}
+
+/* ---------- booking layout ---------- */
+.book{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(24px,4vw,56px);align-items:start}
+.book__step>h2{margin-bottom:6px}
+.book__step:focus-within h2:focus{outline:none}
+.book__block{padding-block:22px;border-top:1px solid var(--color-border)}
+.book__block:first-of-type{border-top:0}
+.book__label{display:block;margin-bottom:12px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--color-muted)}
+.book__aside{position:sticky;top:calc(var(--header-h) + 24px)}
+.book__nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:24px}
+@media (max-width:900px){.book{grid-template-columns:1fr}.book__aside{position:static;order:-1}}
+
+.party{display:flex;flex-wrap:wrap;gap:8px}
+.party button,.party a{display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--color-border);border-radius:50%;background:transparent;color:inherit;font-size:1.05rem;text-decoration:none;cursor:pointer}
+.party button[aria-pressed="true"]{background:var(--color-secondary);border-color:var(--color-secondary);color:var(--color-on-secondary)}
+.party a{width:auto;padding:0 16px;border-radius:999px;font-size:.9rem}
+.party button:hover,.party a:hover{border-color:var(--color-secondary)}
+
+.cal{max-width:460px}
+.cal__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cal__title{font-size:1.35rem}
+.cal__nav{width:42px;height:42px;border:1px solid var(--color-border);border-radius:50%;background:transparent;color:inherit;font-size:1.3rem;cursor:pointer}
+.cal__nav:disabled{opacity:.3;cursor:default}
+.cal__dow,.cal__grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal__dow span{padding:6px 0;text-align:center;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--color-muted)}
+.cal__day{position:relative;aspect-ratio:1;border:1px solid transparent;border-radius:50%;background:transparent;color:inherit;font-size:.95rem;cursor:pointer;font-variant-numeric:tabular-nums}
+.cal__day::after{content:"";position:absolute;left:50%;bottom:16%;width:4px;height:4px;margin-left:-2px;border-radius:50%}
+.cal__day.is-available::after{background:var(--color-success)}
+.cal__day.is-limited::after{background:var(--color-secondary)}
+.cal__day.is-full{color:var(--color-muted);text-decoration:line-through}
+.cal__day.is-closed,.cal__day.is-outside{color:var(--color-muted);opacity:.38;cursor:default}
+.cal__day:not([aria-disabled]):hover{border-color:var(--color-secondary)}
+.cal__day.is-today{border-color:var(--color-border)}
+.cal__day.is-selected{background:var(--color-secondary);color:var(--color-on-secondary);border-color:var(--color-secondary);text-decoration:none}
+.cal__day.is-selected::after{background:var(--color-on-secondary)}
+.cal__key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;color:var(--color-muted)}
+.cal__key span::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;border-radius:50%;vertical-align:middle;background:var(--color-muted)}
+.cal__key .is-available::before{background:var(--color-success)}
+.cal__key .is-limited::before{background:var(--color-secondary)}
+.cal__key .is-closed::before{opacity:.38}
+
+.times__group+.times__group{margin-top:20px}
+.times__group h4{font-family:var(--font-body);font-size:1rem;font-weight:500;margin-bottom:10px}
+.times__list{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.slot{display:grid;justify-items:center;align-content:center;min-height:54px;padding:6px;border:1px solid var(--color-border);border-radius:var(--button-radius);background:transparent;color:inherit;font-size:1rem;font-variant-numeric:tabular-nums;cursor:pointer}
+.slot small{font-size:.68rem;letter-spacing:.06em;color:var(--color-secondary)}
+.slot:hover{border-color:var(--color-secondary)}
+.slot.is-full{color:var(--color-muted);border-style:dashed}
+.slot.is-full small{color:var(--color-muted)}
+.slot.is-selected{background:var(--color-secondary);border-color:var(--color-secondary);color:var(--color-on-secondary)}
+.slot.is-selected small{color:inherit}
+.times__full{margin-bottom:14px;color:var(--color-muted)}
+.waitlist{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:16px 18px;border:1px dashed var(--color-secondary);border-radius:var(--card-radius)}
+
+.summary{padding:clamp(20px,3vw,28px);border:1px solid var(--color-border);border-radius:var(--card-radius);background:var(--color-surface)}
+.summary h2{font-size:1.5rem;margin-bottom:14px}
+.summary dl div,.gift-total dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--color-border)}
+.summary dt,.gift-total dt{color:var(--color-muted)}
+.summary dd,.gift-total dd{margin:0;text-align:right}
+.summary__note{margin-top:14px;font-size:.88rem;color:var(--color-muted)}
+.guarantee{padding:18px 20px;border:1px solid var(--color-border);border-radius:var(--card-radius)}
+.pay-slot{display:grid;place-items:center;min-height:96px;margin-top:12px;padding:16px;border:1px dashed var(--color-border);border-radius:var(--card-radius);color:var(--color-muted);font-size:.9rem;text-align:center}
+
+/* ---------- manage booking ---------- */
+.ticket{padding:clamp(28px,5vw,56px);border:1px solid var(--color-secondary);border-radius:var(--card-radius);background:var(--color-surface)}
+.ticket.is-cancelled{border-color:var(--color-border)}
+.ticket__title{font-size:clamp(2rem,5vw,3.4rem);margin:10px 0 24px}
+.ticket__title:focus{outline:none}
+.ticket__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 32px;margin-bottom:24px}
+.ticket__grid div{padding:14px 0;border-top:1px solid var(--color-border)}
+.ticket__grid dt{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--color-muted)}
+.ticket__grid dd{margin:4px 0 0;font-size:1.1rem}
+.ticket__note{color:var(--color-muted);max-width:60ch}
+.ticket__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.recent{list-style:none;padding:0;margin-top:8px;display:grid;gap:6px}
+.dialog{width:min(480px,100vw - 32px);padding:clamp(24px,4vw,36px);border:1px solid var(--color-border);border-radius:var(--card-radius);background:var(--color-background);color:var(--color-text)}
+.dialog::backdrop{background:rgba(0,0,0,.7)}
+.dialog__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+/* ---------- choice tiles (gift amounts, rooms) ---------- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.tiles--wide{grid-template-columns:1fr}
+.tile{position:relative;cursor:pointer}
+.tile input{position:absolute;opacity:0;pointer-events:none}
+.tile>span{display:grid;gap:4px;height:100%;padding:16px;border:1px solid var(--color-border);border-radius:var(--card-radius);text-align:center;transition:border-color .2s ease,background-color .2s ease}
+.tile--wide>span{grid-template-columns:1fr auto;text-align:left;align-items:center}
+.tile--wide small{grid-column:1;color:var(--color-muted)}
+.tile--wide b{grid-row:1/3;grid-column:2;font-weight:400;font-size:1.15rem}
+.tile:hover>span{border-color:var(--color-secondary)}
+.tile input:checked+span{border-color:var(--color-secondary);box-shadow:inset 0 0 0 1px var(--color-secondary)}
+.tile input:focus-visible+span{outline:3px solid var(--color-focus);outline-offset:2px}
+.gift-total dl .is-total{border-bottom:0;font-size:1.15rem}
+.gift-total dl .is-total dt{color:inherit}
+
+/* ---------- gallery & lightbox ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chips button{min-height:42px;padding:8px 18px;border:1px solid var(--color-border);border-radius:999px;background:transparent;color:inherit;cursor:pointer}
+.chips button[aria-pressed="true"]{border-color:var(--color-secondary);color:var(--color-secondary)}
+.gal{list-style:none;padding:0;margin:0;columns:3 280px;column-gap:12px}
+.gal__item{break-inside:avoid;margin-bottom:12px}
+.gal__btn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.gal__btn img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s ease,opacity .3s ease}
+.gal__item--tall img{aspect-ratio:4/5}
+.gal__btn:hover img{transform:scale(1.03)}
+.lightbox{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(6,6,5,.96);color:#eee}
+.lightbox[open]{display:grid;place-items:center}
+.lightbox::backdrop{background:transparent}
+.lightbox__fig{display:grid;gap:12px;max-width:min(1400px,92vw)}
+.lightbox__img img{max-width:100%;max-height:80dvh;width:auto;margin:auto;object-fit:contain}
+.lightbox figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:.9rem}
+.lightbox__count{color:#9a9183}
+.lightbox__count a{color:inherit}
+.lightbox__close,.lightbox__nav{position:fixed;width:52px;height:52px;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(0,0,0,.4);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}
+.lightbox__close{top:16px;right:16px}
+.lightbox__nav{top:50%;transform:translateY(-50%)}
+.lightbox__nav--prev{left:16px}
+.lightbox__nav--next{right:16px}
+@media (max-width:719px){.lightbox__nav{top:auto;bottom:20px;transform:none}}
+
+@media (prefers-reduced-motion:reduce){.gal__btn img{transition:none}}
+.check{flex-wrap:wrap}
+.check .field__error{flex-basis:100%;margin-left:34px}

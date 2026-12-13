@@ -27,3 +27,6 @@ export function toast(message, ms = 2600) {
 export const pad = (n) => String(n).padStart(2, '0');
 export const toMinutes = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return (h === 0 && m === 0 ? 24 * 60 : h * 60 + m); };
 export const fromMinutes = (mins) => `${pad(Math.floor(mins / 60) % 24)}:${pad(mins % 60)}`;
+
+/** £145 rather than £145.00 for whole-pound prices (set menus, gift cards); pence still shown when present. */
+export const moneyShort = (n) => (Number.isInteger(Math.round(n * 100) / 100) ? money(n).replace(/\.00$/, '') : money(n));

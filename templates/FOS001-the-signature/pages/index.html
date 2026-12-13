@@ -1,0 +1,97 @@
+<!--page {"id":"home","title":"Modern British tasting menu in Marylebone","description":"The Signature is a fine-dining restaurant in a Marylebone mews serving a seven-course tasting menu of British produce. Book a table online for lunch or dinner.","active":"","bodyClass":"has-hero-over","jsonld":true} -->
+<section class="hero">
+  <div class="hero__media">[[img room-lamps sizes="100vw" eager class="hero__img"]]</div>
+  <div class="wrap hero__inner">
+    <p class="eyebrow hero__eyebrow">Modern British · Marylebone, London</p>
+    <h1 class="hero__title">Seven courses, <em>one long evening.</em></h1>
+    <form class="bbar hero__book" data-booking-bar aria-label="Find a table">
+      <span>A table for</span>
+      <span class="bbar__sel"><label class="sr-only" for="bb-party">Number of guests</label><select id="bb-party" name="party"></select></span>
+      <span>on</span>
+      <span class="bbar__sel"><label class="sr-only" for="bb-date">Date</label><select id="bb-date" name="date"></select></span>
+      <span>for</span>
+      <span class="bbar__sel"><label class="sr-only" for="bb-sitting">Lunch or dinner</label><select id="bb-sitting" name="sitting"></select></span>
+      <button class="btn btn--primary" type="submit">Find a table</button>
+    </form>
+    <p class="hero__meta">Dinner Tuesday to Saturday · Lunch Thursday to Saturday · <a href="booking.html">Manage a booking</a></p>
+  </div>
+</section>
+
+<section class="section intro">
+  <div class="wrap intro__grid">
+    <p class="intro__lead">A coach house at the end of a Marylebone mews. Forty-two seats, one open kitchen and a menu that changes with what the farms and day boats send each week.</p>
+    <div class="intro__body">
+      <p>Chef Rowan Ashby cooks a single tasting menu at dinner, with a shorter menu at lunch. Expect British produce cooked with care, wines chosen to suit it, and an evening that takes its time.</p>
+      <a class="link" href="about.html">Read our story</a>
+    </div>
+  </div>
+</section>
+
+<section class="section tasting">
+  <div class="wrap tasting__grid">
+    <figure class="tasting__photo">[[img dish-sauce sizes="(min-width:900px) 45vw, 100vw"]]</figure>
+    <article class="menu-card" data-menu-preview aria-labelledby="tasting-title">
+      <p class="eyebrow">This week's menu</p>
+      <h2 id="tasting-title">The tasting menu</h2>
+      <ol class="courses" data-courses></ol>
+      <p class="menu-card__price" data-menu-price></p>
+      <div class="menu-card__actions"><a class="btn btn--primary" href="reservations.html">Book a table</a><a class="link" href="menus.html">All menus and allergens</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="section chef-band">
+  <div class="wrap chef-band__grid">
+    <figure class="chef-band__photo">[[img chef-pass sizes="(min-width:900px) 40vw, 100vw"]]</figure>
+    <div class="chef-band__text">
+      <p class="eyebrow">Chef patron</p>
+      <blockquote class="pull">“A tasting menu should feel like one long conversation, not seven separate speeches.”</blockquote>
+      <p class="chef-band__name">Rowan Ashby</p>
+      <p class="muted">From a Cumbrian hill farm to a Marylebone mews, by way of London's best kitchens and two winters in Copenhagen.</p>
+      <a class="link" href="chef.html">Meet the chef</a>
+    </div>
+  </div>
+</section>
+
+<section class="pd-band">
+  <div class="pd-band__media">[[img private-candles sizes="100vw"]]</div>
+  <div class="wrap pd-band__inner">
+    <p class="eyebrow">Private dining</p>
+    <h2>Rooms for twelve,<br>twenty-four or the whole house.</h2>
+    <p>The Library and The Cellar host birthdays, board dinners and weddings, each with its own team and menu.</p>
+    <a class="btn btn--ghost" href="private-dining.html">Plan an event</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head"><h2>From the dining room</h2><a class="link" href="gallery.html">View the gallery</a></div>
+    <ul class="strip" role="list">
+      <li>[[img dish-fish sizes="(min-width:900px) 25vw, 50vw"]]</li>
+      <li>[[img wine-pour sizes="(min-width:900px) 25vw, 50vw"]]</li>
+      <li>[[img room-banquettes sizes="(min-width:900px) 25vw, 50vw"]]</li>
+      <li>[[img dessert-poached sizes="(min-width:900px) 25vw, 50vw"]]</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section quotes">
+  <div class="wrap">
+    <h2 class="sr-only">What guests say</h2>
+    <div class="quotes__list" data-reviews></div>
+    <p class="small muted quotes__note">Reviews shown are sample content for this demo website.</p>
+  </div>
+</section>
+
+<section class="section visit">
+  <div class="wrap visit__grid">
+    <div>
+      <p class="eyebrow">Find us</p>
+      <h2>{{flagship.address.0}}</h2>
+      <p class="visit__addr">{{flagship.address.1}}, {{flagship.address.2}} {{flagship.address.3}}</p>
+      <dl class="hours" data-hours></dl>
+      <div class="visit__actions"><a class="btn btn--primary" href="reservations.html">Book a table</a><a class="link" href="contact.html#getting-here">Getting here</a></div>
+    </div>
+    <div class="visit__map" data-map aria-hidden="true"></div>
+  </div>
+</section>

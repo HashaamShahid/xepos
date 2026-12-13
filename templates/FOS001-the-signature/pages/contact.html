@@ -1,0 +1,64 @@
+<!--page {"id":"contact","title":"Contact and getting here","description":"Find The Signature at 9 Carrick Mews, Marylebone, London. Opening hours, nearest stations, phone, email and answers to common questions.","active":"contact","jsonld":true} -->
+<section class="phero phero--slim">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Come and find us</h1>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap contact">
+    <div class="contact__info">
+      <div class="contact__block">
+        <h2 class="h4">Address</h2>
+        <address>{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+      </div>
+      <div class="contact__block">
+        <h2 class="h4">Reservations</h2>
+        <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+        <p class="small muted">The phone is answered Tuesday to Saturday, 10:00 to 22:00.</p>
+      </div>
+      <div class="contact__block">
+        <h2 class="h4">Hours</h2>
+        <dl class="hours" data-hours></dl>
+      </div>
+      <div class="contact__block" id="getting-here">
+        <h2 class="h4">Getting here</h2>
+        <ul class="stations" role="list" data-stations></ul>
+      </div>
+    </div>
+    <div class="contact__map visit__map" data-map aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="section section--line">
+  <div class="wrap enquire__grid">
+    <div>
+      <h2>Send us a message</h2>
+      <p class="muted">For bookings, please use <a class="link" href="reservations.html">online reservations</a>. For events, see <a class="link" href="private-dining.html">private dining</a>.</p>
+    </div>
+    <div>
+      <form class="form-grid" data-contact-form>
+        <div class="err-summary" data-error-summary hidden></div>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="c-name">Full name <em>*</em></label><input class="input" id="c-name" name="name" autocomplete="name" data-rules="required name" data-label="your full name"></div>
+          <div class="field"><label for="c-email">Email <em>*</em></label><input class="input" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+          <div class="field span-2"><label for="c-topic">What is it about?</label><select class="select" id="c-topic" name="topic"><option>General question</option><option>An existing booking</option><option>Feedback on a visit</option><option>Press</option><option>Working with us</option></select></div>
+          <div class="field span-2"><label for="c-msg">Message <em>*</em></label><textarea class="textarea" id="c-msg" name="message" maxlength="800" data-rules="required" data-label="your message"></textarea><span class="field__hint" data-count-for="message"></span></div>
+        </div>
+        <button class="btn btn--primary" type="submit">Send message</button>
+      </form>
+      <div class="success" data-success hidden tabindex="-1">
+        <h3>Thank you for your message.</h3>
+        <p>We reply within two working days. (Demo: nothing was sent or stored.)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--line">
+  <div class="wrap narrow">
+    <h2>Questions</h2>
+    <div class="acc faq" data-faqs></div>
+  </div>
+</section>

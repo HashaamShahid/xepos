@@ -1,0 +1,83 @@
+{
+  "sample": true,
+  "season": "Winter",
+  "allergenKey": {
+    "Ce": "Celery", "G": "Cereals containing gluten", "Cr": "Crustaceans", "E": "Eggs", "F": "Fish", "L": "Lupin",
+    "Mi": "Milk", "Mo": "Molluscs", "Mu": "Mustard", "N": "Tree nuts", "P": "Peanuts", "Se": "Sesame", "So": "Soya", "Su": "Sulphites"
+  },
+  "menus": [
+    {
+      "id": "tasting", "name": "Tasting menu", "short": "Tasting",
+      "price": 145, "priceNote": "per guest", "served": "Dinner, Tuesday to Saturday. Lunch, Friday and Saturday.",
+      "intro": "Seven courses built around what reached the back door this week. About two hours and forty-five minutes.",
+      "pairing": { "label": "Wine pairing", "price": 95, "alt": { "label": "Prestige pairing", "price": 180 } },
+      "courses": [
+        { "name": "Snacks", "dish": "Cornish crab tart, Lincolnshire Poacher gougère, smoked eel with apple", "allergens": ["Cr", "G", "E", "Mi", "F"] },
+        { "name": "Bread", "dish": "Sourdough from our starter, cultured butter, whipped beef dripping", "allergens": ["G", "Mi"] },
+        { "name": "Orkney scallop", "dish": "Cured scallop, kohlrabi, buttermilk and dill oil", "allergens": ["Mo", "Mi"] },
+        { "name": "Cornish turbot", "dish": "Roasted on the bone, mussel and saffron butter sauce, sea herbs", "allergens": ["F", "Mo", "Mi", "Su"] },
+        { "name": "Herdwick lamb", "dish": "Loin and slow-cooked shoulder, celeriac, wild garlic, lamb sauce", "allergens": ["Ce", "Mi", "Mu", "Su"] },
+        { "name": "Yorkshire rhubarb", "dish": "Forced rhubarb, sheep's milk yoghurt, stem ginger", "allergens": ["Mi"] },
+        { "name": "Chocolate", "dish": "Dark chocolate, barley malt, Jersey cream, Kentish cobnut", "allergens": ["G", "Mi", "E", "N", "So"] }
+      ],
+      "footnote": "Petits fours and coffee or tea are included."
+    },
+    {
+      "id": "vegetarian", "name": "Vegetarian tasting menu", "short": "Vegetarian",
+      "price": 125, "priceNote": "per guest", "served": "Available at every sitting. Please tell us when you book.",
+      "intro": "The same seven-course shape, cooked from the kitchen garden and the cheese room.",
+      "pairing": { "label": "Wine pairing", "price": 85 },
+      "courses": [
+        { "name": "Snacks", "dish": "Beetroot tart, Lincolnshire Poacher gougère, pickled walnut", "allergens": ["G", "E", "Mi", "N"] },
+        { "name": "Bread", "dish": "Sourdough from our starter, cultured butter", "allergens": ["G", "Mi"] },
+        { "name": "Kohlrabi", "dish": "Raw and roasted kohlrabi, buttermilk, dill oil", "allergens": ["Mi"] },
+        { "name": "Celeriac", "dish": "Salt-baked celeriac, hen of the woods, truffle butter sauce", "allergens": ["Ce", "Mi", "Su"] },
+        { "name": "Jerusalem artichoke", "dish": "Artichoke, Baron Bigod, wild garlic, brown butter", "allergens": ["Mi", "Mu"] },
+        { "name": "Yorkshire rhubarb", "dish": "Forced rhubarb, sheep's milk yoghurt, stem ginger", "allergens": ["Mi"] },
+        { "name": "Chocolate", "dish": "Dark chocolate, barley malt, Jersey cream, Kentish cobnut", "allergens": ["G", "Mi", "E", "N", "So"] }
+      ],
+      "footnote": "A vegan menu is available with 48 hours' notice."
+    },
+    {
+      "id": "lunch", "name": "Lunch menu", "short": "Lunch",
+      "price": 65, "priceNote": "three courses", "served": "Thursday to Saturday, 12:00 to 15:00. Two courses £55.",
+      "intro": "A shorter way in: three courses, a choice at each, and time to get back to the afternoon.",
+      "sections": [
+        { "name": "To start", "items": [
+          { "name": "Orkney scallop", "dish": "Cured, kohlrabi, buttermilk", "allergens": ["Mo", "Mi"] },
+          { "name": "Celeriac", "dish": "Salt-baked, hen of the woods, truffle", "allergens": ["Ce", "Mi"], "v": true }
+        ]},
+        { "name": "To follow", "items": [
+          { "name": "Cornish hake", "dish": "Mussels, saffron, sea herbs", "allergens": ["F", "Mo", "Mi", "Su"] },
+          { "name": "Herdwick lamb", "dish": "Slow-cooked shoulder, celeriac, lamb sauce", "allergens": ["Ce", "Mi", "Su"] },
+          { "name": "Jerusalem artichoke", "dish": "Baron Bigod, wild garlic, brown butter", "allergens": ["Mi", "Mu"], "v": true }
+        ]},
+        { "name": "To finish", "items": [
+          { "name": "Yorkshire rhubarb", "dish": "Sheep's milk yoghurt, stem ginger", "allergens": ["Mi"], "v": true },
+          { "name": "British cheeses", "dish": "Three cheeses, oatcakes, quince", "allergens": ["G", "Mi", "Su"], "v": true, "supplement": 8 }
+        ]}
+      ],
+      "footnote": "Supplements are shown beside the dish."
+    },
+    {
+      "id": "wine", "name": "Wine & drinks", "short": "Wine",
+      "price": null, "served": "The full list runs to 300 bins. Ask the sommelier for anything not shown here.",
+      "intro": "Our list leans English and Old World, with a cellar of older vintages kept for the tasting menu.",
+      "sections": [
+        { "name": "By the glass", "items": [
+          { "name": "English sparkling", "dish": "Classic cuvée, Sussex", "price": 18 },
+          { "name": "Bacchus", "dish": "Kent, 2024", "price": 14 },
+          { "name": "Chablis Premier Cru", "dish": "Burgundy, 2022", "price": 21 },
+          { "name": "Pinot Noir", "dish": "Central Otago, 2021", "price": 19 },
+          { "name": "Rioja Reserva", "dish": "Spain, 2017", "price": 17 }
+        ]},
+        { "name": "Pairings", "items": [
+          { "name": "Wine pairing", "dish": "Six glasses chosen for the tasting menu", "price": 95 },
+          { "name": "Prestige pairing", "dish": "Older vintages from the cellar", "price": 180 },
+          { "name": "Temperance pairing", "dish": "Ferments, cordials and teas made in house", "price": 55 }
+        ]}
+      ],
+      "footnote": "A 125ml measure is available for every wine by the glass. Wines are subject to availability."
+    }
+  ]
+}

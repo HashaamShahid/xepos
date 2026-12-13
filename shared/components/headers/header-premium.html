@@ -1,0 +1,20 @@
+<header class="phdr" data-header>
+  <div class="phdr__inner wrap">
+    <nav class="phdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul class="phdr__list phdr__list--l">{{{navLeft}}}</ul>
+      <ul class="phdr__list phdr__list--r">{{{navRight}}}</ul>
+      <div class="phdr__navfoot">
+        <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br>{{flagship.address.0}}, {{flagship.city}}</p>
+      </div>
+    </nav>
+    <a class="phdr__brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img src="{{config.business.logo}}" alt="" width="44" height="44">
+      <span>{{config.business.name}}</span>
+    </a>
+    <div class="phdr__actions">
+      <button class="hdr__burger phdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

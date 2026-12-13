@@ -1,0 +1,106 @@
+{
+  "templateId": "FOS001",
+  "templateName": "The Signature",
+  "category": "Fine dining",
+  "layoutFamily": "premium-dining",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Signature",
+    "tagline": "Modern British cooking, one long evening at a time.",
+    "description": "A fine-dining restaurant in Marylebone, London, serving a seven-course tasting menu of British produce. Book a table online.",
+    "cuisine": "Modern British",
+    "priceRange": "£££",
+    "logo": "assets/images/mark.svg",
+    "telephone": "020 7946 0815",
+    "telephoneHref": "+442079460815",
+    "email": "reservations@thesignature.example",
+    "hoursSummary": "Dinner Tuesday to Saturday from 17:30. Lunch Thursday to Saturday from 12:00. Closed Sunday and Monday.",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": { "instagram": "#", "facebook": "#" }
+  },
+  "theme": {
+    "primaryColor": "#0D0C0A",
+    "secondaryColor": "#C6A15B",
+    "accentColor": "#E2C88E",
+    "backgroundColor": "#0D0C0A",
+    "headingFont": "Bodoni Moda",
+    "bodyFont": "Jost",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300;400;500&display=swap",
+    "buttonRadius": "2px",
+    "cardRadius": "4px"
+  },
+  "features": {
+    "onlineOrdering": false,
+    "collection": false,
+    "delivery": false,
+    "reservations": true,
+    "privateDining": true,
+    "giftCards": true,
+    "loyalty": false,
+    "customerAccounts": false,
+    "multiLocation": false
+  },
+  "reservations": {
+    "refPrefix": "SIG",
+    "bookingWindowDays": 60,
+    "minNoticeMinutes": 120,
+    "maxPartyOnline": 8,
+    "largePartyHref": "private-dining.html",
+    "guaranteeFromParty": 5,
+    "noShowFeePerGuest": 50,
+    "cancellationHours": 48,
+    "sittings": [
+      { "id": "lunch", "label": "Lunch", "days": [4, 5, 6], "start": "12:00", "end": "13:45", "interval": 15, "durationMinutes": 120 },
+      { "id": "dinner", "label": "Dinner", "days": [2, 3, 4, 5, 6], "start": "17:30", "end": "21:15", "interval": 15, "durationMinutes": 165 }
+    ],
+    "demand": { "2": 0.22, "3": 0.3, "4": 0.42, "5": 0.6, "6": 0.68 },
+    "peakTimes": ["13:00", "13:15", "19:00", "19:15", "19:30", "19:45", "20:00", "20:15"],
+    "closedDates": ["2026-12-24", "2026-12-25", "2026-12-26", "2027-01-01"],
+    "occasions": ["Birthday", "Anniversary", "Engagement", "Business dinner", "Other celebration"]
+  },
+  "giftCards": {
+    "amounts": [50, 100, 150, 250],
+    "min": 25,
+    "max": 500,
+    "postage": 3.5,
+    "validity": "12 months",
+    "messageMax": 200,
+    "experiences": [
+      { "id": "tasting-two", "name": "Tasting menu for two", "description": "Seven courses and a glass of English sparkling wine each", "price": 330 },
+      { "id": "pairing-two", "name": "Tasting menu with wine pairing for two", "description": "Seven courses with the sommelier's matched wines", "price": 480 },
+      { "id": "lunch-two", "name": "Lunch for two", "description": "Three courses and a glass of wine each, Thursday to Saturday", "price": 150 }
+    ]
+  },
+  "homepage": {
+    "heroStyle": "full-bleed-photo-booking-sentence",
+    "menuStyle": "printed-menu-card",
+    "headerStyle": "header-premium",
+    "footerStyle": "footer-premium",
+    "mobileBarStyle": "bar-book"
+  },
+  "sharedCss": ["layout-premium", "reservations"],
+  "navigation": [
+    { "id": "menus", "label": "Menus", "href": "menus.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "chef", "label": "Our chef", "href": "chef.html" },
+    { "id": "private-dining", "label": "Private dining", "href": "private-dining.html" },
+    { "id": "gallery", "label": "Gallery", "href": "gallery.html", "group": "right" },
+    { "id": "gift-cards", "label": "Gift cards", "href": "gift-cards.html", "group": "right" },
+    { "id": "contact", "label": "Contact", "href": "contact.html", "group": "right" },
+    { "id": "reservations", "label": "Book a table", "href": "reservations.html", "group": "right", "cta": true }
+  ],
+  "primaryCta": { "label": "Book a table", "href": "reservations.html" },
+  "mobileBar": [
+    { "id": "call", "label": "Call", "href": "tel:+442079460815", "icon": "phone" },
+    { "id": "menus", "label": "Menus", "href": "menus.html", "icon": "menu" },
+    { "id": "reservations", "label": "Book a table", "href": "reservations.html", "icon": "calendar", "primary": true }
+  ],
+  "seo": {
+    "titleSuffix": "The Signature | Fine dining in Marylebone",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

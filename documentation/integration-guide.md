@@ -13,6 +13,14 @@ The interface never fetches data directly. Every read and write goes through `sh
 | `checkDeliveryPostcode(postcode)` | `{ ok, postcode, location }` or `{ ok:false, reason }` | Delivery zone validation |
 | `createOrder(templateId, payload)` | Stores a demo order locally, returns `{ ref, … }` | Order creation (server must re-price) |
 | `getOrder(templateId, ref)` | Demo order from localStorage | Live order status |
+| `getMenus()` | `data/menus.json` (set menus, courses, allergen codes, wine) | Menu management for set and tasting menus |
+| `getMedia()` | `data/media.json` (photo library with alt text and credits) | Media library |
+| `getDateStatus(rules, date)` | `{ open, sittings[], reason }` for one day | Reservation calendar |
+| `getAvailability(rules, date, party)` | Slots per sitting with `available`, `few` or `full` | Table availability engine |
+| `createBooking(templateId, payload)` / `updateBooking` | Stores a demo booking, returns `{ ref: "SIG-…" }` | Reservation create and amend (server re-checks availability) |
+| `getBooking(templateId, ref)` / `getBookings(templateId)` | Demo bookings from localStorage | Reservation look-up and guest's bookings |
+| `joinWaitlist(templateId, payload)` | `{ ok: true }`, nothing stored | Waitlist |
+| `submitEnquiry(kind, payload)` | `{ ok, ref }`, nothing stored (private dining, gift cards, contact) | Enquiries, gift card sales |
 
 ## Pricing
 
@@ -39,4 +47,5 @@ A basket line stores `selections` as `{ groupId: { optionId: quantity } }`.
 | `foodos:<templateId>:basket` | Basket lines (product ids, chosen options, quantities) |
 | `foodos:<templateId>:order-context` | Collection or delivery, location id, postcode, time |
 | `foodos:<templateId>:orders` | Demo orders for the tracking and account pages (first name and order lines only) |
+| `foodos:<templateId>:bookings` | Demo reservations: first name, party, date, time, sitting, occasion. No phone, email or dietary notes |
 | `foodos:demo-signed-in` (sessionStorage) | Demo log-in flag. No password is ever stored |

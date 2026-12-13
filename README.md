@@ -2,7 +2,10 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus the first master template, **FOS026 Smash District** (quick-service family), ready for review.
+**Status:** Phase 1 foundation plus two master templates, ready for review:
+
+- **FOS026 Smash District**: quick service, ordering, collection and delivery
+- **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
 
 ## Run it
 
@@ -19,13 +22,17 @@ Node 20 or newer. No npm dependencies.
 ```
 build/                 build.mjs (layout + config injection), serve.mjs (dev server), check.mjs (QA)
 shared/
-  css/                 reset, base (design tokens), components, ordering
-  js/                  demo-data-service, basket, ordering, checkout, tracking, navigation, format
+  css/                 reset, base (design tokens), components, ordering, reservations, layout-premium
+  js/                  demo-data-service, basket, ordering, checkout, tracking, navigation, format,
+                       forms (validation), reservations, gift-cards, media (photos, gallery, lightbox)
   components/          layouts/, headers/, footers/, bars/  (selected per template in config.json)
 templates/
   FOS026-smash-district/
     config.json        branding, features, ordering rules, navigation, SEO
     data/              menu.json, locations.json, content.json (offers, reviews, FAQs, loyalty)
+  FOS001-the-signature/
+    config.json        branding, reservation rules (sittings, notice, card guarantee), gift cards
+    data/              menus.json, media.json (photo library), locations.json, content.json
     pages/             page sources with a small front-matter block
     assets/            theme.css, template.js (page wiring), art.js (product artwork), images/
 documentation/         template-guide.md, integration-guide.md
@@ -38,6 +45,9 @@ dist/                  build output (git-ignored, what Vercel serves)
 2. `build.mjs` wraps it in `shared/components/layouts/default.html` with the header, footer and mobile bar named in `config.json → homepage`.
 3. `{{config.business.name}}`-style tokens are filled from `config.json`, so business names, phone numbers and branding are never hard-coded across pages.
 4. Menu, locations, offers and reviews load at runtime through `shared/js/demo-data-service.js`, the single place the FoodOS backend replaces.
+5. `config.sharedCss` picks which shared stylesheets a template loads (for example `["ordering"]` or `["layout-premium","reservations"]`).
+6. `[[img media-id sizes="…" eager]]` in a page becomes a responsive `<img>` with `srcset`, alt text and credit taken from `data/media.json`. Swapping a photo means editing one JSON entry.
+7. Navigation items carry `group` (`left`/`right`, for split headers) and `cta: true` for the header button.
 
 ## Smash District (FOS026)
 
@@ -51,9 +61,24 @@ dist/                  build output (git-ignored, what Vercel serves)
 
 Everything is sample content and every page is `noindex`. No card details are ever requested. Only the demo basket and demo orders are kept in localStorage.
 
+## The Signature (FOS001)
+
+13 pages: home, reservations, manage booking, menus, our chef, about, private dining, gallery, gift cards, contact, privacy, terms and 404.
+
+- Booking sentence in the hero ("A table for two on Friday for dinner") hands party, date and sitting to the reservations page.
+- Reservations: party size (9 or more goes to private dining), month calendar with closed days and availability dots, keyboard navigation, lunch and dinner time slots with "few left" and "full" states, waitlist for full times, sticky summary, card-guarantee notice from 5 guests (payment-provider placeholder only), validation with an error summary.
+- Availability comes from rules in `config.json` (sittings, days, minimum notice, booking window, closed dates, demand by weekday), so it stays the same on every visit and needs no server.
+- Manage booking: look up by reference, add to calendar (.ics), change, or cancel with a confirmation dialog.
+- Menus as printed menu cards with tabs (tasting, vegetarian, lunch, wine), the 14 UK allergens and a print stylesheet.
+- Private dining rooms with an enquiry form, gift cards (amount or experience, email or post, live card preview), gallery with filters and a lightbox.
+
+Only the guest's first name and booking details are kept in localStorage, never contact or dietary details.
+
 ## Images
 
-Product images are SVG illustrations generated from menu data (`art.js`), so the template is complete with no stock photos. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
+Smash District: product images are SVG illustrations generated from menu data (`art.js`), so the template is complete with no stock photos. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
+
+The Signature: photographs are free-licence Unsplash images listed in `data/media.json` with photographer credit links, currently served from the Unsplash image CDN. Each entry can point at a local file instead.
 
 ## Deploy
 

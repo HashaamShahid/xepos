@@ -1,0 +1,24 @@
+{
+  "sample": true,
+  "locations": [
+    {
+      "id": "marylebone",
+      "name": "Marylebone",
+      "city": "London",
+      "flagship": true,
+      "address": ["9 Carrick Mews", "Marylebone", "London", "W1U 6AB"],
+      "telephone": "020 7946 0815",
+      "telephoneHref": "+442079460815",
+      "seats": 42,
+      "stations": [
+        { "name": "Bond Street", "lines": "Central, Jubilee and Elizabeth lines", "walk": "7 minutes" },
+        { "name": "Baker Street", "lines": "Bakerloo, Circle, Hammersmith & City, Jubilee and Metropolitan lines", "walk": "9 minutes" }
+      ],
+      "hours": [
+        { "days": "Tuesday–Wednesday", "dayIndexes": [2, 3], "open": "17:30", "close": "23:00", "label": "Dinner 17:30–23:00" },
+        { "days": "Thursday–Saturday", "dayIndexes": [4, 5, 6], "open": "12:00", "close": "23:00", "label": "Lunch 12:00–15:00 · Dinner 17:30–23:00" },
+        { "days": "Sunday–Monday", "dayIndexes": [], "open": "", "close": "", "label": "Closed" }
+      ]
+    }
+  ]
+}

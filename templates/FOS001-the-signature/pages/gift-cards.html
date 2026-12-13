@@ -1,0 +1,80 @@
+<!--page {"id":"gift-cards","title":"Gift cards","description":"Buy a gift card or tasting menu experience at The Signature, sent by email or as a printed card in the post.","active":"gift-cards"} -->
+<section class="phero phero--slim">
+  <div class="wrap">
+    <p class="eyebrow">Gift cards</p>
+    <h1>Give an evening at The Signature</h1>
+    <p class="lede">Choose an amount or a full experience. Send it by email today or on a date you choose, or as a printed card by post.</p>
+  </div>
+</section>
+
+<section class="section section--tight" data-gifts>
+  <div class="wrap gift">
+    <form class="gift__form" data-gift-form>
+      <div class="err-summary" data-error-summary hidden></div>
+
+      <fieldset class="gift__block">
+        <legend class="h4">1. Choose a gift</legend>
+        <div class="seg" role="radiogroup" aria-label="Type of gift">
+          <label><input type="radio" name="kind" value="amount" checked><span>Gift amount</span></label>
+          <label><input type="radio" name="kind" value="experience"><span>Experience</span></label>
+        </div>
+        <div data-kind-panel="amount">
+          <div class="tiles" data-amounts role="radiogroup" aria-label="Amount"></div>
+          <div class="field gift__custom" data-custom-field hidden><label for="g-custom">Amount in pounds <em>*</em></label><input class="input" id="g-custom" name="custom" type="number" inputmode="numeric" step="5" data-rules="required range" data-label="an amount"><span class="field__hint" data-custom-hint></span></div>
+        </div>
+        <div data-kind-panel="experience" hidden>
+          <div class="tiles tiles--wide" data-experiences role="radiogroup" aria-label="Experience"></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="gift__block">
+        <legend class="h4">2. How should it arrive?</legend>
+        <div class="tiles tiles--two" role="radiogroup" aria-label="Delivery">
+          <label class="tile"><input type="radio" name="delivery" value="email" checked><span><strong>By email</strong><small>Free · sent today or on a date you choose</small></span></label>
+          <label class="tile"><input type="radio" name="delivery" value="post"><span><strong>Printed card by post</strong><small><span data-postage></span> · first class, in a gift box</small></span></label>
+        </div>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="g-to">Recipient's name <em>*</em></label><input class="input" id="g-to" name="recipientName" data-rules="required" data-label="the recipient's name"></div>
+          <div class="field" data-delivery-panel="email"><label for="g-to-email">Recipient's email <em>*</em></label><input class="input" id="g-to-email" name="recipientEmail" type="email" data-rules="required email" data-label="the recipient's email"></div>
+          <div class="field" data-delivery-panel="email"><label for="g-date">Send on <span class="muted">(leave blank to send today)</span></label><input class="input" id="g-date" name="sendDate" type="date" data-rules="future"></div>
+          <div class="field span-2" data-delivery-panel="post" hidden><label for="g-addr">Address <em>*</em></label><input class="input" id="g-addr" name="address1" autocomplete="address-line1" data-rules="required" data-label="the first line of the address"></div>
+          <div class="field" data-delivery-panel="post" hidden><label for="g-city">Town or city <em>*</em></label><input class="input" id="g-city" name="city" autocomplete="address-level2" data-rules="required" data-label="the town or city"></div>
+          <div class="field" data-delivery-panel="post" hidden><label for="g-pc">Postcode <em>*</em></label><input class="input" id="g-pc" name="postcode" autocomplete="postal-code" data-rules="required postcode" data-label="the postcode"></div>
+          <div class="field"><label for="g-from">From <em>*</em></label><input class="input" id="g-from" name="fromName" data-rules="required" data-label="who it's from"></div>
+          <div class="field span-2"><label for="g-msg">Message <span class="muted">(optional)</span></label><textarea class="textarea" id="g-msg" name="message" maxlength="200"></textarea><span class="field__hint" data-count-for="message"></span></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="gift__block">
+        <legend class="h4">3. Your details and payment</legend>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="g-buyer">Your full name <em>*</em></label><input class="input" id="g-buyer" name="buyerName" autocomplete="name" data-rules="required name" data-label="your full name"></div>
+          <div class="field"><label for="g-buyer-email">Your email <em>*</em></label><input class="input" id="g-buyer-email" name="buyerEmail" type="email" autocomplete="email" data-rules="required email" data-label="your email address"><span class="field__hint">For your receipt.</span></div>
+        </div>
+        <div class="pay-slot" data-payment-slot>On the live site the payment provider's secure card form appears here. This demo never asks for card details.</div>
+        <div class="gift-total" data-gift-total></div>
+        <label class="check"><input type="checkbox" id="g-terms" name="terms" data-rules="required" data-msg-required="Accept the gift card terms to continue"><span>I accept the <a class="link" href="terms.html#gift-cards">gift card terms</a> <em>*</em></span></label>
+        <button class="btn btn--primary btn--block" type="submit"><span data-buy-label>Buy gift card</span></button>
+      </fieldset>
+    </form>
+
+    <aside class="gift__aside" aria-label="Gift card preview">
+      <div class="gift__sticky">
+        <p class="book__label">Preview</p>
+        <div data-gift-preview aria-live="polite"></div>
+        <ul class="gift__facts small muted" role="list">
+          <li>Valid for 12 months from purchase</li>
+          <li>Use at lunch or dinner, including towards wine</li>
+          <li>Book a table with the code on the card</li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="success gift__done" data-success hidden tabindex="-1">
+      <h2 class="h3">Thank you. Your gift is on its way.</h2>
+      <p data-gift-done></p>
+      <p class="small muted">Demo website: no payment was taken and nothing was sent.</p>
+      <a class="btn btn--ghost" href="gift-cards.html">Buy another</a>
+    </div>
+  </div>
+</section>

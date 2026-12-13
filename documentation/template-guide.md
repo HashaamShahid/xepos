@@ -24,3 +24,13 @@
 ## Tokens available in pages and components
 
 `{{config.*}}` (any config value), `{{flagship.*}}` (flagship location), `{{year}}`, `{{shared}}` (path to shared assets). Unknown tokens fail the build, so typos never ship.
+
+Also: `{{{navLeft}}}`, `{{{navRight}}}` (split navigation by each item's `group`), `{{{sharedCss}}}` (stylesheets named in `config.sharedCss`).
+
+## Photographs
+
+List photos once in `data/media.json` (`id`, `src` as an Unsplash photo id or a local path, `alt`, `tags`, `credit`, optional `focus`). In a page write `[[img room-lamps sizes="100vw" eager class="hero__img"]]`; the build outputs a responsive `<img>` with `srcset`, width, height and alt text. In JavaScript, `img(item, { sizes })` from `shared/js/media.js` produces the same markup.
+
+## Reservations
+
+Set rules in `config.reservations`: `refPrefix`, `sittings` (days, `start`, `end`, `interval`, `durationMinutes`), `maxPartyOnline`, `largePartyHref`, `minNoticeMinutes`, `bookingWindowDays`, `closedDates`, `demand` per weekday, `peakTimes`, `guaranteeFromParty`, `noShowFeePerGuest` and `cancellationHours`. `initBookingBar` (hero sentence) and `initReservations` (full page) in `shared/js/reservations.js` read them, so a new restaurant changes JSON only.

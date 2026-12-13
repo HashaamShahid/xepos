@@ -1,0 +1,27 @@
+<!--page {"id":"booking","title":"Your booking","description":"View, change or cancel your table booking at The Signature, or add it to your calendar.","active":""} -->
+<section class="section" data-manage>
+  <div class="wrap narrow">
+    <div data-booking-view></div>
+
+    <form class="lookup" data-booking-lookup hidden>
+      <h1 class="h2">Manage a booking</h1>
+      <p class="lede">Enter the reference from your confirmation, for example SIG-7KQ2MD.</p>
+      <p class="lookup__msg" data-lookup-msg hidden>We couldn't find that booking on this device. Check the reference, or call us on {{config.business.telephone}}.</p>
+      <div class="lookup__row">
+        <div class="field"><label for="ref">Booking reference</label><input class="input" id="ref" name="ref" autocomplete="off" autocapitalize="characters"></div>
+        <button class="btn btn--primary" type="submit">Find booking</button>
+      </div>
+      <div data-recent></div>
+      <p class="small muted">Demo: bookings live only in this browser.</p>
+    </form>
+  </div>
+
+  <dialog class="dialog" data-cancel-dialog aria-labelledby="cancel-title">
+    <h2 id="cancel-title" class="h3">Cancel this booking?</h2>
+    <p>We'll release your table straight away. You can't undo this, but you're welcome to book again.</p>
+    <div class="dialog__actions">
+      <button type="button" class="btn btn--primary" data-cancel-confirm>Cancel booking</button>
+      <button type="button" class="btn btn--ghost" data-cancel-keep>Keep my booking</button>
+    </div>
+  </dialog>
+</section>

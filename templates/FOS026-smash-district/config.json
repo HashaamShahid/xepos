@@ -74,9 +74,10 @@
   "mobileBar": [
     { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
     { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
-    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
     { "id": "account", "label": "Account", "href": "account.html", "icon": "user" }
   ],
+  "sharedCss": ["ordering"],
   "seo": {
     "titleSuffix": "Smash District | Smash burgers & online ordering",
     "canonicalBase": "",

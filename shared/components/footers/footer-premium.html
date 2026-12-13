@@ -1,0 +1,45 @@
+<footer class="pftr">
+  <div class="wrap">
+    <div class="pftr__head">
+      <img src="{{config.business.logo}}" alt="" width="64" height="64">
+      <p class="pftr__name">{{config.business.name}}</p>
+      <p class="pftr__tag">{{config.business.tagline}}</p>
+      <a class="btn btn--primary" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </div>
+    <div class="pftr__cols">
+      <div class="pftr__col">
+        <h2>Visit</h2>
+        <address>{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+        <p><a href="contact.html#getting-here">Getting here</a></p>
+      </div>
+      <div class="pftr__col">
+        <h2>Hours</h2>
+        <p data-footer-hours>{{config.business.hoursSummary}}</p>
+      </div>
+      <div class="pftr__col">
+        <h2>Reservations</h2>
+        <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+        <p><a href="booking.html">Manage a booking</a></p>
+      </div>
+      <div class="pftr__col pftr__news">
+        <h2>Letters from the kitchen</h2>
+        <form class="pftr__form" data-newsletter>
+          <div class="field"><label for="nl-email" class="sr-only">Email address</label>
+            <input class="input" id="nl-email" name="email" type="email" autocomplete="email" placeholder="Your email address" data-rules="required email" data-label="your email address"></div>
+          <button class="btn btn--ghost btn--sm" type="submit">Sign up</button>
+        </form>
+        <p class="small" data-success hidden tabindex="-1">Thank you. You're on the list (demo: nothing was stored).</p>
+        <p class="small pftr__fine">New menus and events, once a season. Unsubscribe any time.</p>
+      </div>
+    </div>
+    <div class="pftr__base">
+      <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). All business details, prices and reviews are sample content.</p>
+      <ul>
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="menus.html#allergens">Allergens</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>

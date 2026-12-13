@@ -36,18 +36,21 @@ const ICONS = {
   home: '<path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/>',
   menu: '<path d="M4 6h16M4 12h16M4 18h10"/>',
   bag: '<path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
-  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+  calendar: '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+  phone: '<path d="M5 3.5h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 6.4 6.4l1.5-2.3 4.6 1.8V19a1.5 1.5 0 0 1-1.6 1.5C10.8 20 4 13.2 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/>',
+  gift: '<rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8C10 4 6.5 4.5 7 6.5S12 8 12 8zm0 0c2-4 5.5-3.5 5 -1.5S12 8 12 8z"/>'
 };
 const icon = (name) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${ICONS[name] || ''}</svg>`;
 
-function navHtml(config, active) {
-  return config.navigation.map((n) =>
-    `<li><a href="${esc(n.href)}"${n.id === active ? ' aria-current="page"' : ''}>${esc(n.label)}</a></li>`).join('');
+function navHtml(config, active, group) {
+  return config.navigation.filter((n) => !group || (n.group || 'left') === group).map((n) =>
+    `<li${n.cta ? ' class="nav-cta"' : ''}><a href="${esc(n.href)}"${n.cta ? ' class="btn btn--primary btn--sm"' : ''}${n.id === active ? ' aria-current="page"' : ''}>${esc(n.label)}</a></li>`).join('');
 }
 
 function mobileBarHtml(config, active) {
   return config.mobileBar.map((n) =>
-    `<a class="mbar__item${n.primary ? ' mbar__item--primary' : ''}" href="${esc(n.href)}"${n.id === active ? ' aria-current="page"' : ''}>${icon(n.icon)}<span>${esc(n.label)}</span>${n.primary ? '<b class="mbar__count" data-basket-count hidden>0</b>' : ''}</a>`).join('');
+    `<a class="mbar__item${n.primary ? ' mbar__item--primary' : ''}" href="${esc(n.href)}"${n.id === active ? ' aria-current="page"' : ''}>${icon(n.icon)}<span>${esc(n.label)}</span>${n.count ? '<b class="mbar__count" data-basket-count hidden>0</b>' : ''}</a>`).join('');
 }
 
 function themeCss(theme) {
@@ -59,9 +62,10 @@ function restaurantJsonLd(config, locations) {
     '@context': 'https://schema.org',
     '@type': 'Restaurant',
     name: `${config.business.name} ${l.name}`,
-    servesCuisine: config.category,
+    servesCuisine: config.business.cuisine || config.category,
     telephone: l.telephone,
-    priceRange: '££',
+    priceRange: config.business.priceRange || '££',
+    ...(config.features?.reservations ? { acceptsReservations: 'True' } : {}),
     address: { '@type': 'PostalAddress', streetAddress: l.address.slice(0, -2).join(', '), addressLocality: l.city, postalCode: l.address.at(-1), addressCountry: 'GB' },
     openingHoursSpecification: l.hours.map((h) => ({
       '@type': 'OpeningHoursSpecification',
@@ -71,6 +75,30 @@ function restaurantJsonLd(config, locations) {
     hasMenu: 'menu.html'
   }));
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+}
+
+// [[img media-id sizes="50vw" eager class="x"]] → responsive <img> from data/media.json.
+// Mirrors shared/js/media.js so photos are in the HTML (no JavaScript needed to see them).
+const MEDIA_WIDTHS = [480, 800, 1200, 1600, 2200];
+function mediaImg(item, { sizes = '100vw', eager = false, cls = '', alt } = {}) {
+  const a = esc(alt ?? item.alt);
+  const pos = item.focus ? ` style="object-position:${esc(item.focus)}"` : '';
+  const load = eager ? 'fetchpriority="high"' : 'loading="lazy"';
+  const c = cls ? ` class="${esc(cls)}"` : '';
+  if (!/^photo-/.test(item.src)) return `<img${c} src="${esc(item.src)}" alt="${a}" ${load} decoding="async"${pos}>`;
+  const url = (w) => `https://images.unsplash.com/${item.src}?auto=format&amp;fit=crop&amp;w=${w}&amp;q=72`;
+  return `<img${c} src="${url(1200)}" srcset="${MEDIA_WIDTHS.map((w) => `${url(w)} ${w}w`).join(', ')}" sizes="${esc(sizes)}" alt="${a}" ${load} decoding="async"${pos}>`;
+}
+function renderMedia(str, media, file) {
+  return str.replace(/\[\[img\s+([\w-]+)([^\]]*)\]\]/g, (_, id, rest) => {
+    const item = media[id];
+    if (!item) throw new Error(`${file}: unknown media "${id}"`);
+    const opts = {};
+    for (const m of rest.matchAll(/(\w+)="([^"]*)"|(\w+)/g)) {
+      if (m[1]) opts[m[1] === 'class' ? 'cls' : m[1]] = m[2]; else opts[m[3]] = true;
+    }
+    return mediaImg(item, opts);
+  });
 }
 
 function parsePage(src, file) {
@@ -102,6 +130,8 @@ async function buildTemplate(dir) {
     bar: await readFile(path.join(COMPONENTS, 'bars', `${hs.mobileBarStyle}.html`), 'utf8')
   };
   const flagship = locations.find((l) => l.flagship) || locations[0] || {};
+  const media = (await exists(path.join(src, 'data/media.json')))
+    ? Object.fromEntries((await readJson(path.join(src, 'data/media.json'))).media.map((m) => [m.id, m])) : {};
 
   const pages = (await readdir(path.join(src, 'pages'))).filter((f) => f.endsWith('.html'));
   for (const file of pages) {
@@ -115,9 +145,13 @@ async function buildTemplate(dir) {
       themeCss: themeCss(config.theme),
       jsonld: meta.jsonld ? restaurantJsonLd(config, locations) : '',
       nav: navHtml(config, meta.active),
+      navLeft: navHtml(config, meta.active, 'left'),
+      navRight: navHtml(config, meta.active, 'right'),
+      // Shared stylesheets this template needs, e.g. ["ordering"] or ["reservations"].
+      sharedCss: (config.sharedCss || ['ordering']).map((n) => `<link rel="stylesheet" href="../../shared/css/${esc(n)}.css">`).join('\n  '),
       mobileBar: mobileBarHtml(config, meta.active)
     };
-    ctx.content = render(body, ctx);
+    ctx.content = render(renderMedia(body, media, file), ctx);
     ctx.header = render(partials.header, ctx);
     ctx.footer = render(partials.footer, ctx);
     ctx.bar = meta.hideBar ? '' : render(partials.bar, ctx);

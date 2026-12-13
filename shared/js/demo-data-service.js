@@ -116,3 +116,106 @@ export function getOrders(templateId) {
 
 /** Live order status → FoodOS order tracking. */
 export const getOrder = (templateId, ref) => getOrders(templateId).find((o) => o.ref === ref) || null;
+
+/* ---------- media ---------- */
+/** Photography and its credits → FoodOS media library. */
+export const getMedia = async () => (await load('data/media.json')).media;
+
+/* ---------- reservations (demo only: nothing leaves the browser) ---------- */
+const DAY_MS = 864e5;
+const bookingsKey = (templateId) => `foodos:${templateId}:bookings`;
+
+/** "2026-12-19" for a Date, in UK time. */
+export function isoDate(date = new Date(), timeZone = 'Europe/London') {
+  return new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
+}
+export const dayOfWeek = (iso) => new Date(`${iso}T12:00:00Z`).getUTCDay();
+export const addDays = (iso, n) => new Date(Date.parse(`${iso}T12:00:00Z`) + n * DAY_MS).toISOString().slice(0, 10);
+
+// Small deterministic hash so the same date and time always shows the same availability.
+function seeded(str) {
+  let h = 2166136261;
+  for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); }
+  return ((h >>> 0) % 1000) / 1000;
+}
+
+function sittingTimes(s) {
+  const out = [];
+  for (let m = toMinutes(s.start); m <= toMinutes(s.end); m += s.interval) out.push(fromMinutes(m));
+  return out;
+}
+
+/** Bookable dates and their state → FoodOS table availability. */
+export function getDateStatus(rules, iso, party) {
+  const today = isoDate();
+  if (iso < today || iso > addDays(today, rules.bookingWindowDays)) return { state: 'outside' };
+  if ((rules.closedDates || []).includes(iso)) return { state: 'closed', label: 'Closed' };
+  const day = getAvailability(rules, iso, party);
+  if (!day.sittings.length) return { state: 'closed', label: 'Closed' };
+  const slots = day.sittings.flatMap((s) => s.slots);
+  const open = slots.filter((t) => t.status !== 'full');
+  if (!open.length) return { state: 'full', label: 'Fully booked' };
+  return open.length <= Math.ceil(slots.length / 3) ? { state: 'limited', label: 'Few tables left' } : { state: 'available', label: 'Available' };
+}
+
+/** Times for one date and party size → FoodOS table availability. */
+export function getAvailability(rules, iso, party = 2) {
+  const dow = dayOfWeek(iso);
+  const busy = rules.demand?.[dow] ?? 0.4;
+  const now = londonNow();
+  const isToday = iso === isoDate();
+  const sittings = rules.sittings.filter((s) => s.days.includes(dow)).map((s) => ({
+    id: s.id, label: s.label,
+    slots: sittingTimes(s).filter((t) => !isToday || toMinutes(t) >= now.minutes + rules.minNoticeMinutes).map((time) => {
+      const peak = (rules.peakTimes || []).includes(time) ? 0.2 : 0;
+      const size = party >= 7 ? 0.25 : party >= 5 ? 0.12 : 0;
+      const load = busy + peak + size;
+      const r = seeded(`${iso} ${time} ${s.id}`);
+      return { time, status: r < load - 0.28 ? 'full' : r < load ? 'limited' : 'available' };
+    })
+  })).filter((s) => s.slots.length);
+  return { date: iso, party, sittings };
+}
+
+export function getBookings(templateId) {
+  try { return JSON.parse(localStorage.getItem(bookingsKey(templateId))) || []; } catch { return []; }
+}
+const saveBookings = (templateId, list) => localStorage.setItem(bookingsKey(templateId), JSON.stringify(list.slice(0, 20)));
+
+function bookingRef(prefix) {
+  const chars = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+  return `${prefix}-${Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('')}`;
+}
+
+/** Create a reservation → FoodOS reservations API. The demo keeps first name and table details only. */
+export async function createBooking(templateId, payload, prefix = 'BK') {
+  await new Promise((r) => setTimeout(r, 900));
+  const booking = { ...payload, ref: bookingRef(prefix), status: 'confirmed', createdAt: new Date().toISOString() };
+  saveBookings(templateId, [booking, ...getBookings(templateId)]);
+  return booking;
+}
+
+export const getBooking = (templateId, ref) => getBookings(templateId).find((b) => b.ref === String(ref || '').trim().toUpperCase()) || null;
+
+/** Amend or cancel a reservation → FoodOS reservations API. */
+export async function updateBooking(templateId, ref, patch) {
+  await new Promise((r) => setTimeout(r, 600));
+  const list = getBookings(templateId);
+  const i = list.findIndex((b) => b.ref === ref);
+  if (i < 0) throw new Error('Booking not found');
+  list[i] = { ...list[i], ...patch, updatedAt: new Date().toISOString() };
+  saveBookings(templateId, list);
+  return list[i];
+}
+
+/** Waitlist request for a full time → FoodOS reservations waitlist. Demo: nothing is stored. */
+export async function joinWaitlist() { await new Promise((r) => setTimeout(r, 500)); return { ok: true }; }
+
+/** Enquiries (private dining, contact, newsletter, gift cards) → FoodOS CRM. Demo: nothing is stored or sent. */
+export async function submitEnquiry(type) {
+  await new Promise((r) => setTimeout(r, 800));
+  return { ok: true, type, ref: bookingRef(type.slice(0, 2).toUpperCase()) };
+}
+
+/** Set menus with courses, sections and allergens (fine dining, set-price restaurants) → FoodOS menu management. */
+export const getMenus = () => load('data/menus.json');
