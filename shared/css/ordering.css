@@ -202,3 +202,6 @@
 .tstep.is-cancelled .tstep__dot{background:var(--color-danger);border-color:var(--color-danger);color:#fff}
 @keyframes pulse{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--color-secondary) 35%,transparent)}}
 .bline__offer,.sum__lines small.sum__offer{margin-top:2px;color:var(--color-accent);font-size:.8rem;font-weight:700}
+
+/* Menu numbers (takeaway menus are ordered by number) */
+.pcard__num{display:inline-block;min-width:2.1em;margin-right:4px;padding:1px 6px;border-radius:6px;background:var(--color-primary);color:var(--color-on-primary);font-family:var(--font-body);font-size:.72em;font-weight:700;line-height:1.5;text-align:center;vertical-align:.18em;font-variant-numeric:tabular-nums}

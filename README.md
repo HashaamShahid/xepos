@@ -2,10 +2,11 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus two master templates, ready for review:
+**Status:** Phase 1 foundation plus three master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
+- **FOS013 Spice House**: Indian takeaway, ordering by dish number, table bookings and catering
 
 ## Run it
 
@@ -33,6 +34,9 @@ templates/
   FOS001-the-signature/
     config.json        branding, reservation rules (sittings, notice, card guarantee), gift cards
     data/              menus.json, media.json (photo library), locations.json, content.json
+  FOS013-spice-house/
+    config.json        ordering (collection discount, free gift), one dinner sitting, takeaway header/footer
+    data/              menu.json (69 numbered dishes), locations.json, content.json (offers, catering, story)
     pages/             page sources with a small front-matter block
     assets/            theme.css, template.js (page wiring), art.js (product artwork), images/
 documentation/         template-guide.md, integration-guide.md
@@ -80,9 +84,21 @@ Everything is sample content (stated in the footer of every page) and every page
 
 Only the guest's first name and booking details are kept in localStorage, never contact or dietary details. The sample-content notice is in the footer of every page.
 
+## Spice House (FOS013)
+
+16 pages: home, takeaway menu, order online, checkout, order confirmation and tracking, offers, book a table, manage booking, catering, dishes (gallery), our story, contact, allergens, privacy, terms and 404.
+
+- Hero curry builder: pick a sauce, a filling and a heat; the bowl redraws (sauce colour, meat or paneer, chillies by heat), the price updates and "Add to order" puts that exact curry in the basket. On phones the add row sticks above the mobile bar with a small live bowl.
+- Every dish has a number, like a printed takeaway menu. Search on the order page finds dishes by number ("47"), and the phone number is in the header for people who order by phone.
+- Takeaway menu page: numbered lists with dot leaders, plus a curry price grid (sauce by filling). Tapping a price opens that curry with the filling already chosen.
+- Ordering rules from `config.json → ordering`: 10% off collection over £15 (`collectionDiscount`), free onion bhajis over £25 (`freeGift`), "spend £x more" notes in the basket, demo code `SPICE5`, and a single restaurant chosen automatically for collection. Checkout is guest-only.
+- Offers bar and offers page: Balti Tuesday (£8.95 baltis, Tuesdays only) and a Christmas Eve family feast (24 December), using the same `schedule` and `promo` rules as Smash District.
+- Book a table: shared reservations module with one dinner sitting, up to 8 guests online, larger parties sent to catering.
+- Catering: party tray price list and an enquiry form (drop-off, buffet with staff, live tandoor).
+
 ## Images
 
-Smash District: product images are SVG illustrations generated from menu data (`art.js`), so the template is complete with no stock photos. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
+Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
 
 The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 

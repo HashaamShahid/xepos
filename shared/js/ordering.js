@@ -65,7 +65,7 @@ export function productCard(p, { variant = 'grid' } = {}) {
     <button class="pcard__media" type="button" ${p.available ? `data-open-product="${esc(p.id)}"` : 'disabled'} tabindex="-1" aria-hidden="true">${opts.renderMedia(p, artFor(p))}</button>
     <div class="pcard__body">
       ${labels ? `<div class="pcard__labels">${labels}</div>` : ''}
-      <h3 class="pcard__name"><button type="button" ${p.available ? `data-open-product="${esc(p.id)}"` : 'disabled'}>${esc(p.name)}</button></h3>
+      <h3 class="pcard__name">${p.number ? `<span class="pcard__num"><span class="sr-only">Menu number </span>${p.number}</span> ` : ''}<button type="button" ${p.available ? `data-open-product="${esc(p.id)}"` : 'disabled'}>${esc(p.name)}</button></h3>
       <p class="pcard__desc">${esc(p.description)}</p>
       <div class="pcard__meta">${dietBadges(p, menu)}${p.calories ? `<span class="pcard__kcal">${p.calories} kcal</span>` : ''}</div>
       <div class="pcard__foot"><span class="pcard__price">${price}</span>${action}</div>
@@ -115,15 +115,16 @@ function ensureDialog() {
   return dialog;
 }
 
-export function openProductModal(product, { line = null } = {}) {
+export function openProductModal(product, { line = null, preset = null } = {}) {
   if (!product) return;
   const d = ensureDialog();
   const menu = opts.menu;
   // initial selections: existing line, else defaults
   const sel = line ? structuredClone(line.selections) : {};
   if (!line) for (const g of product.modifierGroups) {
-    const def = g.options.find((o) => o.default);
-    if (def) sel[g.id] = { [def.id]: 1 };
+    // preset: { groupId: optionId } pre-selects an option, e.g. lamb from a menu price grid.
+    const pick = g.options.find((o) => o.id === preset?.[g.id]) || g.options.find((o) => o.default);
+    if (pick) sel[g.id] = { [pick.id]: 1 };
   }
   let qty = line?.qty || 1;
   let showErrors = false;
@@ -273,7 +274,7 @@ export function renderBasket(el, { config, locations, compact = false } = {}) {
       : 'Choose collection or delivery';
     if (!lines.length) {
       el.innerHTML = `<div class="basket__head"><h2 class="basket__title">Your order</h2></div>
-        <div class="basket__empty"><p><strong>Your basket is empty.</strong></p><p class="muted">Add a burger to get started. Everything is made to order.</p></div>`;
+        <div class="basket__empty"><p><strong>Your basket is empty.</strong></p><p class="muted">${esc(config.ordering.emptyBasketText || 'Add something from the menu to get started. Everything is made to order.')}</p></div>`;
       return;
     }
     el.innerHTML = `
@@ -293,9 +294,13 @@ export function renderBasket(el, { config, locations, compact = false } = {}) {
         <div><dt>Subtotal</dt><dd>${money(t.subtotal)}</dd></div>
         ${context.mode === 'delivery' ? `<div><dt>Delivery</dt><dd>${t.delivery ? money(t.delivery) : 'Free'}</dd></div>` : ''}
         ${t.service ? `<div><dt>Service fee</dt><dd>${money(t.service)}</dd></div>` : ''}
+        ${t.collection ? `<div class="is-saving"><dt>${esc(config.ordering.collectionDiscount.label)}</dt><dd>−${money(t.collection)}</dd></div>` : ''}
+        ${t.gift ? `<div class="is-saving"><dt>Free: ${esc(t.gift)}</dt><dd>£0.00</dd></div>` : ''}
         <div class="basket__total"><dt>Total</dt><dd>${money(t.total)}</dd></div>
       </dl>
       ${t.toFreeDelivery ? `<p class="basket__note">Spend ${money(t.toFreeDelivery)} more for free delivery.</p>` : ''}
+      ${t.toGift > 0 ? `<p class="basket__note">Spend ${money(t.toGift)} more to get ${esc(config.ordering.freeGift.label.toLowerCase())} free.</p>` : ''}
+      ${t.toCollectionDiscount > 0 ? `<p class="basket__note">Spend ${money(t.toCollectionDiscount)} more to get ${esc(config.ordering.collectionDiscount.label.toLowerCase())}.</p>` : ''}
       ${t.belowMinimum ? `<p class="basket__note basket__note--warn">Delivery orders start at ${money(config.ordering.minimumDeliveryOrder)}.</p>` : ''}
       ${context.mode ? '' : `<p class="basket__note basket__note--warn">Choose collection or delivery before checkout.</p>`}
       <a class="btn btn--primary btn--block basket__go" href="checkout.html" ${!context.mode || t.belowMinimum ? 'aria-disabled="true" data-blocked' : ''}>Go to checkout · ${money(t.total)}</a>`;
@@ -367,6 +372,7 @@ export async function initOrderPage(root) {
     if (m) {
       const patch = { mode: m.dataset.mode };
       if (m.dataset.mode === 'delivery' && !ctx().postcode) patch.locationId = null;
+      if (m.dataset.mode === 'collection' && locations.length === 1) patch.locationId = locations[0].id; // one restaurant: nothing to choose
       Basket.setContext(patch);
     }
   });
@@ -392,6 +398,7 @@ export async function initOrderPage(root) {
     }
   });
   if (ctx().postcode) pcForm.postcode.value = ctx().postcode;
+  if (ctx().mode === 'collection' && !ctx().locationId && locations.length === 1) Basket.setContext({ locationId: locations[0].id });
   Basket.onChange(paintSetup);
   paintSetup();
 
@@ -405,7 +412,9 @@ export async function initOrderPage(root) {
 
   const drawMenu = () => {
     const q = filters.q.toLowerCase();
-    const match = (p) => (!q || `${p.name} ${p.description}`.toLowerCase().includes(q))
+    // A number on its own finds that dish (takeaway menus are ordered by number over the phone).
+    const num = /^\d+$/.test(q) && menu.products.some((p) => p.number) ? Number(q) : null;
+    const match = (p) => (num != null ? p.number === num : (!q || `${p.name} ${p.description}`.toLowerCase().includes(q)))
       && [...filters.diet].every((d) => (p.dietary || []).includes(d));
     let shown = 0;
     list.innerHTML = menu.categories.map((c) => {
@@ -474,7 +483,7 @@ export async function initOrderPage(root) {
 
   // deep links: order.html?add=product-id&mode=collection&location=id
   const params = new URLSearchParams(location.search);
-  if (params.get('mode')) Basket.setContext({ mode: params.get('mode'), ...(params.get('location') ? { locationId: params.get('location') } : {}) });
+  if (params.get('mode')) Basket.setContext({ mode: params.get('mode'), ...(params.get('location') ? { locationId: params.get('location') } : params.get('mode') === 'collection' && locations.length === 1 ? { locationId: locations[0].id } : {}) });
   if (params.get('add') && menu.byId[params.get('add')]) openProductModal(menu.byId[params.get('add')]);
 }
 

@@ -1,0 +1,26 @@
+<!--page {"id":"menu","title":"Takeaway menu","description":"The full Spice House takeaway menu: numbered dishes, curry prices by filling, baltis, tandoori, biryanis, breads and set meals. Order online or by phone.","active":"menu"} -->
+<section class="mhead">
+  <div class="wrap mhead__grid">
+    <div>
+      <p class="eyebrow">The menu that comes through your letterbox</p>
+      <h1>Takeaway menu</h1>
+      <p class="lede">Every dish has a number. Order online, or call <a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a> and tell us the number.</p>
+    </div>
+    <dl class="key" aria-label="Menu key">
+      <div><dt><span class="diet diet--vegetarian">V</span></dt><dd>Vegetarian</dd></div>
+      <div><dt><span class="diet diet--vegan">VG</span></dt><dd>Vegan</dd></div>
+      <div><dt><span class="diet diet--halal">H</span></dt><dd>Halal</dd></div>
+      <div><dt><span class="chillies" aria-hidden="true"><i></i><i></i></span></dt><dd>Usual heat (you can change it)</dd></div>
+    </dl>
+  </div>
+  <nav class="wrap mjump" aria-label="Menu sections" data-menu-jump></nav>
+</section>
+
+<div class="wrap tmenu" data-tmenu></div>
+
+<section class="section section--tight">
+  <div class="wrap mfoot">
+    <p>Prices, dishes and allergens are sample content for this demo website. Please tell us about allergies before you order: <a href="allergens.html">see the allergen chart</a>.</p>
+    <p><a class="btn btn--primary" href="order.html">Order online</a> <a class="btn btn--ghost" href="tel:{{config.business.telephoneHref}}">Call {{config.business.telephone}}</a></p>
+  </div>
+</section>

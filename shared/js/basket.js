@@ -108,11 +108,19 @@ export function totals(lines, context, ordering, { tip = 0, discount = null, rew
   if (discount?.type === 'percent') discountAmt = round(subtotal * discount.value / 100);
   if (discount?.type === 'fixed') discountAmt = Math.min(subtotal, discount.value);
   const rewardAmt = reward ? Math.min(reward.value, subtotal - discountAmt) : 0;
+  // Takeaway staples: a percentage off collection orders (ordering.collectionDiscount) and a free
+  // item once the basket passes a threshold (ordering.freeGift). Both optional.
+  const cd = ordering.collectionDiscount;
+  const collectionAmt = cd && context.mode === 'collection' && subtotal >= (cd.minSubtotal || 0)
+    ? round((subtotal - discountAmt - rewardAmt) * cd.percent / 100) : 0;
+  const gift = ordering.freeGift && subtotal >= ordering.freeGift.over ? ordering.freeGift.label : null;
   const tipAmt = isDelivery ? tip : 0;
-  const total = round(Math.max(0, subtotal - discountAmt - rewardAmt) + delivery + service + tipAmt);
+  const total = round(Math.max(0, subtotal - discountAmt - rewardAmt - collectionAmt) + delivery + service + tipAmt);
   const belowMinimum = isDelivery && subtotal < ordering.minimumDeliveryOrder;
-  return { subtotal, delivery, service, discount: discountAmt, reward: rewardAmt, tip: tipAmt, total, belowMinimum,
-    toFreeDelivery: isDelivery && delivery ? round(ordering.freeDeliveryOver - subtotal) : 0 };
+  return { subtotal, delivery, service, discount: discountAmt, reward: rewardAmt, collection: collectionAmt, gift, tip: tipAmt, total, belowMinimum,
+    toFreeDelivery: isDelivery && delivery ? round(ordering.freeDeliveryOver - subtotal) : 0,
+    toGift: ordering.freeGift && !gift ? round(ordering.freeGift.over - subtotal) : 0,
+    toCollectionDiscount: cd && context.mode === 'collection' && !collectionAmt ? round((cd.minSubtotal || 0) - subtotal) : 0 };
 }
 
 const round = (n) => Math.round(n * 100) / 100;

@@ -53,7 +53,8 @@
     "prepMinutes": { "collection": 15, "delivery": 35 },
     "slotMinutes": 15,
     "demoDiscountCodes": { "SMASH10": { "type": "percent", "value": 10, "label": "10% off your order" } },
-    "loyaltyReward": { "id": "free-fries", "label": "Free skin-on fries", "value": 3.45 }
+    "loyaltyReward": { "id": "free-fries", "label": "Free skin-on fries", "rewardName": "Smash Club reward", "value": 3.45 },
+    "emptyBasketText": "Add a burger to get started. Everything is made to order."
   },
   "homepage": {
     "heroStyle": "split-product-stack",

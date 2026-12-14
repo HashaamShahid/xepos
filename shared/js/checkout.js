@@ -20,6 +20,7 @@ export async function initCheckout(root, { config, menu }) {
   const content = await Data.getContent();
   const state = { tip: 0, discount: null, discountCode: '', reward: null, signedIn: sessionStorage.getItem('foodos:demo-signed-in') === '1' };
   const ctx = () => Basket.getContext();
+  const DEMO_MEMBER = () => content.loyalty?.demoMember || { firstName: 'Sam' };
 
   if (!Basket.getLines().length) {
     $('[data-checkout-empty]', root).hidden = false;
@@ -33,12 +34,12 @@ export async function initCheckout(root, { config, menu }) {
     access.dataset.state = state.signedIn ? 'in' : 'out';
     $('[data-signed-in]', root).hidden = !state.signedIn;
     $('[data-access-tabs]', root).hidden = state.signedIn;
-    $('[data-reward-box]', root).hidden = !state.signedIn;
-    $('[data-reward-signin]', root).hidden = state.signedIn;
+    const box = $('[data-reward-box]', root); if (box) box.hidden = !state.signedIn;
+    const signin = $('[data-reward-signin]', root); if (signin) signin.hidden = state.signedIn;
   };
   // Demo account details are fictional and live only in this script, never in storage.
   const fillDemo = () => {
-    const m = content.loyalty.demoMember;
+    const m = DEMO_MEMBER();
     form.fullname.value ||= `${m.firstName} Taylor`;
     form.email.value ||= 'sam.taylor@example.com';
     form.phone.value ||= '07700 900123';
@@ -50,7 +51,7 @@ export async function initCheckout(root, { config, menu }) {
     sessionStorage.setItem('foodos:demo-signed-in', '1');
     fillDemo();
     ['fullname', 'email', 'phone'].forEach((n) => recheck(form[n]));
-    toast(`Signed in as ${content.loyalty.demoMember.firstName} (demo account)`);
+    toast(e.currentTarget.dataset.demoToast || `Signed in as ${DEMO_MEMBER().firstName} (demo account)`);
     paintAccess(); paint();
   }));
   if (state.signedIn) fillDemo();
@@ -111,7 +112,7 @@ export async function initCheckout(root, { config, menu }) {
     const code = input.value.trim().toUpperCase();
     const found = config.ordering.demoDiscountCodes[code];
     state.discount = found || null; state.discountCode = found ? code : '';
-    setError(input, code && !found ? `${code} isn't a valid code. Try SMASH10 (demo).` : '');
+    setError(input, code && !found ? `${code} isn't a valid code. Try ${Object.keys(config.ordering.demoDiscountCodes)[0]} (demo).` : '');
     $('[data-code-ok]', form).hidden = !found;
     if (found) $('[data-code-ok]', form).textContent = `✓ ${code} applied: ${found.label}`;
     paint();
@@ -128,7 +129,9 @@ export async function initCheckout(root, { config, menu }) {
       <dl class="basket__totals">
         <div><dt>Subtotal</dt><dd>${money(t.subtotal)}</dd></div>
         ${t.discount ? `<div class="is-saving"><dt>Discount (${esc(state.discountCode)})</dt><dd>−${money(t.discount)}</dd></div>` : ''}
-        ${t.reward ? `<div class="is-saving"><dt>Smash Club reward</dt><dd>−${money(t.reward)}</dd></div>` : ''}
+        ${t.reward ? `<div class="is-saving"><dt>${esc(config.ordering.loyaltyReward?.rewardName || 'Reward')}</dt><dd>−${money(t.reward)}</dd></div>` : ''}
+        ${t.collection ? `<div class="is-saving"><dt>${esc(config.ordering.collectionDiscount.label)}</dt><dd>−${money(t.collection)}</dd></div>` : ''}
+        ${t.gift ? `<div class="is-saving"><dt>Free: ${esc(t.gift)}</dt><dd>£0.00</dd></div>` : ''}
         ${c.mode === 'delivery' ? `<div><dt>Delivery</dt><dd>${t.delivery ? money(t.delivery) : 'Free'}</dd></div>` : ''}
         ${t.service ? `<div><dt>Service fee</dt><dd>${money(t.service)}</dd></div>` : ''}
         ${t.tip ? `<div><dt>Rider tip</dt><dd>${money(t.tip)}</dd></div>` : ''}
@@ -200,7 +203,7 @@ export async function initCheckout(root, { config, menu }) {
     const order = await Data.createOrder(config.templateId, {
       mode: c.mode, time: c.time, locationId: c.locationId, locationName: loc ? `${loc.name}, ${loc.city}` : '',
       postcode: c.mode === 'delivery' ? c.postcode : null, firstName: form.fullname.value.trim().split(' ')[0],
-      lines: Basket.getLines().map(({ name, qty, unitPrice, modifiers }) => ({ name, qty, unitPrice, modifiers })), totals: t,
+      lines: Basket.getLines().map(({ name, qty, unitPrice, modifiers }) => ({ name, qty, unitPrice, modifiers })), totals: { ...t, discountCode: state.discountCode || null },
       payment: form.payment.value
     });
     Basket.clearBasket();

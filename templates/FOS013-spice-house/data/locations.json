@@ -1,0 +1,26 @@
+{
+  "sample": true,
+  "locations": [
+    {
+      "id": "ladypool",
+      "name": "Ladypool Road",
+      "city": "Birmingham",
+      "flagship": true,
+      "address": ["212 Ladypool Road", "Sparkbrook", "Birmingham", "B12 8JT"],
+      "telephone": "0121 496 0418",
+      "telephoneHref": "+441214960418",
+      "collection": true,
+      "delivery": true,
+      "deliveryPostcodes": ["B5", "B9", "B10", "B11", "B12", "B13", "B14", "B28"],
+      "prepMinutes": { "collection": 20, "delivery": 45 },
+      "seats": 28,
+      "note": "Takeaway counter at the front, a 28-seat dining room at the back. Bring your own drinks: no corkage.",
+      "parking": "Free on-street parking on Ladypool Road after 6pm.",
+      "hours": [
+        { "days": "Mon–Thu", "dayIndexes": [1, 2, 3, 4], "open": "17:00", "close": "23:00" },
+        { "days": "Fri–Sat", "dayIndexes": [5, 6], "open": "17:00", "close": "00:00" },
+        { "days": "Sun", "dayIndexes": [0], "open": "16:00", "close": "22:30" }
+      ]
+    }
+  ]
+}

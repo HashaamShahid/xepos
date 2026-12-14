@@ -1,0 +1,82 @@
+{
+  "sample": true,
+  "offers": [
+    {
+      "id": "balti-tuesday", "kicker": "Every Tuesday", "title": "Balti Tuesday £8.95",
+      "body": "Every balti on the menu for £8.95, the House special included. Collection, delivery and in the dining room.",
+      "cta": "Choose a balti", "href": "order.html#cat-balti", "style": "green",
+      "schedule": { "days": [2] },
+      "promo": { "productIds": ["balti-house", "balti-chicken-spinach", "balti-lamb-chickpea", "balti-keema-peas"], "price": 8.95, "label": "Balti Tuesday" },
+      "bar": "Balti Tuesday: every balti £8.95", "when": "Tuesdays"
+    },
+    {
+      "id": "christmas-eve", "kicker": "24 December only", "title": "Christmas Eve feast £49.95",
+      "body": "The Family feast for four, normally £54.95: poppadoms, four starters, four curries, a vegetable side, rice and two table naans. Order early, the slots go fast.",
+      "cta": "Order the feast", "productId": "meal-four", "style": "red",
+      "schedule": { "dates": ["12-24"] },
+      "promo": { "productIds": ["meal-four"], "price": 49.95, "label": "Christmas Eve price" },
+      "bar": "Christmas Eve: Family feast for four £49.95", "when": "24 December"
+    },
+    {
+      "id": "collection", "kicker": "Every day", "title": "10% off collection",
+      "body": "Order online for collection and we take 10% off orders over £15. It comes off automatically at checkout.",
+      "cta": "Order for collection", "href": "order.html?mode=collection", "style": "turmeric",
+      "bar": "10% off collection orders over £15", "when": "Every day"
+    },
+    {
+      "id": "free-bhaji", "kicker": "Orders over £25", "title": "Free onion bhajis",
+      "body": "Spend £25 or more and three onion bhajis go in the bag on us. Collection or delivery.",
+      "cta": "Start an order", "href": "order.html", "style": "cream",
+      "bar": "Spend £25, get onion bhajis free", "when": "Every order"
+    },
+    {
+      "id": "meal-two", "kicker": "Feeds two", "title": "Meal for two £29.95",
+      "body": "Two poppadoms and the chutney tray, two starters, two curries, two rice and two breads. You pick every one.",
+      "cta": "Build your meal", "productId": "meal-two", "style": "cream",
+      "bar": "Meal for two £29.95: you pick everything", "when": "Every day"
+    }
+  ],
+  "reviews": [
+    { "name": "Imran H.", "location": "Moseley", "rating": 5, "text": "Ordered the lamb karahi extra hot and they actually made it extra hot. Table naan the size of a coffee table.", "source": "Google" },
+    { "name": "Claire W.", "location": "Kings Heath", "rating": 5, "text": "Our Friday night place for twelve years. Forty minutes to the door and still steaming.", "source": "Google" },
+    { "name": "Daniel O.", "location": "Digbeth", "rating": 4, "text": "Brought a bottle and four mates on a Saturday. Baltis came out still spitting in the bowl. Book ahead, it fills up.", "source": "Tripadvisor" },
+    { "name": "Aisha K.", "location": "Small Heath", "rating": 5, "text": "Catered my sister's mehndi for 120. Every tray went, and the biryani was better than ours. Don't tell my mum.", "source": "Google" }
+  ],
+  "process": [
+    { "title": "Pick a sauce", "body": "Twelve of them, from a gentle almond korma to a vindaloo that means it." },
+    { "title": "Choose what's in it", "body": "Chicken, tikka, lamb, king prawn, paneer or vegetables." },
+    { "title": "Set the heat", "body": "Mild to extra hot, whatever the sauce. We cook it the way you ask." }
+  ],
+  "story": [
+    { "year": "1994", "text": "Farooq and Nasreen Mir open a twelve-seat balti house with one tandoor and a hand-painted sign." },
+    { "year": "2003", "text": "The table naan goes on the menu after a regular asks for one big enough to share." },
+    { "year": "2011", "text": "The dining room doubles to 28 seats. Still bring your own, still no corkage." },
+    { "year": "2019", "text": "Their son Adil takes over the kitchen and starts delivering across south Birmingham." }
+  ],
+  "catering": {
+    "trays": [
+      { "name": "Chicken or lamb biryani", "serves": "Feeds 10–12", "price": 55 },
+      { "name": "Chicken karahi", "serves": "Feeds 10–12", "price": 60 },
+      { "name": "Lamb karahi", "serves": "Feeds 10–12", "price": 72 },
+      { "name": "Vegetable pilau", "serves": "Feeds 12–15", "price": 28 },
+      { "name": "Chana masala or tarka dal", "serves": "Feeds 12–15", "price": 32 },
+      { "name": "Mixed starters (60 pieces)", "serves": "Bhaji, samosa, tikka, seekh", "price": 65 },
+      { "name": "Naan stack (20)", "serves": "Plain or garlic", "price": 30 },
+      { "name": "Gulab jamun (30)", "serves": "In syrup, ready to warm", "price": 25 }
+    ],
+    "services": [
+      { "title": "Drop-off trays", "body": "Hot trays delivered in foil with lids, ready to serve. From 20 guests, 72 hours' notice." },
+      { "title": "Buffet with staff", "body": "Chafing dishes, servers and clear-down for weddings, walimas and parties. From 60 guests." },
+      { "title": "Live tandoor", "body": "Our chefs bring a mobile tandoor and make naans and tikka in front of your guests." }
+    ]
+  },
+  "faqs": [
+    { "q": "Where do you deliver?", "a": "Birmingham B5, B9 to B14 and B28. Enter your postcode when you order and we'll check it." },
+    { "q": "Is your meat halal?", "a": "Yes. All our chicken and lamb is halal, from the same family butcher on Stratford Road since 1994." },
+    { "q": "Can I bring my own drinks?", "a": "Yes. We don't sell alcohol and there's no corkage. We'll bring glasses and an opener." },
+    { "q": "I have an allergy. Can I order online?", "a": "Our kitchen handles nuts, milk, gluten and mustard every day, so we can't promise a dish is free of traces. Please call us before ordering and we'll talk you through it." },
+    { "q": "Can I order by phone?", "a": "Of course. Every dish has a number on the menu. Call 0121 496 0418 and order by number." },
+    { "q": "Where can I park?", "a": "Free on-street parking on Ladypool Road after 6pm, and a pay-and-display car park on Clifton Road." }
+  ],
+  "loyalty": { "demoMember": { "firstName": "Sam" } }
+}

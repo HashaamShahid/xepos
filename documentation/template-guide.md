@@ -33,6 +33,17 @@ Also: `{{{navLeft}}}`, `{{{navRight}}}` (split navigation by each item's `group`
 
 List photos once in `data/media.json` (`id`, `src`, `alt`, `tags`, `credit`, optional `focus`). `src` is either a self-hosted set (`assets/images/photos/<id>` plus `widths`, `width` and `height`, for files named `<id>-<width>.webp`), a single local file, or an Unsplash photo id served through its CDN. In a page write `[[img room-lamps sizes="100vw" eager class="hero__img"]]`; the build outputs a responsive `<img>` with `srcset`, width, height and alt text. In JavaScript, `img(item, { sizes })` from `shared/js/media.js` produces the same markup.
 
+## Ordering options
+
+`config.ordering` also takes these optional keys, used by Spice House:
+
+- `collectionDiscount` `{ percent, minSubtotal, label }`: a percentage off collection orders, applied after any discount code.
+- `freeGift` `{ over, label }`: a free item once the subtotal passes `over`. The basket shows "spend £x more" notes for both.
+- `emptyBasketText`, `loyaltyReward.rewardName`, and `tracking` (`preparing` wording for the cooking step, `sampleOrder` for the demo tracker).
+- Products may carry a `number`. It shows on the product card, and an all-digit search on the order page matches it.
+
+With one location, choosing collection selects it automatically. In checkout, a `data-demo-toast` attribute on the `[data-demo-login]` button replaces the "Signed in" message, for templates without customer accounts.
+
 ## Reservations
 
 Set rules in `config.reservations`: `refPrefix`, `sittings` (days, `start`, `end`, `interval`, `durationMinutes`), `maxPartyOnline`, `largePartyHref`, `minNoticeMinutes`, `bookingWindowDays`, `closedDates`, `demand` per weekday, `peakTimes`, `guaranteeFromParty`, `noShowFeePerGuest` and `cancellationHours`. `initBookingBar` (hero sentence) and `initReservations` (full page) in `shared/js/reservations.js` read them, so a new restaurant changes JSON only.

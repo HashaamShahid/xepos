@@ -1,0 +1,81 @@
+<!--page {"id":"reservations","title":"Book a table","description":"Book a table in the Spice House dining room on Ladypool Road. 28 seats, bring your own drinks, no corkage.","active":"reservations"} -->
+<section class="phero phero--green">
+  <div class="wrap">
+    <p class="eyebrow">Reservations</p>
+    <h1>Book a table</h1>
+    <p class="lede">Twenty-eight seats behind the takeaway counter, every evening from 5pm. Bring your own bottle: we don't charge corkage.</p>
+  </div>
+</section>
+
+<section class="section section--tight" data-reservations>
+  <div class="wrap">
+    <p class="amend-note" data-amend-note hidden>You're changing booking <strong data-amend-ref></strong>. Pick a new table, then confirm.</p>
+    <ol class="progress" data-progress aria-label="Booking steps">
+      <li aria-current="step">Your table</li>
+      <li>Your details</li>
+      <li>Confirmed</li>
+    </ol>
+    <div class="book">
+      <div class="book__main">
+        <section class="book__step" data-step="1" aria-labelledby="step1-title">
+          <h2 id="step1-title" class="h3">Choose your table</h2>
+          <div class="book__block">
+            <span class="book__label" id="party-label">Guests</span>
+            <div class="party" data-party role="group" aria-labelledby="party-label"></div>
+            <p class="small muted book__hint">For 9 or more, see party bookings and catering.</p>
+          </div>
+          <div class="book__block">
+            <span class="book__label">Date</span>
+            <div class="cal" data-cal></div>
+          </div>
+          <div class="book__block">
+            <span class="book__label">Time</span>
+            <div class="times" data-times aria-live="polite"></div>
+            <div class="waitlist" data-waitlist hidden>
+              <p data-waitlist-text></p>
+              <button type="button" class="btn btn--ghost btn--sm">Join the waitlist</button>
+            </div>
+          </div>
+          <div class="book__nav">
+            <p class="small muted">Tables are held for 15 minutes. Most meals take about an hour and three quarters.</p>
+            <button type="button" class="btn btn--primary" data-next disabled>Continue</button>
+          </div>
+        </section>
+
+        <section class="book__step" data-step="2" aria-labelledby="step2-title" hidden>
+          <h2 id="step2-title" class="h3">Your details</h2>
+          <form class="form-grid" data-booking-form>
+            <div class="err-summary" data-error-summary hidden></div>
+            <div class="form-grid form-grid--2">
+              <div class="field"><label for="b-name">Full name <em>*</em></label><input class="input" id="b-name" name="fullname" autocomplete="name" data-rules="required name" data-label="your full name"></div>
+              <div class="field"><label for="b-phone">Mobile number <em>*</em></label><input class="input" id="b-phone" name="phone" type="tel" autocomplete="tel" data-rules="required phone" data-label="your mobile number"><span class="field__hint">We text you if we are running late.</span></div>
+              <div class="field span-2"><label for="b-email">Email <em>*</em></label><input class="input" id="b-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+              <div class="field"><label for="b-occasion">Occasion</label><select class="select" id="b-occasion" name="occasion" data-occasions><option value="">None</option></select></div>
+              <div class="field"><label for="b-byob">Drinks</label><select class="select" id="b-byob" name="byob"><option>We'll bring our own</option><option>Soft drinks and lassi only</option></select></div>
+              <div class="field span-2"><label for="b-diet">Allergies or dietary requirements</label><textarea class="textarea" id="b-diet" name="dietary" maxlength="300" placeholder="For example: one guest has a nut allergy, two are vegetarian"></textarea><span class="field__hint">Our kitchen handles nuts, milk, gluten and mustard. We will talk you through the options.</span></div>
+              <div class="field span-2"><label for="b-req">Anything else we should know?</label><textarea class="textarea" id="b-req" name="requests" maxlength="300" placeholder="A high chair, step-free access, a birthday cake…"></textarea></div>
+            </div>
+
+            <div class="guarantee" data-guarantee hidden></div>
+
+            <label class="check"><input type="checkbox" name="policy" id="b-policy" data-rules="required" data-msg-required="Confirm you have read the booking policy"><span>I've read the <a class="link" href="terms.html#bookings">booking policy</a> <em>*</em></span></label>
+            <label class="check"><input type="checkbox" name="marketing"><span>Send me Spice House offers (optional)</span></label>
+
+            <div class="book__nav">
+              <button type="button" class="btn btn--ghost" data-back>Back</button>
+              <button type="submit" class="btn btn--primary">Confirm booking</button>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <aside class="book__aside" aria-labelledby="summary-title">
+        <div class="summary">
+          <h2 id="summary-title">Your booking</h2>
+          <div data-summary></div>
+        </div>
+        <p class="small muted aside__help">Need help? Call <a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a> or <a href="booking.html">manage an existing booking</a>.</p>
+      </aside>
+    </div>
+  </div>
+</section>

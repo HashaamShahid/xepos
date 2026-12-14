@@ -1,0 +1,27 @@
+<header class="hdr hdr--takeaway" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="44" height="44">
+      <span class="brand__name">{{config.business.name}}</span>
+    </a>
+    <nav class="hdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul>{{{nav}}}</ul>
+      <a class="btn btn--primary hdr__navcta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <a class="hdr__navphone" href="tel:{{config.business.telephoneHref}}">Or call {{config.business.telephone}}</a>
+    </nav>
+    <div class="hdr__actions">
+      <a class="hdr__phone" href="tel:{{config.business.telephoneHref}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3.5h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 6.4 6.4l1.5-2.3 4.6 1.8V19a1.5 1.5 0 0 1-1.6 1.5C10.8 20 4 13.2 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>
+        <span><small>Order by phone</small>{{config.business.telephone}}</span>
+      </a>
+      <a class="hdr__basket" href="order.html#basket" aria-label="Basket">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <b class="hdr__count" data-basket-count hidden>0</b>
+      </a>
+      <a class="btn btn--primary hdr__cta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

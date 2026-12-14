@@ -3,7 +3,7 @@
 import { $, esc, money } from './format.js';
 import * as Data from './demo-data-service.js';
 
-const STEPS = {
+const BASE_STEPS = {
   collection: [
     { id: 'received', title: 'Order received', body: 'Your order has been sent to the kitchen.' },
     { id: 'accepted', title: 'Order accepted', body: 'The restaurant has confirmed your order.' },
@@ -21,11 +21,14 @@ const STEPS = {
 const STEP_SECONDS = 7; // demo pace
 
 export function initTracking(root, { config }) {
+  // Per-template wording for the cooking step and the sample order (config.ordering.tracking).
+  const tc = config.ordering?.tracking || {};
+  const STEPS = Object.fromEntries(Object.entries(BASE_STEPS).map(([mode, steps]) => [mode, steps.map((s) => (s.id === 'preparing' && tc.preparing ? { ...s, ...tc.preparing } : s))]));
   const params = new URLSearchParams(location.search);
   let order = Data.getOrder(config.templateId, params.get('ref'));
   const sample = !order;
   if (sample) {
-    order = {
+    order = tc.sampleOrder ? { ...tc.sampleOrder, ref: '1042', mode: params.get('mode') === 'delivery' ? 'delivery' : 'collection', time: 'asap', createdAt: new Date().toISOString() } : {
       ref: '1042', mode: params.get('mode') === 'delivery' ? 'delivery' : 'collection', time: 'asap', firstName: 'Sam',
       locationName: 'Northern Quarter, Manchester', postcode: 'M4 1HN', createdAt: new Date().toISOString(),
       lines: [{ name: 'The District', qty: 2, unitPrice: 8.95, modifiers: [] }, { name: 'District Loaded Fries', qty: 1, unitPrice: 6.45, modifiers: [] }],
@@ -56,7 +59,22 @@ export function initTracking(root, { config }) {
   };
 
   $('[data-order-lines]', root).innerHTML = order.lines.map((l) => `<li><span class="sum__qty">${l.qty}×</span><span><strong>${esc(l.name)}</strong>${l.modifiers?.length ? `<small>${l.modifiers.map((m) => esc(m.name)).join(' · ')}</small>` : ''}</span><span>${money(l.unitPrice * l.qty)}</span></li>`).join('');
-  $('[data-order-total]', root).textContent = money(order.totals.total);
+  const tot = order.totals;
+  $('[data-order-total]', root).textContent = money(tot.total);
+  // Show how the total was reached when anything changed it (codes, rewards, collection discount, fees).
+  const rows = [
+    tot.discount && [`Discount${tot.discountCode ? ` (${tot.discountCode})` : ''}`, -tot.discount],
+    tot.reward && [config.ordering.loyaltyReward?.rewardName || 'Reward', -tot.reward],
+    tot.collection && [config.ordering.collectionDiscount?.label || 'Collection discount', -tot.collection],
+    tot.gift && [`Free: ${tot.gift}`, 0],
+    tot.delivery && ['Delivery', tot.delivery],
+    tot.service && ['Service fee', tot.service],
+    tot.tip && ['Rider tip', tot.tip]
+  ].filter(Boolean);
+  if (rows.length && tot.subtotal != null) {
+    $('[data-order-total]', root).parentElement.insertAdjacentHTML('beforebegin', [[ 'Subtotal', tot.subtotal ], ...rows]
+      .map(([k, v]) => `<div${v < 0 || v === 0 ? ' class="is-saving"' : ''}><dt>${esc(k)}</dt><dd>${v < 0 ? `−${money(-v)}` : money(v)}</dd></div>`).join(''));
+  }
 
   let timer;
   const run = () => { clearInterval(timer); if (paint()) timer = setInterval(() => { if (!paint()) clearInterval(timer); }, 1000); };

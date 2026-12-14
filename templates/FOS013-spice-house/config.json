@@ -1,0 +1,117 @@
+{
+  "templateId": "FOS013",
+  "templateName": "Spice House",
+  "category": "Indian and South Asian",
+  "layoutFamily": "takeaway",
+  "version": "1.0.0",
+  "business": {
+    "name": "Spice House",
+    "tagline": "Birmingham balti and curry, Ladypool Road since 1994.",
+    "description": "Indian takeaway and 28-seat dining room on Ladypool Road, Birmingham. Curries built your way, Birmingham baltis and a tandoor lit every night. Order online for collection or delivery.",
+    "cuisine": "Indian",
+    "priceRange": "£",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0121 496 0418",
+    "telephoneHref": "+441214960418",
+    "email": "hello@spicehouse.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": { "instagram": "#", "tiktok": "#", "facebook": "#" }
+  },
+  "theme": {
+    "primaryColor": "#173D2E",
+    "secondaryColor": "#F2A81D",
+    "accentColor": "#C2321F",
+    "backgroundColor": "#FFF8EB",
+    "headingFont": "Rozha One",
+    "bodyFont": "Hind",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Rozha+One&display=swap",
+    "buttonRadius": "10px",
+    "cardRadius": "16px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": true,
+    "catering": true,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 2.5,
+    "freeDeliveryOver": 30,
+    "minimumDeliveryOrder": 15,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0, 1, 2, 3],
+    "prepMinutes": { "collection": 20, "delivery": 45 },
+    "slotMinutes": 15,
+    "collectionDiscount": { "percent": 10, "minSubtotal": 15, "label": "10% off collection" },
+    "freeGift": { "over": 25, "label": "Onion bhajis (3)" },
+    "demoDiscountCodes": { "SPICE5": { "type": "fixed", "value": 5, "label": "£5 off your first order" } },
+    "emptyBasketText": "Start with a curry, or type a menu number into the search. Everything is cooked to order.",
+    "tracking": {
+      "preparing": { "title": "In the kitchen", "body": "Your curries are on the burners and the naans are going into the tandoor." },
+      "sampleOrder": {
+        "firstName": "Sam", "locationName": "Ladypool Road, Birmingham", "postcode": "B12 9RT",
+        "lines": [
+          { "name": "Meal for two", "qty": 1, "unitPrice": 29.95, "modifiers": [{ "name": "Chicken tikka masala" }, { "name": "Lamb rogan josh" }] },
+          { "name": "Garlic & coriander naan", "qty": 1, "unitPrice": 3.25, "modifiers": [] }
+        ],
+        "totals": { "subtotal": 33.2, "total": 33.2 }
+      }
+    }
+  },
+  "reservations": {
+    "refPrefix": "SPH",
+    "bookingWindowDays": 30,
+    "minNoticeMinutes": 60,
+    "maxPartyOnline": 8,
+    "largePartyHref": "catering.html",
+    "guaranteeFromParty": 99,
+    "noShowFeePerGuest": 0,
+    "cancellationHours": 2,
+    "sittings": [
+      { "id": "dinner", "label": "Dinner", "days": [0, 1, 2, 3, 4, 5, 6], "start": "17:00", "end": "21:30", "interval": 30, "durationMinutes": 105 }
+    ],
+    "demand": { "0": 0.34, "1": 0.12, "2": 0.3, "3": 0.2, "4": 0.28, "5": 0.55, "6": 0.62 },
+    "peakTimes": ["19:00", "19:30", "20:00"],
+    "closedDates": ["2026-12-25"],
+    "occasions": ["Birthday", "Family meal", "Anniversary", "Work do", "Eid or other celebration"]
+  },
+  "homepage": {
+    "heroStyle": "curry-builder",
+    "menuStyle": "numbered-takeaway-menu",
+    "headerStyle": "header-takeaway",
+    "footerStyle": "footer-takeaway",
+    "topBarStyle": "offers",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Menu", "href": "menu.html" },
+    { "id": "offers", "label": "Offers", "href": "offers.html" },
+    { "id": "reservations", "label": "Book a table", "href": "reservations.html" },
+    { "id": "catering", "label": "Catering", "href": "catering.html" },
+    { "id": "gallery", "label": "Dishes", "href": "gallery.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order online", "href": "order.html" },
+  "mobileBar": [
+    { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "reservations", "label": "Book", "href": "reservations.html", "icon": "calendar" },
+    { "id": "call", "label": "Call", "href": "tel:+441214960418", "icon": "phone" }
+  ],
+  "sharedCss": ["ordering", "reservations"],
+  "seo": {
+    "titleSuffix": "Spice House | Indian takeaway, Ladypool Road, Birmingham",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

@@ -1,0 +1,2726 @@
+{
+ "sample": true,
+ "currency": "GBP",
+ "allergenKeys": {
+  "gluten": "Cereals containing gluten",
+  "milk": "Milk",
+  "eggs": "Eggs",
+  "mustard": "Mustard",
+  "sesame": "Sesame",
+  "soya": "Soya",
+  "sulphites": "Sulphites",
+  "celery": "Celery",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "fish": "Fish",
+  "crustaceans": "Crustaceans",
+  "molluscs": "Molluscs",
+  "lupin": "Lupin"
+ },
+ "dietaryKeys": {
+  "vegetarian": "Vegetarian",
+  "vegan": "Vegan",
+  "halal": "Halal"
+ },
+ "categories": [
+  {
+   "id": "starters",
+   "name": "Starters",
+   "short": "Starters",
+   "sortOrder": 1,
+   "blurb": "Fried, grilled or folded. Most come with a little salad and mint sauce."
+  },
+  {
+   "id": "poppadoms",
+   "name": "Poppadoms & chutneys",
+   "short": "Poppadoms",
+   "sortOrder": 2,
+   "blurb": "Crisp poppadoms and the four-pot chutney tray."
+  },
+  {
+   "id": "curries",
+   "name": "Build your curry",
+   "short": "Curries",
+   "sortOrder": 3,
+   "blurb": "Pick a sauce, then what goes in it and how hot. All our meat is halal and every curry can be made with vegetables or paneer."
+  },
+  {
+   "id": "balti",
+   "name": "Birmingham baltis",
+   "short": "Baltis",
+   "sortOrder": 4,
+   "blurb": "Cooked fast over a fierce flame and served sizzling in the steel bowl it was cooked in. Best torn into with a table naan."
+  },
+  {
+   "id": "grill",
+   "name": "From the tandoor",
+   "short": "Tandoor",
+   "sortOrder": 5,
+   "blurb": "Marinated overnight and cooked in the clay oven. Served sizzling on onions with salad and mint sauce."
+  },
+  {
+   "id": "biryani",
+   "name": "Biryanis",
+   "short": "Biryanis",
+   "sortOrder": 6,
+   "blurb": "Layered with saffron rice and fried onions, sealed and steamed. Served with a vegetable curry sauce."
+  },
+  {
+   "id": "veg",
+   "name": "Vegetable dishes",
+   "short": "Veg",
+   "sortOrder": 7,
+   "blurb": "Have them as a side or a main."
+  },
+  {
+   "id": "rice",
+   "name": "Rice",
+   "short": "Rice",
+   "sortOrder": 8,
+   "blurb": "Aged basmati, washed three times."
+  },
+  {
+   "id": "bread",
+   "name": "Breads",
+   "short": "Breads",
+   "sortOrder": 9,
+   "blurb": "Slapped onto the wall of the tandoor to order."
+  },
+  {
+   "id": "meals",
+   "name": "Set meals",
+   "short": "Set meals",
+   "sortOrder": 10,
+   "blurb": "Everything sorted: poppadoms, starters, curries, rice and bread."
+  },
+  {
+   "id": "sweet",
+   "name": "Desserts & drinks",
+   "short": "Drinks",
+   "sortOrder": 11,
+   "blurb": "Something sweet or cooling to finish."
+  }
+ ],
+ "modifierLibrary": {
+  "heat-mild": {
+   "id": "heat",
+   "name": "How hot?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "mild",
+     "name": "Mild",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-0"
+      ]
+     },
+     "default": true
+    },
+    {
+     "id": "medium",
+     "name": "Medium",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-1"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-2"
+      ]
+     }
+    },
+    {
+     "id": "extra-hot",
+     "name": "Extra hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-3"
+      ]
+     }
+    }
+   ]
+  },
+  "heat-medium": {
+   "id": "heat",
+   "name": "How hot?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "mild",
+     "name": "Mild",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-0"
+      ]
+     }
+    },
+    {
+     "id": "medium",
+     "name": "Medium",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-1"
+      ]
+     },
+     "default": true
+    },
+    {
+     "id": "hot",
+     "name": "Hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-2"
+      ]
+     }
+    },
+    {
+     "id": "extra-hot",
+     "name": "Extra hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-3"
+      ]
+     }
+    }
+   ]
+  },
+  "heat-hot": {
+   "id": "heat",
+   "name": "How hot?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "mild",
+     "name": "Mild",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-0"
+      ]
+     }
+    },
+    {
+     "id": "medium",
+     "name": "Medium",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-1"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-2"
+      ]
+     },
+     "default": true
+    },
+    {
+     "id": "extra-hot",
+     "name": "Extra hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-3"
+      ]
+     }
+    }
+   ]
+  },
+  "heat-extra-hot": {
+   "id": "heat",
+   "name": "How hot?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "mild",
+     "name": "Mild",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-0"
+      ]
+     }
+    },
+    {
+     "id": "medium",
+     "name": "Medium",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-1"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-2"
+      ]
+     }
+    },
+    {
+     "id": "extra-hot",
+     "name": "Extra hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "h-3"
+      ]
+     },
+     "default": true
+    }
+   ]
+  },
+  "protein": {
+   "id": "protein",
+   "name": "What's in it?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "chicken",
+     "name": "Chicken breast",
+     "price": 0,
+     "art": {
+      "add": [
+       "p-chicken"
+      ]
+     },
+     "default": true
+    },
+    {
+     "id": "chicken-tikka",
+     "name": "Chicken tikka, charred in the tandoor",
+     "price": 0.75,
+     "art": {
+      "add": [
+       "p-chicken-tikka"
+      ]
+     }
+    },
+    {
+     "id": "lamb",
+     "name": "Lamb, slow-cooked shoulder",
+     "price": 1.5,
+     "art": {
+      "add": [
+       "p-lamb"
+      ]
+     }
+    },
+    {
+     "id": "prawn",
+     "name": "King prawn",
+     "price": 3.5,
+     "art": {
+      "add": [
+       "p-prawn"
+      ]
+     }
+    },
+    {
+     "id": "paneer",
+     "name": "Paneer",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "p-paneer"
+      ]
+     }
+    },
+    {
+     "id": "veg",
+     "name": "Mixed vegetables",
+     "price": -1.0,
+     "art": {
+      "add": [
+       "p-veg"
+      ]
+     }
+    }
+   ]
+  },
+  "protein-tikka": {
+   "id": "protein",
+   "name": "What's in it?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "chicken",
+     "name": "Chicken breast",
+     "price": -0.75,
+     "art": {
+      "add": [
+       "p-chicken"
+      ]
+     }
+    },
+    {
+     "id": "chicken-tikka",
+     "name": "Chicken tikka, charred in the tandoor",
+     "price": 0.0,
+     "art": {
+      "add": [
+       "p-chicken-tikka"
+      ]
+     },
+     "default": true
+    },
+    {
+     "id": "lamb",
+     "name": "Lamb, slow-cooked shoulder",
+     "price": 0.75,
+     "art": {
+      "add": [
+       "p-lamb"
+      ]
+     }
+    },
+    {
+     "id": "prawn",
+     "name": "King prawn",
+     "price": 2.75,
+     "art": {
+      "add": [
+       "p-prawn"
+      ]
+     }
+    },
+    {
+     "id": "paneer",
+     "name": "Paneer",
+     "price": -0.25,
+     "art": {
+      "add": [
+       "p-paneer"
+      ]
+     }
+    },
+    {
+     "id": "veg",
+     "name": "Mixed vegetables",
+     "price": -1.75,
+     "art": {
+      "add": [
+       "p-veg"
+      ]
+     }
+    }
+   ]
+  },
+  "curry-changes": {
+   "id": "changes",
+   "name": "Any changes?",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "no-coriander",
+     "name": "No fresh coriander",
+     "price": 0,
+     "art": {
+      "add": [
+       "no-cor"
+      ]
+     }
+    },
+    {
+     "id": "extra-sauce",
+     "name": "Extra sauce",
+     "price": 0.75
+    }
+   ]
+  },
+  "balti-naan": {
+   "id": "naan",
+   "name": "Add a table naan to share?",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "table-naan",
+     "name": "Table naan (feeds 3–4)",
+     "price": 5.25
+    }
+   ]
+  },
+  "veg-size": {
+   "id": "size",
+   "name": "Side or main?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "side",
+     "name": "Side portion",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "main",
+     "name": "Main portion",
+     "price": 3.0
+    }
+   ]
+  },
+  "dip": {
+   "id": "dip",
+   "name": "Add a dip?",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "raita",
+     "name": "Mint raita",
+     "price": 0.95
+    },
+    {
+     "id": "mango",
+     "name": "Mango chutney",
+     "price": 0.75
+    },
+    {
+     "id": "chilli",
+     "name": "Green chilli sauce",
+     "price": 0.75
+    }
+   ]
+  },
+  "poppadom-style": {
+   "id": "style",
+   "name": "Plain or spicy?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "plain",
+     "name": "Plain",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "spicy",
+     "name": "Spicy (black pepper and cumin)",
+     "price": 0.1
+    }
+   ]
+  }
+ },
+ "products": [
+  {
+   "id": "onion-bhaji",
+   "categoryId": "starters",
+   "name": "Onion bhaji (3)",
+   "description": "Shredded onion in spiced gram flour, fried until the edges go lacy.",
+   "price": 3.95,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "calories": 320,
+   "labels": [
+    "Bestseller"
+   ],
+   "featured": true,
+   "art": {
+    "type": "starter",
+    "kind": "bhaji"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 1
+  },
+  {
+   "id": "veg-samosa",
+   "categoryId": "starters",
+   "name": "Vegetable samosa (2)",
+   "description": "Potato, peas and cumin in hand-folded pastry.",
+   "price": 3.75,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [
+    "gluten"
+   ],
+   "calories": 380,
+   "art": {
+    "type": "starter",
+    "kind": "samosa"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 2
+  },
+  {
+   "id": "lamb-samosa",
+   "categoryId": "starters",
+   "name": "Lamb samosa (2)",
+   "description": "Spiced minced lamb with peas and coriander.",
+   "price": 4.25,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten"
+   ],
+   "calories": 420,
+   "art": {
+    "type": "starter",
+    "kind": "samosa",
+    "tone": "dark"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 3
+  },
+  {
+   "id": "tikka-starter",
+   "categoryId": "starters",
+   "name": "Chicken tikka",
+   "description": "Six pieces of tandoori-charred chicken thigh, yoghurt and Kashmiri chilli marinade.",
+   "price": 4.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "calories": 290,
+   "art": {
+    "type": "starter",
+    "kind": "tikka"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 4
+  },
+  {
+   "id": "seekh-starter",
+   "categoryId": "starters",
+   "name": "Seekh kebab (2)",
+   "description": "Minced lamb with green chilli and ginger, cooked on the skewer.",
+   "price": 4.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "calories": 340,
+   "art": {
+    "type": "starter",
+    "kind": "seekh"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 5
+  },
+  {
+   "id": "chicken-pakora",
+   "categoryId": "starters",
+   "name": "Chicken pakora",
+   "description": "Strips of chicken in a crisp, spiced batter.",
+   "price": 4.75,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten"
+   ],
+   "calories": 410,
+   "art": {
+    "type": "starter",
+    "kind": "pakora"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 6
+  },
+  {
+   "id": "paneer-tikka-starter",
+   "categoryId": "starters",
+   "name": "Paneer tikka",
+   "description": "Paneer, peppers and red onion from the tandoor.",
+   "price": 5.25,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "calories": 360,
+   "art": {
+    "type": "starter",
+    "kind": "paneer"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 7
+  },
+  {
+   "id": "mixed-starter",
+   "categoryId": "starters",
+   "name": "Mixed starter for two",
+   "description": "Onion bhaji, samosa, chicken tikka and seekh kebab to share.",
+   "price": 9.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "calories": 820,
+   "labels": [
+    "Sharing"
+   ],
+   "art": {
+    "type": "starter",
+    "kind": "mixed"
+   },
+   "modifierGroups": [
+    "dip"
+   ],
+   "number": 8
+  },
+  {
+   "id": "poppadom",
+   "categoryId": "poppadoms",
+   "name": "Poppadom",
+   "description": "Crisp lentil wafer, cooked fresh.",
+   "price": 0.8,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "calories": 60,
+   "art": {
+    "type": "poppadom"
+   },
+   "modifierGroups": [
+    "poppadom-style"
+   ],
+   "number": 9
+  },
+  {
+   "id": "chutney-tray",
+   "categoryId": "poppadoms",
+   "name": "Chutney tray",
+   "description": "Mango chutney, mint raita, lime pickle and onion salad.",
+   "price": 2.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "mustard"
+   ],
+   "calories": 180,
+   "featured": false,
+   "art": {
+    "type": "chutney"
+   },
+   "number": 10,
+   "modifierGroups": []
+  },
+  {
+   "id": "korma",
+   "categoryId": "curries",
+   "name": "Korma",
+   "description": "Coconut, cream and ground almonds. Gentle and a little sweet.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk",
+    "nuts"
+   ],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#EAC36B",
+    "protein": "chicken",
+    "heat": 0,
+    "extra": [
+     "cream"
+    ],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-mild",
+    "curry-changes"
+   ],
+   "number": 11
+  },
+  {
+   "id": "tikka-masala",
+   "categoryId": "curries",
+   "name": "Tikka masala",
+   "description": "Charred chicken tikka in a tomato, cream and fenugreek sauce.",
+   "price": 9.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "featured": true,
+   "labels": [
+    "Bestseller"
+   ],
+   "art": {
+    "type": "curry",
+    "sauce": "#D9622B",
+    "protein": "chicken-tikka",
+    "heat": 0,
+    "extra": [
+     "cream"
+    ],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein-tikka",
+    "heat-mild",
+    "curry-changes"
+   ],
+   "number": 12
+  },
+  {
+   "id": "butter-chicken",
+   "categoryId": "curries",
+   "name": "Butter (makhani)",
+   "description": "Slow tomato and butter sauce, finished with dried fenugreek.",
+   "price": 9.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#E1793A",
+    "protein": "chicken-tikka",
+    "heat": 0,
+    "extra": [
+     "cream"
+    ],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein-tikka",
+    "heat-mild",
+    "curry-changes"
+   ],
+   "number": 13
+  },
+  {
+   "id": "bhuna",
+   "categoryId": "curries",
+   "name": "Bhuna",
+   "description": "Onion, tomato and whole spices cooked down until they cling.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#93401D",
+    "protein": "chicken",
+    "heat": 1,
+    "extra": [],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-medium",
+    "curry-changes"
+   ],
+   "number": 14
+  },
+  {
+   "id": "dopiaza",
+   "categoryId": "curries",
+   "name": "Dopiaza",
+   "description": "Double onions: half cooked into the sauce, half seared and added at the end.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#A0501F",
+    "protein": "chicken",
+    "heat": 1,
+    "extra": [
+     "onion"
+    ],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-medium",
+    "curry-changes"
+   ],
+   "number": 15
+  },
+  {
+   "id": "rogan-josh",
+   "categoryId": "curries",
+   "name": "Rogan josh",
+   "description": "Kashmiri chilli, tomato and fennel. Deep red, not fierce.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": true,
+   "art": {
+    "type": "curry",
+    "sauce": "#9D2A1C",
+    "protein": "chicken",
+    "heat": 1,
+    "extra": [],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-medium",
+    "curry-changes"
+   ],
+   "number": 16
+  },
+  {
+   "id": "karahi",
+   "categoryId": "curries",
+   "name": "Karahi",
+   "description": "Ginger, garlic, tomato and green chilli, finished in the iron karahi.",
+   "price": 9.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#A63E1C",
+    "protein": "chicken",
+    "heat": 1,
+    "extra": [
+     "ginger"
+    ],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-medium",
+    "curry-changes"
+   ],
+   "number": 17
+  },
+  {
+   "id": "dhansak",
+   "categoryId": "curries",
+   "name": "Dhansak",
+   "description": "Lentils, a little sweet and a little sour. A Parsi classic.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#C8852F",
+    "protein": "chicken",
+    "heat": 1,
+    "extra": [],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-medium",
+    "curry-changes"
+   ],
+   "number": 18
+  },
+  {
+   "id": "saag",
+   "categoryId": "curries",
+   "name": "Saag",
+   "description": "Spinach, garlic and ginger with a knob of butter.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#456F2B",
+    "protein": "chicken",
+    "heat": 1,
+    "extra": [],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-medium",
+    "curry-changes"
+   ],
+   "number": 19
+  },
+  {
+   "id": "jalfrezi",
+   "categoryId": "curries",
+   "name": "Jalfrezi",
+   "description": "Stir-fried peppers, onion and fresh green chilli in a thick, tangy sauce.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": true,
+   "art": {
+    "type": "curry",
+    "sauce": "#B9411F",
+    "protein": "chicken",
+    "heat": 2,
+    "extra": [
+     "pepper"
+    ],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-hot",
+    "curry-changes"
+   ],
+   "number": 20
+  },
+  {
+   "id": "madras",
+   "categoryId": "curries",
+   "name": "Madras",
+   "description": "Hot, tomatoey and sharp with lemon.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#A8291A",
+    "protein": "chicken",
+    "heat": 2,
+    "extra": [],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-hot",
+    "curry-changes"
+   ],
+   "number": 21
+  },
+  {
+   "id": "vindaloo",
+   "categoryId": "curries",
+   "name": "Vindaloo",
+   "description": "Our hottest sauce: vinegar, garlic and plenty of Kashmiri and bird's-eye chilli.",
+   "price": 9.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "sulphites"
+   ],
+   "featured": false,
+   "art": {
+    "type": "curry",
+    "sauce": "#8C1E14",
+    "protein": "chicken",
+    "heat": 3,
+    "extra": [],
+    "layers": []
+   },
+   "modifierGroups": [
+    "protein",
+    "heat-extra-hot",
+    "curry-changes"
+   ],
+   "number": 22
+  },
+  {
+   "id": "balti-house",
+   "categoryId": "balti",
+   "name": "House special balti",
+   "description": "Chicken, lamb, king prawn and mushroom. The one regulars order.",
+   "price": 12.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "crustaceans"
+   ],
+   "labels": [
+    "House special"
+   ],
+   "featured": true,
+   "art": {
+    "type": "balti",
+    "sauce": "#8E3719",
+    "protein": "mixed",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium",
+    "balti-naan"
+   ],
+   "number": 23
+  },
+  {
+   "id": "balti-chicken-spinach",
+   "categoryId": "balti",
+   "name": "Chicken & spinach balti",
+   "description": "Chicken thigh, fresh spinach and fenugreek.",
+   "price": 10.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "balti",
+    "sauce": "#8E3719",
+    "protein": "chicken",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium",
+    "balti-naan"
+   ],
+   "number": 24
+  },
+  {
+   "id": "balti-lamb-chickpea",
+   "categoryId": "balti",
+   "name": "Lamb & chickpea balti",
+   "description": "Lamb shoulder and chickpeas in a dark, peppery sauce.",
+   "price": 10.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "balti",
+    "sauce": "#8E3719",
+    "protein": "lamb",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium",
+    "balti-naan"
+   ],
+   "number": 25
+  },
+  {
+   "id": "balti-keema-peas",
+   "categoryId": "balti",
+   "name": "Keema & peas balti",
+   "description": "Minced lamb and garden peas, cooked dry.",
+   "price": 10.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "balti",
+    "sauce": "#8E3719",
+    "protein": "keema",
+    "heat": 2,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-hot",
+    "balti-naan"
+   ],
+   "number": 26
+  },
+  {
+   "id": "balti-veg",
+   "categoryId": "balti",
+   "name": "Vegetable balti",
+   "description": "Potato, cauliflower, peppers, peas and chickpeas.",
+   "price": 8.95,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "balti",
+    "sauce": "#B0601E",
+    "protein": "veg",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium",
+    "balti-naan"
+   ],
+   "number": 27
+  },
+  {
+   "id": "tikka-main",
+   "categoryId": "grill",
+   "name": "Chicken tikka (main)",
+   "description": "Ten pieces of chicken thigh from the tandoor.",
+   "price": 10.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "featured": false,
+   "art": {
+    "type": "sizzler",
+    "kind": "tikka"
+   },
+   "number": 28,
+   "modifierGroups": []
+  },
+  {
+   "id": "tandoori-chicken",
+   "categoryId": "grill",
+   "name": "Tandoori chicken (half)",
+   "description": "Half a chicken on the bone, marinated for 24 hours.",
+   "price": 10.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "featured": true,
+   "art": {
+    "type": "sizzler",
+    "kind": "tandoori"
+   },
+   "number": 29,
+   "modifierGroups": []
+  },
+  {
+   "id": "lamb-chops",
+   "categoryId": "grill",
+   "name": "Lamb chops (4)",
+   "description": "Spiced, charred and pink in the middle.",
+   "price": 14.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "featured": false,
+   "art": {
+    "type": "sizzler",
+    "kind": "chops"
+   },
+   "number": 30,
+   "modifierGroups": []
+  },
+  {
+   "id": "seekh-main",
+   "categoryId": "grill",
+   "name": "Seekh kebab (4)",
+   "description": "Minced lamb skewers with green chilli and ginger.",
+   "price": 10.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "featured": false,
+   "art": {
+    "type": "sizzler",
+    "kind": "seekh"
+   },
+   "number": 31,
+   "modifierGroups": []
+  },
+  {
+   "id": "mixed-grill",
+   "categoryId": "grill",
+   "name": "Mixed grill",
+   "description": "Chicken tikka, tandoori chicken, lamb chop and seekh kebab, with a plain naan.",
+   "price": 15.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "milk",
+    "gluten"
+   ],
+   "featured": false,
+   "art": {
+    "type": "sizzler",
+    "kind": "mixed"
+   },
+   "number": 32,
+   "modifierGroups": []
+  },
+  {
+   "id": "tandoori-prawns",
+   "categoryId": "grill",
+   "name": "Tandoori king prawns",
+   "description": "Six king prawns with garlic and ajwain.",
+   "price": 15.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "crustaceans",
+    "milk"
+   ],
+   "featured": false,
+   "art": {
+    "type": "sizzler",
+    "kind": "prawn"
+   },
+   "number": 33,
+   "modifierGroups": []
+  },
+  {
+   "id": "paneer-shashlik",
+   "categoryId": "grill",
+   "name": "Paneer shashlik",
+   "description": "Paneer, peppers, onion and tomato from the tandoor.",
+   "price": 10.45,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "featured": false,
+   "art": {
+    "type": "sizzler",
+    "kind": "paneer"
+   },
+   "number": 34,
+   "modifierGroups": []
+  },
+  {
+   "id": "biryani-chicken",
+   "categoryId": "biryani",
+   "name": "Chicken biryani",
+   "description": "Chicken thigh layered with saffron basmati.",
+   "price": 11.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "biryani",
+    "protein": "chicken",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium"
+   ],
+   "number": 35
+  },
+  {
+   "id": "biryani-lamb",
+   "categoryId": "biryani",
+   "name": "Lamb biryani",
+   "description": "Lamb shoulder layered with saffron basmati.",
+   "price": 12.45,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "biryani",
+    "protein": "lamb",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium"
+   ],
+   "number": 36
+  },
+  {
+   "id": "biryani-prawn",
+   "categoryId": "biryani",
+   "name": "King prawn biryani",
+   "description": "King prawns layered with saffron basmati.",
+   "price": 13.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "crustaceans"
+   ],
+   "art": {
+    "type": "biryani",
+    "protein": "prawn",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium"
+   ],
+   "number": 37
+  },
+  {
+   "id": "biryani-veg",
+   "categoryId": "biryani",
+   "name": "Vegetable biryani",
+   "description": "Seasonal vegetables and chickpeas with saffron basmati.",
+   "price": 9.95,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "biryani",
+    "protein": "veg",
+    "heat": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "heat-medium"
+   ],
+   "number": 38
+  },
+  {
+   "id": "bombay-aloo",
+   "categoryId": "veg",
+   "name": "Bombay aloo",
+   "description": "Potatoes with mustard seed, cumin and tomato.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [
+    "mustard"
+   ],
+   "art": {
+    "type": "side",
+    "sauce": "#D79A2E",
+    "extra": "potato"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 39
+  },
+  {
+   "id": "saag-aloo",
+   "categoryId": "veg",
+   "name": "Saag aloo",
+   "description": "Spinach and potato.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "side",
+    "sauce": "#4F7A2C",
+    "extra": "potato"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 40
+  },
+  {
+   "id": "tarka-dal",
+   "categoryId": "veg",
+   "name": "Tarka dal",
+   "description": "Yellow lentils with a sizzle of garlic and cumin.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "side",
+    "sauce": "#E2B23F",
+    "extra": "dal"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 41
+  },
+  {
+   "id": "chana-masala",
+   "categoryId": "veg",
+   "name": "Chana masala",
+   "description": "Chickpeas in a sharp tomato and onion sauce.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "side",
+    "sauce": "#B5591F",
+    "extra": "chickpea"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 42
+  },
+  {
+   "id": "bhindi-bhaji",
+   "categoryId": "veg",
+   "name": "Bhindi bhaji",
+   "description": "Okra fried with onion and dried mango.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "side",
+    "sauce": "#6E7F2A",
+    "extra": "okra"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 43
+  },
+  {
+   "id": "aloo-gobi",
+   "categoryId": "veg",
+   "name": "Aloo gobi",
+   "description": "Potato and cauliflower with turmeric and ginger.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "side",
+    "sauce": "#E0A93A",
+    "extra": "gobi"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 44
+  },
+  {
+   "id": "saag-paneer",
+   "categoryId": "veg",
+   "name": "Saag paneer",
+   "description": "Spinach and paneer with garlic and butter.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "art": {
+    "type": "side",
+    "sauce": "#3F6A29",
+    "extra": "paneer"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 45
+  },
+  {
+   "id": "mushroom-bhaji",
+   "categoryId": "veg",
+   "name": "Mushroom bhaji",
+   "description": "Button mushrooms with onion and black pepper.",
+   "price": 4.45,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "side",
+    "sauce": "#8A5A2E",
+    "extra": "mushroom"
+   },
+   "modifierGroups": [
+    "veg-size"
+   ],
+   "number": 46
+  },
+  {
+   "id": "rice-plain",
+   "categoryId": "rice",
+   "name": "Plain basmati",
+   "description": "Steamed and fluffy.",
+   "price": 2.95,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "rice",
+    "kind": "plain"
+   },
+   "featured": false,
+   "number": 47,
+   "modifierGroups": []
+  },
+  {
+   "id": "rice-pilau",
+   "categoryId": "rice",
+   "name": "Pilau rice",
+   "description": "Cooked with whole spices and a little saffron.",
+   "price": 3.25,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "rice",
+    "kind": "pilau"
+   },
+   "featured": true,
+   "number": 48,
+   "modifierGroups": []
+  },
+  {
+   "id": "rice-mushroom",
+   "categoryId": "rice",
+   "name": "Mushroom rice",
+   "description": "Pilau rice with fried mushrooms.",
+   "price": 3.75,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "rice",
+    "kind": "mushroom"
+   },
+   "featured": false,
+   "number": 49,
+   "modifierGroups": []
+  },
+  {
+   "id": "rice-special",
+   "categoryId": "rice",
+   "name": "Special fried rice",
+   "description": "Pilau rice with egg and peas.",
+   "price": 3.95,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "eggs"
+   ],
+   "art": {
+    "type": "rice",
+    "kind": "special"
+   },
+   "featured": false,
+   "number": 50,
+   "modifierGroups": []
+  },
+  {
+   "id": "naan-plain",
+   "categoryId": "bread",
+   "name": "Plain naan",
+   "description": "Soft, blistered and brushed with butter.",
+   "price": 2.75,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "plain"
+   },
+   "featured": false,
+   "number": 51,
+   "modifierGroups": []
+  },
+  {
+   "id": "naan-garlic",
+   "categoryId": "bread",
+   "name": "Garlic & coriander naan",
+   "description": "Chopped garlic and fresh coriander.",
+   "price": 3.25,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "labels": [
+    "Bestseller"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "garlic"
+   },
+   "featured": true,
+   "number": 52,
+   "modifierGroups": []
+  },
+  {
+   "id": "naan-peshwari",
+   "categoryId": "bread",
+   "name": "Peshwari naan",
+   "description": "Sweet: coconut, almond and sultana.",
+   "price": 3.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "nuts"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "peshwari"
+   },
+   "featured": false,
+   "number": 53,
+   "modifierGroups": []
+  },
+  {
+   "id": "naan-keema",
+   "categoryId": "bread",
+   "name": "Keema naan",
+   "description": "Stuffed with spiced minced lamb.",
+   "price": 3.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "keema"
+   },
+   "featured": false,
+   "number": 54,
+   "modifierGroups": []
+  },
+  {
+   "id": "naan-cheese",
+   "categoryId": "bread",
+   "name": "Cheese & chilli naan",
+   "description": "Melted cheddar and green chilli.",
+   "price": 3.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "cheese"
+   },
+   "featured": false,
+   "number": 55,
+   "modifierGroups": []
+  },
+  {
+   "id": "table-naan",
+   "categoryId": "bread",
+   "name": "Table naan",
+   "description": "Big enough to hang off the plate. Feeds three or four.",
+   "price": 5.95,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "labels": [
+    "Feeds 3–4"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "table"
+   },
+   "featured": false,
+   "number": 56,
+   "modifierGroups": []
+  },
+  {
+   "id": "roti",
+   "categoryId": "bread",
+   "name": "Tandoori roti",
+   "description": "Wholemeal, from the tandoor wall.",
+   "price": 1.75,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [
+    "gluten"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "roti"
+   },
+   "featured": false,
+   "number": 57,
+   "modifierGroups": []
+  },
+  {
+   "id": "chapati",
+   "categoryId": "bread",
+   "name": "Chapati",
+   "description": "Thin wholemeal flatbread.",
+   "price": 1.25,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [
+    "gluten"
+   ],
+   "art": {
+    "type": "naan",
+    "kind": "chapati"
+   },
+   "featured": false,
+   "number": 58,
+   "modifierGroups": []
+  },
+  {
+   "id": "meal-one",
+   "categoryId": "meals",
+   "name": "Meal for one",
+   "description": "A poppadom with chutney, a starter, a curry, rice and a bread.",
+   "price": 15.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "nuts",
+    "mustard"
+   ],
+   "labels": [
+    "Feeds 1"
+   ],
+   "featured": false,
+   "art": {
+    "type": "thali",
+    "n": 3
+   },
+   "modifierGroups": [
+    {
+     "id": "starters",
+     "name": "Choose a starter",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "selectionType": "single",
+     "options": [
+      {
+       "id": "bhaji",
+       "name": "Onion bhaji",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "veg-samosa",
+       "name": "Vegetable samosa",
+       "price": 0
+      },
+      {
+       "id": "tikka",
+       "name": "Chicken tikka",
+       "price": 0.5
+      },
+      {
+       "id": "seekh",
+       "name": "Seekh kebab",
+       "price": 0.5
+      },
+      {
+       "id": "pakora",
+       "name": "Chicken pakora",
+       "price": 0.5
+      }
+     ]
+    },
+    {
+     "id": "curries",
+     "name": "Choose a curry",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "selectionType": "single",
+     "options": [
+      {
+       "id": "chicken-korma",
+       "name": "Chicken korma",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "chicken-tikka-masala",
+       "name": "Chicken tikka masala",
+       "price": 0
+      },
+      {
+       "id": "chicken-jalfrezi",
+       "name": "Chicken jalfrezi",
+       "price": 0
+      },
+      {
+       "id": "chicken-madras",
+       "name": "Chicken madras",
+       "price": 0
+      },
+      {
+       "id": "lamb-rogan-josh",
+       "name": "Lamb rogan josh",
+       "price": 1.5
+      },
+      {
+       "id": "lamb-bhuna",
+       "name": "Lamb bhuna",
+       "price": 1.5
+      },
+      {
+       "id": "veg-balti",
+       "name": "Vegetable balti",
+       "price": 0
+      },
+      {
+       "id": "saag-paneer",
+       "name": "Saag paneer (main)",
+       "price": 0
+      }
+     ]
+    },
+    {
+     "id": "rice",
+     "name": "Choose a rice",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "selectionType": "single",
+     "options": [
+      {
+       "id": "pilau",
+       "name": "Pilau rice",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "plain",
+       "name": "Plain basmati",
+       "price": 0
+      },
+      {
+       "id": "special",
+       "name": "Special fried rice",
+       "price": 0.7
+      }
+     ]
+    },
+    {
+     "id": "bread",
+     "name": "Choose a bread",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "selectionType": "single",
+     "options": [
+      {
+       "id": "plain",
+       "name": "Plain naan",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "garlic",
+       "name": "Garlic & coriander naan",
+       "price": 0.5
+      },
+      {
+       "id": "peshwari",
+       "name": "Peshwari naan",
+       "price": 0.75
+      },
+      {
+       "id": "roti",
+       "name": "Tandoori roti",
+       "price": 0
+      }
+     ]
+    },
+    {
+     "id": "heat",
+     "name": "How hot should the curries be?",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "as-menu",
+       "name": "As the menu describes",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "mild",
+       "name": "All mild",
+       "price": 0
+      },
+      {
+       "id": "hot",
+       "name": "All hot",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "number": 59
+  },
+  {
+   "id": "meal-two",
+   "categoryId": "meals",
+   "name": "Meal for two",
+   "description": "Two poppadoms and the chutney tray, two starters, two curries, two rice and two breads.",
+   "price": 29.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "nuts",
+    "mustard"
+   ],
+   "labels": [
+    "Feeds 2",
+    "Bestseller"
+   ],
+   "featured": true,
+   "art": {
+    "type": "thali",
+    "n": 5
+   },
+   "modifierGroups": [
+    {
+     "id": "starters",
+     "name": "Choose 2 starters",
+     "required": true,
+     "minSelections": 2,
+     "maxSelections": 2,
+     "selectionType": "quantity",
+     "options": [
+      {
+       "id": "bhaji",
+       "name": "Onion bhaji",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "veg-samosa",
+       "name": "Vegetable samosa",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "tikka",
+       "name": "Chicken tikka",
+       "price": 0.5,
+       "maxQuantity": 2
+      },
+      {
+       "id": "seekh",
+       "name": "Seekh kebab",
+       "price": 0.5,
+       "maxQuantity": 2
+      },
+      {
+       "id": "pakora",
+       "name": "Chicken pakora",
+       "price": 0.5,
+       "maxQuantity": 2
+      }
+     ]
+    },
+    {
+     "id": "curries",
+     "name": "Choose 2 curries",
+     "required": true,
+     "minSelections": 2,
+     "maxSelections": 2,
+     "selectionType": "quantity",
+     "options": [
+      {
+       "id": "chicken-korma",
+       "name": "Chicken korma",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "chicken-tikka-masala",
+       "name": "Chicken tikka masala",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "chicken-jalfrezi",
+       "name": "Chicken jalfrezi",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "chicken-madras",
+       "name": "Chicken madras",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "lamb-rogan-josh",
+       "name": "Lamb rogan josh",
+       "price": 1.5,
+       "maxQuantity": 2
+      },
+      {
+       "id": "lamb-bhuna",
+       "name": "Lamb bhuna",
+       "price": 1.5,
+       "maxQuantity": 2
+      },
+      {
+       "id": "veg-balti",
+       "name": "Vegetable balti",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "saag-paneer",
+       "name": "Saag paneer (main)",
+       "price": 0,
+       "maxQuantity": 2
+      }
+     ]
+    },
+    {
+     "id": "rice",
+     "name": "Choose 2 rice",
+     "required": true,
+     "minSelections": 2,
+     "maxSelections": 2,
+     "selectionType": "quantity",
+     "options": [
+      {
+       "id": "pilau",
+       "name": "Pilau rice",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "plain",
+       "name": "Plain basmati",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "special",
+       "name": "Special fried rice",
+       "price": 0.7,
+       "maxQuantity": 2
+      }
+     ]
+    },
+    {
+     "id": "bread",
+     "name": "Choose 2 breads",
+     "required": true,
+     "minSelections": 2,
+     "maxSelections": 2,
+     "selectionType": "quantity",
+     "options": [
+      {
+       "id": "plain",
+       "name": "Plain naan",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "garlic",
+       "name": "Garlic & coriander naan",
+       "price": 0.5,
+       "maxQuantity": 2
+      },
+      {
+       "id": "peshwari",
+       "name": "Peshwari naan",
+       "price": 0.75,
+       "maxQuantity": 2
+      },
+      {
+       "id": "roti",
+       "name": "Tandoori roti",
+       "price": 0,
+       "maxQuantity": 2
+      }
+     ]
+    },
+    {
+     "id": "heat",
+     "name": "How hot should the curries be?",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "as-menu",
+       "name": "As the menu describes",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "mild",
+       "name": "All mild",
+       "price": 0
+      },
+      {
+       "id": "hot",
+       "name": "All hot",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "number": 60
+  },
+  {
+   "id": "meal-four",
+   "categoryId": "meals",
+   "name": "Family feast for four",
+   "description": "Four poppadoms and two chutney trays, four starters, four curries, a vegetable side, two rice and two table naans.",
+   "price": 54.95,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "nuts",
+    "mustard"
+   ],
+   "labels": [
+    "Feeds 4"
+   ],
+   "featured": true,
+   "art": {
+    "type": "thali",
+    "n": 7
+   },
+   "modifierGroups": [
+    {
+     "id": "starters",
+     "name": "Choose 4 starters",
+     "required": true,
+     "minSelections": 4,
+     "maxSelections": 4,
+     "selectionType": "quantity",
+     "options": [
+      {
+       "id": "bhaji",
+       "name": "Onion bhaji",
+       "price": 0,
+       "maxQuantity": 4
+      },
+      {
+       "id": "veg-samosa",
+       "name": "Vegetable samosa",
+       "price": 0,
+       "maxQuantity": 4
+      },
+      {
+       "id": "tikka",
+       "name": "Chicken tikka",
+       "price": 0.5,
+       "maxQuantity": 4
+      },
+      {
+       "id": "seekh",
+       "name": "Seekh kebab",
+       "price": 0.5,
+       "maxQuantity": 4
+      },
+      {
+       "id": "pakora",
+       "name": "Chicken pakora",
+       "price": 0.5,
+       "maxQuantity": 4
+      }
+     ]
+    },
+    {
+     "id": "curries",
+     "name": "Choose 4 curries",
+     "required": true,
+     "minSelections": 4,
+     "maxSelections": 4,
+     "selectionType": "quantity",
+     "options": [
+      {
+       "id": "chicken-korma",
+       "name": "Chicken korma",
+       "price": 0,
+       "maxQuantity": 4
+      },
+      {
+       "id": "chicken-tikka-masala",
+       "name": "Chicken tikka masala",
+       "price": 0,
+       "maxQuantity": 4
+      },
+      {
+       "id": "chicken-jalfrezi",
+       "name": "Chicken jalfrezi",
+       "price": 0,
+       "maxQuantity": 4
+      },
+      {
+       "id": "chicken-madras",
+       "name": "Chicken madras",
+       "price": 0,
+       "maxQuantity": 4
+      },
+      {
+       "id": "lamb-rogan-josh",
+       "name": "Lamb rogan josh",
+       "price": 1.5,
+       "maxQuantity": 4
+      },
+      {
+       "id": "lamb-bhuna",
+       "name": "Lamb bhuna",
+       "price": 1.5,
+       "maxQuantity": 4
+      },
+      {
+       "id": "veg-balti",
+       "name": "Vegetable balti",
+       "price": 0,
+       "maxQuantity": 4
+      },
+      {
+       "id": "saag-paneer",
+       "name": "Saag paneer (main)",
+       "price": 0,
+       "maxQuantity": 4
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "name": "Choose a vegetable side",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "selectionType": "single",
+     "options": [
+      {
+       "id": "bombay-aloo",
+       "name": "Bombay aloo",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "tarka-dal",
+       "name": "Tarka dal",
+       "price": 0
+      },
+      {
+       "id": "saag-aloo",
+       "name": "Saag aloo",
+       "price": 0
+      },
+      {
+       "id": "chana-masala",
+       "name": "Chana masala",
+       "price": 0
+      }
+     ]
+    },
+    {
+     "id": "rice",
+     "name": "Choose 2 rice",
+     "required": true,
+     "minSelections": 2,
+     "maxSelections": 2,
+     "selectionType": "quantity",
+     "options": [
+      {
+       "id": "pilau",
+       "name": "Pilau rice",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "plain",
+       "name": "Plain basmati",
+       "price": 0,
+       "maxQuantity": 2
+      },
+      {
+       "id": "special",
+       "name": "Special fried rice",
+       "price": 0.7,
+       "maxQuantity": 2
+      }
+     ]
+    },
+    {
+     "id": "heat",
+     "name": "How hot should the curries be?",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "as-menu",
+       "name": "As the menu describes",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "mild",
+       "name": "All mild",
+       "price": 0
+      },
+      {
+       "id": "hot",
+       "name": "All hot",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "number": 61
+  },
+  {
+   "id": "gulab-jamun",
+   "categoryId": "sweet",
+   "name": "Gulab jamun (3)",
+   "description": "Warm milk dumplings in cardamom and rose syrup.",
+   "price": 3.75,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "gluten"
+   ],
+   "art": {
+    "type": "sweet",
+    "kind": "jamun"
+   },
+   "number": 62,
+   "modifierGroups": []
+  },
+  {
+   "id": "kulfi",
+   "categoryId": "sweet",
+   "name": "Mango kulfi",
+   "description": "Dense, slow-set Indian ice cream with pistachio.",
+   "price": 3.95,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "nuts"
+   ],
+   "art": {
+    "type": "sweet",
+    "kind": "kulfi"
+   },
+   "number": 63,
+   "modifierGroups": []
+  },
+  {
+   "id": "lassi-mango",
+   "categoryId": "sweet",
+   "name": "Mango lassi",
+   "description": "Alphonso mango and yoghurt.",
+   "price": 3.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "art": {
+    "type": "sweet",
+    "kind": "lassi-mango"
+   },
+   "number": 64,
+   "modifierGroups": []
+  },
+  {
+   "id": "lassi-sweet",
+   "categoryId": "sweet",
+   "name": "Sweet lassi",
+   "description": "Yoghurt, sugar and a pinch of cardamom.",
+   "price": 3.25,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "art": {
+    "type": "sweet",
+    "kind": "lassi"
+   },
+   "number": 65,
+   "modifierGroups": []
+  },
+  {
+   "id": "lassi-salt",
+   "categoryId": "sweet",
+   "name": "Salt lassi",
+   "description": "Yoghurt, roasted cumin and black salt.",
+   "price": 3.25,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "art": {
+    "type": "sweet",
+    "kind": "lassi-salt"
+   },
+   "number": 66,
+   "modifierGroups": []
+  },
+  {
+   "id": "can-cola",
+   "categoryId": "sweet",
+   "name": "Can of cola",
+   "description": "330ml.",
+   "price": 1.5,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "sweet",
+    "kind": "can-red"
+   },
+   "number": 67,
+   "modifierGroups": []
+  },
+  {
+   "id": "can-lemonade",
+   "categoryId": "sweet",
+   "name": "Can of lemonade",
+   "description": "330ml.",
+   "price": 1.5,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "sweet",
+    "kind": "can-green"
+   },
+   "number": 68,
+   "modifierGroups": []
+  },
+  {
+   "id": "water",
+   "categoryId": "sweet",
+   "name": "Still water",
+   "description": "500ml bottle.",
+   "price": 1.2,
+   "available": true,
+   "dietary": [
+    "vegetarian",
+    "vegan"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "sweet",
+    "kind": "water"
+   },
+   "number": 69,
+   "modifierGroups": []
+  }
+ ]
+}

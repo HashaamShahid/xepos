@@ -1,0 +1,146 @@
+<!--page {"id":"home","title":"Indian takeaway and balti house in Sparkbrook, Birmingham","description":"Spice House on Ladypool Road, Birmingham: build your curry, Birmingham baltis and a tandoor lit every night. Order online for collection or delivery, or book a table.","active":"","jsonld":true} -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Ladypool Road, Birmingham · since 1994</p>
+      <h1 id="hero-title">Pick a sauce.<br><span>Pick your heat.</span></h1>
+      <p class="lede">Twelve curries, five Birmingham baltis and a tandoor lit every night. Delivered across south Birmingham in about 45 minutes.</p>
+    </div>
+
+    <form class="builder" data-builder aria-label="Build your curry" novalidate>
+      <fieldset class="builder__row">
+        <legend><span class="builder__n">1</span> Sauce</legend>
+        <div class="chips" data-sauces></div>
+        <p class="builder__desc" data-sauce-desc aria-live="polite"></p>
+      </fieldset>
+      <fieldset class="builder__row">
+        <legend><span class="builder__n">2</span> What's in it</legend>
+        <div class="chips" data-proteins></div>
+      </fieldset>
+      <fieldset class="builder__row">
+        <legend><span class="builder__n">3</span> Heat</legend>
+        <div class="heat" data-heat></div>
+      </fieldset>
+      <div class="builder__go">
+        <span class="builder__mini" data-builder-mini aria-hidden="true"></span>
+        <p class="builder__total"><span data-builder-name>Chicken tikka masala</span><b data-builder-price>£9.95</b></p>
+        <button class="btn btn--accent" type="submit">Add to order</button>
+      </div>
+    </form>
+
+    <div class="hero__bowl">
+      <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="hero__art" data-builder-art></div>
+      <p class="hero__no" aria-hidden="true">No. <b data-builder-no>23</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Good to know">
+  <ul class="wrap facts__list" role="list">
+    <li><b>Delivery</b> B5, B9–B14 and B28, about 45 min</li>
+    <li><b>Collection</b> 10% off orders over £15</li>
+    <li><b>Spend £25</b> onion bhajis on us</li>
+    <li><b>All meat halal</b> bring your own drinks</li>
+  </ul>
+</section>
+
+<section class="section start" aria-labelledby="start-h">
+  <div class="wrap start__grid">
+    <div>
+      <p class="eyebrow">Order online</p>
+      <h2 id="start-h">Collection or delivery?</h2>
+      <p class="lede">Check your postcode, then build your order. Or phone it through: every dish has a number.</p>
+    </div>
+    <div class="start__box">
+      <form class="starter" data-start-order novalidate aria-label="Start your order">
+        <div class="starter__row">
+          <div class="seg" role="radiogroup" aria-label="Order type">
+            <label><input type="radio" name="mode" value="collection" checked><span>Collection</span></label>
+            <label><input type="radio" name="mode" value="delivery"><span>Delivery</span></label>
+          </div>
+          <label class="starter__pc" data-pc hidden><span class="sr-only">Your postcode</span><input class="input" name="postcode" autocomplete="postal-code" placeholder="Postcode, e.g. B12 9RT"></label>
+          <button class="btn btn--primary" type="submit" data-go>Start my order</button>
+        </div>
+        <p class="starter__msg" data-msg role="alert" hidden></p>
+      </form>
+      <p class="start__phone">Rather talk? <a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a></p>
+      <p class="start__status" data-open-status></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper" aria-labelledby="fav-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div><p class="eyebrow">What Ladypool Road orders</p><h2 id="fav-h">Friday-night favourites</h2></div>
+      <a class="btn btn--ghost" href="menu.html">The full numbered menu</a>
+    </div>
+    <div class="pgrid" data-featured></div>
+  </div>
+</section>
+
+<section class="balti" aria-labelledby="balti-h">
+  <div class="wrap balti__grid">
+    <div class="balti__art" data-balti-art></div>
+    <div class="balti__copy">
+      <p class="eyebrow">Born a mile from here</p>
+      <h2 id="balti-h">The Birmingham balti</h2>
+      <p>Cooked fast over a fierce flame in a thin steel bowl, and brought to the table still spitting in it. Ladypool Road was one of the first places in Britain to serve them, and we've been cooking ours the same way since 1994.</p>
+      <p>Tear in with a table naan, big enough for four.</p>
+      <p class="balti__deal" data-balti-deal></p>
+      <a class="btn btn--primary" href="order.html#cat-balti">Order a balti</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="meals-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div><p class="eyebrow">Sorted for you</p><h2 id="meals-h">Set meals</h2></div>
+      <p class="muted">Poppadoms, starters, curries, rice and bread in one go. You still pick every dish.</p>
+    </div>
+    <div class="pgrid pgrid--3" data-meals></div>
+  </div>
+</section>
+
+<section class="section section--paper" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="section__head"><div><p class="eyebrow">From regulars</p><h2 id="rev-h">Thirty years of Friday nights</h2></div><p class="small muted">Sample reviews for this demo website.</p></div>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<section class="section" aria-label="Eat in or cater an event">
+  <div class="wrap split">
+    <article class="split__card split__card--green">
+      <p class="eyebrow">Eat in</p>
+      <h2 class="h3">Twenty-eight seats at the back. Bring a bottle.</h2>
+      <p>We don't sell alcohol and we never charge corkage. Book ahead on Fridays and Saturdays.</p>
+      <a class="btn btn--primary" href="reservations.html">Book a table</a>
+    </article>
+    <article class="split__card split__card--turmeric">
+      <p class="eyebrow">Catering</p>
+      <h2 class="h3">Mehndi for 150? Office lunch for 20?</h2>
+      <p>Hot party trays, buffets with staff, and a live tandoor that comes to you.</p>
+      <a class="btn" href="catering.html">Plan your event</a>
+    </article>
+  </div>
+</section>
+
+<section class="section section--paper" aria-labelledby="find-h">
+  <div class="wrap find">
+    <div>
+      <p class="eyebrow">Find us</p>
+      <h2 id="find-h">{{flagship.address.0}}</h2>
+      <address class="find__addr">{{flagship.address.1}}, {{flagship.address.2}} {{flagship.address.3}}</address>
+      <div data-hours></div>
+      <p class="small muted">{{flagship.parking}}</p>
+    </div>
+    <div>
+      <h3 class="h4 find__h">We deliver to</h3>
+      <ul class="pcs" data-postcodes role="list"></ul>
+      <p class="small muted">Not on the list? Collection is always available, with 10% off orders over £15.</p>
+    </div>
+  </div>
+</section>
