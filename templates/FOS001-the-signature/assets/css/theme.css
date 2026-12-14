@@ -358,3 +358,42 @@ p .link,li .link,.check .link,dd .link{font-size:inherit;letter-spacing:inherit;
 @media (max-width:719px){
   .mbar--book .mbar__item--primary{font-size:.72rem;letter-spacing:.12em;white-space:nowrap}
 }
+
+/* ---------- legibility over photographs ----------
+   Text never sits on raw photo: each photo has a scrim that is darkest where the text is,
+   the booking form sits on its own panel, and light text carries a soft shadow. */
+.pd-band__media::after{content:""} /* the band scrim needs a box to draw */
+.pd-band__media::after{background:linear-gradient(270deg,rgba(13,12,10,.96) 0%,rgba(13,12,10,.9) 38%,rgba(13,12,10,.55) 62%,rgba(13,12,10,.18) 100%)}
+.pd-band--left .pd-band__media::after{background:linear-gradient(90deg,rgba(13,12,10,.96) 0%,rgba(13,12,10,.9) 38%,rgba(13,12,10,.55) 62%,rgba(13,12,10,.18) 100%)}
+.hero__media::after{background:
+  linear-gradient(90deg,rgba(13,12,10,.84) 0%,rgba(13,12,10,.6) 40%,rgba(13,12,10,.16) 72%,rgba(13,12,10,.06) 100%),
+  linear-gradient(180deg,rgba(13,12,10,.6) 0%,rgba(13,12,10,0) 22%,rgba(13,12,10,.2) 48%,rgba(13,12,10,.9) 100%)}
+.phero__media::after{background:
+  linear-gradient(90deg,rgba(13,12,10,.92) 0%,rgba(13,12,10,.8) 38%,rgba(13,12,10,.3) 72%,rgba(13,12,10,.08) 100%),
+  linear-gradient(180deg,rgba(13,12,10,.5) 0%,rgba(13,12,10,0) 28%,rgba(13,12,10,.82) 100%)}
+.hero__inner>:not(.hero__panel),.hero__meta,.phero__inner>*,.pd-band__inner>*{text-shadow:0 1px 2px rgba(0,0,0,.5),0 6px 30px rgba(0,0,0,.6)}
+.hero .btn,.phero .btn,.pd-band .btn{text-shadow:none}
+.pd-band__inner p:not(.eyebrow){color:#DDD5C6}
+
+/* Booking sentence on a dark glass panel with a gilt hairline */
+.hero__panel{width:fit-content;max-width:100%;margin-top:clamp(28px,4vw,48px);padding:clamp(18px,2.2vw,28px) clamp(20px,2.8vw,36px);background:rgba(13,12,10,.72);border:1px solid rgba(198,161,91,.4);border-radius:var(--card-radius,4px);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+@supports (backdrop-filter:blur(1px)){.hero__panel{background:rgba(13,12,10,.58);backdrop-filter:blur(14px) saturate(1.1)}}
+.hero__panel .hero__book{margin-top:0;padding-top:0;border-top:0}
+.hero__panel .hero__meta{margin-top:16px;padding-top:14px;border-top:1px solid rgba(226,200,142,.2);color:#CFC7B8}
+
+@media (max-width:719px){
+  .hero__media::after{background:linear-gradient(180deg,rgba(13,12,10,.55) 0%,rgba(13,12,10,.3) 30%,rgba(13,12,10,.78) 62%,rgba(13,12,10,.94) 100%)}
+  .phero__media::after{background:linear-gradient(180deg,rgba(13,12,10,.6) 0%,rgba(13,12,10,.72) 50%,rgba(13,12,10,.9) 100%)}
+  .pd-band__media::after,.pd-band--left .pd-band__media::after{background:rgba(13,12,10,.8)}
+  .hero__panel{width:100%;padding:18px 16px}
+}
+/* Text column (right 45% of the band) stays near-solid; the photo opens up beyond it. */
+.pd-band__media::after{background:linear-gradient(270deg,rgba(13,12,10,.97) 0%,rgba(13,12,10,.93) 46%,rgba(13,12,10,.62) 60%,rgba(13,12,10,.12) 82%)}
+.pd-band--left .pd-band__media::after{background:linear-gradient(90deg,rgba(13,12,10,.97) 0%,rgba(13,12,10,.93) 46%,rgba(13,12,10,.62) 60%,rgba(13,12,10,.12) 82%)}
+@media (max-width:719px){.pd-band__media::after,.pd-band--left .pd-band__media::after{background:rgba(13,12,10,.82)}}
+/* Inner-page headers: dark across the whole text width (~60%), photo opens on the right. */
+.phero__media::after{background:
+  linear-gradient(90deg,rgba(13,12,10,.94) 0%,rgba(13,12,10,.88) 46%,rgba(13,12,10,.55) 66%,rgba(13,12,10,.12) 90%),
+  linear-gradient(180deg,rgba(13,12,10,.5) 0%,rgba(13,12,10,0) 28%,rgba(13,12,10,.82) 100%)}
+.phero__inner .lede,.phero__inner p:not(.eyebrow){color:#DDD5C6}
+@media (max-width:719px){.phero__media::after{background:linear-gradient(180deg,rgba(13,12,10,.62) 0%,rgba(13,12,10,.74) 50%,rgba(13,12,10,.92) 100%)}}
