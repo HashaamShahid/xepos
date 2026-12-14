@@ -397,3 +397,12 @@ p .link,li .link,.check .link,dd .link{font-size:inherit;letter-spacing:inherit;
   linear-gradient(180deg,rgba(13,12,10,.5) 0%,rgba(13,12,10,0) 28%,rgba(13,12,10,.82) 100%)}
 .phero__inner .lede,.phero__inner p:not(.eyebrow){color:#DDD5C6}
 @media (max-width:719px){.phero__media::after{background:linear-gradient(180deg,rgba(13,12,10,.62) 0%,rgba(13,12,10,.74) 50%,rgba(13,12,10,.92) 100%)}}
+
+/* ---------- announcement bar: ink with gilt, quiet and small ---------- */
+.obar{min-height:38px;background:var(--lacquer,#15130F);color:var(--bone);border-bottom:1px solid rgba(198,161,91,.22);font-size:.8rem;letter-spacing:.04em}
+.obar__text{font-weight:400}
+.obar__tag{border-color:rgba(198,161,91,.55);color:var(--gilt);font-weight:500;letter-spacing:.14em;font-size:.66rem}
+.obar__tag--live{background:var(--gilt);color:var(--ink)}
+.obar__arrow{color:var(--gilt)}
+.obar__toggle{color:var(--smoke)}
+.obar__toggle:hover{background:rgba(198,161,91,.14);color:var(--bone)}

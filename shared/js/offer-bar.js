@@ -1,23 +1,24 @@
-// Rotating offers bar for the top of the page. Reads offers that have a `bar` line from
-// content.json, puts offers running now first ("On now"), and rotates every few seconds.
+// Rotating bar for the top of the page. Reads `announcements` (or, failing that, `offers`) that have a
+// `bar` line from content.json; an item may set its own `href` and a `showUntil` date (UK). It puts offers running now first ("On now"), and rotates every few seconds.
 // Rotation pauses on hover or keyboard focus and has a pause button (WCAG 2.2.2).
 import { $, esc } from './format.js';
-import { getContent, offerClock, offerStatus } from './demo-data-service.js';
+import { getContent, isoDate, offerClock, offerStatus } from './demo-data-service.js';
 
 const INTERVAL = 5000;
 
 export async function initOfferBar(root = document.querySelector('[data-offer-bar]'), { href = 'offers.html' } = {}) {
   if (!root) return;
-  const { offers = [] } = await getContent();
+  const content = await getContent();
   const clock = offerClock();
-  const items = offers.filter((o) => o.bar)
+  const today = isoDate(clock.date);
+  const items = (content.announcements || content.offers || []).filter((o) => o.bar && !(o.showUntil && today > o.showUntil))
     .map((o) => ({ o, live: offerStatus(o, clock.date).active && Boolean(o.schedule) }))
     .sort((a, b) => b.live - a.live);
   if (!items.length) return;
 
   const track = $('[data-offer-track]', root);
   track.innerHTML = items.map(({ o, live }, i) => `<li class="obar__item${i === 0 ? ' is-current' : ''}"${i === 0 ? '' : ' aria-hidden="true"'}>
-      <a class="obar__link" href="${href}#offer-${esc(o.id)}"${i === 0 ? '' : ' tabindex="-1"'}>
+      <a class="obar__link" href="${esc(o.href || `${href}#offer-${o.id}`)}"${i === 0 ? '' : ' tabindex="-1"'}>
         ${live ? '<span class="obar__tag obar__tag--live">On now</span>' : o.when ? `<span class="obar__tag">${esc(o.when)}</span>` : ''}
         <span class="obar__text">${esc(o.bar)}</span><span class="obar__arrow" aria-hidden="true">→</span>
       </a></li>`).join('')
@@ -28,6 +29,7 @@ export async function initOfferBar(root = document.querySelector('[data-offer-ba
   const toggle = $('[data-offer-toggle]', root);
   const label = $('[data-offer-toggle-label]', root);
   let index = 0; let timer = null; let paused = false; let hovering = false;
+  const noun = label.textContent.replace(/^Pause /, ''); // "offers", "announcements"…
 
   const show = (n) => {
     slides[index].classList.remove('is-current');
@@ -45,7 +47,7 @@ export async function initOfferBar(root = document.querySelector('[data-offer-ba
   toggle.addEventListener('click', () => {
     paused = !paused;
     toggle.setAttribute('aria-pressed', String(paused));
-    label.textContent = paused ? 'Play offers' : 'Pause offers';
+    label.textContent = `${paused ? 'Play' : 'Pause'} ${noun}`;
     root.classList.toggle('is-paused', paused);
     start();
   });

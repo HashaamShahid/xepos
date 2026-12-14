@@ -7,6 +7,7 @@ import { initForm } from '../../../../shared/js/forms.js';
 import { img, initGallery } from '../../../../shared/js/media.js';
 import { initBookingBar, initManageBooking, initReservations } from '../../../../shared/js/reservations.js';
 import { initGiftCards } from '../../../../shared/js/gift-cards.js';
+import { initOfferBar } from '../../../../shared/js/offer-bar.js';
 
 const page = document.body.dataset.page;
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
@@ -15,6 +16,7 @@ async function boot() {
   const [config, content] = await Promise.all([Data.getConfig(), Data.getContent()]);
   setLocale(config.business.locale, config.business.currency);
   initNavigation();
+  initOfferBar().catch(() => {});
   headerOnScroll();
   initForm($('[data-newsletter]'), { onSubmit: () => Data.submitEnquiry('newsletter') });
   const [loc] = await Data.getLocations();

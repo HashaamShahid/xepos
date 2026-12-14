@@ -147,3 +147,6 @@
 .obar__track,.obar__item,.obar__link{min-width:0}
 .obar__item{overflow:hidden}
 @media (max-width:719px){.obar__arrow{display:none}}
+@media print{.obar{display:none!important}}
+/* Phones: wrap to two lines instead of cutting the message off (all slides share one grid cell, so the bar height stays steady). */
+@media (max-width:719px){.obar__link{padding-block:6px}.obar__text{white-space:normal;text-align:center;line-height:1.3;text-wrap:balance}}

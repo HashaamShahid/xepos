@@ -78,6 +78,7 @@
     "menuStyle": "printed-menu-card",
     "headerStyle": "header-premium",
     "footerStyle": "footer-premium",
+    "topBarStyle": "announcements",
     "mobileBarStyle": "bar-book"
   },
   "sharedCss": ["layout-premium", "reservations"],

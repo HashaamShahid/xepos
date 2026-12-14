@@ -76,7 +76,9 @@ Everything is sample content (stated in the footer of every page) and every page
 - Menus as printed menu cards with tabs (tasting, vegetarian, lunch, wine), the 14 UK allergens and a print stylesheet.
 - Private dining rooms with an enquiry form, gift cards (amount or experience, email or post, live card preview), gallery with filters and a lightbox.
 
-Only the guest's first name and booking details are kept in localStorage, never contact or dietary details.
+- Announcement bar (`homepage.topBarStyle: "announcements"`): rotating restaurant news from `content.json → announcements` (winter menu, New Year's Eve booking, Christmas closure, chef's table, private dining). Each item links to its page; `showUntil` hides date-bound news once it has passed.
+
+Only the guest's first name and booking details are kept in localStorage, never contact or dietary details. The sample-content notice is in the footer of every page.
 
 ## Images
 

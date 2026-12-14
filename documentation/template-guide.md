@@ -25,7 +25,7 @@
 
 `{{config.*}}` (any config value), `{{flagship.*}}` (flagship location), `{{year}}`, `{{shared}}` (path to shared assets). Unknown tokens fail the build, so typos never ship.
 
-`config.homepage.topBarStyle` chooses the strip above the header: `demo` (default, sample-content notice) or `offers` (rotating deals from `content.json`; keep the sample-content line in the footer).
+`config.homepage.topBarStyle` chooses the strip above the header: `demo` (default, sample-content notice), `offers` (rotating deals from `content.json → offers`) or `announcements` (rotating news from `content.json → announcements`, each with its own `href` and optional `showUntil`). With either rotating bar, keep the sample-content line in the footer.
 
 Also: `{{{navLeft}}}`, `{{{navRight}}}` (split navigation by each item's `group`), `{{{sharedCss}}}` (stylesheets named in `config.sharedCss`).
 

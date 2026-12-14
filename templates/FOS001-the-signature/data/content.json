@@ -10,53 +10,210 @@
       "His cooking is British in the way that matters: built on what small farms and day boats send each week, and on techniques old enough to be new again."
     ],
     "timeline": [
-      { "year": "2006", "text": "Starts as a kitchen porter at a country-house hotel in the Lake District." },
-      { "year": "2010", "text": "Moves to London as commis chef in a Mayfair dining room." },
-      { "year": "2014", "text": "Two winters cooking in Copenhagen, learning fermentation and restraint." },
-      { "year": "2016", "text": "Returns as head chef of a Marylebone neighbourhood restaurant." },
-      { "year": "2019", "text": "Opens The Signature with sommelier Clara Mendes." },
-      { "year": "2024", "text": "Opens the six-seat chef's table beside the pass." }
+      {
+        "year": "2006",
+        "text": "Starts as a kitchen porter at a country-house hotel in the Lake District."
+      },
+      {
+        "year": "2010",
+        "text": "Moves to London as commis chef in a Mayfair dining room."
+      },
+      {
+        "year": "2014",
+        "text": "Two winters cooking in Copenhagen, learning fermentation and restraint."
+      },
+      {
+        "year": "2016",
+        "text": "Returns as head chef of a Marylebone neighbourhood restaurant."
+      },
+      {
+        "year": "2019",
+        "text": "Opens The Signature with sommelier Clara Mendes."
+      },
+      {
+        "year": "2024",
+        "text": "Opens the six-seat chef's table beside the pass."
+      }
     ]
   },
   "values": [
-    { "title": "Small farms, named", "body": "Every main ingredient can be traced to a farm, a boat or a grower we have visited." },
-    { "title": "Whole animals", "body": "Lamb and beef arrive whole. What isn't on tonight's plate becomes tomorrow's stock, sauce or charcuterie." },
-    { "title": "A short walk to the pass", "body": "Forty-two seats and a kitchen you can see from most of them. Nothing waits under a lamp." }
+    {
+      "title": "Small farms, named",
+      "body": "Every main ingredient can be traced to a farm, a boat or a grower we have visited."
+    },
+    {
+      "title": "Whole animals",
+      "body": "Lamb and beef arrive whole. What isn't on tonight's plate becomes tomorrow's stock, sauce or charcuterie."
+    },
+    {
+      "title": "A short walk to the pass",
+      "body": "Forty-two seats and a kitchen you can see from most of them. Nothing waits under a lamp."
+    }
   ],
   "suppliers": [
-    { "name": "Fellside Farm", "what": "Herdwick lamb", "where": "Cumbria" },
-    { "name": "Penlee day boats", "what": "Turbot, hake and crab", "where": "Cornwall" },
-    { "name": "Orkney Hand-Dived", "what": "Scallops", "where": "Orkney" },
-    { "name": "Ridgeway Kitchen Garden", "what": "Vegetables and herbs", "where": "Oxfordshire" },
-    { "name": "Rhubarb Triangle growers", "what": "Forced rhubarb", "where": "West Yorkshire" },
-    { "name": "Highweald Dairy", "what": "Cultured butter and sheep's milk", "where": "East Sussex" }
+    {
+      "name": "Fellside Farm",
+      "what": "Herdwick lamb",
+      "where": "Cumbria"
+    },
+    {
+      "name": "Penlee day boats",
+      "what": "Turbot, hake and crab",
+      "where": "Cornwall"
+    },
+    {
+      "name": "Orkney Hand-Dived",
+      "what": "Scallops",
+      "where": "Orkney"
+    },
+    {
+      "name": "Ridgeway Kitchen Garden",
+      "what": "Vegetables and herbs",
+      "where": "Oxfordshire"
+    },
+    {
+      "name": "Rhubarb Triangle growers",
+      "what": "Forced rhubarb",
+      "where": "West Yorkshire"
+    },
+    {
+      "name": "Highweald Dairy",
+      "what": "Cultured butter and sheep's milk",
+      "where": "East Sussex"
+    }
   ],
   "accolades": [
-    { "label": "Sample accolade", "text": "Restaurant of the Year, London (sample)" },
-    { "label": "Sample accolade", "text": "Five-star review in a national newspaper (sample)" },
-    { "label": "Sample accolade", "text": "Wine list of the year shortlist (sample)" }
+    {
+      "label": "Sample accolade",
+      "text": "Restaurant of the Year, London (sample)"
+    },
+    {
+      "label": "Sample accolade",
+      "text": "Five-star review in a national newspaper (sample)"
+    },
+    {
+      "label": "Sample accolade",
+      "text": "Wine list of the year shortlist (sample)"
+    }
   ],
   "reviews": [
-    { "text": "The lamb course alone is worth the trip across town. Service is warm without hovering.", "name": "Priya", "source": "Google (sample)" },
-    { "text": "We came for an anniversary and they remembered without us reminding them. The wine pairing was a joy.", "name": "Tom & Alice", "source": "OpenTable (sample)" },
-    { "text": "Quiet, unhurried, and the best bread course in London. Book the chef's table if you can.", "name": "Marcus", "source": "Google (sample)" }
+    {
+      "text": "The lamb course alone is worth the trip across town. Service is warm without hovering.",
+      "name": "Priya",
+      "source": "Google (sample)"
+    },
+    {
+      "text": "We came for an anniversary and they remembered without us reminding them. The wine pairing was a joy.",
+      "name": "Tom & Alice",
+      "source": "OpenTable (sample)"
+    },
+    {
+      "text": "Quiet, unhurried, and the best bread course in London. Book the chef's table if you can.",
+      "name": "Marcus",
+      "source": "Google (sample)"
+    }
   ],
   "rooms": [
-    { "id": "library", "name": "The Library", "media": "private-candles", "seated": 12, "standing": null, "minSpend": "From £1,800 at lunch, £2,800 at dinner", "body": "A panelled room off the main dining room with its own sideboard and a window onto the mews. Built for birthdays, board dinners and long lunches." },
-    { "id": "cellar", "name": "The Cellar", "media": "private-cellar", "seated": 24, "standing": 35, "minSpend": "From £3,500", "body": "Down a spiral stair, under brick arches lined with the reserve list. Private bar, its own sommelier and a dedicated kitchen team." },
-    { "id": "exclusive", "name": "Exclusive hire", "media": "room-linen", "seated": 60, "standing": 90, "minSpend": "From £18,000", "body": "The whole house, every room. For weddings, launches and dinners that need the front door closed behind them." }
+    {
+      "id": "library",
+      "name": "The Library",
+      "media": "private-candles",
+      "seated": 12,
+      "standing": null,
+      "minSpend": "From £1,800 at lunch, £2,800 at dinner",
+      "body": "A panelled room off the main dining room with its own sideboard and a window onto the mews. Built for birthdays, board dinners and long lunches."
+    },
+    {
+      "id": "cellar",
+      "name": "The Cellar",
+      "media": "private-cellar",
+      "seated": 24,
+      "standing": 35,
+      "minSpend": "From £3,500",
+      "body": "Down a spiral stair, under brick arches lined with the reserve list. Private bar, its own sommelier and a dedicated kitchen team."
+    },
+    {
+      "id": "exclusive",
+      "name": "Exclusive hire",
+      "media": "room-linen",
+      "seated": 60,
+      "standing": 90,
+      "minSpend": "From £18,000",
+      "body": "The whole house, every room. For weddings, launches and dinners that need the front door closed behind them."
+    }
   ],
   "privateMenus": [
-    { "name": "Five-course private menu", "price": "£125 per guest" },
-    { "name": "Seven-course tasting menu", "price": "£145 per guest" },
-    { "name": "Canapé reception", "price": "From £45 per guest" }
+    {
+      "name": "Five-course private menu",
+      "price": "£125 per guest"
+    },
+    {
+      "name": "Seven-course tasting menu",
+      "price": "£145 per guest"
+    },
+    {
+      "name": "Canapé reception",
+      "price": "From £45 per guest"
+    }
   ],
   "faqs": [
-    { "q": "Is there a dress code?", "a": "Smart casual. Jackets are welcome but never required. We ask that sportswear is left at home." },
-    { "q": "Can you cater for allergies and dietary needs?", "a": "Yes. Tell us when you book and we will plan around you. Our vegetarian tasting menu is available at every sitting, and a vegan menu needs 48 hours' notice. Full allergen details are on the menus page." },
-    { "q": "Do you welcome children?", "a": "Children aged 10 and over are welcome at lunch and dinner and can choose a shorter menu. Please let us know when you book." },
-    { "q": "What is your cancellation policy?", "a": "You can cancel or change your booking free of charge up to 48 hours before. Tables of five or more are secured with a card, and late cancellations are charged £50 per guest." },
-    { "q": "Is the restaurant accessible?", "a": "The ground-floor dining room and an accessible toilet are step-free from the mews. The Cellar is reached by stairs only. Tell us what you need and we will set the table accordingly." },
-    { "q": "Do you have parking?", "a": "There is no parking at the restaurant. The nearest car park is on Cavendish Square, about eight minutes' walk." }
+    {
+      "q": "Is there a dress code?",
+      "a": "Smart casual. Jackets are welcome but never required. We ask that sportswear is left at home."
+    },
+    {
+      "q": "Can you cater for allergies and dietary needs?",
+      "a": "Yes. Tell us when you book and we will plan around you. Our vegetarian tasting menu is available at every sitting, and a vegan menu needs 48 hours' notice. Full allergen details are on the menus page."
+    },
+    {
+      "q": "Do you welcome children?",
+      "a": "Children aged 10 and over are welcome at lunch and dinner and can choose a shorter menu. Please let us know when you book."
+    },
+    {
+      "q": "What is your cancellation policy?",
+      "a": "You can cancel or change your booking free of charge up to 48 hours before. Tables of five or more are secured with a card, and late cancellations are charged £50 per guest."
+    },
+    {
+      "q": "Is the restaurant accessible?",
+      "a": "The ground-floor dining room and an accessible toilet are step-free from the mews. The Cellar is reached by stairs only. Tell us what you need and we will set the table accordingly."
+    },
+    {
+      "q": "Do you have parking?",
+      "a": "There is no parking at the restaurant. The nearest car park is on Cavendish Square, about eight minutes' walk."
+    }
+  ],
+  "announcements": [
+    {
+      "id": "winter-menu",
+      "bar": "The winter tasting menu is now served: seven courses, £145",
+      "when": "This season",
+      "href": "menus.html"
+    },
+    {
+      "id": "new-year",
+      "bar": "Now booking New Year's Eve dinner",
+      "when": "31 December",
+      "href": "reservations.html?party=2&sitting=dinner&date=2026-12-31",
+      "showUntil": "2026-12-31"
+    },
+    {
+      "id": "christmas-closure",
+      "bar": "Closed 24–26 Dec and 1 Jan. E-gift cards still arrive the same day",
+      "when": "Christmas",
+      "href": "gift-cards.html",
+      "showUntil": "2027-01-01"
+    },
+    {
+      "id": "chefs-table",
+      "bar": "The chef's table: six seats at the pass, Thursday to Saturday",
+      "when": "Thu–Sat",
+      "href": "chef.html"
+    },
+    {
+      "id": "private",
+      "bar": "Private rooms for twelve to the whole house",
+      "when": "Private dining",
+      "href": "private-dining.html#enquire"
+    }
   ]
 }
