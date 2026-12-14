@@ -30,6 +30,13 @@ export async function getMenu() {
       return { selectionType: group.maxSelections === 1 ? 'single' : 'multiple', ...group };
     })
   }));
+  // Scheduled offers set a promoPrice on their products while they run (UK time).
+  for (const offer of await activeOffers()) {
+    for (const id of offer.promo.productIds) {
+      const p = products.find((x) => x.id === id);
+      if (p && offer.promo.price < p.price) Object.assign(p, { promoPrice: offer.promo.price, promoLabel: offer.promo.label || offer.title });
+    }
+  }
   const categories = [...raw.categories].sort((a, b) => a.sortOrder - b.sortOrder);
   raw._resolved = { ...raw, categories, products, byId: Object.fromEntries(products.map((p) => [p.id, p])) };
   return raw._resolved;
@@ -40,6 +47,52 @@ export const getLocations = async () => (await load('data/locations.json')).loca
 
 /** Offers, reviews, FAQs, loyalty copy → FoodOS CMS / promotion engine. */
 export const getContent = () => load('data/content.json');
+
+/* ---------- scheduled offers → FoodOS promotion engine ---------- */
+/** The clock offers are judged against. Reviewers can preview another moment with
+ *  ?preview-time=2026-12-25T13:00 (kept for the browser tab, cleared with ?preview-time=off). */
+export function offerClock() {
+  try {
+    const q = new URLSearchParams(location.search).get('preview-time');
+    if (q === 'off') sessionStorage.removeItem('foodos:preview-time');
+    else if (q && londonDate(q)) sessionStorage.setItem('foodos:preview-time', q);
+    const saved = sessionStorage.getItem('foodos:preview-time');
+    if (saved && londonDate(saved)) return { date: londonDate(saved), preview: true };
+  } catch { /* storage blocked: use the real time */ }
+  return { date: new Date(), preview: false };
+}
+
+/** "2026-12-25T13:00" read as UK time (GMT or BST), whatever the visitor's own time zone. */
+function londonDate(str) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?$/.exec(String(str).trim());
+  if (!m) return null;
+  const [, y, mo, d, h = '12', mi = '00'] = m;
+  const guess = Date.UTC(+y, +mo - 1, +d, +h, +mi);
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+    .formatToParts(new Date(guess)).map((x) => [x.type, x.value]));
+  const shown = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute);
+  return new Date(guess - (shown - guess));
+}
+
+/** { scheduled, active } for an offer with schedule { days:[0-6], dates:["12-25" | "2026-12-25"], from, to }. */
+export function offerStatus(offer, date = new Date()) {
+  const s = offer.schedule;
+  if (!s) return { scheduled: false, active: true };
+  const now = londonNow(date);
+  const iso = isoDate(date);
+  const onDay = s.dates ? s.dates.some((d) => d === iso || d === iso.slice(5))
+    : s.days ? s.days.includes(now.day) : true;
+  const from = s.from ? toMinutes(s.from) % 1440 : 0;
+  const to = s.to ? toMinutes(s.to) : 1440;
+  return { scheduled: true, active: onDay && now.minutes >= from && now.minutes < to };
+}
+
+/** Offers with a price rule that are running right now. */
+export async function activeOffers(date = offerClock().date) {
+  let offers = [];
+  try { offers = (await load('data/content.json')).offers || []; } catch { return []; }
+  return offers.filter((o) => o.promo && offerStatus(o, date).active);
+}
 
 /* ---------- time & opening hours (Europe/London) ---------- */
 export function londonNow(date = new Date(), timeZone = 'Europe/London') {

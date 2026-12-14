@@ -173,6 +173,7 @@ body{font-feature-settings:"ss01"}
 .deals--page{grid-template-columns:repeat(6,1fr)}
 .deals--page .deal:nth-child(1),.deals--page .deal:nth-child(2){grid-column:span 3}
 .deals--page .deal:nth-child(n+3){grid-column:span 2}
+.deals--page .deal:nth-child(n+6){grid-column:span 3} /* rows: 2 featured, 3, 2 */
 
 /* ---------- loyalty ---------- */
 .club{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -232,6 +233,7 @@ body{font-feature-settings:"ss01"}
   .deals .deal:first-child{grid-column:1/-1}
   .deals--page .deal:nth-child(n){grid-column:auto}
   .deals--page{grid-template-columns:1fr 1fr}
+  .deals--page .deal:last-child:nth-child(odd){grid-column:1/-1}
   .club,.split,.confirm,.appband{grid-template-columns:1fr}
   .phone{margin:0 auto}
 }
@@ -257,3 +259,10 @@ body{font-feature-settings:"ss01"}
 .pgrid--3 .pcard__media{aspect-ratio:16/10}
 
 .is-waiting .lyr--drop,.is-waiting .lyr--drop>*{animation-play-state:paused}
+
+/* Offers bar: ketchup red with mustard "On now" tag */
+.obar{background:var(--color-accent);color:#fff}
+.obar__text{font-weight:700}
+.deal{scroll-margin-top:calc(var(--header-h,72px) + 24px)}
+.deal:target{outline:4px solid var(--color-secondary);outline-offset:4px}
+.deal__live{align-self:flex-start;padding:4px 10px;border-radius:999px;background:var(--color-secondary);color:var(--color-on-secondary);font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}

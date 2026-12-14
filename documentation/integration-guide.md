@@ -13,6 +13,7 @@ The interface never fetches data directly. Every read and write goes through `sh
 | `checkDeliveryPostcode(postcode)` | `{ ok, postcode, location }` or `{ ok:false, reason }` | Delivery zone validation |
 | `createOrder(templateId, payload)` | Stores a demo order locally, returns `{ ref, … }` | Order creation (server must re-price) |
 | `getOrder(templateId, ref)` | Demo order from localStorage | Live order status |
+| `activeOffers()` / `offerStatus(offer)` | Offers from `content.json` whose `schedule` matches UK time; `getMenu()` applies their `promo` price | Promotion engine (server must apply the same rules when pricing the order) |
 | `getMenus()` | `data/menus.json` (set menus, courses, allergen codes, wine) | Menu management for set and tasting menus |
 | `getMedia()` | `data/media.json` (photo library with alt text and credits) | Media library |
 | `getDateStatus(rules, date)` | `{ open, sittings[], reason }` for one day | Reservation calendar |

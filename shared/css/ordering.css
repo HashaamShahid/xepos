@@ -201,3 +201,4 @@
 .tstep.is-now .tstep__dot{background:var(--color-secondary);border-color:var(--color-primary);color:var(--color-on-secondary);animation:pulse 1.6s ease infinite}
 .tstep.is-cancelled .tstep__dot{background:var(--color-danger);border-color:var(--color-danger);color:#fff}
 @keyframes pulse{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--color-secondary) 35%,transparent)}}
+.bline__offer,.sum__lines small.sum__offer{margin-top:2px;color:var(--color-accent);font-size:.8rem;font-weight:700}

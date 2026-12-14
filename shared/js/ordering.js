@@ -50,9 +50,10 @@ const dietBadges = (p, menu) => [
 export function productCard(p, { variant = 'grid' } = {}) {
   const menu = opts.menu;
   const configurable = (p.modifierGroups || []).length > 0;
-  const labels = (p.labels || []).map((l) => `<span class="badge ${/sold out/i.test(l) ? 'badge--muted' : /new/i.test(l) ? 'badge--accent' : 'badge--brand'}">${esc(l)}</span>`).join('');
+  const labels = [p.promoLabel ? `<span class="badge badge--accent">${esc(p.promoLabel)}</span>` : '',
+    ...(p.labels || []).map((l) => `<span class="badge ${/sold out/i.test(l) ? 'badge--muted' : /new/i.test(l) ? 'badge--accent' : 'badge--brand'}">${esc(l)}</span>`)].join('');
   const price = p.promoPrice
-    ? `<s>${money(p.price)}</s> <strong>${money(p.promoPrice)}</strong>`
+    ? `<s><span class="sr-only">Was </span>${money(p.price)}</s> <strong><span class="sr-only">now </span>${money(p.promoPrice)}</strong>`
     : `<strong>${money(p.price)}</strong>`;
   const action = !p.available
     ? `<button class="pcard__add" type="button" disabled>Unavailable</button>`
@@ -155,7 +156,7 @@ export function openProductModal(product, { line = null } = {}) {
       <div class="pmodal__body">
         <h2 class="pmodal__title" id="pmodal-title">${esc(product.name)}</h2>
         <p class="pmodal__desc">${esc(product.description)}</p>
-        <p class="pmodal__meta">${dietBadges(product, menu)}${product.calories ? `<span>${product.calories} kcal</span>` : ''}<span>From ${money(product.price)}</span></p>
+        <p class="pmodal__meta">${dietBadges(product, menu)}${product.calories ? `<span>${product.calories} kcal</span>` : ''}<span>${product.promoPrice != null ? `<s>${money(product.price)}</s> ${money(product.promoPrice)} · ${esc(product.promoLabel || 'Offer price')}` : `From ${money(product.price)}`}</span></p>
         <details class="pmodal__allergens"><summary>Allergens</summary><p>Contains: ${esc(allergens)}. Extras may add allergens. Sample data: always check with the team.</p></details>
         <form class="pmodal__form" novalidate>
           ${product.modifierGroups.map(groupHtml).join('')}
@@ -282,6 +283,7 @@ export function renderBasket(el, { config, locations, compact = false } = {}) {
           <div class="bline__main"><p class="bline__name">${esc(l.name)}</p>
             ${l.modifiers.length ? `<p class="bline__mods">${l.modifiers.map((m) => esc(m.name)).join(' · ')}</p>` : ''}
             ${l.notes ? `<p class="bline__mods">“${esc(l.notes)}”</p>` : ''}
+            ${l.offer ? `<p class="bline__offer">${esc(l.offer)}</p>` : ''}
             <div class="bline__actions">${compact ? '' : `<button type="button" class="link-btn" data-edit>Edit</button>`}<button type="button" class="link-btn" data-remove>Remove<span class="sr-only"> ${esc(l.name)}</span></button></div></div>
           <div class="bline__side"><span class="bline__price">${money(l.unitPrice * l.qty)}</span>
             <div class="stepper stepper--sm" role="group" aria-label="Quantity of ${esc(l.name)}"><button type="button" data-d="-1" aria-label="Remove one">−</button><output>${l.qty}</output><button type="button" data-d="1" aria-label="Add one">+</button></div></div>

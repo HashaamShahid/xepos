@@ -141,7 +141,9 @@ async function buildTemplate(dir) {
   const partials = {
     header: await readFile(path.join(COMPONENTS, 'headers', `${hs.headerStyle}.html`), 'utf8'),
     footer: await readFile(path.join(COMPONENTS, 'footers', `${hs.footerStyle}.html`), 'utf8'),
-    bar: await readFile(path.join(COMPONENTS, 'bars', `${hs.mobileBarStyle}.html`), 'utf8')
+    bar: await readFile(path.join(COMPONENTS, 'bars', `${hs.mobileBarStyle}.html`), 'utf8'),
+    // Strip above the header: "demo" (sample-content notice, the default) or "offers" (rotating deals).
+    topBar: await readFile(path.join(COMPONENTS, 'topbars', `${hs.topBarStyle || 'demo'}.html`), 'utf8')
   };
   const flagship = locations.find((l) => l.flagship) || locations[0] || {};
   const media = (await exists(path.join(src, 'data/media.json')))
@@ -169,6 +171,7 @@ async function buildTemplate(dir) {
     ctx.header = render(partials.header, ctx);
     ctx.footer = render(partials.footer, ctx);
     ctx.bar = meta.hideBar ? '' : render(partials.bar, ctx);
+    ctx.topBar = render(partials.topBar, ctx);
     await writeFile(path.join(out, file), render(layout, ctx));
   }
   return { dir, config, pages: pages.length };

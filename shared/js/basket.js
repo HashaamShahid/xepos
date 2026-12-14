@@ -70,7 +70,8 @@ export function addLine(product, selections, qty = 1, notes = '') {
   if (existing) existing.qty = Math.min(99, existing.qty + qty);
   else lines.push({
     id: Math.random().toString(36).slice(2, 10), sig, productId: product.id, name: product.name,
-    selections, modifiers: describeSelections(product, selections), unitPrice: unitPrice(product, selections), qty, notes
+    selections, modifiers: describeSelections(product, selections), unitPrice: unitPrice(product, selections), qty, notes,
+    offer: product.promoPrice != null ? (product.promoLabel || 'Offer price') : ''
   });
   write(key, lines);
 }
@@ -78,6 +79,22 @@ export function updateLine(id, patch) {
   write(key, getLines().map((l) => (l.id === id ? { ...l, ...patch } : l)).filter((l) => l.qty > 0));
 }
 export const removeLine = (id) => write(key, getLines().filter((l) => l.id !== id));
+
+/** Re-prices saved lines against the current menu, so an offer that starts or ends applies to the basket too. */
+export function reprice(byId) {
+  const lines = getLines();
+  let changed = false;
+  const next = lines.map((l) => {
+    const p = byId[l.productId];
+    if (!p) return l;
+    const price = unitPrice(p, l.selections);
+    const offer = p.promoPrice != null ? (p.promoLabel || 'Offer price') : '';
+    if (price === l.unitPrice && offer === (l.offer || '')) return l;
+    changed = true;
+    return { ...l, unitPrice: price, offer };
+  });
+  if (changed) write(key, next);
+}
 export const clearBasket = () => write(key, []);
 
 /* ---------- order totals ---------- */

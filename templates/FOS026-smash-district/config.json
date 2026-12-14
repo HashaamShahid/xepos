@@ -60,6 +60,7 @@
     "menuStyle": "product-grid",
     "headerStyle": "header-quick",
     "footerStyle": "footer-quick",
+    "topBarStyle": "offers",
     "mobileBarStyle": "bar-order"
   },
   "navigation": [

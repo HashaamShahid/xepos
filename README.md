@@ -59,7 +59,11 @@ dist/                  build output (git-ignored, what Vercel serves)
 - Checkout: guest or demo log-in, details, address, time, rider tip, discount code (`SMASH10`), loyalty reward, payment-provider placeholder, terms and separate marketing consent, inline validation with an error summary.
 - Tracking: separate collection and delivery timelines plus a cancelled state.
 
-Everything is sample content and every page is `noindex`. No card details are ever requested. Only the demo basket and demo orders are kept in localStorage.
+- Offers bar: rotating deals above the header (`homepage.topBarStyle: "offers"`). Offers in `content.json` carry a `schedule` (days, dates such as `"12-25"`, from/to times in UK time) and an optional `promo` price. While an offer runs it shows "On now" and its price applies on the menu, in the product options, the basket and checkout; baskets re-price when an offer starts or ends. Preview any moment with `?preview-time=2026-12-25T13:00` (`?preview-time=off` to return).
+  - Late-night: The District £6, Friday and Saturday from 10pm until close.
+  - Christmas Day: Classic Smash cheeseburger £5 on 25 December.
+
+Everything is sample content (stated in the footer of every page) and every page is `noindex`. No card details are ever requested. Only the demo basket and demo orders are kept in localStorage.
 
 ## The Signature (FOS001)
 

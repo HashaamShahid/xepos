@@ -124,7 +124,7 @@ export async function initCheckout(root, { config, menu }) {
     const c = ctx();
     const t = Basket.totals(lines, c, config.ordering, state);
     summary.innerHTML = `
-      <ul class="sum__lines" role="list">${lines.map((l) => `<li><span class="sum__qty">${l.qty}×</span><span><strong>${esc(l.name)}</strong>${l.modifiers.length ? `<small>${l.modifiers.map((m) => esc(m.name)).join(' · ')}</small>` : ''}</span><span>${money(l.unitPrice * l.qty)}</span></li>`).join('')}</ul>
+      <ul class="sum__lines" role="list">${lines.map((l) => `<li><span class="sum__qty">${l.qty}×</span><span><strong>${esc(l.name)}</strong>${l.modifiers.length ? `<small>${l.modifiers.map((m) => esc(m.name)).join(' · ')}</small>` : ''}${l.offer ? `<small class="sum__offer">${esc(l.offer)}</small>` : ''}</span><span>${money(l.unitPrice * l.qty)}</span></li>`).join('')}</ul>
       <dl class="basket__totals">
         <div><dt>Subtotal</dt><dd>${money(t.subtotal)}</dd></div>
         ${t.discount ? `<div class="is-saving"><dt>Discount (${esc(state.discountCode)})</dt><dd>−${money(t.discount)}</dd></div>` : ''}

@@ -7,6 +7,7 @@ import { initNavigation, initTabs } from '../../../../shared/js/navigation.js';
 import { configureOrdering, initOrderPage, mountProductGrid, openProductModal } from '../../../../shared/js/ordering.js';
 import { initCheckout } from '../../../../shared/js/checkout.js';
 import { initTracking } from '../../../../shared/js/tracking.js';
+import { initOfferBar } from '../../../../shared/js/offer-bar.js';
 import { burgerSvg, renderMedia } from './art.js';
 
 const page = document.body.dataset.page;
@@ -16,6 +17,8 @@ async function boot() {
   const [config, menu] = await Promise.all([Data.getConfig(), Data.getMenu()]);
   setLocale(config.business.locale, config.business.currency);
   Basket.initBasket(config.templateId);
+  Basket.reprice(menu.byId); // offers that started or ended since the basket was filled
+  initOfferBar().catch(() => {});
   initNavigation();
   initTabs();
   configureOrdering({ renderMedia, menu, config });
@@ -128,11 +131,11 @@ const PAGES = {
         <header class="board__head"><h2>${esc(c.name)}</h2><p>${esc(c.blurb || '')}</p></header>
         <ul class="board__list" role="list">${items.map((p) => `<li class="board__item${p.available ? '' : ' is-unavailable'}">
           <div class="board__art" aria-hidden="true">${renderMedia(p)}</div>
-          <div class="board__text"><h3>${esc(p.name)} ${(p.labels || []).map((l) => `<span class="badge badge--brand">${esc(l)}</span>`).join(' ')}</h3>
+          <div class="board__text"><h3>${esc(p.name)} ${p.promoLabel ? `<span class="badge badge--accent">${esc(p.promoLabel)}</span> ` : ''}${(p.labels || []).map((l) => `<span class="badge badge--brand">${esc(l)}</span>`).join(' ')}</h3>
             <p>${esc(p.description)}</p>
             <p class="board__meta">${(p.dietary || []).map((d) => `<span class="diet diet--${d}">${d === 'vegetarian' ? 'V' : d === 'vegan' ? 'VG' : 'H'}<span class="sr-only"> ${menu.dietaryKeys[d]}</span></span>`).join('')}${p.calories ? ` ${p.calories} kcal` : ''}</p></div>
           <span class="board__dots" aria-hidden="true"></span>
-          <div class="board__price"><strong>${money(p.price)}</strong>${p.available ? `<button type="button" class="btn btn--sm" data-order-product="${esc(p.id)}">Add<span class="sr-only"> ${esc(p.name)}</span></button>` : '<span class="small muted">Sold out</span>'}</div>
+          <div class="board__price">${p.promoPrice != null ? `<s><span class="sr-only">Was </span>${money(p.price)}</s> <strong><span class="sr-only">now </span>${money(p.promoPrice)}</strong>` : `<strong>${money(p.price)}</strong>`}${p.available ? `<button type="button" class="btn btn--sm" data-order-product="${esc(p.id)}">Add<span class="sr-only"> ${esc(p.name)}</span></button>` : '<span class="small muted">Sold out</span>'}</div>
         </li>`).join('')}</ul></section>`;
     }).join('');
     initTabs(document);
@@ -143,11 +146,16 @@ const PAGES = {
 
   async offers({ menu }) {
     const content = await Data.getContent();
-    $('[data-offers]').innerHTML = content.offers.map((o) => `<article class="deal deal--${o.style}">
+    const { date } = Data.offerClock();
+    $('[data-offers]').innerHTML = content.offers.map((o) => `<article class="deal deal--${o.style}" id="offer-${esc(o.id)}">
+      ${o.schedule && Data.offerStatus(o, date).active ? '<span class="deal__live">On now</span>' : ''}
       <p class="deal__kicker">${esc(o.kicker)}</p><h2 class="deal__title">${esc(o.title)}</h2><p>${esc(o.body)}</p>
       ${o.productId ? `<button type="button" class="btn ${o.style === 'yellow' ? '' : 'btn--primary'}" data-order-product="${esc(o.productId)}">${esc(o.cta)}</button>` : `<a class="btn ${o.style === 'yellow' ? '' : 'btn--primary'}" href="${esc(o.href)}">${esc(o.cta)}</a>`}
     </article>`).join('');
     mountProductGrid($('[data-meals]'), menu.products.filter((p) => p.categoryId === 'meals'));
+    // Links from the offers bar (#offer-id) land on cards drawn after load.
+    const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) target.scrollIntoView({ block: 'start' });
   },
 
   async loyalty() {
