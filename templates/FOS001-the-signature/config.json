@@ -81,7 +81,7 @@
     "topBarStyle": "announcements",
     "mobileBarStyle": "bar-book"
   },
-  "sharedCss": ["layout-premium", "reservations"],
+  "sharedCss": ["layout-premium", "reservations", "media"],
   "navigation": [
     { "id": "menus", "label": "Menus", "href": "menus.html" },
     { "id": "about", "label": "About", "href": "about.html" },

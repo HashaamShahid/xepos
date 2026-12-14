@@ -1,6 +1,6 @@
 // Order confirmation + live tracking (simulated). Collection and delivery have different steps;
 // cancelled is its own state. The backend replaces getOrder()/status polling.
-import { $, esc, money } from './format.js';
+import { $, esc, money, slotLabel } from './format.js';
 import * as Data from './demo-data-service.js';
 
 const BASE_STEPS = {
@@ -23,7 +23,7 @@ const STEP_SECONDS = 7; // demo pace
 export function initTracking(root, { config }) {
   // Per-template wording for the cooking step and the sample order (config.ordering.tracking).
   const tc = config.ordering?.tracking || {};
-  const STEPS = Object.fromEntries(Object.entries(BASE_STEPS).map(([mode, steps]) => [mode, steps.map((s) => (s.id === 'preparing' && tc.preparing ? { ...s, ...tc.preparing } : s))]));
+  const STEPS = Object.fromEntries(Object.entries(BASE_STEPS).map(([mode, steps]) => [mode, steps.map((s) => (tc[s.id] ? { ...s, ...tc[s.id] } : s))]));
   const params = new URLSearchParams(location.search);
   let order = Data.getOrder(config.templateId, params.get('ref'));
   const sample = !order;
@@ -46,7 +46,7 @@ export function initTracking(root, { config }) {
     const steps = STEPS[order.mode];
     const idx = cancelled ? -1 : Math.min(steps.length - 1, Math.floor((Date.now() - start) / 1000 / STEP_SECONDS));
     const where = order.mode === 'delivery' ? `Delivering to ${esc(order.postcode || 'your address')}` : `Collect from ${esc(order.locationName)}`;
-    $('[data-where]', root).innerHTML = `${where} · ${order.time === 'asap' ? 'As soon as possible' : `Today at ${esc(order.time)}`}`;
+    $('[data-where]', root).innerHTML = `${where} · ${esc(slotLabel(order.time, { asap: 'As soon as possible' }))}`;
     $('[data-track]', root).innerHTML = cancelled
       ? `<li class="tstep is-cancelled"><span class="tstep__dot" aria-hidden="true">×</span><div><strong>Order cancelled</strong><p>The restaurant couldn't accept this order. You haven't been charged. Any pre-authorisation is released by your bank within 3–5 working days.</p></div></li>`
       : steps.map((s, i) => `<li class="tstep ${i < idx ? 'is-done' : i === idx ? 'is-now' : ''}" ${i === idx ? 'aria-current="step"' : ''}>

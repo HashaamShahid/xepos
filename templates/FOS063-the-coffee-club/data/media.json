@@ -1,0 +1,173 @@
+{
+ "note": "Placeholder artwork until licensed photographs are added. To swap one in, put <id>-480/800/1200/1600.webp in assets/images/photos/, set src to assets/images/photos/<id>, add widths, width and height, credit and creditUrl, and remove placeholder. \"brief\" describes the shot to find.",
+ "media": [
+  {
+   "id": "bar-morning",
+   "src": "assets/images/photos/bar-morning.svg",
+   "alt": "The espresso bar at seven, cups stacked on top of the machine",
+   "caption": "The espresso bar at seven, cups stacked on top of the machine",
+   "tags": [
+    "The bar"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "espresso bar counter morning, cups on machine"
+  },
+  {
+   "id": "pour",
+   "src": "assets/images/photos/pour.svg",
+   "alt": "A barista pours a rosetta into a flat white",
+   "caption": "A barista pours a rosetta into a flat white",
+   "tags": [
+    "The bar"
+   ],
+   "shape": "port",
+   "width": 960,
+   "height": 1200,
+   "placeholder": true,
+   "brief": "latte art pour flat white"
+  },
+  {
+   "id": "v60",
+   "src": "assets/images/photos/v60.svg",
+   "alt": "Water spirals from a gooseneck kettle into a V60",
+   "caption": "Water spirals from a gooseneck kettle into a V60",
+   "tags": [
+    "The bar"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "v60 pour over gooseneck kettle"
+  },
+  {
+   "id": "pickup-shelf",
+   "src": "assets/images/photos/pickup-shelf.svg",
+   "alt": "Cups with names written on them waiting on the pick-up shelf",
+   "caption": "Cups with names written on them waiting on the pick-up shelf",
+   "tags": [
+    "The café"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "takeaway coffee cups on counter"
+  },
+  {
+   "id": "window-bench",
+   "src": "assets/images/photos/window-bench.svg",
+   "alt": "Morning light on the upstairs window bench",
+   "caption": "Morning light on the upstairs window bench",
+   "tags": [
+    "The café"
+   ],
+   "shape": "port",
+   "width": 960,
+   "height": 1200,
+   "placeholder": true,
+   "brief": "cafe window seat morning light"
+  },
+  {
+   "id": "downstairs",
+   "src": "assets/images/photos/downstairs.svg",
+   "alt": "Downstairs tables, plants and the kitchen pass",
+   "caption": "Downstairs tables, plants and the kitchen pass",
+   "tags": [
+    "The café"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "cafe interior plants wooden tables"
+  },
+  {
+   "id": "bun-tray",
+   "src": "assets/images/photos/bun-tray.svg",
+   "alt": "A tray of cardamom buns cooling by the oven",
+   "caption": "A tray of cardamom buns cooling by the oven",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "cardamom buns tray"
+  },
+  {
+   "id": "lamination",
+   "src": "assets/images/photos/lamination.svg",
+   "alt": "Croissant dough being rolled and folded at 5am",
+   "caption": "Croissant dough being rolled and folded at 5am",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "port",
+   "width": 960,
+   "height": 1200,
+   "placeholder": true,
+   "brief": "croissant dough baker hands"
+  },
+  {
+   "id": "avo-toast",
+   "src": "assets/images/photos/avo-toast.svg",
+   "alt": "Avocado on sourdough with chilli flakes and seeds",
+   "caption": "Avocado on sourdough with chilli flakes and seeds",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "avocado toast sourdough"
+  },
+  {
+   "id": "big-plate",
+   "src": "assets/images/photos/big-plate.svg",
+   "alt": "The big plate: eggs, bacon, mushrooms, tomato and sourdough",
+   "caption": "The big plate: eggs, bacon, mushrooms, tomato and sourdough",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "full breakfast plate cafe"
+  },
+  {
+   "id": "beans",
+   "src": "assets/images/photos/beans.svg",
+   "alt": "Northside beans in the grinder hopper",
+   "caption": "Northside beans in the grinder hopper",
+   "tags": [
+    "The bar"
+   ],
+   "shape": "port",
+   "width": 960,
+   "height": 1200,
+   "placeholder": true,
+   "brief": "coffee beans grinder hopper"
+  },
+  {
+   "id": "bench-dog",
+   "src": "assets/images/photos/bench-dog.svg",
+   "alt": "A regular and her dog on the bench out front",
+   "caption": "A regular and her dog on the bench out front",
+   "tags": [
+    "The café"
+   ],
+   "shape": "land",
+   "width": 1200,
+   "height": 900,
+   "placeholder": true,
+   "brief": "dog outside cafe bench"
+  }
+ ]
+}

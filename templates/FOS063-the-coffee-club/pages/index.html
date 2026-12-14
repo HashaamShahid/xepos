@@ -1,0 +1,106 @@
+<!--page {"id":"home","title":"Coffee, brunch and bakes on Gloucester Road","description":"The Coffee Club is a neighbourhood coffee bar and kitchen on Gloucester Road, Bristol. Order ahead and your coffee waits on the pick-up shelf with your name on it.","active":"","jsonld":true} -->
+<section class="cup-hero" aria-labelledby="hero-title">
+  <div class="wrap cup-hero__grid">
+    <div class="cup-hero__text">
+      <p class="eyebrow">Gloucester Road, Bristol · since 2016</p>
+      <h1 class="cup-hero__title" id="hero-title">Order ahead. <span>Your name's on the cup before you're through the door.</span></h1>
+      <form class="usual" data-usual novalidate>
+        <div class="usual__row">
+          <div class="field usual__name">
+            <label for="cup-name">Name for the cup</label>
+            <input class="input" id="cup-name" name="name" maxlength="12" autocomplete="given-name" placeholder="Sam" aria-describedby="cup-name-hint">
+            <small class="field__hint" id="cup-name-hint">Kept in this browser tab only.</small>
+          </div>
+          <fieldset class="usual__pick">
+            <legend class="label">Your usual</legend>
+            <div class="usual__chips" data-usuals></div>
+          </fieldset>
+        </div>
+        <div class="usual__go">
+          <button class="btn btn--primary" type="submit" data-usual-go>Order ahead</button>
+          <a class="link" href="menu.html">See the food menu</a>
+        </div>
+        <p class="usual__ready" data-ready aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="cup-hero__cup" data-hero-cup></div>
+  </div>
+</section>
+
+<section class="dayline" aria-labelledby="day-h">
+  <div class="wrap">
+    <div class="dayline__head">
+      <h2 class="h3" id="day-h" data-day-title>Today at the bar</h2>
+      <p class="dayline__status" data-day-status></p>
+    </div>
+    <div class="dayline__chart" data-dayline></div>
+    <dl class="dayline__facts" data-day-facts></dl>
+  </div>
+</section>
+
+<section class="section barlist" aria-labelledby="bar-h">
+  <div class="wrap barlist__grid">
+    <div>
+      <p class="eyebrow">The bar</p>
+      <h2 id="bar-h">Espresso, filter and a few things that aren't coffee</h2>
+      <p class="lede">Northside blend in every shot. Oat, soya, almond and lactose-free milk cost the same as cow's milk.</p>
+      <div class="table-scroll" data-price-table="coffee"></div>
+      <p class="barlist__more"><a class="link" href="drinks.html">The full drinks menu</a></p>
+    </div>
+    <aside class="guest" data-guest aria-labelledby="guest-h"></aside>
+  </div>
+</section>
+
+<section class="section kitchen" aria-labelledby="kitchen-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">The kitchen</p>
+        <h2 id="kitchen-h">Brunch until three, buns until they're gone</h2>
+      </div>
+      <a class="link" href="menu.html">The food menu</a>
+    </div>
+    <div class="pgrid" data-featured></div>
+  </div>
+</section>
+
+<section class="section rewards-band" aria-labelledby="rewards-h">
+  <div class="wrap rewards-band__grid">
+    <div data-ringcard></div>
+    <div class="rewards-band__text">
+      <p class="eyebrow">The Coffee Club Rewards</p>
+      <h2 id="rewards-h">Every tenth coffee is on us.</h2>
+      <p class="lede">A stamp for every drink, whether you order ahead or at the till. Stamps don't expire, and there's a free bake in your birthday week.</p>
+      <p class="rewards-band__cta"><a class="btn btn--primary" href="login.html">Join free</a><a class="link" href="loyalty.html">How rewards work</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section values" aria-labelledby="values-h">
+  <div class="wrap">
+    <h2 id="values-h">Where it comes from</h2>
+    <div class="values__grid" data-values></div>
+  </div>
+</section>
+
+<section class="section reviews-sec" aria-labelledby="reviews-h">
+  <div class="wrap">
+    <div class="section__head"><h2 id="reviews-h">From the regulars</h2><p class="muted small">Sample reviews for this demo website.</p></div>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<section class="section visit" aria-labelledby="visit-h">
+  <div class="wrap visit__grid">
+    <div class="visit__map" data-map></div>
+    <div class="visit__info">
+      <p class="eyebrow">Find us</p>
+      <h2 id="visit-h">Halfway up Gloucester Road</h2>
+      <address>{{flagship.address.0}}, {{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+      <p class="visit__status" data-open-status></p>
+      <dl class="hours" data-hours></dl>
+      <p class="small muted">{{flagship.transport}}</p>
+      <p class="visit__cta"><a class="btn btn--primary" href="order.html">Order ahead</a><a class="link" href="contact.html">Directions and questions</a></p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,50 @@
+<!--page {"id":"contact","title":"Find us and opening hours","description":"The Coffee Club, 214 Gloucester Road, Bishopston, Bristol BS7 8NU. Opening hours, how to get here and answers to common questions.","active":"contact","jsonld":true} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow">Find us</p>
+    <h1>Halfway up Gloucester Road</h1>
+    <p class="lede">Between the greengrocer and the record shop, with a bench out front and bike racks outside.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap contact">
+    <div class="contact__map" data-map></div>
+    <div class="contact__info">
+      <h2 class="h3">{{config.business.name}}</h2>
+      <address>{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+      <p><a class="link" href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a class="link" href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <p class="visit__status" data-open-status></p>
+      <h3 class="contact__sub" id="hours">Opening hours</h3>
+      <dl class="hours" data-hours></dl>
+      <p class="small muted">Closed 25 and 26 December. The kitchen stops taking orders at 15:00.</p>
+      <h3 class="contact__sub">Getting here</h3>
+      <p class="small">{{flagship.transport}} {{flagship.parking}}</p>
+    </div>
+  </div>
+</section>
+<section class="section faq" aria-labelledby="faq-h">
+  <div class="wrap narrow">
+    <h2 id="faq-h">Questions we get asked</h2>
+    <div class="acc" data-faqs></div>
+  </div>
+</section>
+<section class="section" aria-labelledby="msg-h">
+  <div class="wrap narrow">
+    <h2 id="msg-h">Send us a message</h2>
+    <p class="lede">For a large order for the office or a party, give us a day's notice. For anything else, write here.</p>
+    <form class="form-grid contact__form" data-contact-form novalidate>
+      <div class="error-summary" data-error-summary hidden></div>
+      <div class="form-grid form-grid--2">
+        <div class="field"><label for="c-name">Full name <em>*</em></label><input class="input" id="c-name" name="name" autocomplete="name" data-rules="required name" data-label="your full name"></div>
+        <div class="field"><label for="c-email">Email <em>*</em></label><input class="input" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+        <div class="field span-2"><label for="c-topic">What's it about?</label><select class="select" id="c-topic" name="topic"><option>A question</option><option>An order for a group</option><option>Feedback</option><option>Working here</option></select></div>
+        <div class="field span-2"><label for="c-msg">Message <em>*</em></label><textarea class="textarea" id="c-msg" name="message" maxlength="600" data-rules="required" data-label="your message"></textarea></div>
+      </div>
+      <button class="btn btn--primary" type="submit">Send message</button>
+    </form>
+    <div class="done" data-success hidden tabindex="-1">
+      <h3 class="h3">Thanks, message received.</h3>
+      <p>Demo website: nothing was sent. On the live website we'd reply within a day.</p>
+    </div>
+  </div>
+</section>

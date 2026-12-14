@@ -1,0 +1,27 @@
+{
+  "sample": true,
+  "locations": [
+    {
+      "id": "gloucester-road",
+      "name": "Gloucester Road",
+      "city": "Bristol",
+      "flagship": true,
+      "address": ["214 Gloucester Road", "Bishopston", "Bristol", "BS7 8NU"],
+      "telephone": "0117 496 0583",
+      "telephoneHref": "+441174960583",
+      "collection": true,
+      "delivery": false,
+      "deliveryPostcodes": [],
+      "prepMinutes": { "collection": 6 },
+      "seats": 34,
+      "note": "Thirty-four seats over two floors, a bench out front and a pick-up shelf at the end of the bar for orders placed ahead.",
+      "parking": "Pay-and-display on the side streets. Bike racks outside.",
+      "transport": "Buses 70, 71 and 72 stop at Berkeley Road, two minutes' walk. Montpelier station is fifteen minutes on foot.",
+      "hours": [
+        { "days": "Mon–Fri", "dayIndexes": [1, 2, 3, 4, 5], "open": "07:00", "close": "17:00", "label": "7:00–17:00" },
+        { "days": "Sat", "dayIndexes": [6], "open": "08:00", "close": "17:00", "label": "8:00–17:00" },
+        { "days": "Sun", "dayIndexes": [0], "open": "09:00", "close": "16:00", "label": "9:00–16:00" }
+      ]
+    }
+  ]
+}

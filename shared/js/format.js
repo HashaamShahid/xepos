@@ -25,6 +25,13 @@ export function toast(message, ms = 2600) {
 }
 
 export const pad = (n) => String(n).padStart(2, '0');
+
+/** Label for an order time: 'asap', '14:30' (today) or '+1 07:15' (tomorrow, see getTimeSlots). */
+export function slotLabel(value, { asap = 'ASAP' } = {}) {
+  if (!value || value === 'asap') return asap;
+  const m = /^\+1 (\d{2}:\d{2})$/.exec(value);
+  return m ? `Tomorrow at ${m[1]}` : `Today at ${value}`;
+}
 export const toMinutes = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return (h === 0 && m === 0 ? 24 * 60 : h * 60 + m); };
 export const fromMinutes = (mins) => `${pad(Math.floor(mins / 60) % 24)}:${pad(mins % 60)}`;
 

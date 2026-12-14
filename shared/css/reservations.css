@@ -117,31 +117,5 @@
 .gift-total dl .is-total{border-bottom:0;font-size:1.15rem}
 .gift-total dl .is-total dt{color:inherit}
 
-/* ---------- gallery & lightbox ---------- */
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-.chips button{min-height:42px;padding:8px 18px;border:1px solid var(--color-border);border-radius:999px;background:transparent;color:inherit;cursor:pointer}
-.chips button[aria-pressed="true"]{border-color:var(--color-secondary);color:var(--color-secondary)}
-.gal{list-style:none;padding:0;margin:0;columns:3 280px;column-gap:12px}
-.gal__item{break-inside:avoid;margin-bottom:12px}
-.gal__btn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
-.gal__btn img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s ease,opacity .3s ease}
-.gal__item--tall img{aspect-ratio:4/5}
-.gal__btn:hover img{transform:scale(1.03)}
-.lightbox{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(6,6,5,.96);color:#eee}
-.lightbox[open]{display:grid;place-items:center}
-.lightbox::backdrop{background:transparent}
-.lightbox__fig{display:grid;gap:12px;max-width:min(1400px,92vw)}
-.lightbox__img img{max-width:100%;max-height:80dvh;width:auto;margin:auto;object-fit:contain}
-.lightbox figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:.9rem}
-.lightbox__count{color:#9a9183}
-.lightbox__count a{color:inherit}
-.lightbox__close,.lightbox__nav{position:fixed;width:52px;height:52px;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(0,0,0,.4);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}
-.lightbox__close{top:16px;right:16px}
-.lightbox__nav{top:50%;transform:translateY(-50%)}
-.lightbox__nav--prev{left:16px}
-.lightbox__nav--next{right:16px}
-@media (max-width:719px){.lightbox__nav{top:auto;bottom:20px;transform:none}}
-
-@media (prefers-reduced-motion:reduce){.gal__btn img{transition:none}}
 .check{flex-wrap:wrap}
 .check .field__error{flex-basis:100%;margin-left:34px}

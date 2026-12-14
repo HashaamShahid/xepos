@@ -1,0 +1,34 @@
+<!--page {"id":"account","title":"Your account","description":"Your Coffee Club orders, stamps, saved favourites and preferences.","active":"loyalty"} -->
+<h1 class="sr-only">Your account</h1>
+<section class="section" data-account-out>
+  <div class="wrap account-out">
+    <h2>Log in to your account</h2>
+    <p class="lede">See your stamps, order your usual in two taps and find past orders.</p>
+    <a class="btn btn--primary" href="login.html">Log in</a>
+  </div>
+</section>
+<section class="section" data-account-in hidden>
+  <div class="wrap">
+    <div class="section__head"><h2>Morning, <span data-member>Sam</span></h2><button class="btn btn--ghost btn--sm" type="button" data-logout>Log out</button></div>
+    <div class="dash">
+      <div class="dash__card dash__card--wide" data-ringcard></div>
+      <div class="dash__card">
+        <p class="eyebrow">Your usual</p>
+        <div class="usual-card" data-usual-card></div>
+      </div>
+    </div>
+    <div class="split account__lower">
+      <section class="cblock" aria-labelledby="orders-h"><h2 class="cblock__title" id="orders-h">Recent orders</h2><ul class="basket__lines" role="list" data-orders></ul></section>
+      <div>
+        <section class="cblock" aria-labelledby="fav-h"><h2 class="cblock__title" id="fav-h">Saved favourites</h2><ul class="favs" role="list" data-favs></ul></section>
+        <form class="cblock form-grid" data-prefs aria-labelledby="prefs-h">
+          <h2 class="cblock__title" id="prefs-h">Preferences</h2>
+          <label class="field"><span>Name for your cup</span><input class="input" name="cupName" maxlength="12" autocomplete="given-name"></label>
+          <label class="check"><input type="checkbox" name="email" checked><span>Email: the monthly guest list</span></label>
+          <label class="check"><input type="checkbox" name="sms"><span>Text messages: new coffees and bakes</span></label>
+          <button class="btn" type="submit">Save preferences</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

@@ -107,7 +107,7 @@
     { "id": "reservations", "label": "Book", "href": "reservations.html", "icon": "calendar" },
     { "id": "call", "label": "Call", "href": "tel:+441214960418", "icon": "phone" }
   ],
-  "sharedCss": ["ordering", "reservations"],
+  "sharedCss": ["ordering", "reservations", "media"],
   "seo": {
     "titleSuffix": "Spice House | Indian takeaway, Ladypool Road, Birmingham",
     "canonicalBase": "",

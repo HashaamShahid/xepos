@@ -1,0 +1,50 @@
+<!--page {"id":"order","title":"Order ahead","description":"Order coffee, brunch and bakes ahead from The Coffee Club on Gloucester Road, Bristol, and collect from the pick-up shelf.","active":"order"} -->
+<div class="wrap order-page">
+  <h1 class="order-page__title">Order ahead</h1>
+  <div class="order">
+    <div class="order__main">
+      <section class="setup" id="order-setup" aria-label="Pick-up details">
+        <div class="setup__top">
+          <p class="setup__summary" data-setup-summary>Choose your pick-up time</p>
+          <p class="setup__note small">Collection only. Your order waits on the pick-up shelf at the end of the bar.</p>
+        </div>
+        <div class="setup__pane" data-pane="collection" hidden>
+          <fieldset class="setup__where">
+            <legend class="label">Pick up from</legend>
+            <div class="locopts" data-locations></div>
+          </fieldset>
+        </div>
+        <div class="setup__time" data-time hidden>
+          <label class="field"><span>Pick-up time</span><select class="select" name="time"></select></label>
+          <p data-time-status></p>
+        </div>
+      </section>
+
+      <div class="catbar">
+        <nav class="catbar__nav" aria-label="Menu categories" data-catnav></nav>
+        <div class="tools">
+          <label class="search"><span class="sr-only">Search the menu</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input class="input" type="search" placeholder="Search flat white, buns, toast…" data-search></label>
+          <div class="tools" role="group" aria-label="Dietary filters" data-diet-filters></div>
+        </div>
+      </div>
+
+      <div id="order-menu" aria-live="polite"></div>
+      <div class="empty" data-empty hidden>
+        <p class="h3">Nothing matches that.</p>
+        <p class="muted">Try another word or remove a filter.</p>
+        <p class="empty__cta"><button class="btn" type="button" data-clear-filters>Clear search and filters</button></p>
+      </div>
+      <p class="small muted order-page__foot">Prices, menu and allergen information are sample content for this demo. <a class="link" href="allergens.html">Allergen chart</a></p>
+    </div>
+
+    <aside class="basket" id="basket" data-basket aria-label="Your order">
+      <div class="basket__sheethead"><button type="button" data-basket-close aria-label="Close your order">×</button></div>
+      <div class="basket__body" data-basket-body></div>
+    </aside>
+  </div>
+</div>
+<button class="basket-bar" type="button" data-basket-bar aria-controls="basket" aria-expanded="false" hidden>
+  <span>View order · <span data-bar-count>0 items</span></span><b data-bar-total>£0.00</b>
+</button>

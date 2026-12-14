@@ -1,0 +1,68 @@
+{
+  "sample": true,
+  "announcements": [
+    { "id": "christmas", "when": "Christmas", "bar": "Closed 25 and 26 December. Normal hours every other day", "href": "contact.html#hours", "showUntil": "2027-01-01" },
+    { "id": "guest", "when": "Guest coffee", "bar": "Now on filter: Kenya Gachatha, blackcurrant and hibiscus", "href": "drinks.html#guest" },
+    { "id": "milk", "when": "Every day", "bar": "Oat, soya, almond and lactose-free milk at no extra cost", "href": "drinks.html" },
+    { "id": "cup", "when": "Every day", "bar": "Bring your own cup and we take 25p off", "href": "about.html#cups" },
+    { "id": "rewards", "when": "Rewards", "bar": "Tenth coffee on us: collect stamps when you order ahead", "href": "loyalty.html" }
+  ],
+  "usuals": [
+    { "label": "Oat flat white", "productId": "flat-white", "preset": { "milk": "oat" } },
+    { "label": "Batch brew", "productId": "batch-brew", "preset": {} },
+    { "label": "Cortado", "productId": "cortado", "preset": {} },
+    { "label": "Chai latte", "productId": "chai-latte", "preset": { "size": "12oz" } }
+  ],
+  "guestCoffee": {
+    "name": "Kenya Gachatha", "producer": "Gachatha Farmers' Co-operative", "region": "Nyeri", "altitude": "1,800 metres",
+    "variety": "SL28 and SL34", "process": "Washed", "notes": ["Blackcurrant", "Hibiscus", "Brown sugar"],
+    "body": "Bright and juicy, like a blackcurrant cordial with the sugar dialled down. On batch brew all day and as a V60 to order.",
+    "until": "Until the end of January"
+  },
+  "loyalty": {
+    "programmeName": "The Coffee Club Rewards",
+    "stampsRequired": 10,
+    "demoMember": { "firstName": "Sam", "stamps": 7, "memberSince": "May 2024", "memberNo": "CC 0417 2291" },
+    "rewards": [
+      { "title": "Free coffee", "cost": "10 stamps · any hot or iced drink, any size", "available": false },
+      { "title": "Birthday bake", "cost": "Any bake on us during your birthday week", "available": true },
+      { "title": "Double stamps before 8am", "cost": "Weekdays, every drink ordered ahead", "available": true },
+      { "title": "Bean discount", "cost": "10% off bags of beans, every time", "available": true }
+    ],
+    "rules": [
+      { "title": "One stamp a drink", "body": "Every hot or iced drink earns a stamp, whether you order ahead or at the till. Food and beans don't count." },
+      { "title": "Ten for a free one", "body": "Your tenth stamp unlocks a free drink of any size. Use it at checkout or show your card at the till." },
+      { "title": "No expiry", "body": "Stamps don't run out. If you don't come in for a year, they'll still be here." }
+    ]
+  },
+  "values": [
+    { "id": "beans", "title": "Beans from three miles away", "body": "Every espresso is Northside, roasted for us by Lockside Roasters in St Werburghs. We pay them more than the going rate, and they pay their farmers more than Fairtrade." },
+    { "id": "milk", "title": "Milk from one farm", "body": "Whole and semi-skimmed come from a single herd at Hartcombe Farm in the Chew Valley. Oat, soya, almond and lactose-free cost the same as cow's milk." },
+    { "id": "cups", "title": "Cups that go in the food bin", "body": "Our takeaway cups and lids are plant-based and commercially compostable. Better still, bring your own: 25p off, every time." }
+  ],
+  "story": [
+    { "year": "2016", "text": "Mae Collins and Dev Rana open a six-seat espresso bar in a former bike shop on Gloucester Road." },
+    { "year": "2018", "text": "The kitchen opens downstairs. Avocado toast arrives; Bishopston forgives us." },
+    { "year": "2021", "text": "Order-ahead goes live, mostly because the morning queue reached the bus stop." },
+    { "year": "2024", "text": "We start baking our own buns and croissants from 5am. Still nobody gets the last cardamom bun after ten." }
+  ],
+  "team": [
+    { "name": "Mae Collins", "role": "Co-owner, behind the bar", "body": "Pulled her first shot in Melbourne in 2009. Still checks the grinder every hour." },
+    { "name": "Dev Rana", "role": "Co-owner, kitchen", "body": "Runs the kitchen and the oven. The cardamom buns are his mum's recipe, slightly adjusted." },
+    { "name": "Kasia Nowak", "role": "Head baker", "body": "Starts at 5am so the croissants are out by 7. Ask her about lamination at your own risk." }
+  ],
+  "reviews": [
+    { "name": "Rosie T.", "location": "Bishopston", "rating": 5, "text": "Order on the bus, walk in, flat white's on the shelf with my name on. Best part of my morning, honestly.", "source": "Google" },
+    { "name": "Marcus L.", "location": "Horfield", "rating": 5, "text": "The cardamom bun is the reason I get up on Saturdays. Get there before ten or don't bother.", "source": "Google" },
+    { "name": "Priya S.", "location": "Redland", "rating": 4, "text": "Oat milk doesn't cost extra, which shouldn't be remarkable but is. Brunch gets busy at weekends, so order ahead.", "source": "Tripadvisor" },
+    { "name": "Owen F.", "location": "Montpelier", "rating": 5, "text": "Brought my own cup for a year and the 25p adds up. The guest filter is always worth trying.", "source": "Google" }
+  ],
+  "faqs": [
+    { "q": "How does ordering ahead work?", "a": "Choose your drinks and food, pick a time and pay online. We start making it a few minutes before that time. Your order waits on the pick-up shelf at the end of the bar with your name on it." },
+    { "q": "Can I order tonight for tomorrow morning?", "a": "Yes. Once today's last pick-up time has passed, the order page offers tomorrow's times from opening." },
+    { "q": "Do you deliver?", "a": "No. We'd rather you had your coffee hot. Everything is for collection or to have in." },
+    { "q": "Are dogs welcome?", "a": "Yes, downstairs and on the bench out front. There's a water bowl by the door." },
+    { "q": "Do you have wifi and plug sockets?", "a": "Wifi yes, password on the counter. Sockets along the upstairs window bench. We ask laptops to give up big tables at weekend lunchtimes." },
+    { "q": "Can I book a table?", "a": "We don't take bookings. Most waits for a table are under ten minutes, and order-ahead skips the till queue." }
+  ]
+}

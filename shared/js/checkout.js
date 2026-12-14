@@ -1,6 +1,6 @@
 // Checkout: customer access, details, order type, address, time, tips, promotions,
 // payment placeholder, consent, validation and order submission (demo).
-import { $, $$, esc, money, toast } from './format.js';
+import { $, $$, esc, money, slotLabel, toast } from './format.js';
 import * as Data from './demo-data-service.js';
 import * as Basket from './basket.js';
 
@@ -63,7 +63,7 @@ export async function initCheckout(root, { config, menu }) {
   // ---- order type, location, time
   const locSelect = form.location;
   locSelect.innerHTML = locations.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}, ${esc(l.city)}</option>`).join('');
-  if (!ctx().mode) Basket.setContext({ mode: 'collection', locationId: locations[0].id });
+  if (!ctx().mode || (config.features?.delivery === false && ctx().mode !== 'collection')) Basket.setContext({ mode: 'collection', locationId: locations[0].id });
   form.postcode.value = ctx().postcode || '';
 
   const paintType = () => {
@@ -79,10 +79,10 @@ export async function initCheckout(root, { config, menu }) {
     }
     const loc = locations.find((l) => l.id === ctx().locationId) || locations[0];
     const status = Data.getOpenStatus(loc);
-    const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes });
+    const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead });
     const sel = form.time;
     sel.innerHTML = (status.open ? `<option value="asap">As soon as possible (about ${loc.prepMinutes[c.mode] || 30} min)</option>` : '')
-      + slots.map((s) => `<option value="${s}">Today at ${s}</option>`).join('');
+      + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
     if (!sel.options.length) sel.innerHTML = '<option value="">No slots left today. Please try tomorrow.</option>';
     sel.value = [...sel.options].some((o) => o.value === c.time) ? c.time : sel.options[0].value;
     $('[data-loc-status]', form).innerHTML = `<span class="status ${status.open ? 'is-open' : 'is-closed'}">${esc(loc.name)}: ${esc(status.label)}</span>`;

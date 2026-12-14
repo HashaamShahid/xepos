@@ -1,6 +1,6 @@
 // Ordering module: product cards, the customisation modal, the order page and the basket panel.
 // Brand-neutral. A template passes renderMedia(product, art) to draw product imagery its own way.
-import { $, $$, esc, money, signedMoney, toast } from './format.js';
+import { $, $$, esc, money, signedMoney, slotLabel, toast } from './format.js';
 import * as Data from './demo-data-service.js';
 import * as Basket from './basket.js';
 
@@ -42,8 +42,9 @@ export function artFor(product, selections = {}) {
 }
 
 /* ---------- product card ---------- */
+export const DIET_CODES = { vegetarian: 'V', vegan: 'VG', halal: 'H', 'gluten-free': 'GF' };
 const dietBadges = (p, menu) => [
-  ...(p.dietary || []).map((d) => `<span class="diet diet--${d}" title="${esc(menu.dietaryKeys[d])}">${d === 'vegetarian' ? 'V' : d === 'vegan' ? 'VG' : 'H'}<span class="sr-only"> ${esc(menu.dietaryKeys[d])}</span></span>`),
+  ...(p.dietary || []).map((d) => `<span class="diet diet--${d}" title="${esc(menu.dietaryKeys[d])}">${DIET_CODES[d] || esc(d.slice(0, 2).toUpperCase())}<span class="sr-only"> ${esc(menu.dietaryKeys[d])}</span></span>`),
   p.spicy ? `<span class="chilli" title="Spicy">${'🌶'.repeat(p.spicy)}<span class="sr-only">Spicy level ${p.spicy} of 3</span></span>` : ''
 ].join('');
 
@@ -270,7 +271,7 @@ export function renderBasket(el, { config, locations, compact = false } = {}) {
     const t = Basket.totals(lines, context, config.ordering);
     const loc = locations.find((l) => l.id === context.locationId);
     const modeTxt = context.mode
-      ? `${context.mode === 'delivery' ? `Delivery to ${esc(context.postcode || '')}` : `Collection from ${esc(loc?.name || '')}`} · ${context.time === 'asap' ? 'ASAP' : esc(context.time)}`
+      ? `${context.mode === 'delivery' ? `Delivery to ${esc(context.postcode || '')}` : `Collection from ${esc(loc?.name || '')}`} · ${esc(slotLabel(context.time))}`
       : 'Choose collection or delivery';
     if (!lines.length) {
       el.innerHTML = `<div class="basket__head"><h2 class="basket__title">Your order</h2></div>
@@ -336,18 +337,19 @@ export async function initOrderPage(root) {
     const c = ctx();
     $$('[data-mode]', setup).forEach((b) => b.setAttribute('aria-pressed', String(c.mode === b.dataset.mode)));
     $('[data-pane="collection"]', setup).hidden = c.mode !== 'collection';
-    $('[data-pane="delivery"]', setup).hidden = c.mode !== 'delivery';
+    const deliveryPane = $('[data-pane="delivery"]', setup); // absent on collection-only sites
+    if (deliveryPane) deliveryPane.hidden = c.mode !== 'delivery';
     $$('input[name="location"]', setup).forEach((r) => { r.checked = r.value === c.locationId; });
     const loc = locations.find((l) => l.id === c.locationId);
     const timeBox = $('[data-time]', setup);
     timeBox.hidden = !(c.mode && loc && (c.mode === 'collection' || c.postcode));
     if (!timeBox.hidden) {
       const status = Data.getOpenStatus(loc);
-      const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes });
+      const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead });
       const prep = loc.prepMinutes[c.mode];
       const select = $('select', timeBox);
       select.innerHTML = (status.open ? `<option value="asap">ASAP · about ${prep} min</option>` : '')
-        + slots.map((s) => `<option value="${s}">Today at ${s}</option>`).join('');
+        + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
       if (!select.options.length) select.innerHTML = '<option value="">No more slots today</option>';
       const wanted = [...select.options].some((o) => o.value === c.time) ? c.time : select.options[0].value;
       select.value = wanted;
@@ -381,7 +383,7 @@ export async function initOrderPage(root) {
     if (e.target.name === 'time') Basket.setContext({ time: e.target.value });
   });
   const pcForm = $('[data-postcode-form]', setup);
-  pcForm.addEventListener('submit', async (e) => {
+  pcForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const out = $('[data-postcode-result]', setup);
     const field = pcForm.closest('.field') || pcForm;
@@ -397,7 +399,9 @@ export async function initOrderPage(root) {
       out.innerHTML = `We don't deliver to ${esc(res.postcode)} yet. <button type="button" class="link-btn" data-mode="collection">Switch to collection</button>`;
     }
   });
-  if (ctx().postcode) pcForm.postcode.value = ctx().postcode;
+  if (ctx().postcode && pcForm) pcForm.postcode.value = ctx().postcode;
+  // Collection-only sites (features.delivery false): there is nothing to choose.
+  if (config.features?.delivery === false && ctx().mode !== 'collection') Basket.setContext({ mode: 'collection', postcode: null, ...(locations.length === 1 ? { locationId: locations[0].id } : {}) });
   if (ctx().mode === 'collection' && !ctx().locationId && locations.length === 1) Basket.setContext({ locationId: locations[0].id });
   Basket.onChange(paintSetup);
   paintSetup();

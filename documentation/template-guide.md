@@ -44,6 +44,16 @@ List photos once in `data/media.json` (`id`, `src`, `alt`, `tags`, `credit`, opt
 
 With one location, choosing collection selects it automatically. In checkout, a `data-demo-toast` attribute on the `[data-demo-login]` button replaces the "Signed in" message, for templates without customer accounts.
 
+## Collection only and ordering ahead
+
+Used by The Coffee Club:
+
+- `features.delivery: false` hides delivery: the order page and checkout run collection only, and a single location is chosen automatically. Leave out the delivery pane and postcode form in `order.html`.
+- `ordering.orderAhead: true` offers tomorrow's pick-up slots when none are left today, so customers can order the night before. Slot values for tomorrow start with `+1 ` (for example `+1 07:10`). `slotLabel(value)` in `shared/js/format.js` turns any slot into "Today at 07:10" or "Tomorrow at 07:10", and the basket, checkout and tracking use it.
+- `ordering.tracking` can override any tracking step by its id (`received`, `accepted`, `preparing`, `ready`), not only `preparing`.
+- `DIET_CODES` is exported from `shared/js/ordering.js` (V, VG, H, GF), for templates that print dietary codes in their own lists.
+- Gallery and lightbox styles live in `shared/css/media.css`: add `"media"` to `config.sharedCss` on any template that calls `initGallery`.
+
 ## Reservations
 
 Set rules in `config.reservations`: `refPrefix`, `sittings` (days, `start`, `end`, `interval`, `durationMinutes`), `maxPartyOnline`, `largePartyHref`, `minNoticeMinutes`, `bookingWindowDays`, `closedDates`, `demand` per weekday, `peakTimes`, `guaranteeFromParty`, `noShowFeePerGuest` and `cancellationHours`. `initBookingBar` (hero sentence) and `initReservations` (full page) in `shared/js/reservations.js` read them, so a new restaurant changes JSON only.

@@ -1,0 +1,2098 @@
+{
+ "sample": true,
+ "currency": "GBP",
+ "allergenKeys": {
+  "gluten": "Cereals containing gluten",
+  "milk": "Milk",
+  "eggs": "Eggs",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "soya": "Soya",
+  "sesame": "Sesame",
+  "mustard": "Mustard",
+  "celery": "Celery",
+  "sulphites": "Sulphites",
+  "fish": "Fish",
+  "crustaceans": "Crustaceans",
+  "molluscs": "Molluscs",
+  "lupin": "Lupin"
+ },
+ "dietaryKeys": {
+  "vegetarian": "Vegetarian",
+  "vegan": "Vegan",
+  "gluten-free": "Gluten-free"
+ },
+ "categories": [
+  {
+   "id": "coffee",
+   "name": "Espresso bar",
+   "short": "Coffee",
+   "group": "drinks",
+   "sortOrder": 1,
+   "blurb": "Northside blend from Lockside Roasters in every shot. Oat, soya, almond and lactose-free milk at no extra cost."
+  },
+  {
+   "id": "not-coffee",
+   "name": "Tea and not coffee",
+   "short": "Tea & more",
+   "group": "drinks",
+   "sortOrder": 2,
+   "blurb": "Chai we steep ourselves, hand-whisked matcha and loose-leaf tea."
+  },
+  {
+   "id": "cold",
+   "name": "Cold drinks",
+   "short": "Cold",
+   "group": "drinks",
+   "sortOrder": 3,
+   "blurb": "Over ice, squeezed to order or out of the fridge."
+  },
+  {
+   "id": "breakfast",
+   "name": "Breakfast",
+   "short": "Breakfast",
+   "group": "food",
+   "sortOrder": 4,
+   "serving": {
+    "from": "07:00",
+    "to": "11:30"
+   },
+   "blurb": "Served until 11:30. Baps, muffins, porridge and granola."
+  },
+  {
+   "id": "brunch",
+   "name": "All-day brunch",
+   "short": "Brunch",
+   "group": "food",
+   "sortOrder": 5,
+   "serving": {
+    "from": "07:00",
+    "to": "15:00"
+   },
+   "blurb": "Served until 15:00, on sourdough from Mark's Bread unless you ask otherwise."
+  },
+  {
+   "id": "lunch",
+   "name": "Lunch",
+   "short": "Lunch",
+   "group": "food",
+   "sortOrder": 6,
+   "serving": {
+    "from": "12:00",
+    "to": "15:00"
+   },
+   "blurb": "Served 12:00 to 15:00. Add a drink and it's cheaper than buying them separately."
+  },
+  {
+   "id": "bakes",
+   "name": "Bakes",
+   "short": "Bakes",
+   "group": "food",
+   "sortOrder": 7,
+   "blurb": "Baked downstairs from 5am. When they're gone, they're gone."
+  },
+  {
+   "id": "beans",
+   "name": "Beans to take home",
+   "short": "Beans",
+   "group": "retail",
+   "sortOrder": 8,
+   "blurb": "Roasted in Bristol every Monday. We grind to order for your brewer."
+  }
+ ],
+ "modifierLibrary": {
+  "size-cup": {
+   "id": "size",
+   "name": "Cup size",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "8oz",
+     "name": "Small · 8oz",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "12oz",
+     "name": "Regular · 12oz",
+     "price": 0.4,
+     "art": {
+      "add": [
+       "size:12"
+      ],
+      "remove": [
+       "size:8"
+      ]
+     }
+    }
+   ]
+  },
+  "milk": {
+   "id": "milk",
+   "name": "Milk",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "whole",
+     "name": "Whole",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "semi",
+     "name": "Semi-skimmed",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:S"
+      ]
+     }
+    },
+    {
+     "id": "oat",
+     "name": "Oat",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:O"
+      ]
+     }
+    },
+    {
+     "id": "soya",
+     "name": "Soya",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:SY"
+      ]
+     }
+    },
+    {
+     "id": "almond",
+     "name": "Almond",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:A"
+      ]
+     }
+    },
+    {
+     "id": "lactose-free",
+     "name": "Lactose-free",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:LF"
+      ]
+     }
+    }
+   ]
+  },
+  "milk-side": {
+   "id": "milk",
+   "name": "Milk",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "none",
+     "name": "No milk",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "whole",
+     "name": "Splash of whole",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:W"
+      ]
+     }
+    },
+    {
+     "id": "semi",
+     "name": "Splash of semi-skimmed",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:S"
+      ]
+     }
+    },
+    {
+     "id": "oat",
+     "name": "Splash of oat",
+     "price": 0,
+     "art": {
+      "add": [
+       "milk:O"
+      ]
+     }
+    }
+   ]
+  },
+  "coffee-extras": {
+   "id": "extras",
+   "name": "Make it yours",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "shot",
+     "name": "Extra shot",
+     "price": 0.6,
+     "art": {
+      "add": [
+       "shot"
+      ]
+     }
+    },
+    {
+     "id": "decaf",
+     "name": "Decaf",
+     "price": 0,
+     "art": {
+      "add": [
+       "decaf"
+      ]
+     }
+    },
+    {
+     "id": "extra-hot",
+     "name": "Extra hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "xhot"
+      ]
+     }
+    }
+   ]
+  },
+  "black-extras": {
+   "id": "extras",
+   "name": "Make it yours",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "shot",
+     "name": "Extra shot",
+     "price": 0.6,
+     "art": {
+      "add": [
+       "shot"
+      ]
+     }
+    },
+    {
+     "id": "decaf",
+     "name": "Decaf",
+     "price": 0,
+     "art": {
+      "add": [
+       "decaf"
+      ]
+     }
+    }
+   ]
+  },
+  "syrup": {
+   "id": "syrup",
+   "name": "Syrup",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "vanilla",
+     "name": "Vanilla",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "syrup:V"
+      ]
+     }
+    },
+    {
+     "id": "hazelnut",
+     "name": "Hazelnut",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "syrup:H"
+      ]
+     }
+    },
+    {
+     "id": "caramel",
+     "name": "Salted caramel",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "syrup:C"
+      ]
+     }
+    }
+   ]
+  },
+  "choc-top": {
+   "id": "topping",
+   "name": "On top",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "marshmallows",
+     "name": "Marshmallows",
+     "price": 0.4,
+     "art": {
+      "add": [
+       "custom:MM"
+      ]
+     }
+    },
+    {
+     "id": "cream",
+     "name": "Whipped cream",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "custom:WC"
+      ]
+     }
+    }
+   ]
+  },
+  "tea": {
+   "id": "tea",
+   "name": "Choose your tea",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "breakfast",
+     "name": "English breakfast",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "earl-grey",
+     "name": "Earl grey",
+     "price": 0,
+     "art": {
+      "add": [
+       "tea:EG"
+      ],
+      "remove": [
+       "tea:EB"
+      ]
+     }
+    },
+    {
+     "id": "sencha",
+     "name": "Sencha green",
+     "price": 0,
+     "art": {
+      "add": [
+       "tea:SEN"
+      ],
+      "remove": [
+       "tea:EB"
+      ]
+     }
+    },
+    {
+     "id": "mint",
+     "name": "Fresh mint",
+     "price": 0,
+     "art": {
+      "add": [
+       "tea:MINT"
+      ],
+      "remove": [
+       "tea:EB"
+      ]
+     }
+    },
+    {
+     "id": "rooibos",
+     "name": "Rooibos",
+     "price": 0,
+     "art": {
+      "add": [
+       "tea:RB"
+      ],
+      "remove": [
+       "tea:EB"
+      ]
+     }
+    }
+   ]
+  },
+  "warm": {
+   "id": "warm",
+   "name": "Warm it up?",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "warm",
+     "name": "Warmed through",
+     "price": 0,
+     "art": {
+      "add": [
+       "warm"
+      ]
+     }
+    }
+   ]
+  },
+  "bread": {
+   "id": "bread",
+   "name": "Bread",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "sourdough",
+     "name": "Sourdough",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "rye",
+     "name": "Seeded rye",
+     "price": 0,
+     "art": {
+      "add": [
+       "rye"
+      ]
+     }
+    },
+    {
+     "id": "gf",
+     "name": "Gluten-free loaf",
+     "price": 0.8,
+     "art": {
+      "add": [
+       "gf"
+      ]
+     }
+    }
+   ]
+  },
+  "brunch-extras": {
+   "id": "extras",
+   "name": "Add to it",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "egg",
+     "name": "Poached egg",
+     "price": 1.8,
+     "art": {
+      "add": [
+       "egg"
+      ]
+     }
+    },
+    {
+     "id": "bacon",
+     "name": "Smoked streaky bacon",
+     "price": 2.2,
+     "art": {
+      "add": [
+       "bacon"
+      ]
+     }
+    },
+    {
+     "id": "halloumi",
+     "name": "Grilled halloumi",
+     "price": 2.6,
+     "art": {
+      "add": [
+       "halloumi"
+      ]
+     }
+    },
+    {
+     "id": "avocado",
+     "name": "Smashed avocado",
+     "price": 2.2,
+     "art": {
+      "add": [
+       "avo"
+      ]
+     }
+    },
+    {
+     "id": "mushrooms",
+     "name": "Garlic mushrooms",
+     "price": 1.9,
+     "art": {
+      "add": [
+       "mush"
+      ]
+     }
+    }
+   ]
+  },
+  "egg-style": {
+   "id": "eggs",
+   "name": "How do you like your eggs?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "poached",
+     "name": "Poached",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "scrambled",
+     "name": "Scrambled",
+     "price": 0,
+     "art": {
+      "add": [
+       "egg:s"
+      ],
+      "remove": [
+       "egg:p"
+      ]
+     }
+    },
+    {
+     "id": "fried",
+     "name": "Fried",
+     "price": 0,
+     "art": {
+      "add": [
+       "egg:f"
+      ],
+      "remove": [
+       "egg:p"
+      ]
+     }
+    }
+   ]
+  },
+  "big-protein": {
+   "id": "protein",
+   "name": "Bacon or halloumi?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "bacon",
+     "name": "Smoked streaky bacon",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "halloumi",
+     "name": "Grilled halloumi",
+     "price": 0,
+     "art": {
+      "add": [
+       "halloumi"
+      ],
+      "remove": [
+       "bacon"
+      ]
+     }
+    },
+    {
+     "id": "vegan-sausage",
+     "name": "Vegan sausage",
+     "price": 0,
+     "art": {
+      "add": [
+       "vsausage"
+      ],
+      "remove": [
+       "bacon"
+      ]
+     }
+    }
+   ]
+  },
+  "sauce": {
+   "id": "sauce",
+   "name": "Sauce",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "brown",
+     "name": "Brown sauce",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "ketchup",
+     "name": "Ketchup",
+     "price": 0,
+     "art": {
+      "add": [
+       "sauce:red"
+      ],
+      "remove": [
+       "sauce:brown"
+      ]
+     }
+    },
+    {
+     "id": "none",
+     "name": "No sauce",
+     "price": 0,
+     "art": {
+      "remove": [
+       "sauce:brown"
+      ]
+     }
+    }
+   ]
+  },
+  "bap-extras": {
+   "id": "extras",
+   "name": "Add to it",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "egg",
+     "name": "Fried egg",
+     "price": 1.2,
+     "art": {
+      "add": [
+       "egg"
+      ]
+     }
+    },
+    {
+     "id": "cheese",
+     "name": "Cheddar",
+     "price": 0.9,
+     "art": {
+      "add": [
+       "cheese"
+      ]
+     }
+    }
+   ]
+  },
+  "sausage": {
+   "id": "sausage",
+   "name": "Sausage",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "pork",
+     "name": "Pork and sage",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "veggie",
+     "name": "Veggie (vegetarian)",
+     "price": 0,
+     "art": {
+      "add": [
+       "vsausage"
+      ],
+      "remove": [
+       "sausage"
+      ]
+     }
+    }
+   ]
+  },
+  "porridge-top": {
+   "id": "topping",
+   "name": "Topping",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "banana",
+     "name": "Banana and honey",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "berries",
+     "name": "Berry compote",
+     "price": 0,
+     "art": {
+      "add": [
+       "top:berry"
+      ],
+      "remove": [
+       "top:banana"
+      ]
+     }
+    },
+    {
+     "id": "pb",
+     "name": "Peanut butter and banana",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "top:pb"
+      ]
+     }
+    }
+   ]
+  },
+  "porridge-milk": {
+   "id": "milk",
+   "name": "Made with",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "whole",
+     "name": "Whole milk",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "oat",
+     "name": "Oat milk",
+     "price": 0
+    }
+   ]
+  },
+  "yoghurt": {
+   "id": "yoghurt",
+   "name": "Yoghurt",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "greek",
+     "name": "Greek yoghurt",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "coconut",
+     "name": "Coconut yoghurt (vegan)",
+     "price": 0
+    }
+   ]
+  },
+  "lunch-drink": {
+   "id": "drink",
+   "name": "Make it lunch",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "none",
+     "name": "Just the sandwich",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "batch",
+     "name": "Add a small batch brew",
+     "price": 1.5
+    },
+    {
+     "id": "flat-white",
+     "name": "Add a flat white",
+     "price": 2.4
+    },
+    {
+     "id": "lemonade",
+     "name": "Add a cloudy lemonade",
+     "price": 2
+    },
+    {
+     "id": "soup",
+     "name": "Add a cup of soup",
+     "price": 2.8
+    }
+   ]
+  },
+  "grind": {
+   "id": "grind",
+   "name": "Grind",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "whole",
+     "name": "Whole bean",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "espresso",
+     "name": "Espresso",
+     "price": 0
+    },
+    {
+     "id": "filter",
+     "name": "Filter and V60",
+     "price": 0
+    },
+    {
+     "id": "cafetiere",
+     "name": "Cafetière",
+     "price": 0
+    },
+    {
+     "id": "moka",
+     "name": "Moka pot",
+     "price": 0
+    }
+   ]
+  },
+  "bag-size": {
+   "id": "bag",
+   "name": "Bag size",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "250g",
+     "name": "250g",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "1kg",
+     "name": "1kg",
+     "price": 24,
+     "art": {
+      "add": [
+       "bag:1kg"
+      ],
+      "remove": [
+       "bag:250"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "products": [
+  {
+   "id": "espresso",
+   "categoryId": "coffee",
+   "name": "Espresso",
+   "description": "A double shot of Northside: milk chocolate, hazelnut and a bit of red apple.",
+   "price": 2.6,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "espresso",
+    "code": "ESP",
+    "layers": [
+     "size:4"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "black-extras"
+   ]
+  },
+  {
+   "id": "macchiato",
+   "categoryId": "coffee",
+   "name": "Macchiato",
+   "description": "Double espresso marked with a spoonful of foam.",
+   "price": 2.8,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "espresso",
+    "code": "MAC",
+    "layers": [
+     "size:4"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "milk",
+    "black-extras"
+   ]
+  },
+  {
+   "id": "cortado",
+   "categoryId": "coffee",
+   "name": "Cortado",
+   "description": "Double espresso cut with the same amount of warm milk. Short and strong.",
+   "price": 3.1,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "espresso",
+    "code": "COR",
+    "layers": [
+     "size:4"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "milk",
+    "coffee-extras"
+   ]
+  },
+  {
+   "id": "flat-white",
+   "categoryId": "coffee",
+   "name": "Flat white",
+   "description": "Double ristretto and silky milk in an 8oz cup. The one most of our regulars order.",
+   "price": 3.4,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "FW",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "featured": true,
+   "labels": [
+    "Most ordered"
+   ],
+   "modifierGroups": [
+    "milk",
+    "coffee-extras",
+    "syrup"
+   ]
+  },
+  {
+   "id": "cappuccino",
+   "categoryId": "coffee",
+   "name": "Cappuccino",
+   "description": "Double espresso, steamed milk and a thick cap of foam, dusted with cocoa if you like.",
+   "price": 3.3,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "CAP",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk",
+    "coffee-extras",
+    "syrup"
+   ]
+  },
+  {
+   "id": "latte",
+   "categoryId": "coffee",
+   "name": "Latte",
+   "description": "Double espresso and plenty of steamed milk. Soft and milky.",
+   "price": 3.3,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "L",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk",
+    "coffee-extras",
+    "syrup"
+   ]
+  },
+  {
+   "id": "americano",
+   "categoryId": "coffee",
+   "name": "Americano",
+   "description": "Double espresso over hot water. Milk on the side if you want it.",
+   "price": 2.9,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "AM",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk-side",
+    "black-extras"
+   ]
+  },
+  {
+   "id": "mocha",
+   "categoryId": "coffee",
+   "name": "Mocha",
+   "description": "Espresso, steamed milk and our 54% drinking chocolate.",
+   "price": 3.7,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "MOC",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [
+    "milk",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk",
+    "coffee-extras",
+    "choc-top"
+   ]
+  },
+  {
+   "id": "batch-brew",
+   "categoryId": "coffee",
+   "name": "Batch brew",
+   "description": "Today's filter coffee, brewed in small batches every half hour. Currently Kenya Gachatha: blackcurrant and hibiscus.",
+   "price": 2.8,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "BB",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "featured": true,
+   "labels": [
+    "Guest coffee"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk-side"
+   ]
+  },
+  {
+   "id": "pour-over",
+   "categoryId": "coffee",
+   "name": "V60 pour-over",
+   "description": "A single cup of the guest coffee, brewed by hand to order. Takes about four minutes.",
+   "price": 4.2,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "V60",
+    "layers": [
+     "size:12"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "milk-side"
+   ]
+  },
+  {
+   "id": "chai-latte",
+   "categoryId": "not-coffee",
+   "name": "Chai latte",
+   "description": "Spiced chai we steep ourselves, with steamed milk. Cinnamon, cardamom, ginger and black pepper.",
+   "price": 3.5,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "CH",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk",
+    "syrup"
+   ]
+  },
+  {
+   "id": "matcha-latte",
+   "categoryId": "not-coffee",
+   "name": "Matcha latte",
+   "description": "Ceremonial-grade matcha whisked by hand, with steamed milk. Grassy and gently sweet.",
+   "price": 3.8,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "MT",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "New"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk",
+    "syrup"
+   ]
+  },
+  {
+   "id": "hot-chocolate",
+   "categoryId": "not-coffee",
+   "name": "Hot chocolate",
+   "description": "54% dark drinking chocolate melted into steamed milk.",
+   "price": 3.4,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "paper",
+    "code": "HC",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [
+    "milk",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "size-cup",
+    "milk",
+    "choc-top"
+   ]
+  },
+  {
+   "id": "tea",
+   "categoryId": "not-coffee",
+   "name": "Loose-leaf tea",
+   "description": "Brewed from loose leaves in a bag you can compost. Five to choose from.",
+   "price": 2.7,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "tea",
+    "code": "TEA",
+    "layers": [
+     "size:12",
+     "tea:EB"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "tea",
+    "milk-side"
+   ]
+  },
+  {
+   "id": "babyccino",
+   "categoryId": "not-coffee",
+   "name": "Babyccino",
+   "description": "Warm frothed milk with a marshmallow, for the smallest members.",
+   "price": 1,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "espresso",
+    "code": "BABY",
+    "layers": [
+     "size:4"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [],
+   "modifierGroups": [
+    "milk"
+   ]
+  },
+  {
+   "id": "iced-latte",
+   "categoryId": "cold",
+   "name": "Iced latte",
+   "description": "Double espresso poured over ice and cold milk.",
+   "price": 3.7,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "iced",
+    "code": "IL",
+    "liquid": "#CDA57C",
+    "layers": [
+     "size:12"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "featured": true,
+   "modifierGroups": [
+    "milk",
+    "black-extras",
+    "syrup"
+   ]
+  },
+  {
+   "id": "iced-americano",
+   "categoryId": "cold",
+   "name": "Iced americano",
+   "description": "Double espresso over ice and cold water.",
+   "price": 3.1,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "iced",
+    "code": "IA",
+    "liquid": "#4A2B19",
+    "layers": [
+     "size:12"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "milk-side",
+    "black-extras"
+   ]
+  },
+  {
+   "id": "cold-brew",
+   "categoryId": "cold",
+   "name": "Cold brew",
+   "description": "Northside steeped in cold water for sixteen hours. Smooth, chocolatey and low in acidity.",
+   "price": 3.6,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "iced",
+    "code": "CB",
+    "liquid": "#2E190E",
+    "layers": [
+     "size:12"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "milk-side"
+   ]
+  },
+  {
+   "id": "iced-matcha",
+   "categoryId": "cold",
+   "name": "Iced matcha",
+   "description": "Whisked matcha over ice and cold milk.",
+   "price": 4.1,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "iced",
+    "code": "IM",
+    "liquid": "#A9BF6E",
+    "layers": [
+     "size:12"
+    ]
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "milk",
+    "syrup"
+   ]
+  },
+  {
+   "id": "orange-juice",
+   "categoryId": "cold",
+   "name": "Fresh orange juice",
+   "description": "Squeezed to order. About four oranges a glass.",
+   "price": 3.2,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "juice",
+    "code": "OJ",
+    "liquid": "#F0A63A",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": []
+  },
+  {
+   "id": "lemonade",
+   "categoryId": "cold",
+   "name": "Cloudy lemonade",
+   "description": "Lightly sparkling, made in Somerset with lemons and not much sugar. 275ml bottle.",
+   "price": 2.9,
+   "available": true,
+   "art": {
+    "type": "cup",
+    "kind": "bottle",
+    "code": "LEM",
+    "liquid": "#F1E08E",
+    "layers": [
+     "size:8"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": []
+  },
+  {
+   "id": "bacon-bap",
+   "categoryId": "breakfast",
+   "name": "Bacon bap",
+   "description": "Smoked streaky bacon in a soft white bap from the bakery down the road.",
+   "price": 4.8,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "bap",
+    "layers": [
+     "bacon",
+     "sauce:brown"
+    ]
+   },
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [],
+   "featured": true,
+   "modifierGroups": [
+    "sauce",
+    "bap-extras"
+   ]
+  },
+  {
+   "id": "sausage-muffin",
+   "categoryId": "breakfast",
+   "name": "Sausage and egg muffin",
+   "description": "Sausage patty, fried egg and cheddar in a toasted English muffin.",
+   "price": 4.95,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "muffin",
+    "layers": [
+     "sausage"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "sulphites"
+   ],
+   "dietary": [],
+   "modifierGroups": [
+    "sausage"
+   ]
+  },
+  {
+   "id": "porridge",
+   "categoryId": "breakfast",
+   "name": "Porridge",
+   "description": "Jumbo oats cooked slowly with a pinch of salt.",
+   "price": 4.2,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "bowl",
+    "layers": [
+     "porridge",
+     "top:banana"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "porridge-top",
+    "porridge-milk"
+   ]
+  },
+  {
+   "id": "granola",
+   "categoryId": "breakfast",
+   "name": "Granola pot",
+   "description": "Our honey and pecan granola, yoghurt and berry compote.",
+   "price": 4.6,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "bowl",
+    "layers": [
+     "granola"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "yoghurt"
+   ]
+  },
+  {
+   "id": "avocado-toast",
+   "categoryId": "brunch",
+   "name": "Avocado on sourdough",
+   "description": "Smashed avocado, lime, chilli flakes and toasted seeds on sourdough.",
+   "price": 7.8,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "toast",
+    "layers": [
+     "avo"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "featured": true,
+   "labels": [
+    "Brunch favourite"
+   ],
+   "modifierGroups": [
+    "bread",
+    "brunch-extras"
+   ]
+  },
+  {
+   "id": "eggs-toast",
+   "categoryId": "brunch",
+   "name": "Eggs on sourdough",
+   "description": "Two free-range eggs, cooked how you like, on buttered sourdough.",
+   "price": 6.8,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "toast",
+    "layers": [
+     "egg:p"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "egg-style",
+    "bread",
+    "brunch-extras"
+   ]
+  },
+  {
+   "id": "mushrooms-toast",
+   "categoryId": "brunch",
+   "name": "Mushrooms on toast",
+   "description": "Garlic and thyme mushrooms with crème fraîche and parsley on sourdough.",
+   "price": 7.4,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "toast",
+    "layers": [
+     "mush"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "bread",
+    "brunch-extras"
+   ]
+  },
+  {
+   "id": "big-plate",
+   "categoryId": "brunch",
+   "name": "The big plate",
+   "description": "Two eggs, bacon or halloumi, garlic mushrooms, roast tomato, beans and sourdough.",
+   "price": 10.5,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "plate",
+    "layers": [
+     "bacon",
+     "egg:p"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+   ],
+   "dietary": [],
+   "featured": true,
+   "modifierGroups": [
+    "big-protein",
+    "egg-style",
+    "bread"
+   ]
+  },
+  {
+   "id": "shakshuka",
+   "categoryId": "brunch",
+   "name": "Shakshuka",
+   "description": "Eggs baked in spiced pepper and tomato, with feta, coriander and warm flatbread.",
+   "price": 8.9,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "pan",
+    "layers": []
+   },
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "brunch-extras"
+   ]
+  },
+  {
+   "id": "ham-toastie",
+   "categoryId": "lunch",
+   "name": "Ham and cheddar toastie",
+   "description": "Honey roast ham, mature cheddar and wholegrain mustard, toasted on sourdough.",
+   "price": 6.8,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "toastie",
+    "layers": [
+     "ham"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "mustard"
+   ],
+   "dietary": [],
+   "featured": true,
+   "modifierGroups": [
+    "lunch-drink"
+   ]
+  },
+  {
+   "id": "kimchi-toastie",
+   "categoryId": "lunch",
+   "name": "Three cheese and kimchi toastie",
+   "description": "Cheddar, mozzarella and red Leicester with house kimchi.",
+   "price": 6.9,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "toastie",
+    "layers": [
+     "kimchi"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "fish"
+   ],
+   "dietary": [],
+   "modifierGroups": [
+    "lunch-drink"
+   ]
+  },
+  {
+   "id": "veg-focaccia",
+   "categoryId": "lunch",
+   "name": "Roast vegetable focaccia",
+   "description": "Roast pepper, courgette and red onion with basil pesto and mozzarella.",
+   "price": 7.2,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "focaccia",
+    "layers": []
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "lunch-drink"
+   ]
+  },
+  {
+   "id": "chicken-sandwich",
+   "categoryId": "lunch",
+   "name": "Chicken and tarragon sandwich",
+   "description": "Roast chicken, tarragon mayonnaise and little gem on seeded rye.",
+   "price": 7.4,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "sandwich",
+    "layers": []
+   },
+   "allergens": [
+    "gluten",
+    "eggs",
+    "mustard",
+    "sesame"
+   ],
+   "dietary": [],
+   "modifierGroups": [
+    "lunch-drink"
+   ]
+  },
+  {
+   "id": "soup",
+   "categoryId": "lunch",
+   "name": "Soup of the day",
+   "description": "Roast squash and sage, with a thick slice of sourdough.",
+   "price": 5.8,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "bowl",
+    "layers": [
+     "soup"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "celery"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": []
+  },
+  {
+   "id": "croissant",
+   "categoryId": "bakes",
+   "name": "Butter croissant",
+   "description": "Laminated over three days with Normandy butter.",
+   "price": 2.6,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "croissant",
+    "layers": []
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "warm"
+   ]
+  },
+  {
+   "id": "pain-au-chocolat",
+   "categoryId": "bakes",
+   "name": "Pain au chocolat",
+   "description": "Croissant dough rolled round two batons of dark chocolate.",
+   "price": 2.9,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "pain",
+    "layers": []
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "warm"
+   ]
+  },
+  {
+   "id": "almond-croissant",
+   "categoryId": "bakes",
+   "name": "Almond croissant",
+   "description": "Yesterday's croissant, filled with frangipane and baked again with flaked almonds.",
+   "price": 3.4,
+   "available": false,
+   "art": {
+    "type": "food",
+    "item": "croissant",
+    "layers": [
+     "almond"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "Sold out today"
+   ],
+   "modifierGroups": []
+  },
+  {
+   "id": "cardamom-bun",
+   "categoryId": "bakes",
+   "name": "Cardamom bun",
+   "description": "Swedish-style knot with freshly ground cardamom and pearl sugar.",
+   "price": 3.2,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "bun",
+    "layers": [
+     "cardamom"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "featured": true,
+   "labels": [
+    "Our favourite"
+   ],
+   "modifierGroups": [
+    "warm"
+   ]
+  },
+  {
+   "id": "cinnamon-bun",
+   "categoryId": "bakes",
+   "name": "Cinnamon bun",
+   "description": "Soft brioche, brown butter and cinnamon, glazed while it is warm.",
+   "price": 3.2,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "bun",
+    "layers": [
+     "cinnamon"
+    ]
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "warm"
+   ]
+  },
+  {
+   "id": "banana-bread",
+   "categoryId": "bakes",
+   "name": "Banana bread",
+   "description": "Dark, sticky and made without dairy or eggs. Toasted if you like.",
+   "price": 3.1,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "loaf",
+    "layers": []
+   },
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "warm"
+   ]
+  },
+  {
+   "id": "cookie",
+   "categoryId": "bakes",
+   "name": "Chocolate chip cookie",
+   "description": "Brown butter, dark chocolate and a pinch of sea salt.",
+   "price": 2.4,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "cookie",
+    "layers": []
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": []
+  },
+  {
+   "id": "brownie",
+   "categoryId": "bakes",
+   "name": "Gluten-free brownie",
+   "description": "Fudgy dark chocolate brownie made with ground almonds instead of flour.",
+   "price": 3.2,
+   "available": true,
+   "art": {
+    "type": "food",
+    "item": "brownie",
+    "layers": []
+   },
+   "allergens": [
+    "milk",
+    "eggs",
+    "nuts",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "modifierGroups": []
+  },
+  {
+   "id": "northside",
+   "categoryId": "beans",
+   "name": "Northside espresso blend",
+   "description": "Our house blend from Lockside Roasters: Brazil and Colombia. Milk chocolate, hazelnut, red apple.",
+   "price": 9.5,
+   "available": true,
+   "art": {
+    "type": "bag",
+    "label": "#33402C",
+    "code": "NORTHSIDE",
+    "layers": [
+     "bag:250"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "grind",
+    "bag-size"
+   ]
+  },
+  {
+   "id": "guest-filter",
+   "categoryId": "beans",
+   "name": "Guest filter: Kenya Gachatha",
+   "description": "Washed SL28 and SL34 from Nyeri, 1,800 metres. Blackcurrant, hibiscus, brown sugar.",
+   "price": 11.5,
+   "available": true,
+   "art": {
+    "type": "bag",
+    "label": "#B9732F",
+    "code": "KENYA",
+    "layers": [
+     "bag:250"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "labels": [
+    "Guest coffee"
+   ],
+   "modifierGroups": [
+    "grind",
+    "bag-size"
+   ]
+  },
+  {
+   "id": "decaf",
+   "categoryId": "beans",
+   "name": "Decaf: Colombia",
+   "description": "Decaffeinated with sugarcane, not chemicals. Caramel, orange and cocoa.",
+   "price": 9.5,
+   "available": true,
+   "art": {
+    "type": "bag",
+    "label": "#7C8A6E",
+    "code": "DECAF",
+    "layers": [
+     "bag:250"
+    ]
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "grind",
+    "bag-size"
+   ]
+  }
+ ]
+}

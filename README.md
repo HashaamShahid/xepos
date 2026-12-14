@@ -2,11 +2,12 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus three master templates, ready for review:
+**Status:** Phase 1 foundation plus four master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
 - **FOS013 Spice House**: Indian takeaway, ordering by dish number, table bookings and catering
+- **FOS063 The Coffee Club**: coffee shop, order-ahead collection, rewards card and a drinks list by cup size
 
 ## Run it
 
@@ -39,6 +40,9 @@ templates/
     data/              menu.json (69 numbered dishes), locations.json, content.json (offers, catering, story)
     pages/             page sources with a small front-matter block
     assets/            theme.css, template.js (page wiring), art.js (product artwork), images/
+  FOS063-the-coffee-club/
+    config.json        collection only, order ahead (next-day slots when closed), café header/footer
+    data/              menu.json (46 items, serving windows), media.json (photo slots), locations.json, content.json
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -96,9 +100,25 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Book a table: shared reservations module with one dinner sitting, up to 8 guests online, larger parties sent to catering.
 - Catering: party tray price list and an enquiry form (drop-off, buffet with staff, live tandoor).
 
+## The Coffee Club (FOS063)
+
+16 pages: home, food menu, drinks menu, order ahead, checkout, order confirmation and tracking, rewards, log in, account, gallery, about, find us, allergens, privacy, terms and 404. Café layout family: its own header (open status in the bar) and footer (hours, newsletter).
+
+- Hero: type a name and pick a usual. The takeaway cup redraws with barista marks for the milk, shots and syrup, and the name written on it, and "Order a…" opens that drink with those options chosen. The name is kept in this browser tab only (sessionStorage) and fills the checkout name field.
+- Today at the bar: a chart of what's served when (coffee all day, breakfast until 11:30, lunch from 12:00) with a "now" marker. After closing it shows tomorrow.
+- Serving windows are live: while the café is open, breakfast items become "Finished for today" after 11:30 and lunch shows "From 12:00".
+- Drinks menu as a price list by cup size (8oz and 12oz), with Add buttons. On phones each drink stacks into its own row.
+- Collection only (`features.delivery: false`) and order ahead (`ordering.orderAhead`): when the café is closed, pick-up slots are offered for tomorrow morning. Demo code `FIRSTCUP` takes £2 off.
+- Rewards: 10 coffee-ring stamps, "7 of 10 stamps collected", a demo member code to show at the till, rewards list and rules. Demo log-in and account (saved usual, past orders, favourites, name for the cup).
+- Christmas notice in the announcement bar with `showUntil`, plus guest coffee, milk and reusable-cup notes.
+
 ## Images
 
-Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
+Smash District, Spice House and The Coffee Club: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
+
+The Coffee Club draws cups (paper, espresso, iced, tea, juice, bottle) whose barista marks follow the options chosen, plates of food and retail bean bags.
+
+The Coffee Club's café photographs (gallery, about page) are drawn placeholders for now, each labelled "Photograph to come", with a shot brief in `data/media.json`. Swapping in licensed photos means adding a WebP set and replacing that entry; no page changes are needed.
 
 The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 

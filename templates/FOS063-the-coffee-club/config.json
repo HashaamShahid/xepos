@@ -1,0 +1,103 @@
+{
+  "templateId": "FOS063",
+  "templateName": "The Coffee Club",
+  "category": "Cafés and coffee shops",
+  "layoutFamily": "cafe",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Coffee Club",
+    "tagline": "Coffee, brunch and bakes on Gloucester Road, Bristol.",
+    "description": "Neighbourhood coffee bar and kitchen on Gloucester Road, Bristol. Espresso and filter from Lockside Roasters, brunch until three and bakes from our own oven. Order ahead and collect from the pick-up shelf.",
+    "cuisine": "Café",
+    "priceRange": "£",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0117 496 0583",
+    "telephoneHref": "+441174960583",
+    "email": "hello@thecoffeeclub.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "hoursSummary": "Mon–Fri 7–5 · Sat 8–5 · Sun 9–4",
+    "social": { "instagram": "#", "tiktok": "#", "facebook": "#" }
+  },
+  "theme": {
+    "primaryColor": "#231A15",
+    "secondaryColor": "#33402C",
+    "accentColor": "#B9732F",
+    "backgroundColor": "#ECEEE6",
+    "headingFont": "Young Serif",
+    "bodyFont": "Figtree",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Permanent+Marker&family=Young+Serif&display=swap",
+    "buttonRadius": "999px",
+    "cardRadius": "20px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": false,
+    "reservations": false,
+    "loyalty": true,
+    "giftCards": false,
+    "customerAccounts": true,
+    "appDownload": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 0,
+    "freeDeliveryOver": 0,
+    "minimumDeliveryOrder": 0,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0],
+    "prepMinutes": { "collection": 6 },
+    "slotMinutes": 10,
+    "orderAhead": true,
+    "demoDiscountCodes": { "FIRSTCUP": { "type": "fixed", "value": 2, "label": "£2 off your first order" } },
+    "loyaltyReward": { "id": "birthday-bake", "label": "Birthday bake", "rewardName": "Birthday bake", "value": 3.2 },
+    "emptyBasketText": "Pick a drink or something from the kitchen. We start making it when your pick-up time comes round.",
+    "tracking": {
+      "received": { "title": "Order in", "body": "Your order is on the ticket rail behind the bar." },
+      "accepted": { "title": "Name on the cup", "body": "A barista has picked up your order and written your name on it." },
+      "preparing": { "title": "On the bar", "body": "Shots are pulling and the milk's steaming. Anything from the kitchen is on its way up." },
+      "ready": { "title": "On the pick-up shelf", "body": "Look for your name at the end of the bar. No need to queue." },
+      "sampleOrder": {
+        "firstName": "Sam", "locationName": "Gloucester Road, Bristol",
+        "lines": [
+          { "name": "Flat white", "qty": 1, "unitPrice": 3.4, "modifiers": [{ "name": "Oat" }, { "name": "Extra shot" }] },
+          { "name": "Cardamom bun", "qty": 1, "unitPrice": 3.2, "modifiers": [] }
+        ],
+        "totals": { "subtotal": 6.6, "total": 6.6 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "named-cup",
+    "menuStyle": "price-list-by-size",
+    "headerStyle": "header-cafe",
+    "footerStyle": "footer-cafe",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Food", "href": "menu.html" },
+    { "id": "drinks", "label": "Drinks", "href": "drinks.html" },
+    { "id": "loyalty", "label": "Rewards", "href": "loyalty.html" },
+    { "id": "gallery", "label": "Gallery", "href": "gallery.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "contact", "label": "Find us", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order ahead", "href": "order.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "loyalty", "label": "Rewards", "href": "loyalty.html", "icon": "gift" }
+  ],
+  "sharedCss": ["ordering", "media"],
+  "seo": {
+    "titleSuffix": "The Coffee Club | Coffee & brunch, Gloucester Road, Bristol",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

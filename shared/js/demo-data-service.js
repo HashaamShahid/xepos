@@ -121,16 +121,19 @@ export function getOpenStatus(location, now = londonNow()) {
   return { open: false, label: tomorrow ? `Closed · opens tomorrow at ${tomorrow.open}` : 'Closed' };
 }
 
-/** Collection/delivery time slots → FoodOS order scheduling. */
-export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow() } = {}) {
+/** Collection/delivery time slots → FoodOS order scheduling.
+ *  With orderAhead, a day with no slots left offers tomorrow's instead, as '+1 07:15' (see slotLabel). */
+export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow(), orderAhead = false } = {}) {
   const prep = location.prepMinutes?.[mode] || 20;
-  const today = hoursFor(location, now.day);
-  if (!today) return [];
-  const start = Math.max(toMinutes(today.open) + prep, now.minutes + prep);
-  const first = Math.ceil(start / slotMinutes) * slotMinutes;
-  const slots = [];
-  for (let m = first; m <= toMinutes(today.close) - 10; m += slotMinutes) slots.push(fromMinutes(m));
-  return slots;
+  const day = (hours, from, prefix = '') => {
+    if (!hours) return [];
+    const first = Math.ceil(Math.max(toMinutes(hours.open) + prep, from) / slotMinutes) * slotMinutes;
+    const out = [];
+    for (let m = first; m <= toMinutes(hours.close) - 10; m += slotMinutes) out.push(prefix + fromMinutes(m));
+    return out;
+  };
+  const slots = day(hoursFor(location, now.day), now.minutes + prep);
+  return slots.length || !orderAhead ? slots : day(hoursFor(location, (now.day + 1) % 7), 0, '+1 ');
 }
 
 /* ---------- postcode & delivery zones ---------- */
