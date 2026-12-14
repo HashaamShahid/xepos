@@ -1,0 +1,105 @@
+<!--page {"id":"custom","title":"Celebration cakes to order","description":"Design a celebration cake from The Artisan in York: choose the size, sponge, filling and finish and see the price as you go. Four days' notice.","active":"custom"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow">Celebration cakes</p>
+    <h1>Design your cake</h1>
+    <p class="lede">Build it below and the price updates as you go. Send us the request and Priya will confirm the details and the deposit within a working day. Nothing is charged online.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap builder">
+    <div class="builder__main">
+      <form class="cakeform" data-cake-form novalidate>
+        <div class="error-summary" data-error-summary hidden></div>
+
+        <fieldset class="cstep">
+          <legend><span class="cstep__n" aria-hidden="true">1</span> Size</legend>
+          <div class="ropts ropts--3" data-opts="sizes"></div>
+          <div class="ropts ropts--2 cstep__sub" data-opts="tiers"></div>
+        </fieldset>
+
+        <fieldset class="cstep">
+          <legend><span class="cstep__n" aria-hidden="true">2</span> Sponge</legend>
+          <div class="swatches" data-opts="sponges"></div>
+        </fieldset>
+
+        <fieldset class="cstep">
+          <legend><span class="cstep__n" aria-hidden="true">3</span> Filling</legend>
+          <div class="swatches" data-opts="fillings"></div>
+        </fieldset>
+
+        <fieldset class="cstep">
+          <legend><span class="cstep__n" aria-hidden="true">4</span> Finish and toppings</legend>
+          <div class="ropts ropts--3" data-opts="finishes"></div>
+          <div class="checks cstep__sub" data-opts="toppings"></div>
+          <div class="field cstep__sub">
+            <label for="cake-message">Message on the cake <small class="muted">(optional)</small></label>
+            <input class="input" id="cake-message" name="message" maxlength="40" autocomplete="off" placeholder="e.g. Happy 40th, Sam">
+            <p class="field__hint" data-count-for="message"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="cstep">
+          <legend><span class="cstep__n" aria-hidden="true">5</span> Dietary needs</legend>
+          <div class="checks" data-opts="dietary"></div>
+        </fieldset>
+
+        <fieldset class="cstep">
+          <legend><span class="cstep__n" aria-hidden="true">6</span> Collection and your details</legend>
+          <div class="form-grid form-grid--2">
+            <div class="field">
+              <label for="cake-date">Collection date <em aria-hidden="true">*</em></label>
+              <input class="input" id="cake-date" name="date" type="date" data-rules="required cakeDate" data-label="a collection date">
+              <p class="field__hint" data-date-hint></p>
+            </div>
+            <div class="field">
+              <label for="cake-time">Collection time</label>
+              <select class="select" id="cake-time" name="time"><option>Morning, from opening to 11:00</option><option>Late morning, 11:00 to 13:00</option><option>Afternoon, 13:00 to close (not Sundays)</option></select>
+            </div>
+            <div class="field span-2"><label for="cake-name">Full name <em aria-hidden="true">*</em></label><input class="input" id="cake-name" name="name" autocomplete="name" data-rules="required name" data-label="your full name"></div>
+            <div class="field"><label for="cake-email">Email <em aria-hidden="true">*</em></label><input class="input" id="cake-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+            <div class="field"><label for="cake-phone">Phone <em aria-hidden="true">*</em></label><input class="input" id="cake-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" data-rules="required phone" data-label="your phone number"></div>
+            <div class="field span-2"><label for="cake-notes">Anything else? <small class="muted">(optional)</small></label><textarea class="textarea" id="cake-notes" name="notes" maxlength="500" placeholder="Colours, a theme, an allergy we should know about"></textarea></div>
+          </div>
+        </fieldset>
+
+        <div class="cakeform__send">
+          <button class="btn btn--primary btn--lg" type="submit">Send cake request</button>
+          <p class="small muted">Demo website: the request isn't sent anywhere and no deposit is taken.</p>
+        </div>
+      </form>
+
+      <div class="done" data-success hidden tabindex="-1">
+        <p class="eyebrow">Request received</p>
+        <h2 class="h3">Thanks, we've got your cake request.</h2>
+        <p data-success-detail>On the live website Priya would reply within a working day to confirm the design and take the deposit.</p>
+        <p><a class="btn btn--ghost" href="custom-orders.html">Design another cake</a></p>
+      </div>
+    </div>
+
+    <aside class="builder__aside" aria-labelledby="est-h">
+      <div class="estimate">
+        <div class="estimate__cake" data-cake-preview></div>
+        <h2 class="estimate__title" id="est-h">Your cake</h2>
+        <dl class="estimate__lines" data-cake-summary></dl>
+        <div class="estimate__total" aria-live="polite" aria-atomic="true">
+          <span>Estimate</span><strong data-cake-total>£38.00</strong>
+        </div>
+        <p class="small" data-cake-deposit></p>
+        <p class="small muted">Estimate only (sample prices). Sugar work, toppers and extra tiers are quoted separately.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--linen" aria-labelledby="cg-h">
+  <div class="wrap">
+    <h2 id="cg-h">Recent cakes</h2>
+    <ul class="cakegal" role="list">
+      <li><figure>[[img wedding sizes="(max-width: 719px) 100vw, 33vw"]]<figcaption>Three tiers, naked, with garden roses</figcaption></figure></li>
+      <li><figure>[[img flowers sizes="(max-width: 719px) 100vw, 33vw"]]<figcaption>Vanilla buttercream and fresh flowers</figcaption></figure></li>
+      <li><figure>[[img cake sizes="(max-width: 719px) 100vw, 33vw"]]<figcaption>Chocolate sponge with fresh berries</figcaption></figure></li>
+    </ul>
+  </div>
+</section>

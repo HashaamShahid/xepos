@@ -1,0 +1,28 @@
+<!--page {"id":"confirmation","title":"Order confirmed","description":"Your order from The Artisan is in. Follow it from the order book to the collection shelf.","active":"order"} -->
+<div class="wrap confirm-page">
+  <p class="eyebrow">Order confirmed</p>
+  <h1 class="h2 confirm-page__title" data-hello>Thanks! Your order is in.</h1>
+  <p class="basket__note" data-sample-note hidden>You're viewing a sample order. Place an order on this demo website to follow your own.</p>
+  <div class="confirm">
+    <section class="ticket" aria-labelledby="track-h">
+      <p class="small muted">Order number</p>
+      <p class="ticket__ref" data-ref>#1042</p>
+      <p class="ticket__where" data-where></p>
+      <h2 class="sr-only" id="track-h">Order progress</h2>
+      <p class="sr-only" aria-live="polite" data-live></p>
+      <ol class="track" data-track></ol>
+      <div class="democtl">
+        <p>Demo controls: preview other states</p>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="restart">Restart</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="cancel">Cancelled</button>
+      </div>
+    </section>
+    <section class="cblock" aria-labelledby="osum-h">
+      <h2 class="cblock__title" id="osum-h">What you ordered</h2>
+      <ul class="sum__lines" role="list" data-order-lines></ul>
+      <dl class="basket__totals"><div class="basket__total"><dt>Total paid</dt><dd data-order-total></dd></div></dl>
+      <p class="small muted">Need to change something? Call the bakery before 2pm the day before on <a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a>.</p>
+      <p class="confirm-page__cta"><a class="btn btn--primary" href="order.html">Order something else</a><a class="btn btn--ghost" href="products.html">Back to the shop</a></p>
+    </section>
+  </div>
+</div>

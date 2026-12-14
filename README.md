@@ -2,12 +2,13 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus four master templates, ready for review:
+**Status:** Phase 1 foundation plus five master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
 - **FOS013 Spice House**: Indian takeaway, ordering by dish number, table bookings and catering
 - **FOS063 The Coffee Club**: coffee shop, order-ahead collection, rewards card and a drinks list by cup size
+- **FOS069 The Artisan**: artisan bakery, order by 2pm for the next morning, product pages, gift boxes and a celebration cake builder
 
 ## Run it
 
@@ -43,6 +44,9 @@ templates/
   FOS063-the-coffee-club/
     config.json        collection only, order ahead (next-day slots when closed), café header/footer
     data/              menu.json (46 items, serving windows), media.json (photo slots), locations.json, content.json
+  FOS069-the-artisan/
+    config.json        collection only, order up to 3 baking days ahead with a 2pm cut-off, bakery header/footer
+    data/              menu.json (33 bakes with bake days), media.json (13 photos), locations.json (closed Mondays), content.json (board, cakes)
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -112,6 +116,18 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Rewards: 10 coffee-ring stamps, "7 of 10 stamps collected", a demo member code to show at the till, rewards list and rules. Demo log-in and account (saved usual, past orders, favourites, name for the cup).
 - Christmas notice in the announcement bar with `showUntil`, plus guest coffee, milk and reusable-cup notes.
 
+## The Artisan (FOS069)
+
+14 pages: home, shop (products), product details, order for collection, checkout, order confirmation and tracking, celebration cakes (custom orders), gallery, how we bake (about), visit (contact), allergens, privacy, terms and 404. Bakery layout family: its own header and footer, with the blue ticking stripe of bakers' linen as the recurring motif.
+
+- Hero: "Today's bake", a bake sheet that lists what comes out of the oven when, with sample stock counts that fall through the day and a pencil strike through anything sold out. Counts are deterministic (seeded by the bake and the date) and marked as sample. Before opening, after closing and on Mondays it shows the next baking day.
+- Order by 2pm for the next morning: `ordering.cutoff` and `ordering.aheadDays` (see the template guide). The hero counts down to the cut-off. Closed days (Monday) are skipped.
+- Bake days: each product has `bakeDays` and `outAt`. Cards show the oven time or the days it's baked, the shop can filter to "baked today", and a bread timetable shows which loaf is baked on which day. If the basket holds a bake that isn't made on the chosen collection day, the order page and checkout explain why, and checkout won't place the order until the day or the basket changes.
+- Product details page (`product.html?id=…`): photo, price (slice and whole cake), bake days, oven time, size, how long it keeps, ingredients, allergens and related bakes.
+- Gift boxes: the pastry box is "choose any six" (`selectionType: 'quantity'`, exactly six, almond croissants cost 60p more); the biscuit tin takes twelve.
+- Celebration cake builder: size, tiers, sponge, filling, finish, toppings, message and dietary needs, with a drawn cake that changes as you build it, a live estimate and a 50% deposit figure. Collection dates need four days' notice (two weeks for two tiers), never a Monday or the Christmas closure. Submits as a demo enquiry.
+- How we bake: the 22-hour sourdough and 3-day croissant drawn to scale, so the long waits look long. Christmas collection shown until 25 December (`showUntil` on the category). Demo code `FIRSTLOAF` takes £2 off.
+
 ## Images
 
 Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
@@ -119,6 +135,8 @@ Smash District and Spice House: product images are SVG illustrations generated f
 The Coffee Club: all 46 menu items have free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted in `assets/images/products/` as WebP at 480, 800 and 1200px wide (about 5.4 MB in all). Each product's `photo` entry in `data/menu.json` keeps the alt text, credit link and original Unsplash id; removing it brings back the drawing. The drawn takeaway cup stays in the homepage hero and the account page, because it shows the customer's name and barista marks.
 
 The Coffee Club's café photographs (gallery, about page) are drawn placeholders for now, each labelled "Photograph to come", with a shot brief in `data/media.json`. Swapping in licensed photos means adding a WebP set and replacing that entry; no page changes are needed.
+
+The Artisan: all 33 bakes and 13 bakehouse photographs (gallery, home, about, cakes) are free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/products/` and `assets/images/photos/` (about 7.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`.
 
 The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 

@@ -1,0 +1,48 @@
+<footer class="bftr">
+  <div class="wrap bftr__grid">
+    <div class="bftr__brand">
+      <img src="{{config.business.logo}}" alt="" width="56" height="56">
+      <p class="bftr__name">{{config.business.name}}</p>
+      <p class="bftr__tag">{{config.business.tagline}}</p>
+      <a class="btn btn--primary" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </div>
+    <div class="bftr__col">
+      <h2>The shop</h2>
+      <address>{{flagship.address.0}}<br>{{flagship.address.1}} {{flagship.address.3}}</address>
+      <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+    </div>
+    <div class="bftr__col">
+      <h2>Opening hours</h2>
+      <dl class="bftr__hours" data-hours><div><dt>Hours</dt><dd>{{config.business.hoursSummary}}</dd></div></dl>
+      <p class="small">Order by {{config.ordering.cutoff}} for the next morning.</p>
+    </div>
+    <nav class="bftr__col" aria-label="Footer">
+      <h2>Bakery</h2>
+      <ul>
+        <li><a href="products.html">Shop bread and pastry</a></li>
+        <li><a href="products.html#cat-boxes">Gift boxes</a></li>
+        <li><a href="custom-orders.html">Celebration cakes</a></li>
+        <li><a href="allergens.html">Allergens</a></li>
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+      </ul>
+    </nav>
+    <div class="bftr__col bftr__news">
+      <h2>The bake list</h2>
+      <p class="small">A short email on Thursdays: the weekend loaves, the seasonal tart and anything new from the oven.</p>
+      <form class="bftr__form" data-newsletter novalidate>
+        <div class="field"><label for="nl-email" class="sr-only">Email address</label>
+          <input class="input" id="nl-email" name="email" type="email" autocomplete="email" placeholder="Your email address" data-rules="required email" data-label="your email address"></div>
+        <button class="btn btn--sm" type="submit">Sign up</button>
+      </form>
+      <p class="small" data-success hidden tabindex="-1">You're on the list (demo: nothing was stored).</p>
+    </div>
+  </div>
+  <div class="wrap bftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). Products, prices, stock counts, reviews and business details are sample content. Photographs from Unsplash.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="allergens.html">Allergens</a></li>
+    </ul>
+  </div>
+</footer>

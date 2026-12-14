@@ -1,0 +1,1901 @@
+{
+ "sample": true,
+ "currency": "GBP",
+ "allergenKeys": {
+  "gluten": "Cereals containing gluten",
+  "milk": "Milk",
+  "eggs": "Eggs",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "soya": "Soya",
+  "sesame": "Sesame",
+  "mustard": "Mustard",
+  "celery": "Celery",
+  "sulphites": "Sulphites",
+  "fish": "Fish",
+  "crustaceans": "Crustaceans",
+  "molluscs": "Molluscs",
+  "lupin": "Lupin"
+ },
+ "dietaryKeys": {
+  "vegetarian": "Vegetarian",
+  "vegan": "Vegan",
+  "gluten-free": "Gluten-free"
+ },
+ "categories": [
+  {
+   "id": "bread",
+   "name": "Bread",
+   "short": "Bread",
+   "sortOrder": 1,
+   "blurb": "Naturally leavened, slowly risen and baked from four every morning.",
+   "cover": "country-sourdough"
+  },
+  {
+   "id": "pastries",
+   "name": "Pastries",
+   "short": "Pastries",
+   "sortOrder": 2,
+   "blurb": "Laminated by hand over three days with Normandy butter.",
+   "cover": "croissant"
+  },
+  {
+   "id": "cakes",
+   "name": "Cakes and tarts",
+   "short": "Cakes",
+   "sortOrder": 3,
+   "blurb": "By the slice, or whole with a day's notice.",
+   "cover": "carrot-cake"
+  },
+  {
+   "id": "biscuits",
+   "name": "Biscuits",
+   "short": "Biscuits",
+   "sortOrder": 4,
+   "blurb": "Baked after lunch, for the afternoon and the tin at home.",
+   "cover": "shortbread"
+  },
+  {
+   "id": "savoury",
+   "name": "Savoury",
+   "short": "Savoury",
+   "sortOrder": 5,
+   "blurb": "Out of the oven at eleven, in time for lunch.",
+   "cover": "sausage-roll"
+  },
+  {
+   "id": "boxes",
+   "name": "Gift boxes",
+   "short": "Gift boxes",
+   "sortOrder": 6,
+   "blurb": "Packed in kraft boxes tied with ticking ribbon. Add a handwritten tag.",
+   "cover": "pastry-box"
+  },
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "short": "Christmas",
+   "sortOrder": 0,
+   "showUntil": "2026-12-25",
+   "blurb": "Stollen, mince pies and panettone until Christmas Eve. Order ahead to be sure of one.",
+   "cover": "stollen"
+  }
+ ],
+ "modifierLibrary": {
+  "slice": {
+   "id": "slice",
+   "name": "Sliced or whole",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "whole",
+     "name": "Leave it whole",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "sliced",
+     "name": "Slice it for me",
+     "price": 0
+    }
+   ]
+  },
+  "loaf-size": {
+   "id": "size",
+   "name": "Loaf size",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "large",
+     "name": "Large · 900g",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "small",
+     "name": "Small · 500g",
+     "price": -1.8
+    }
+   ]
+  },
+  "cake-size": {
+   "id": "size",
+   "name": "Slice or whole",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "slice",
+     "name": "A slice",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "whole",
+     "name": "Whole cake · serves 10 to 12",
+     "price": 0
+    }
+   ]
+  },
+  "pastry-six": {
+   "id": "pastries",
+   "name": "Choose your six",
+   "required": true,
+   "minSelections": 6,
+   "maxSelections": 6,
+   "selectionType": "quantity",
+   "options": [
+    {
+     "id": "croissant",
+     "name": "Butter croissant",
+     "price": 0,
+     "maxQuantity": 6
+    },
+    {
+     "id": "pain-au-chocolat",
+     "name": "Pain au chocolat",
+     "price": 0,
+     "maxQuantity": 6
+    },
+    {
+     "id": "almond",
+     "name": "Almond croissant",
+     "price": 0.6,
+     "maxQuantity": 6
+    },
+    {
+     "id": "cinnamon",
+     "name": "Cinnamon bun",
+     "price": 0,
+     "maxQuantity": 6
+    },
+    {
+     "id": "cardamom",
+     "name": "Cardamom knot",
+     "price": 0,
+     "maxQuantity": 6
+    },
+    {
+     "id": "raisin",
+     "name": "Pain aux raisins",
+     "price": 0,
+     "maxQuantity": 6
+    }
+   ]
+  },
+  "biscuit-twelve": {
+   "id": "biscuits",
+   "name": "Fill it with twelve",
+   "required": true,
+   "minSelections": 12,
+   "maxSelections": 12,
+   "selectionType": "quantity",
+   "options": [
+    {
+     "id": "shortbread",
+     "name": "Brown butter shortbread",
+     "price": 0,
+     "maxQuantity": 12
+    },
+    {
+     "id": "oat",
+     "name": "Oat, raisin and spelt cookie",
+     "price": 0,
+     "maxQuantity": 12
+    },
+    {
+     "id": "florentine",
+     "name": "Florentine",
+     "price": 0.4,
+     "maxQuantity": 12
+    }
+   ]
+  },
+  "jam": {
+   "id": "jam",
+   "name": "Jam in the box",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "strawberry",
+     "name": "Strawberry and vanilla",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "raspberry",
+     "name": "Raspberry",
+     "price": 0
+    },
+    {
+     "id": "marmalade",
+     "name": "Seville orange marmalade",
+     "price": 0
+    }
+   ]
+  },
+  "gift-tag": {
+   "id": "tag",
+   "name": "Gift tag",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "tag",
+     "name": "Add a handwritten tag (write your message in the notes)",
+     "price": 0
+    }
+   ]
+  }
+ },
+ "products": [
+  {
+   "id": "country-sourdough",
+   "categoryId": "bread",
+   "name": "Country sourdough",
+   "description": "Our everyday white sourdough. Dark crust, open crumb and a gentle tang.",
+   "price": 4.8,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "900g",
+   "keeps": "Four days in a bread bag. Freezes well, sliced.",
+   "outAt": "07:00",
+   "featured": true,
+   "labels": [
+    "Bestseller"
+   ],
+   "story": "Made with a starter we have fed every day since 2014, stoneground flour from Yorkshire and nothing else but water and salt. Mixed on day one, left to rise slowly in the cold overnight and baked at four the next morning.",
+   "ingredients": "Wheat flour (stoneground, from Yorkshire), water, wholemeal wheat flour, sea salt.",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "loaf-size",
+    "slice"
+   ],
+   "photo": {
+    "src": "assets/images/products/country-sourdough",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A round sourdough loaf, cut open to show the crumb",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/bread-on-brown-wooden-table-yL9qjDDmmMU",
+    "unsplashId": "photo-1590301157172-7ba48dd1c2b2"
+   }
+  },
+  {
+   "id": "seeded-rye",
+   "categoryId": "bread",
+   "name": "Seeded rye",
+   "description": "Dense, dark and full of sunflower, pumpkin and linseed. Best sliced thin.",
+   "price": 5.2,
+   "available": true,
+   "bakeDays": [
+    5,
+    6
+   ],
+   "weight": "800g",
+   "keeps": "A week, wrapped. It gets better on day two.",
+   "outAt": "07:30",
+   "labels": [
+    "Fri and Sat only"
+   ],
+   "story": "One hundred per cent rye with a rye sourdough, soaked seeds and a spoonful of black treacle. Baked in a tin for two hours and rested for a day before we cut it.",
+   "ingredients": "Wholemeal rye flour, water, sunflower seeds, pumpkin seeds, linseed, sesame seeds, black treacle, sea salt.",
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "slice"
+   ],
+   "photo": {
+    "src": "assets/images/products/seeded-rye",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Slices of dark seeded rye bread",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-bread-on-black-textile-9bxJoydEv4U",
+    "unsplashId": "photo-1628809643520-7c20491d5324"
+   }
+  },
+  {
+   "id": "wholemeal",
+   "categoryId": "bread",
+   "name": "Wholemeal sourdough",
+   "description": "Half wholemeal, so nutty and a little denser than the country loaf.",
+   "price": 4.6,
+   "available": true,
+   "bakeDays": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "800g",
+   "keeps": "Four days in a bread bag.",
+   "outAt": "07:00",
+   "story": "The same long, cold rise as our country sourdough, with half the white flour swapped for wholemeal milled down the road.",
+   "ingredients": "Wholemeal wheat flour, wheat flour, water, sea salt.",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "slice"
+   ],
+   "photo": {
+    "src": "assets/images/products/wholemeal",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A wholemeal loaf on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-loaf-of-bread-on-a-wooden-surface-335ZEOIKqR8",
+    "unsplashId": "photo-1664805254685-d0a511377eee"
+   }
+  },
+  {
+   "id": "spelt-honey",
+   "categoryId": "bread",
+   "name": "Spelt and honey",
+   "description": "Soft, sweet-edged loaf made with heritage spelt and local honey.",
+   "price": 5.4,
+   "available": true,
+   "bakeDays": [
+    3,
+    5,
+    6
+   ],
+   "weight": "750g",
+   "keeps": "Three days. Lovely toasted after that.",
+   "outAt": "07:30",
+   "labels": [
+    "Wed, Fri and Sat"
+   ],
+   "story": "Spelt is an old wheat with a sweeter, nuttier taste. We add honey from hives in Ryedale and bake it in a tin so it slices neatly for toast.",
+   "ingredients": "Wholemeal spelt flour (wheat), water, honey, sea salt.",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "slice"
+   ],
+   "photo": {
+    "src": "assets/images/products/spelt-honey",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A brown tin loaf cooling in its tin",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-bread-on-silver-tray-OGm-04DGwBw",
+    "unsplashId": "photo-1593285702005-ccc93dfe7cfb"
+   }
+  },
+  {
+   "id": "olive-thyme",
+   "categoryId": "bread",
+   "name": "Olive and thyme sourdough",
+   "description": "Country sourdough folded with Kalamata olives and fresh thyme.",
+   "price": 5.6,
+   "available": true,
+   "bakeDays": [
+    5,
+    6,
+    0
+   ],
+   "weight": "850g",
+   "keeps": "Three days in a bread bag.",
+   "outAt": "08:00",
+   "labels": [
+    "Weekends"
+   ],
+   "story": "Our weekend loaf. Whole olives go in at the last fold so they stay in big, juicy pieces.",
+   "ingredients": "Wheat flour, water, Kalamata olives (olives, salt, red wine vinegar), wholemeal wheat flour, thyme, sea salt.",
+   "allergens": [
+    "gluten",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [
+    "slice"
+   ],
+   "photo": {
+    "src": "assets/images/products/olive-thyme",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A loaf studded with whole olives",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-loaf-of-bread-sitting-on-top-of-a-table-7-6a678RRRQ",
+    "unsplashId": "photo-1653550027276-4374fab58e99"
+   }
+  },
+  {
+   "id": "baguette",
+   "categoryId": "bread",
+   "name": "Baguette",
+   "description": "Thin, crackly crust. Baked twice a day so there is always a fresh one.",
+   "price": 2.4,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "250g",
+   "keeps": "Best the same day.",
+   "outAt": "07:30 and 11:30",
+   "story": "A poolish made the night before gives the crumb its creamy colour and flavour. Out at half seven and again at half eleven for lunch.",
+   "ingredients": "Wheat flour, water, sea salt, yeast.",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/baguette",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A single baguette on a dark counter",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-loaf-of-bread-sitting-on-top-of-a-black-counter-dY8F7ZlZvYU",
+    "unsplashId": "photo-1691862469586-9c7c183b27b7"
+   }
+  },
+  {
+   "id": "focaccia",
+   "categoryId": "bread",
+   "name": "Rosemary focaccia",
+   "description": "A thick slab of olive-oil focaccia with rosemary and flaky salt.",
+   "price": 4.2,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "About 500g",
+   "keeps": "Best the same day. Warm it through the next.",
+   "outAt": "10:00",
+   "featured": true,
+   "story": "A very wet dough, folded four times and left to bubble in olive oil before it is dimpled and baked.",
+   "ingredients": "Wheat flour, water, extra virgin olive oil, rosemary, sea salt, yeast.",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/focaccia",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Rosemary focaccia cut into squares on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/freshly-baked-focaccia-bread-with-rosemary-on-a-wooden-board-c530QV4mDE4",
+    "unsplashId": "photo-1767065886275-2a8ff2eaa13a"
+   }
+  },
+  {
+   "id": "brioche",
+   "categoryId": "bread",
+   "name": "Brioche loaf",
+   "description": "Rich, buttery and pillowy. Makes the best French toast you will ever have.",
+   "price": 5.2,
+   "available": true,
+   "bakeDays": [
+    6,
+    0
+   ],
+   "weight": "600g",
+   "keeps": "Three days, wrapped.",
+   "outAt": "08:00",
+   "labels": [
+    "Sat and Sun"
+   ],
+   "story": "Made with free-range eggs and more butter than we like to admit, rested overnight and plaited by hand.",
+   "ingredients": "Wheat flour, butter (milk), free-range eggs, sugar, milk, yeast, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "slice"
+   ],
+   "photo": {
+    "src": "assets/images/products/brioche",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A golden brioche loaf on white paper",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/bread-on-white-tissue-paper-BjJxLSr23oc",
+    "unsplashId": "photo-1620921568790-c1cf8984624c"
+   }
+  },
+  {
+   "id": "croissant",
+   "categoryId": "pastries",
+   "name": "Butter croissant",
+   "description": "Shatters when you bite it. Three days in the making.",
+   "price": 2.7,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "80g",
+   "keeps": "Best the same day. Five minutes in a hot oven tomorrow.",
+   "outAt": "07:30",
+   "featured": true,
+   "story": "Laminated over three days with Normandy butter. The dough is folded with a sheet of butter three times, rested in the cold between each, and shaped by hand at three in the morning.",
+   "ingredients": "Wheat flour, butter (milk), water, sugar, free-range egg, yeast, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/croissant",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A butter croissant on a white surface",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-croissant-sitting-on-top-of-a-white-surface-VzUE5RtCuBA",
+    "unsplashId": "photo-1691480162735-9b91238080f6"
+   }
+  },
+  {
+   "id": "pain-au-chocolat",
+   "categoryId": "pastries",
+   "name": "Pain au chocolat",
+   "description": "Croissant dough rolled around two batons of dark chocolate.",
+   "price": 3,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "90g",
+   "keeps": "Best the same day.",
+   "outAt": "07:30",
+   "story": "Laminated over three days with Normandy butter. Two batons of 55% dark chocolate in every one, so there is chocolate in every bite.",
+   "ingredients": "Wheat flour, butter (milk), dark chocolate (cocoa mass, sugar, cocoa butter, soya lecithin), water, sugar, free-range egg, yeast, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/pain-au-chocolat",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Pains au chocolat on baking paper",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-bread-on-white-paper-t7jTtJ9iyUE",
+    "unsplashId": "photo-1613929231151-d7571591259e"
+   }
+  },
+  {
+   "id": "almond-croissant",
+   "categoryId": "pastries",
+   "name": "Almond croissant",
+   "description": "Yesterday's croissant, filled with frangipane and baked again.",
+   "price": 3.4,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "120g",
+   "keeps": "Two days.",
+   "outAt": "08:30",
+   "labels": [],
+   "story": "The best way to use a croissant from the day before: soaked in syrup, filled with almond cream, topped with flaked almonds and baked until golden.",
+   "ingredients": "Croissant (wheat flour, butter (milk), egg), ground almonds, sugar, butter, free-range egg, flaked almonds, icing sugar.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/almond-croissant",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Almond croissants dusted with icing sugar",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-and-white-bread-on-white-textile-5HC8MhpE7dA",
+    "unsplashId": "photo-1625425404751-19b16c027511"
+   }
+  },
+  {
+   "id": "cinnamon-bun",
+   "categoryId": "pastries",
+   "name": "Cinnamon bun",
+   "description": "Swirled with brown sugar and cinnamon butter, glazed while warm.",
+   "price": 3.2,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "110g",
+   "keeps": "Best the same day.",
+   "outAt": "11:00",
+   "featured": true,
+   "labels": [
+    "Out at 11"
+   ],
+   "story": "Made from our brioche dough, rolled with cinnamon butter and baked in a tray so the sides stay soft.",
+   "ingredients": "Wheat flour, butter (milk), brown sugar, free-range egg, milk, cinnamon, yeast, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/cinnamon-bun",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A tray of glazed cinnamon buns",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-bread-on-silver-foil-V6LEV6CBVLw",
+    "unsplashId": "photo-1609126979532-0f514232d1a8"
+   }
+  },
+  {
+   "id": "cardamom-knot",
+   "categoryId": "pastries",
+   "name": "Cardamom knot",
+   "description": "Swedish-style knot with freshly ground cardamom and pearl sugar.",
+   "price": 3.2,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "100g",
+   "keeps": "Best the same day.",
+   "outAt": "09:00",
+   "story": "We grind the cardamom pods every morning. The dough is twisted and tied by hand, which is why no two look the same.",
+   "ingredients": "Wheat flour, butter (milk), sugar, milk, free-range egg, cardamom, pearl sugar, yeast, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/cardamom-knot",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A twisted cardamom knot on a white plate",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-white-plate-topped-with-pastries-on-top-of-a-wooden-table-M5XHo05kO78",
+    "unsplashId": "photo-1633785587635-a5c1df91fa90"
+   }
+  },
+  {
+   "id": "pain-aux-raisins",
+   "categoryId": "pastries",
+   "name": "Pain aux raisins",
+   "description": "Croissant dough spiralled with custard and rum-soaked raisins.",
+   "price": 3,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "110g",
+   "keeps": "Best the same day.",
+   "outAt": "08:00",
+   "story": "Laminated over three days with Normandy butter. Rolled with vanilla custard and raisins soaked overnight in dark rum.",
+   "ingredients": "Wheat flour, butter (milk), raisins, milk, sugar, free-range egg, dark rum, vanilla, yeast, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/pain-aux-raisins",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A spiralled pain aux raisins",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-snail-on-a-wood-surface--mnEtr6BJOw",
+    "unsplashId": "photo-1663009965822-9568f35d0648"
+   }
+  },
+  {
+   "id": "lemon-drizzle",
+   "categoryId": "cakes",
+   "name": "Lemon drizzle",
+   "description": "Sharp lemon syrup soaked into a soft loaf, with a crunchy sugar top.",
+   "price": 3.4,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "Whole loaf about 800g",
+   "keeps": "Four days in a tin.",
+   "outAt": "10:00",
+   "story": "Unwaxed Sicilian lemons, zest in the sponge and juice in the drizzle, poured over while the cake is still hot.",
+   "ingredients": "Butter (milk), sugar, free-range eggs, wheat flour, lemons, baking powder.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Slice or whole",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "slice",
+       "name": "A slice",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "whole",
+       "name": "Whole cake · serves 10 to 12",
+       "price": 16.6
+      }
+     ]
+    }
+   ],
+   "wholePrice": 20,
+   "photo": {
+    "src": "assets/images/products/lemon-drizzle",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "An iced lemon drizzle loaf with lemons",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/barked-bread-with-lemon-fruit-and-cream--Qe0rpF2ThY",
+    "unsplashId": "photo-1534353875273-b5887cc1abf5"
+   }
+  },
+  {
+   "id": "carrot-cake",
+   "categoryId": "cakes",
+   "name": "Carrot cake",
+   "description": "Spiced sponge with walnuts and a thick layer of cream cheese icing.",
+   "price": 3.8,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "Whole 8 inch cake",
+   "keeps": "Three days in the fridge.",
+   "outAt": "10:30",
+   "story": "Three layers of spiced carrot sponge, toasted walnuts and orange zest, with mascarpone and cream cheese icing.",
+   "ingredients": "Carrots, sugar, wheat flour, rapeseed oil, free-range eggs, cream cheese (milk), walnuts, mascarpone (milk), butter, orange, spices.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Slice or whole",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "slice",
+       "name": "A slice",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "whole",
+       "name": "Whole cake · serves 10 to 12",
+       "price": 28.2
+      }
+     ]
+    }
+   ],
+   "wholePrice": 32,
+   "photo": {
+    "src": "assets/images/products/carrot-cake",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Layers of carrot cake with cream cheese icing",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-and-white-cake-on-white-paper-N4b3Q1mfPWU",
+    "unsplashId": "photo-1593855499713-52d4a946e4c3"
+   }
+  },
+  {
+   "id": "bakewell",
+   "categoryId": "cakes",
+   "name": "Bakewell tart",
+   "description": "Almond frangipane over our own raspberry jam, in buttery shortcrust.",
+   "price": 3.6,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "Whole 9 inch tart",
+   "keeps": "Three days.",
+   "outAt": "11:00",
+   "featured": true,
+   "story": "We make the raspberry jam in summer and keep it for this tart. Finished with flaked almonds, not icing.",
+   "ingredients": "Ground almonds, butter (milk), sugar, free-range eggs, wheat flour, raspberries, flaked almonds.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Slice or whole",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "slice",
+       "name": "A slice",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "whole",
+       "name": "Whole cake · serves 10 to 12",
+       "price": 24.4
+      }
+     ]
+    }
+   ],
+   "wholePrice": 28,
+   "photo": {
+    "src": "assets/images/products/bakewell",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "An almond tart on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-muffin-sitting-on-top-of-a-wooden-cutting-board--Xqjo13atiU",
+    "unsplashId": "photo-1682991116592-5e2a45c29633"
+   }
+  },
+  {
+   "id": "pear-tart",
+   "categoryId": "cakes",
+   "name": "Pear and frangipane tart",
+   "description": "This month's fruit tart: poached Conference pears on almond cream.",
+   "price": 4.2,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "Whole 9 inch tart",
+   "keeps": "Two days in the fridge.",
+   "outAt": "11:00",
+   "labels": [
+    "This month"
+   ],
+   "story": "The fruit changes with the season. In December it is Conference pears from Kent, poached in vanilla syrup.",
+   "ingredients": "Pears, ground almonds, butter (milk), sugar, free-range eggs, wheat flour, vanilla, apricot glaze.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Slice or whole",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "slice",
+       "name": "A slice",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "whole",
+       "name": "Whole cake · serves 10 to 12",
+       "price": 25.8
+      }
+     ]
+    }
+   ],
+   "wholePrice": 30,
+   "photo": {
+    "src": "assets/images/products/pear-tart",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A pear tart seen from above",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/dessert-on-white-ceramic-plate-j1LB02bxqQ0",
+    "unsplashId": "photo-1512398050999-49576a8dac80"
+   }
+  },
+  {
+   "id": "brownie",
+   "categoryId": "cakes",
+   "name": "Chocolate and hazelnut brownie",
+   "description": "Fudgy, crackly-topped and made without wheat flour.",
+   "price": 3.2,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "90g",
+   "keeps": "Five days in a tin.",
+   "outAt": "10:00",
+   "story": "Seventy per cent dark chocolate, roasted hazelnuts and ground almonds in place of flour, so it happens to be gluten-free.",
+   "ingredients": "Dark chocolate (cocoa mass, sugar, cocoa butter, soya lecithin), butter (milk), sugar, free-range eggs, ground almonds, hazelnuts, cocoa.",
+   "allergens": [
+    "milk",
+    "eggs",
+    "nuts",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/brownie",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A stack of chocolate brownies",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-cookies-on-white-table-S2KGqxh-10E",
+    "unsplashId": "photo-1605190557072-1fe6a230ee65"
+   }
+  },
+  {
+   "id": "basque-cheesecake",
+   "categoryId": "cakes",
+   "name": "Basque cheesecake",
+   "description": "Burnt on top, barely set in the middle. No base.",
+   "price": 4.5,
+   "available": true,
+   "bakeDays": [
+    5,
+    6,
+    0
+   ],
+   "weight": "Whole 7 inch cake",
+   "keeps": "Three days in the fridge.",
+   "outAt": "12:00",
+   "labels": [
+    "Weekends"
+   ],
+   "story": "Baked hot and fast so the outside caramelises and the centre stays creamy. Made without flour or a biscuit base.",
+   "ingredients": "Cream cheese (milk), sugar, free-range eggs, double cream (milk), cornflour.",
+   "allergens": [
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Slice or whole",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "slice",
+       "name": "A slice",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "whole",
+       "name": "Whole cake · serves 10 to 12",
+       "price": 29.5
+      }
+     ]
+    }
+   ],
+   "wholePrice": 34,
+   "photo": {
+    "src": "assets/images/products/basque-cheesecake",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A burnt Basque cheesecake",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-cake-sitting-on-top-of-a-blue-plate-I6TwXw29CyU",
+    "unsplashId": "photo-1631582148193-9eaa2ec65883"
+   }
+  },
+  {
+   "id": "shortbread",
+   "categoryId": "biscuits",
+   "name": "Brown butter shortbread",
+   "description": "Short, sandy and deeply buttery, with a sprinkle of sea salt.",
+   "price": 1.8,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "50g",
+   "keeps": "Two weeks in a tin.",
+   "outAt": "13:00",
+   "story": "We brown the butter first for a toffee-like flavour, then chill it back to solid before mixing.",
+   "ingredients": "Wheat flour, butter (milk), sugar, rice flour, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/shortbread",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Pieces of shortbread on a tray",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/moist-cake-ji2lfHjp6Us",
+    "unsplashId": "photo-1573829832525-f4189bd2a47d"
+   }
+  },
+  {
+   "id": "oat-cookie",
+   "categoryId": "biscuits",
+   "name": "Oat, raisin and spelt cookie",
+   "description": "Chewy middle, crisp edges, plenty of raisins.",
+   "price": 2.2,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "70g",
+   "keeps": "A week in a tin.",
+   "outAt": "13:00",
+   "story": "Jumbo oats, wholemeal spelt and raisins soaked in tea, baked from frozen so they hold their shape.",
+   "ingredients": "Jumbo oats, butter (milk), brown sugar, wholemeal spelt flour (wheat), raisins, free-range egg, cinnamon, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/oat-cookie",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "An oat cookie on crumpled paper",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-cookie-on-white-textile-W1Q6TAotxfY",
+    "unsplashId": "photo-1607114910421-a7c2b982d497"
+   }
+  },
+  {
+   "id": "florentines",
+   "categoryId": "biscuits",
+   "name": "Florentines, bag of four",
+   "description": "Lacy almond and candied peel biscuits, dipped in dark chocolate.",
+   "price": 4.5,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "120g bag",
+   "keeps": "Two weeks.",
+   "outAt": "13:00",
+   "story": "Made without flour: flaked almonds, candied orange and cherries set in caramel, then dipped in dark chocolate.",
+   "ingredients": "Flaked almonds, sugar, butter (milk), cream, candied orange peel, glacé cherries, dark chocolate (soya lecithin), honey.",
+   "allergens": [
+    "milk",
+    "nuts",
+    "soya",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/florentines",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A stack of biscuits on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-cookies-on-brown-wooden-chopping-board-zFZjgmkSH7g",
+    "unsplashId": "photo-1605010082636-055a2de5ff60"
+   }
+  },
+  {
+   "id": "sausage-roll",
+   "categoryId": "savoury",
+   "name": "Sausage roll",
+   "description": "Free-range pork, fennel and black pepper in rough puff pastry.",
+   "price": 3.6,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "160g",
+   "keeps": "Best the same day. Reheat for ten minutes.",
+   "outAt": "11:00",
+   "featured": true,
+   "labels": [
+    "Out at 11"
+   ],
+   "story": "Pork from a farm in the Yorkshire Wolds, seasoned with toasted fennel seeds and wrapped in our all-butter rough puff.",
+   "ingredients": "Free-range pork, wheat flour, butter (milk), onion, breadcrumbs (wheat), fennel seeds, black pepper, free-range egg, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/sausage-roll",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Sausage rolls in flaky pastry",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-close-up-of-some-food-on-a-table-FTFOrun21UA",
+    "unsplashId": "photo-1673960782730-ab13fc062d6d"
+   }
+  },
+  {
+   "id": "cheese-scroll",
+   "categoryId": "savoury",
+   "name": "Cheese and onion scroll",
+   "description": "Brioche rolled with mature Cheddar and slow-cooked onions.",
+   "price": 3.4,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "130g",
+   "keeps": "Best the same day.",
+   "outAt": "11:00",
+   "story": "Yorkshire Cheddar and onions cooked down for an hour, rolled into our brioche dough and baked until the cheese crisps at the edges.",
+   "ingredients": "Wheat flour, mature Cheddar (milk), onions, butter (milk), free-range egg, milk, sugar, yeast, mustard, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/cheese-scroll",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Melted cheese pulling from a baked pastry",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-slice-of-pizza-being-lifted-from-a-plate-AJM1jhasGiA",
+    "unsplashId": "photo-1641848392543-83bbc1ca23a0"
+   }
+  },
+  {
+   "id": "spinach-feta",
+   "categoryId": "savoury",
+   "name": "Spinach and feta swirl",
+   "description": "Flaky filo coiled round spinach, feta, dill and lemon.",
+   "price": 4.4,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "180g",
+   "keeps": "Best the same day.",
+   "outAt": "11:30",
+   "story": "Hand-stretched filo, brushed with butter and wrapped round a filling of spinach, feta, spring onion and dill.",
+   "ingredients": "Spinach, wheat flour, feta (milk), butter (milk), free-range egg, spring onion, dill, lemon, nigella seeds.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/spinach-feta",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Savoury pastry swirls on a wire rack",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/baked-buns-on-round-wire-tray-Gwmz82WzD8w",
+    "unsplashId": "photo-1549203386-9d4394c8a2fe"
+   }
+  },
+  {
+   "id": "pastry-box",
+   "categoryId": "boxes",
+   "name": "Pastry box of six",
+   "description": "Pick any six pastries. Packed in our kraft box with a ribbon.",
+   "price": 16.5,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "Box of six",
+   "keeps": "Best the same day.",
+   "outAt": "07:30",
+   "featured": true,
+   "labels": [
+    "Pick your own"
+   ],
+   "story": "A good thing to bring to work, to a friend's house or to bed. Choose any mix of six and we pack it in a box tied with ticking ribbon.",
+   "ingredients": "See each pastry for ingredients.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts",
+    "soya",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "pastry-six",
+    "gift-tag"
+   ],
+   "photo": {
+    "src": "assets/images/products/pastry-box",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A box of assorted pastries",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-plate-of-food-on-a-brown-table-rHe3FNnN6x0",
+    "unsplashId": "photo-1737700088869-66f1615d6c9a"
+   }
+  },
+  {
+   "id": "breakfast-box",
+   "categoryId": "boxes",
+   "name": "Weekend breakfast box",
+   "description": "A country sourdough, four pastries, a jar of jam and Yorkshire butter.",
+   "price": 24,
+   "available": true,
+   "bakeDays": [
+    6,
+    0
+   ],
+   "weight": "Feeds two to four",
+   "keeps": "Bread four days; pastries best the same day.",
+   "outAt": "07:30",
+   "labels": [
+    "Sat and Sun"
+   ],
+   "story": "Everything for a slow weekend breakfast: our country sourdough, two croissants, two pains au chocolat, a jar of our jam and salted butter from a dairy in Wensleydale.",
+   "ingredients": "See each item. Butter contains milk.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "jam",
+    "gift-tag"
+   ],
+   "photo": {
+    "src": "assets/images/products/breakfast-box",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Croissants with jam and coffee for breakfast",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/bread-on-white-ceramic-plate-ZZFCtK_ucb0",
+    "unsplashId": "photo-1611134912064-18540bfe8635"
+   }
+  },
+  {
+   "id": "biscuit-tin",
+   "categoryId": "boxes",
+   "name": "Biscuit tin",
+   "description": "A tin of twelve biscuits, your choice of mix. The tin is yours to keep.",
+   "price": 18,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "weight": "Twelve biscuits",
+   "keeps": "Two weeks.",
+   "outAt": "13:00",
+   "labels": [
+    "Posts well"
+   ],
+   "story": "Our printed tin filled with any mix of shortbread, oat cookies and florentines. Bring the tin back for a refill and save a pound.",
+   "ingredients": "See each biscuit.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts",
+    "soya",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "biscuit-twelve",
+    "gift-tag"
+   ],
+   "photo": {
+    "src": "assets/images/products/biscuit-tin",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A tin full of cookies",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-chocolate-ice-cream-on-black-plastic-container-vYfFX_Nt_68",
+    "unsplashId": "photo-1626945563545-3c66d169c134"
+   }
+  },
+  {
+   "id": "stollen",
+   "categoryId": "christmas",
+   "name": "Stollen",
+   "description": "Fruit-studded sweet bread with a log of homemade marzipan, under a snowfall of sugar.",
+   "price": 14,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "weight": "750g",
+   "keeps": "Three weeks, wrapped. It improves.",
+   "outAt": "10:00",
+   "featured": true,
+   "story": "Fruit soaked in rum for a month, our own marzipan and a thick coat of butter and icing sugar once it leaves the oven.",
+   "ingredients": "Wheat flour, raisins, butter (milk), marzipan (almonds, sugar), candied peel, milk, sugar, rum, free-range egg, yeast, spices.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "gift-tag"
+   ],
+   "photo": {
+    "src": "assets/images/products/stollen",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A sliced stollen dusted with icing sugar",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-slice-of-cake-with-a-slice-taken-out-JEU-BWyS1ug",
+    "unsplashId": "photo-1664551654211-cc94bfb02c8b"
+   }
+  },
+  {
+   "id": "mince-pies",
+   "categoryId": "christmas",
+   "name": "Mince pies, box of six",
+   "description": "All-butter pastry and mincemeat we make in October.",
+   "price": 12,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "weight": "Box of six",
+   "keeps": "Five days in a tin. Warm them up.",
+   "outAt": "09:30",
+   "story": "Apples, vine fruits, citrus and brandy, left to mature for two months. Made with vegetable suet, so they are vegetarian.",
+   "ingredients": "Wheat flour, butter (milk), mincemeat (apple, raisins, currants, sugar, vegetable suet, brandy, citrus peel, spices), free-range egg, sugar.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "gift-tag"
+   ],
+   "photo": {
+    "src": "assets/images/products/mince-pies",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Star-topped mince pies on a cooling rack",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-cooling-rack-filled-with-star-shaped-pastries-g2d4HtJv2rc",
+    "unsplashId": "photo-1734542704765-ed4ce761481d"
+   }
+  },
+  {
+   "id": "panettone",
+   "categoryId": "christmas",
+   "name": "Panettone",
+   "description": "Tall, feather-light and naturally leavened over three days.",
+   "price": 22,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "labels": [
+    "Christmas",
+    "Limited"
+   ],
+   "weight": "1kg",
+   "keeps": "Four weeks, sealed.",
+   "outAt": "12:00",
+   "story": "Made with a sweet starter, fed three times a day for a week, plus orange, lemon and Valrhona chocolate. We hang them upside down to cool.",
+   "ingredients": "Wheat flour, butter (milk), sugar, free-range egg yolks, candied orange and lemon, dark chocolate (soya lecithin), honey, vanilla, sea salt.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "gift-tag"
+   ],
+   "photo": {
+    "src": "assets/images/products/panettone",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A panettone cut open",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-piece-of-bread-OdI_odNTX5g",
+    "unsplashId": "photo-1636394849426-39501364873c"
+   }
+  },
+  {
+   "id": "christmas-box",
+   "categoryId": "christmas",
+   "name": "Christmas box",
+   "description": "A stollen, six mince pies and a bag of florentines, ribboned and ready to give.",
+   "price": 38,
+   "available": true,
+   "bakeDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "labels": [
+    "Christmas",
+    "Gift"
+   ],
+   "weight": "Gift box",
+   "keeps": "Two weeks.",
+   "outAt": "10:00",
+   "story": "Our three Christmas favourites in one kraft box. Add a handwritten tag and we will tuck it under the ribbon.",
+   "ingredients": "See each item.",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts",
+    "soya",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "modifierGroups": [
+    "gift-tag"
+   ],
+   "photo": {
+    "src": "assets/images/products/christmas-box",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A kraft gift box of Christmas bakes",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/gingerbread-cookies-and-assorted-treats-in-a-box-W3OJVmnbneE",
+    "unsplashId": "photo-1766512437476-448330cc1981"
+   }
+  }
+ ],
+ "photoNote": "Product photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/products/<id>-<width>.webp."
+}

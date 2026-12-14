@@ -1,0 +1,116 @@
+<!--page {"id":"home","title":"Sourdough, pastry and cakes on Fossgate","description":"The Artisan, a sourdough bakery on Fossgate, York. See what's out of the oven today, order by 2pm for the next morning and collect from the shop.","active":"home","bodyClass":"is-home","jsonld":true} -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Bakehouse · Fossgate, York · since 2014</p>
+      <h1 id="hero-h">Baked from four.<br><span>Sold by the afternoon.</span></h1>
+      <p class="lede">Sourdough with a long, cold rise, pastries laminated over three days and cakes by the slice. Order by 2pm and we'll bake it for you the next morning.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary btn--lg" href="order.html">Order for collection</a>
+        <a class="btn btn--ghost btn--lg" href="products.html">Shop now</a>
+      </div>
+      <p class="cutoff" data-cutoff></p>
+    </div>
+
+    <section class="board" aria-labelledby="board-h" data-board>
+      <header class="board__head">
+        <h2 class="board__title" id="board-h" data-board-title>Today's bake</h2>
+        <p class="board__date" data-board-date></p>
+      </header>
+      <ol class="board__list" role="list" data-board-list></ol>
+      <p class="board__foot"><span data-board-updated></span> <span class="board__sample">Sample stock counts</span></p>
+    </section>
+  </div>
+</section>
+
+<section class="section collections" aria-labelledby="col-h">
+  <div class="wrap">
+    <div class="shead">
+      <h2 id="col-h">The collections</h2>
+      <a class="link" href="products.html">Shop everything</a>
+    </div>
+    <ul class="coltiles" role="list" data-collections></ul>
+  </div>
+</section>
+
+<section class="section section--linen" aria-labelledby="feat-h">
+  <div class="wrap">
+    <div class="shead">
+      <h2 id="feat-h">What people come back for</h2>
+      <a class="link" href="order.html">Order for collection</a>
+    </div>
+    <div class="pgrid" data-featured></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="tt-h">
+  <div class="wrap timetable-wrap">
+    <div>
+      <p class="eyebrow">The bread week</p>
+      <h2 id="tt-h">Which loaf, which day</h2>
+      <p class="lede">Some breads take two days and an oven to themselves, so we bake them once a week. The country loaf and baguettes are here every day we're open.</p>
+      <p><a class="link" href="products.html#cat-bread">See all the bread</a></p>
+    </div>
+    <div class="table-scroll" data-timetable tabindex="0" role="region" aria-label="Bread timetable, scrolls sideways"></div>
+  </div>
+</section>
+
+<section class="section section--blue cakes-teaser" aria-labelledby="cake-h">
+  <div class="wrap cakes-teaser__grid">
+    <div class="cakes-teaser__photo">[[img cake sizes="(max-width: 899px) 100vw, 50vw" class="cover"]]</div>
+    <div>
+      <p class="eyebrow">Celebration cakes</p>
+      <h2 id="cake-h">Your cake, built to order</h2>
+      <p>Choose the size, sponge, filling and finish, and see the price as you go. Birthdays, christenings and small weddings, with four days' notice.</p>
+      <ul class="ticks" role="list">
+        <li>From £38 for a 6 inch cake that serves 8 to 10</li>
+        <li>Vegan and gluten-free sponges</li>
+        <li>Fresh flowers, berries and your message piped on top</li>
+      </ul>
+      <a class="btn btn--light" href="custom-orders.html">Design your cake</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="box-h">
+  <div class="wrap boxes">
+    <div class="boxes__copy">
+      <p class="eyebrow">Gift boxes</p>
+      <h2 id="box-h">Pick six, tied with ribbon</h2>
+      <p>Choose any mix of six pastries and we pack them in a kraft box tied with our ticking ribbon. Add a handwritten tag for someone else.</p>
+      <button class="btn btn--primary" type="button" data-order-product="pastry-box">Fill a pastry box</button>
+    </div>
+    <div class="pgrid pgrid--3" data-boxes></div>
+  </div>
+</section>
+
+<section class="section section--linen" aria-labelledby="proc-h">
+  <div class="wrap">
+    <div class="shead">
+      <div><p class="eyebrow">How long it takes</p><h2 id="proc-h">Twenty-two hours for a loaf</h2></div>
+      <a class="link" href="about.html#process">How we bake</a>
+    </div>
+    <div class="process" data-process="sourdough"></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rev-h">
+  <div class="wrap">
+    <h2 id="rev-h">What customers say</h2>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<section class="section section--tight visit" aria-labelledby="visit-h">
+  <div class="wrap visit__grid">
+    <div class="visit__photo">[[img interior sizes="(max-width: 899px) 100vw, 50vw" class="cover"]]</div>
+    <div>
+      <h2 id="visit-h">Come to the shop</h2>
+      <address>{{flagship.address.0}}, {{flagship.address.1}} {{flagship.address.3}}</address>
+      <p class="visit__status" data-open-status></p>
+      <dl class="hours" data-hours></dl>
+      <p class="small muted">{{flagship.note}}</p>
+      <a class="btn btn--ghost" href="contact.html">Directions and parking</a>
+    </div>
+  </div>
+</section>

@@ -67,7 +67,7 @@ function restaurantJsonLd(config, locations) {
     priceRange: config.business.priceRange || '££',
     ...(config.features?.reservations ? { acceptsReservations: 'True' } : {}),
     address: { '@type': 'PostalAddress', streetAddress: l.address.slice(0, -2).join(', '), addressLocality: l.city, postalCode: l.address.at(-1), addressCountry: 'GB' },
-    openingHoursSpecification: l.hours.map((h) => ({
+    openingHoursSpecification: l.hours.filter((h) => !h.closed).map((h) => ({
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: h.dayIndexes.map((d) => ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][d]),
       opens: h.open, closes: h.close

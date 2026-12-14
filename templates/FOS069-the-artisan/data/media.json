@@ -1,0 +1,255 @@
+{
+ "note": "Photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/photos/<id>-<width>.webp. Captions are sample copy.",
+ "media": [
+  {
+   "id": "hero",
+   "src": "assets/images/photos/g-hero",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Crusty sourdough loaves piled together",
+   "caption": "Country, wholemeal and seeded loaves from the first bake",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/brown-bread-on-brown-wooden-table-e7EzJaMqvQY",
+   "tags": [
+    "Bread"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "shelves",
+   "src": "assets/images/photos/g-shelves",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Loaves on bakery shelves",
+   "caption": "The bread wall at half seven, before the first queue",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/grilled-meat-on-black-grill-2-U0A2tNYhM",
+   "tags": [
+    "The shop"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "interior",
+   "src": "assets/images/photos/g-interior",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Shelves of bread inside a bakery",
+   "caption": "The counter, with the morning's pastries under glass",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-bakery-filled-with-lots-of-different-types-of-bread-586PLCuMXeo",
+   "tags": [
+    "The shop"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "shaping",
+   "src": "assets/images/photos/g-shaping",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Hands shaping a ball of dough on a floured bench",
+   "caption": "Pre-shaping the country dough on a floured bench at seven in the evening",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-person-kneading-a-ball-of-dough-on-top-of-a-table-2uiZDQYTHBM",
+   "tags": [
+    "The bakehouse"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "oven",
+   "src": "assets/images/photos/g-oven",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A baker in front of a glowing deck oven",
+   "caption": "The deck oven at four in the morning, loaded and steaming",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/man-in-white-dress-shirt-standing-in-front-of-brown-wooden-shelf-RndRFJ1v1kk",
+   "tags": [
+    "The bakehouse"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "scoring",
+   "src": "assets/images/photos/g-scoring",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A scored loaf in its tin, ready for the oven",
+   "caption": "A tin loaf scored and dusted, ready to go in",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/loaf-of-bread-in-a-baking-tin-S1zuQ6P28dU",
+   "tags": [
+    "The bakehouse",
+    "Bread"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "lamination",
+   "src": "assets/images/photos/g-lamination",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Shaped croissants on a tray, ready to prove",
+   "caption": "Croissants shaped at three and proving on the tray",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-person-in-a-kitchen-preparing-food-with-chopsticks-pvS41lbngd8",
+   "tags": [
+    "The bakehouse",
+    "Pastry"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "cooling",
+   "src": "assets/images/photos/g-cooling",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Loaves cooling on a wire rack",
+   "caption": "Loaves cooling on the rack: they keep baking for another half hour",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/brown-bread-on-white-and-black-checkered-textile-jx5zD9g2gps",
+   "tags": [
+    "Bread"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "window",
+   "src": "assets/images/photos/g-window",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Looking into a bakery counter",
+   "caption": "Choosing at the counter on a Saturday morning",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-woman-standing-in-front-of-a-bakery-window--D4l5GuNky4",
+   "tags": [
+    "The shop"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "starter",
+   "src": "assets/images/photos/g-starter",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A jar of bubbling sourdough starter",
+   "caption": "The starter, fed every day since 2014",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/white-and-brown-mushroom-on-white-and-black-textile-hj3RdBulUL4",
+   "tags": [
+    "The bakehouse",
+    "Bread"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "cake",
+   "src": "assets/images/photos/c-cake",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A celebration cake topped with berries",
+   "caption": "A birthday cake: chocolate sponge, fresh berries",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/strawberry-cake-4rfVL3NNGrA",
+   "tags": [
+    "Cakes"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "wedding",
+   "src": "assets/images/photos/c-wedding",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A three-tier naked cake with flowers",
+   "caption": "A three-tier naked wedding cake with garden roses",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/3-layer-cake-with-flowers-accent-22JxStzTxwo",
+   "tags": [
+    "Cakes"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "flowers",
+   "src": "assets/images/photos/c-flowers",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A white iced cake decorated with fresh flowers",
+   "caption": "Vanilla buttercream and fresh flowers for a christening",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/white-and-pink-rose-bouquet-BJCGBTv6xQk",
+   "tags": [
+    "Cakes"
+   ],
+   "shape": "land"
+  }
+ ]
+}

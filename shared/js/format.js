@@ -26,12 +26,15 @@ export function toast(message, ms = 2600) {
 
 export const pad = (n) => String(n).padStart(2, '0');
 
-/** Label for an order time: 'asap', '14:30' (today) or '+1 07:15' (tomorrow, see getTimeSlots). */
+/** Label for an order time: 'asap', '14:30' (today), '+1 07:15' (tomorrow) or '+3 07:30' (that weekday; see getTimeSlots). */
 export function slotLabel(value, { asap = 'ASAP' } = {}) {
   if (!value || value === 'asap') return asap;
-  const m = /^\+1 (\d{2}:\d{2})$/.exec(value);
-  return m ? `Tomorrow at ${m[1]}` : `Today at ${value}`;
+  const m = /^\+(\d) (\d{2}:\d{2})$/.exec(value);
+  if (!m) return `Today at ${value}`;
+  return `${m[1] === '1' ? 'Tomorrow' : dayName(Number(m[1]))} at ${m[2]}`;
 }
+/** Weekday name n days from today, in UK time. */
+export const dayName = (n = 0) => new Intl.DateTimeFormat('en-GB', { weekday: 'long', timeZone: 'Europe/London' }).format(new Date(Date.now() + n * 864e5));
 export const toMinutes = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return (h === 0 && m === 0 ? 24 * 60 : h * 60 + m); };
 export const fromMinutes = (mins) => `${pad(Math.floor(mins / 60) % 24)}:${pad(mins % 60)}`;
 

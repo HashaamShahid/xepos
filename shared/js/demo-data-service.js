@@ -1,7 +1,7 @@
 // Data access layer. Every read and write the interface makes goes through here, so the
 // FoodOS backend can replace these functions with API calls without touching the UI.
 // Today they read the template's local JSON and keep demo orders in localStorage.
-import { fromMinutes, toMinutes } from './format.js';
+import { dayName, fromMinutes, toMinutes } from './format.js';
 
 const cache = new Map();
 async function load(path) {
@@ -104,7 +104,7 @@ export function londonNow(date = new Date(), timeZone = 'Europe/London') {
 }
 
 export function hoursFor(location, day) {
-  return location.hours.find((h) => h.dayIndexes.includes(day));
+  return location.hours.find((h) => h.dayIndexes.includes(day) && !h.closed); // an entry with closed: true is shown in hour lists but never opens
 }
 
 /** Opening status → FoodOS location configuration. */
@@ -117,13 +117,17 @@ export function getOpenStatus(location, now = londonNow()) {
     }
     if (now.minutes < open) return { open: false, label: `Opens today at ${today.open}`, opensAt: open };
   }
-  const tomorrow = hoursFor(location, (now.day + 1) % 7);
-  return { open: false, label: tomorrow ? `Closed · opens tomorrow at ${tomorrow.open}` : 'Closed' };
+  for (let n = 1; n <= 7; n++) {
+    const next = hoursFor(location, (now.day + n) % 7);
+    if (next) return { open: false, label: `Closed · opens ${n === 1 ? 'tomorrow' : dayName(n)} at ${next.open}` };
+  }
+  return { open: false, label: 'Closed' };
 }
 
 /** Collection/delivery time slots → FoodOS order scheduling.
- *  With orderAhead, a day with no slots left offers tomorrow's instead, as '+1 07:15' (see slotLabel). */
-export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow(), orderAhead = false } = {}) {
+ *  With orderAhead, a day with no slots left offers the next open day's instead, as '+1 07:15' (see slotLabel).
+ *  aheadDays (n) also lists the next n open days after today; cutoff ('14:00') closes tomorrow's slots after that time. */
+export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow(), orderAhead = false, aheadDays = 0, cutoff = null } = {}) {
   const prep = location.prepMinutes?.[mode] || 20;
   const day = (hours, from, prefix = '') => {
     if (!hours) return [];
@@ -133,7 +137,16 @@ export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow
     return out;
   };
   const slots = day(hoursFor(location, now.day), now.minutes + prep);
-  return slots.length || !orderAhead ? slots : day(hoursFor(location, (now.day + 1) % 7), 0, '+1 ');
+  if (!aheadDays && (slots.length || !orderAhead)) return slots;
+  const pastCutoff = cutoff && now.minutes >= toMinutes(cutoff);
+  const want = Math.max(aheadDays, 1);
+  const out = aheadDays ? [...slots] : [];
+  let found = 0;
+  for (let n = pastCutoff ? 2 : 1; n <= 9 && found < want; n++) {
+    const s = day(hoursFor(location, (now.day + n) % 7), 0, `+${n} `);
+    if (s.length) { out.push(...s); found++; }
+  }
+  return out;
 }
 
 /* ---------- postcode & delivery zones ---------- */

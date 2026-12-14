@@ -1,0 +1,116 @@
+{
+  "sample": true,
+  "announcements": [
+    { "id": "christmas", "when": "Christmas", "bar": "Christmas pre-orders close Monday 21 December. Stollen, panettone and mince pies", "href": "products.html#cat-christmas", "showUntil": "2026-12-22" },
+    { "id": "closed", "when": "Christmas", "bar": "Last bake Christmas Eve until 1pm. Closed 25 December to 5 January", "href": "contact.html#hours", "showUntil": "2027-01-06" },
+    { "id": "cutoff", "when": "Every day", "bar": "Order by 2pm for the next morning's bake", "href": "order.html" },
+    { "id": "rye", "when": "Fri and Sat", "bar": "Seeded rye is baked on Fridays and Saturdays only", "href": "products.html#timetable" },
+    { "id": "cakes", "when": "Cakes", "bar": "Celebration cakes with four days' notice", "href": "custom-orders.html" }
+  ],
+  "board": [
+    { "id": "country-sourdough", "batch": 44 },
+    { "id": "seeded-rye", "batch": 18 },
+    { "id": "baguette", "batch": 36 },
+    { "id": "croissant", "batch": 64 },
+    { "id": "pain-au-chocolat", "batch": 48 },
+    { "id": "almond-croissant", "batch": 20, "sellsOut": 0.45 },
+    { "id": "cardamom-knot", "batch": 30 },
+    { "id": "focaccia", "batch": 10, "sellsOut": 0.7 },
+    { "id": "cinnamon-bun", "batch": 36 },
+    { "id": "sausage-roll", "batch": 30 },
+    { "id": "basque-cheesecake", "batch": 3 }
+  ],
+  "process": {
+    "sourdough": {
+      "title": "Country sourdough",
+      "total": "22 hours",
+      "steps": [
+        { "at": 0, "time": "Day 1, 09:00", "title": "Feed the starter", "body": "Equal weights of flour and water. By early afternoon it has doubled and smells of yoghurt and apples." },
+        { "at": 6, "time": "15:00", "title": "Mix", "body": "Flour and water rest together for an hour before the starter and salt go in." },
+        { "at": 7.5, "time": "16:30", "title": "Fold", "body": "Four sets of folds, half an hour apart, to build strength without kneading." },
+        { "at": 10.5, "time": "19:30", "title": "Divide and shape", "body": "Weighed out by hand, rested, then shaped tight and dropped into linen-lined baskets." },
+        { "at": 11, "time": "20:00", "title": "Into the cold", "body": "Eight hours at four degrees. This slow rise is where most of the flavour comes from." },
+        { "at": 19, "time": "Day 2, 04:00", "title": "Bake", "body": "Scored with a razor and baked hot with steam for forty minutes, until the crust is properly dark." },
+        { "at": 22, "time": "07:00", "title": "On the shelf", "body": "Cooled for at least an hour, because bread keeps cooking after it leaves the oven." }
+      ]
+    },
+    "croissant": {
+      "title": "Butter croissant",
+      "total": "3 days",
+      "steps": [
+        { "at": 0, "time": "Day 1", "title": "Make the dough", "body": "A rich dough with a little starter for flavour, rested overnight in the fridge." },
+        { "at": 24, "time": "Day 2", "title": "Laminate", "body": "A sheet of Normandy butter folded in three times, with a rest in the cold between each fold." },
+        { "at": 48, "time": "Day 3, 03:00", "title": "Shape and prove", "body": "Rolled, cut into triangles and shaped by hand, then proved until they wobble." },
+        { "at": 52, "time": "07:30", "title": "Bake", "body": "Glazed and baked until they shatter when you bite them." }
+      ]
+    }
+  },
+  "values": [
+    { "id": "flour", "title": "Flour from thirty miles away", "body": "Our wheat and rye are grown in the Vale of York and stoneground at a water mill near Malton. We buy it by the tonne and pay them the same price whether the harvest is good or bad." },
+    { "id": "time", "title": "Time instead of additives", "body": "No improvers, no added yeast in the sourdough, nothing you couldn't buy yourself. The flavour comes from a slow, cold rise." },
+    { "id": "waste", "title": "Nothing goes in the bin", "body": "Yesterday's croissants become almond croissants. Day-old loaves go to the Fossgate food bank every afternoon at four." }
+  ],
+  "story": [
+    { "year": "2014", "text": "Ruth Okafor starts baking sourdough in a rented kitchen in Heworth and sells it from a trestle table at Shambles Market on Saturdays." },
+    { "year": "2017", "text": "The bakery moves into an old cobbler's shop on Fossgate with a second-hand deck oven." },
+    { "year": "2020", "text": "Tom Lindqvist joins as head of pastry and the croissants take three days instead of one." },
+    { "year": "2023", "text": "Celebration cakes, and a second oven so the bread no longer has to wait for the cakes." },
+    { "year": "Now", "text": "Twelve bakers, two ovens and the same starter, fed every day since 2014." }
+  ],
+  "team": [
+    { "name": "Ruth Okafor", "role": "Founder and head baker", "body": "Bakes the bread four mornings a week. Will tell you more than you wanted to know about rye." },
+    { "name": "Tom Lindqvist", "role": "Head of pastry", "body": "Trained in Gothenburg, hence the cardamom knots. Shapes every croissant by hand." },
+    { "name": "Priya Shah", "role": "Cakes", "body": "Makes every celebration cake and the Basque cheesecake that sells out by noon on Saturdays." }
+  ],
+  "reviews": [
+    { "name": "Hannah W.", "location": "York", "rating": 5, "text": "The country loaf is the best bread in York and it's not close. Order before two or you'll be queuing on Saturday.", "source": "Google" },
+    { "name": "Marcus O.", "location": "Leeds", "rating": 5, "text": "Ordered a birthday cake for my daughter with a week's notice. It looked exactly like we'd described and tasted even better.", "source": "Google" },
+    { "name": "Ellie R.", "location": "York", "rating": 5, "text": "Pastry box every Sunday. The cardamom knots are worth getting out of bed for.", "source": "Tripadvisor" }
+  ],
+  "cake": {
+    "sizes": [
+      { "id": "6", "label": "6 inch", "serves": "Serves 8 to 10", "price": 38, "width": 150 },
+      { "id": "8", "label": "8 inch", "serves": "Serves 14 to 18", "price": 52, "width": 200 },
+      { "id": "10", "label": "10 inch", "serves": "Serves 24 to 30", "price": 72, "width": 250 }
+    ],
+    "tiers": [
+      { "id": "1", "label": "One tier", "price": 0 },
+      { "id": "2", "label": "Two tiers", "price": 34, "note": "Adds a 6 inch tier on top" }
+    ],
+    "sponges": [
+      { "id": "vanilla", "label": "Vanilla", "color": "#F1D9A4", "price": 0 },
+      { "id": "chocolate", "label": "Chocolate", "color": "#5A3826", "price": 0 },
+      { "id": "lemon", "label": "Lemon", "color": "#F4E08A", "price": 0 },
+      { "id": "carrot", "label": "Carrot and walnut", "color": "#B86F36", "price": 4 },
+      { "id": "red-velvet", "label": "Red velvet", "color": "#9C2F2A", "price": 4 }
+    ],
+    "fillings": [
+      { "id": "vanilla-buttercream", "label": "Vanilla buttercream", "color": "#FBF3E2", "price": 0 },
+      { "id": "chocolate-ganache", "label": "Dark chocolate ganache", "color": "#3A2418", "price": 0 },
+      { "id": "raspberry", "label": "Raspberry jam and buttercream", "color": "#C2404F", "price": 0 },
+      { "id": "salted-caramel", "label": "Salted caramel", "color": "#C98A42", "price": 3 },
+      { "id": "lemon-curd", "label": "Lemon curd", "color": "#F2D35B", "price": 3 }
+    ],
+    "finishes": [
+      { "id": "naked", "label": "Naked", "note": "A thin scrape of buttercream, layers showing", "price": 0 },
+      { "id": "buttercream", "label": "Smooth buttercream", "note": "Covered all over", "price": 6 },
+      { "id": "drip", "label": "Chocolate drip", "note": "Buttercream with a dark ganache drip", "price": 9 }
+    ],
+    "toppings": [
+      { "id": "flowers", "label": "Fresh flowers", "price": 12 },
+      { "id": "berries", "label": "Fresh berries", "price": 8 },
+      { "id": "candles", "label": "Candles", "price": 0 }
+    ],
+    "dietary": ["Vegan", "Gluten-free (made in a kitchen that uses gluten)", "Nut-free"],
+    "noticeDays": 4,
+    "deposit": 0.5
+  },
+  "faqs": [
+    { "q": "What time do I need to order by?", "a": "Order by 2pm and we'll bake it the next morning. After 2pm, orders are for the day after next. After 2pm on a Saturday the next bake you can order for is Tuesday: Sunday's bake is already set and we're closed on Mondays." },
+    { "q": "Can I order for a specific day next week?", "a": "Online you can order up to three baking days ahead. For anything further away, or more than ten loaves, send us a message or call." },
+    { "q": "Do you deliver?", "a": "No, collection only from the shop on Fossgate. Collection orders wait on the shelf behind the till until we close." },
+    { "q": "Why is the rye only on Fridays and Saturdays?", "a": "It takes two days and a whole oven to itself, so we bake it once for the weekend. It keeps for a week." },
+    { "q": "Is anything gluten-free?", "a": "The brownie, florentines and Basque cheesecake are made without gluten. Everything is baked in a kitchen full of flour, so we can't promise there are no traces." },
+    { "q": "How much notice do you need for a cake?", "a": "Four days for most celebration cakes, two weeks for two tiers or anything with sugar work. We take a 50% deposit when we confirm." }
+  ]
+}

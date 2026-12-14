@@ -345,7 +345,7 @@ export async function initOrderPage(root) {
     timeBox.hidden = !(c.mode && loc && (c.mode === 'collection' || c.postcode));
     if (!timeBox.hidden) {
       const status = Data.getOpenStatus(loc);
-      const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead });
+      const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff });
       const prep = loc.prepMinutes[c.mode];
       const select = $('select', timeBox);
       select.innerHTML = (status.open ? `<option value="asap">ASAP · about ${prep} min</option>` : '')

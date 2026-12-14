@@ -54,6 +54,13 @@ Used by The Coffee Club:
 - `DIET_CODES` is exported from `shared/js/ordering.js` (V, VG, H, GF), for templates that print dietary codes in their own lists.
 - Gallery and lightbox styles live in `shared/css/media.css`: add `"media"` to `config.sharedCss` on any template that calls `initGallery`.
 
+Used by The Artisan, on top of the above:
+
+- `ordering.aheadDays: 3` offers today's remaining slots plus the next three days the shop is open, whether or not today has slots left. Closed days are skipped. Slots for later days start with `+n ` (for example `+3 08:00`), and `slotLabel` names the weekday ("Thursday at 08:00").
+- `ordering.cutoff: "14:00"`: after this time, tomorrow can no longer be chosen and ahead slots start the day after ("order by 2pm for the next morning").
+- An opening-hours entry with `"closed": true` (and no `open`/`close`) is listed in hour tables as closed but never opens. `getOpenStatus` then says "Closed · opens Wednesday at 07:30", naming the next day the shop opens.
+- `selectionType: 'quantity'` with `minSelections` = `maxSelections` makes a "choose exactly six" box; `maxQuantity` caps each option.
+
 ## Reservations
 
 Set rules in `config.reservations`: `refPrefix`, `sittings` (days, `start`, `end`, `interval`, `durationMinutes`), `maxPartyOnline`, `largePartyHref`, `minNoticeMinutes`, `bookingWindowDays`, `closedDates`, `demand` per weekday, `peakTimes`, `guaranteeFromParty`, `noShowFeePerGuest` and `cancellationHours`. `initBookingBar` (hero sentence) and `initReservations` (full page) in `shared/js/reservations.js` read them, so a new restaurant changes JSON only.

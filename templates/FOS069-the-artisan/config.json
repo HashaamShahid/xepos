@@ -1,0 +1,104 @@
+{
+  "templateId": "FOS069",
+  "templateName": "The Artisan",
+  "category": "Bakeries and desserts",
+  "layoutFamily": "bakery",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Artisan",
+    "tagline": "Sourdough, pastry and cakes, baked on Fossgate, York.",
+    "description": "Sourdough bakery on Fossgate, York. Bread from four every morning, pastries laminated over three days, cakes by the slice and celebration cakes to order. Order by 2pm and collect the next morning.",
+    "cuisine": "Bakery",
+    "priceRange": "£",
+    "logo": "assets/images/mark.svg",
+    "telephone": "01904 296 418",
+    "telephoneHref": "+441904296418",
+    "email": "bake@theartisan.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "hoursSummary": "Tue–Sat 7:30–4 · Sun 8:30–1 · Closed Mon",
+    "social": { "instagram": "#", "tiktok": "#", "facebook": "#" }
+  },
+  "theme": {
+    "primaryColor": "#2E2118",
+    "secondaryColor": "#2D4F86",
+    "accentColor": "#C99A4B",
+    "backgroundColor": "#F1F0EC",
+    "headingFont": "Gloock",
+    "bodyFont": "Karla",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Gloock&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+    "buttonRadius": "4px",
+    "cardRadius": "6px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": false,
+    "reservations": false,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "customOrders": true,
+    "appDownload": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 0,
+    "freeDeliveryOver": 0,
+    "minimumDeliveryOrder": 0,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0],
+    "prepMinutes": { "collection": 20 },
+    "slotMinutes": 30,
+    "orderAhead": true,
+    "aheadDays": 3,
+    "cutoff": "14:00",
+    "demoDiscountCodes": { "FIRSTLOAF": { "type": "fixed", "value": 2, "label": "£2 off your first order" } },
+    "emptyBasketText": "Choose bread, pastries or a box. Order by 2pm and we bake it for the next morning.",
+    "tracking": {
+      "received": { "title": "In the order book", "body": "Your order is written into the bake sheet for your collection day." },
+      "accepted": { "title": "On the bake sheet", "body": "The bakers have counted it in. Doughs for your order are mixed the afternoon before." },
+      "preparing": { "title": "Out of the oven", "body": "Baked this morning and cooling on the rack. Boxing up next." },
+      "ready": { "title": "On the collection shelf", "body": "Boxed, named and waiting behind the counter. Give your name at the till." },
+      "sampleOrder": {
+        "firstName": "Alex", "locationName": "Fossgate, York",
+        "lines": [
+          { "name": "Country sourdough", "qty": 1, "unitPrice": 4.8, "modifiers": [{ "name": "Slice it for me" }] },
+          { "name": "Pastry box of six", "qty": 1, "unitPrice": 17.1, "modifiers": [{ "name": "3 × Butter croissant" }, { "name": "2 × Cardamom knot" }, { "name": "1 × Almond croissant" }] }
+        ],
+        "totals": { "subtotal": 21.9, "total": 21.9 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "todays-bake",
+    "menuStyle": "collections",
+    "headerStyle": "header-bakery",
+    "footerStyle": "footer-bakery",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "products", "label": "Shop", "href": "products.html" },
+    { "id": "custom", "label": "Celebration cakes", "href": "custom-orders.html" },
+    { "id": "gallery", "label": "Gallery", "href": "gallery.html" },
+    { "id": "about", "label": "How we bake", "href": "about.html" },
+    { "id": "contact", "label": "Visit", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order for collection", "href": "order.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "products", "label": "Shop", "href": "products.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "custom", "label": "Cakes", "href": "custom-orders.html", "icon": "gift" }
+  ],
+  "sharedCss": ["ordering", "media"],
+  "seo": {
+    "titleSuffix": "The Artisan | Sourdough bakery, Fossgate, York",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

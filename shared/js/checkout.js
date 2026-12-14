@@ -79,7 +79,7 @@ export async function initCheckout(root, { config, menu }) {
     }
     const loc = locations.find((l) => l.id === ctx().locationId) || locations[0];
     const status = Data.getOpenStatus(loc);
-    const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead });
+    const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff });
     const sel = form.time;
     sel.innerHTML = (status.open ? `<option value="asap">As soon as possible (about ${loc.prepMinutes[c.mode] || 30} min)</option>` : '')
       + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
