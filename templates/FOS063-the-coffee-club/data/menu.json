@@ -931,7 +931,21 @@
    ],
    "modifierGroups": [
     "black-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/espresso",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Espresso in a small white cup",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/white-ceramic-mug-fill-with-coffee-IE-gdqEg45M",
+    "unsplashId": "photo-1510591509098-f4fdc6d0ff04"
+   }
   },
   {
    "id": "macchiato",
@@ -957,7 +971,21 @@
    "modifierGroups": [
     "milk",
     "black-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/macchiato",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Milk being poured into a small coffee",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/man-pouring-milk-in-coffee-2z3MOB3kfJU",
+    "unsplashId": "photo-1514066558159-fc8c737ef259"
+   }
   },
   {
    "id": "cortado",
@@ -983,7 +1011,21 @@
    "modifierGroups": [
     "milk",
     "coffee-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/cortado",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cortado in a short glass on a wooden table",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-on-brown-wooden-table-eSzClaMXNkk",
+    "unsplashId": "photo-1519532059956-a63a37af5deb"
+   }
   },
   {
    "id": "flat-white",
@@ -1014,7 +1056,21 @@
     "milk",
     "coffee-extras",
     "syrup"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/flat-white",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Flat white with latte art on a saucer",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/cup-of-coffee-on-saucer-ZLqxSzvVr7I",
+    "unsplashId": "photo-1506372023823-741c83b836fe"
+   }
   },
   {
    "id": "cappuccino",
@@ -1042,7 +1098,21 @@
     "milk",
     "coffee-extras",
     "syrup"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/cappuccino",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cappuccino with latte art on a saucer",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-cup-of-coffee-with-latte-art-on-a-saucer-T3fFz5W0Foc",
+    "unsplashId": "photo-1760163178873-7644a924519e"
+   }
   },
   {
    "id": "latte",
@@ -1070,7 +1140,21 @@
     "milk",
     "coffee-extras",
     "syrup"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/latte",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Latte with a leaf pattern in the milk",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-cappuccino-with-a-leaf-design-on-it-7zow7-ZranQ",
+    "unsplashId": "photo-1650097364104-eef0e54af0da"
+   }
   },
   {
    "id": "americano",
@@ -1095,7 +1179,21 @@
     "size-cup",
     "milk-side",
     "black-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/americano",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Black americano in a white cup and saucer",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/cup-of-coffee-on-white-ceramic-saucer-NZMeJsrMC8U",
+    "unsplashId": "photo-1504630083234-14187a9df0f5"
+   }
   },
   {
    "id": "mocha",
@@ -1124,7 +1222,21 @@
     "milk",
     "coffee-extras",
     "choc-top"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/mocha",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Mocha in a white cup with latte art",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-white-cup-of-coffee-with-intricate-swan-latte-art-LF2hOx6GHB0",
+    "unsplashId": "photo-1785037358143-a2392ea36794"
+   }
   },
   {
    "id": "batch-brew",
@@ -1152,7 +1264,21 @@
    "modifierGroups": [
     "size-cup",
     "milk-side"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/batch-brew",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Mug of black filter coffee held in both hands",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-woman-is-holding-a-cup-of-coffee-1Nz-i6IbVNE",
+    "unsplashId": "photo-1710362778430-746239c00006"
+   }
   },
   {
    "id": "pour-over",
@@ -1175,7 +1301,21 @@
    ],
    "modifierGroups": [
     "milk-side"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/pour-over",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Hot water poured over a V60 dripper into a glass jug",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/clear-glass-pitcher-G163WX71GFE",
+    "unsplashId": "photo-1545665613-29394cee622b"
+   }
   },
   {
    "id": "chai-latte",
@@ -1202,7 +1342,21 @@
     "size-cup",
     "milk",
     "syrup"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/chai-latte",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Chai latte in a white mug with star anise",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/white-mug-filled-with-brown-coffee-eNfR6MUyjBI",
+    "unsplashId": "photo-1555251415-4716d9d0b8af"
+   }
   },
   {
    "id": "matcha-latte",
@@ -1232,7 +1386,21 @@
     "size-cup",
     "milk",
     "syrup"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/matcha-latte",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Matcha latte with latte art in a white cup",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/white-ceramic-teacup-filled-of-matcha-tea-Z-hvocTfR_s",
+    "unsplashId": "photo-1515823064-d6e0c04616a7"
+   }
   },
   {
    "id": "hot-chocolate",
@@ -1260,7 +1428,21 @@
     "size-cup",
     "milk",
     "choc-top"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/hot-chocolate",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Hot chocolate topped with marshmallows",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-cup-of-hot-chocolate-with-marshmallows-on-a-saucer-NtmNhrdfs-o",
+    "unsplashId": "photo-1637572815755-c4b80092dce1"
+   }
   },
   {
    "id": "tea",
@@ -1285,7 +1467,21 @@
    "modifierGroups": [
     "tea",
     "milk-side"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/tea",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cup of tea on a saucer",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/white-ceramic-mug-with-brown-liquid-inside-RKDP3D-6G5E",
+    "unsplashId": "photo-1597318181409-cf64d0b5d8a2"
+   }
   },
   {
    "id": "babyccino",
@@ -1308,7 +1504,21 @@
    "dietary": [],
    "modifierGroups": [
     "milk"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/babyccino",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Frothy warm milk in a glass mug",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/clear-glass-mug-with-white-liquid-oKq_2v6pr4A",
+    "unsplashId": "photo-1533651131910-36d95c33b6c5"
+   }
   },
   {
    "id": "iced-latte",
@@ -1337,7 +1547,21 @@
     "milk",
     "black-extras",
     "syrup"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/iced-latte",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Iced latte with milk and ice in a glass",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/iced-coffee-with-milk-and-ice-in-a-glass-nIZl9PuwMXk",
+    "unsplashId": "photo-1764298490445-6add12301888"
+   }
   },
   {
    "id": "iced-americano",
@@ -1362,7 +1586,21 @@
    "modifierGroups": [
     "milk-side",
     "black-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/iced-americano",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Iced americano in a glass",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-vP9TjdIm9fE",
+    "unsplashId": "photo-1581996323441-538096e854b9"
+   }
   },
   {
    "id": "cold-brew",
@@ -1386,7 +1624,21 @@
    ],
    "modifierGroups": [
     "milk-side"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/cold-brew",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cold brew coffee over ice in a jar",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/cold-brew-coffee-in-a-mason-jar-with-ice-WCmMU38zg1c",
+    "unsplashId": "photo-1759259639356-6eee63241869"
+   }
   },
   {
    "id": "iced-matcha",
@@ -1413,7 +1665,21 @@
    "modifierGroups": [
     "milk",
     "syrup"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/iced-matcha",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Iced matcha latte layered over milk",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/iced-matcha-latte-with-milk-and-ice-5TTA0ghtF0k",
+    "unsplashId": "photo-1775846933630-3c1531299e5a"
+   }
   },
   {
    "id": "orange-juice",
@@ -1435,7 +1701,21 @@
    "dietary": [
     "vegan"
    ],
-   "modifierGroups": []
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/orange-juice",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Glass of fresh orange juice",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-glass-of-orange-juice-on-a-table-MIPUEtnidco",
+    "unsplashId": "photo-1740555612192-3e3cf77b5d1f"
+   }
   },
   {
    "id": "lemonade",
@@ -1457,7 +1737,21 @@
    "dietary": [
     "vegan"
    ],
-   "modifierGroups": []
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/lemonade",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cloudy lemonade with lemon halves",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/clear-drinking-glass-with-lemon-juice-TecD-1MTMiE",
+    "unsplashId": "photo-1623084921164-4a8c5c37a912"
+   }
   },
   {
    "id": "bacon-bap",
@@ -1482,7 +1776,21 @@
    "modifierGroups": [
     "sauce",
     "bap-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/bacon-bap",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Bacon sandwich on a plate",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/sandwich-with-ham-and-cheese-on-plate-le0s9wjezvE",
+    "unsplashId": "photo-1578006464190-68f71a64f5ba"
+   }
   },
   {
    "id": "sausage-muffin",
@@ -1507,7 +1815,21 @@
    "dietary": [],
    "modifierGroups": [
     "sausage"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/sausage-muffin",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Breakfast muffin with egg on a plate",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-sandwich-on-a-plate-with-a-knife-and-fork-ZPKhqUiZIJg",
+    "unsplashId": "photo-1643226224903-e1f7cbb9fa10"
+   }
   },
   {
    "id": "porridge",
@@ -1534,7 +1856,21 @@
    "modifierGroups": [
     "porridge-top",
     "porridge-milk"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/porridge",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Bowl of porridge with toppings",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/person-holding-white-ceramic-bowl-with-food-BZsbYIHCKRg",
+    "unsplashId": "photo-1596370175676-bfc19ba489f8"
+   }
   },
   {
    "id": "granola",
@@ -1560,7 +1896,21 @@
    ],
    "modifierGroups": [
     "yoghurt"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/granola",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Granola with yoghurt and fruit",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/round-white-glass-bowl-URTkjdRhQLk",
+    "unsplashId": "photo-1552320764-9fc870798a3f"
+   }
   },
   {
    "id": "avocado-toast",
@@ -1590,7 +1940,21 @@
    "modifierGroups": [
     "bread",
     "brunch-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/avocado-toast",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Smashed avocado on toast",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/green-and-brown-vegetable-on-white-ceramic-plate-7GO11y7bznw",
+    "unsplashId": "photo-1588137378633-dea1336ce1e2"
+   }
   },
   {
    "id": "eggs-toast",
@@ -1618,7 +1982,21 @@
     "egg-style",
     "bread",
     "brunch-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/eggs-toast",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Fried eggs on toast",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/two-fried-eggs-osPCHdpXKxk",
+    "unsplashId": "photo-1562918005-50afb98e5d32"
+   }
   },
   {
    "id": "mushrooms-toast",
@@ -1644,7 +2022,21 @@
    "modifierGroups": [
     "bread",
     "brunch-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/mushrooms-toast",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Garlic mushrooms on toast with avocado",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-white-plate-topped-with-a-slice-of-pizza-and-sliced-avocado-qc4M_jr-qC0",
+    "unsplashId": "photo-1708725741805-390cb4f3319f"
+   }
   },
   {
    "id": "big-plate",
@@ -1672,7 +2064,21 @@
     "big-protein",
     "egg-style",
     "bread"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/big-plate",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cooked breakfast with eggs, sausage, beans and toast",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-plate-of-food-cLb_g98aOG8",
+    "unsplashId": "photo-1655979283362-535e6a167a53"
+   }
   },
   {
    "id": "shakshuka",
@@ -1696,7 +2102,21 @@
    ],
    "modifierGroups": [
     "brunch-extras"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/shakshuka",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Shakshuka with eggs baked in tomato sauce",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/stainless-steel-fork-on-brown-ceramic-plate-422N7Nwq5XY",
+    "unsplashId": "photo-1590412200988-a436970781fa"
+   }
   },
   {
    "id": "ham-toastie",
@@ -1721,7 +2141,21 @@
    "featured": true,
    "modifierGroups": [
     "lunch-drink"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/ham-toastie",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Toasted ham and cheese sandwich on a plate",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-and-white-pastry-on-white-ceramic-plate-a22DYPpfMqA",
+    "unsplashId": "photo-1581574303858-f00f95088f7b"
+   }
   },
   {
    "id": "kimchi-toastie",
@@ -1745,7 +2179,21 @@
    "dietary": [],
    "modifierGroups": [
     "lunch-drink"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/kimchi-toastie",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cheese toastie cut in half",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/bread-with-cheese-fillings-on-white-ceramic-plate-ZB8NK8cB4EE",
+    "unsplashId": "photo-1528736235302-52922df5c122"
+   }
   },
   {
    "id": "veg-focaccia",
@@ -1769,7 +2217,21 @@
    ],
    "modifierGroups": [
     "lunch-drink"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/veg-focaccia",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Focaccia sandwich with roast vegetables and greens",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-sandwich-sitting-on-top-of-a-plate-on-top-of-a-table-kQqW1RbiNYE",
+    "unsplashId": "photo-1727606533010-c43e41952e99"
+   }
   },
   {
    "id": "chicken-sandwich",
@@ -1792,7 +2254,21 @@
    "dietary": [],
    "modifierGroups": [
     "lunch-drink"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/chicken-sandwich",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Chicken sandwich with lettuce",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-close-up-of-a-sandwich-with-meat-and-lettuce-zS1ZWjUDhIE",
+    "unsplashId": "photo-1707750795395-f9a4cababde9"
+   }
   },
   {
    "id": "soup",
@@ -1815,7 +2291,21 @@
    "dietary": [
     "vegan"
    ],
-   "modifierGroups": []
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/soup",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Bowl of tomato soup with bread",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/stainless-steel-spoon-beside-white-ceramic-bowl-with-soup-1bkK_mbG8wQ",
+    "unsplashId": "photo-1619096378761-d06a2aceb7d1"
+   }
   },
   {
    "id": "croissant",
@@ -1839,7 +2329,21 @@
    ],
    "modifierGroups": [
     "warm"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/croissant",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Butter croissant",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-croissant-sitting-on-top-of-a-cork-coaster-a4xoMVKzbak",
+    "unsplashId": "photo-1681218079567-35aef7c8e7e4"
+   }
   },
   {
    "id": "pain-au-chocolat",
@@ -1864,7 +2368,21 @@
    ],
    "modifierGroups": [
     "warm"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/pain-au-chocolat",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Stack of pains au chocolat",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-bread-on-brown-wooden-table-HC8nWr_TnpM",
+    "unsplashId": "photo-1626079451079-3e59d75aebbc"
+   }
   },
   {
    "id": "almond-croissant",
@@ -1892,7 +2410,21 @@
    "labels": [
     "Sold out today"
    ],
-   "modifierGroups": []
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/almond-croissant",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Almond croissant dusted with icing sugar",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-croissant-with-icing-sits-on-a-tray-AidLjZx4rs4",
+    "unsplashId": "photo-1769437626773-4b2c1ac0cf6c"
+   }
   },
   {
    "id": "cardamom-bun",
@@ -1922,7 +2454,21 @@
    ],
    "modifierGroups": [
     "warm"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/cardamom-bun",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cardamom bun knot on a plate",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-white-plate-topped-with-pastries-on-top-of-a-wooden-table-M5XHo05kO78",
+    "unsplashId": "photo-1633785587635-a5c1df91fa90"
+   }
   },
   {
    "id": "cinnamon-bun",
@@ -1948,7 +2494,21 @@
    ],
    "modifierGroups": [
     "warm"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/cinnamon-bun",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cinnamon bun on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-bread-on-brown-wooden-chopping-board-1PEqqv4i2iM",
+    "unsplashId": "photo-1593872571314-4a735d4b27b0"
+   }
   },
   {
    "id": "banana-bread",
@@ -1970,7 +2530,21 @@
    ],
    "modifierGroups": [
     "warm"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/banana-bread",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Slices of banana bread",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/sliced-cakes-MssPSnkV1yM",
+    "unsplashId": "photo-1569762404472-026308ba6b64"
+   }
   },
   {
    "id": "cookie",
@@ -1993,7 +2567,21 @@
    "dietary": [
     "vegetarian"
    ],
-   "modifierGroups": []
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/cookie",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Chocolate chip cookies",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/delicious-chocolate-chip-cookies-with-crumbs-on-parchment-paper-_rJpLALXsZw",
+    "unsplashId": "photo-1782852232336-feb9db2fcb03"
+   }
   },
   {
    "id": "brownie",
@@ -2017,7 +2605,21 @@
     "vegetarian",
     "gluten-free"
    ],
-   "modifierGroups": []
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/products/brownie",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Stack of chocolate brownies",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-cookies-on-white-table-S2KGqxh-10E",
+    "unsplashId": "photo-1605190557072-1fe6a230ee65"
+   }
   },
   {
    "id": "northside",
@@ -2041,7 +2643,21 @@
    "modifierGroups": [
     "grind",
     "bag-size"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/northside",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Plain brown paper pouch of coffee beans",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-paper-pouch-on-white-luNZR9Mcys4",
+    "unsplashId": "photo-1790861286814-0fcb8ed0a4c9"
+   }
   },
   {
    "id": "guest-filter",
@@ -2068,7 +2684,21 @@
    "modifierGroups": [
     "grind",
     "bag-size"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/guest-filter",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Bag of filter coffee beside a cup",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/a-coffee-bag-and-a-cup-of-coffee-on-a-pink-background-PGctPZuz65I",
+    "unsplashId": "photo-1712402832925-d41c446883d3"
+   }
   },
   {
    "id": "decaf",
@@ -2092,7 +2722,22 @@
    "modifierGroups": [
     "grind",
     "bag-size"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/products/decaf",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Open bag of roasted coffee beans",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-coffee-beans-inside-white-sack-7QlJ79Cj43w",
+    "unsplashId": "photo-1562051036-e0eea191d42f"
+   }
   }
- ]
+ ],
+ "photoNote": "Product photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/products/<id>-<width>.webp. The drawn cups in art are kept for the homepage hero and account card."
 }

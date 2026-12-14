@@ -114,9 +114,9 @@ Only the guest's first name and booking details are kept in localStorage, never 
 
 ## Images
 
-Smash District, Spice House and The Coffee Club: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
+Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
 
-The Coffee Club draws cups (paper, espresso, iced, tea, juice, bottle) whose barista marks follow the options chosen, plates of food and retail bean bags.
+The Coffee Club: all 46 menu items have free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted in `assets/images/products/` as WebP at 480, 800 and 1200px wide (about 5.4 MB in all). Each product's `photo` entry in `data/menu.json` keeps the alt text, credit link and original Unsplash id; removing it brings back the drawing. The drawn takeaway cup stays in the homepage hero and the account page, because it shows the customer's name and barista marks.
 
 The Coffee Club's café photographs (gallery, about page) are drawn placeholders for now, each labelled "Photograph to come", with a shot brief in `data/media.json`. Swapping in licensed photos means adding a WebP set and replacing that entry; no page changes are needed.
 

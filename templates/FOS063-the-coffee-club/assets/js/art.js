@@ -383,6 +383,14 @@ const FOOD = {
 
 /** Product imagery for shared/js/ordering.js: (product, art, { large }) → SVG markup. */
 export function renderMedia(product, art = product.art, { large = false } = {}) {
+  // Product photographs (menu.json → photo) take over from the drawings where they exist.
+  // Cards and lists hide media from screen readers; the modal (large) describes the photo.
+  const ph = product.photo;
+  if (ph) {
+    const set = ph.widths.map((w) => `${ph.src}-${w}.webp ${w}w`).join(', ');
+    const sizes = large ? '(max-width: 719px) 100vw, 520px' : '(max-width: 719px) 50vw, 320px';
+    return `<img class="photo" src="${esc(ph.src)}-800.webp" srcset="${esc(set)}" sizes="${sizes}" width="${ph.width}" height="${ph.height}" alt="${large ? esc(ph.alt) : ''}" loading="lazy" decoding="async">`;
+  }
   if (!art) return `<div class="media-fallback" aria-hidden="true">${esc(product.name.charAt(0))}</div>`;
   if (art.type === 'cup') return cupSvg(art, { name: large ? cupName : '', large });
   if (art.type === 'bag') return svg(bag(art));
