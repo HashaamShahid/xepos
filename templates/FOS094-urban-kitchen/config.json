@@ -81,7 +81,7 @@
     "menuStyle": "inline-menu",
     "headerStyle": "header-delivery",
     "footerStyle": "footer-delivery",
-    "topBarStyle": "demo",
+    "topBarStyle": "deals",
     "mobileBarStyle": "bar-order"
   },
   "navigation": [

@@ -468,3 +468,10 @@ body.has-gobar .toast{bottom:calc(var(--mbar-h) + 90px)}
   .drop__status.is-live .drop__dot{animation:none}
   .hx-route.is-drawing{animation:none}
 }
+
+/* ---------- deals bar ---------- */
+.obar{background:var(--ink);color:#fff;font-size:.84rem}
+.obar__tag{font:600 .66rem/1.4 var(--font-mono);letter-spacing:.02em;text-transform:none;border-color:rgba(255,255,255,.45)}
+.obar__tag--live{background:var(--chilli-text);color:#fff}
+.obar__arrow{color:#9DB0FF}
+@media (max-width:480px){.obar__tag:not(.obar__tag--live){display:none}}

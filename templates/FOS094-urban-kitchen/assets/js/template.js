@@ -9,6 +9,7 @@ import { configureOrdering, initOrderPage, mountProductGrid, openProductModal, D
 import { initCheckout } from '../../../../shared/js/checkout.js';
 import { initTracking } from '../../../../shared/js/tracking.js';
 import { initForm, RULES } from '../../../../shared/js/forms.js';
+import { initOfferBar } from '../../../../shared/js/offer-bar.js';
 import { renderMedia, zoneIndex, hexMapSvg, selectHex, legendHtml } from './art.js';
 
 const page = document.body.dataset.page;
@@ -35,6 +36,7 @@ async function boot() {
   Basket.reprice(menu.byId);
   if (Basket.getContext().mode !== 'delivery') Basket.setContext({ mode: 'delivery' });
   initNavigation();
+  initOfferBar(undefined, { href: 'order.html' }).catch(() => {});
   configureOrdering({ renderMedia, menu, config });
   initPostcodePill();
   paintFooterHours();
@@ -332,10 +334,10 @@ const PAGES = {
         return `<section class="mlist__cat" aria-labelledby="mc-${c.id}"><header class="mlist__head"><h2 id="mc-${c.id}">${esc(c.name)}</h2><p>${esc(c.blurb)}</p></header>
           <ul class="mlist__items" role="list">${items.map((p) => `<li class="mrow">
             <div class="mrow__img">${renderMedia(p)}</div>
-            <div class="mrow__text"><h3>${esc(p.name)} ${dietAbbr(p)}${heat(p)}${(p.labels || []).map((l) => ` <span class="badge badge--brand">${esc(l)}</span>`).join('')}</h3>
+            <div class="mrow__text"><h3>${esc(p.name)} ${dietAbbr(p)}${heat(p)}${p.promoLabel ? ` <span class="badge badge--accent">${esc(p.promoLabel)}</span>` : ''}${(p.labels || []).map((l) => ` <span class="badge badge--brand">${esc(l)}</span>`).join('')}</h3>
               <p>${esc(p.description)}</p>
               <p class="mrow__meta">${p.calories ? `${p.calories} kcal · ` : ''}${p.allergens.length ? `Contains ${p.allergens.map((a) => esc(menu.allergenKeys[a].toLowerCase())).join(', ')}` : 'None of the 14 major allergens'}</p></div>
-            <div class="mrow__side"><span class="mrow__price">${money(p.price)}</span><button type="button" class="btn btn--sm btn--primary" data-order-product="${esc(p.id)}">Add<span class="sr-only"> ${esc(p.name)}</span></button></div>
+            <div class="mrow__side"><span class="mrow__price">${p.promoPrice != null ? `<s><span class="sr-only">Was </span>${money(p.price)}</s> <strong><span class="sr-only">now </span>${money(p.promoPrice)}</strong>` : money(p.price)}</span><button type="button" class="btn btn--sm btn--primary" data-order-product="${esc(p.id)}">Add<span class="sr-only"> ${esc(p.name)}</span></button></div>
           </li>`).join('')}</ul></section>`;
       }).join('');
       $('[data-menu-empty]').hidden = shown > 0;

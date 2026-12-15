@@ -159,6 +159,7 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Delivery zones: each kitchen has three zones with their own fee, minimum and time. If two kitchens cover a district, an open one is preferred, then the faster one; when the nearer kitchen is closed the result says so.
 - Out of area: no "switch to collection". It links to an "ask us to come to B23" contact form, filled in from the link.
 - The Thursday drop: one dish a week, 180 portions, live from Thursday 17:00 until sold out (sample countdown). While live it can be added to the basket like any dish. Pop-ups (a monthly night market, a street supper) repeat by rule and list their next two dates.
+- Deals bar: rotating deals at the top of every page from `content.json → offers`. Timed deals (weekday lunch bowls £9, Wing Wednesday, late gyoza on Fri and Sat) change menu and basket prices while they run and show "On now"; preview another time with `?preview-time=2026-12-16T12:30`.
 - Order confirmation as a printed kitchen ticket, with the route map and "Arriving in 20–30 min".
 
 ## Images

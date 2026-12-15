@@ -518,5 +518,98 @@
     "c": 4
    }
   ]
- }
+ },
+ "offers": [
+  {
+   "id": "lunch",
+   "title": "Weekday lunch",
+   "bar": "Weekday lunch: any rice bowl £9",
+   "when": "Mon–Fri till 3pm",
+   "href": "order.html",
+   "schedule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "from": "11:30",
+    "to": "15:00"
+   },
+   "promo": {
+    "productIds": [
+     "gochujang-chicken",
+     "crispy-tofu",
+     "salmon-don",
+     "bulgogi",
+     "bibimbap",
+     "katsu-curry",
+     "miso-aubergine"
+    ],
+    "price": 9,
+    "label": "Lunch £9"
+   }
+  },
+  {
+   "id": "wings",
+   "title": "Wing Wednesday",
+   "bar": "Wing Wednesday: Korean fried wings £5",
+   "when": "Wednesdays from 5pm",
+   "href": "order.html",
+   "schedule": {
+    "days": [
+     3
+    ],
+    "from": "17:00",
+    "to": "22:30"
+   },
+   "promo": {
+    "productIds": [
+     "korean-wings"
+    ],
+    "price": 5,
+    "label": "Wing Wednesday"
+   }
+  },
+  {
+   "id": "late-gyoza",
+   "title": "Late gyoza",
+   "bar": "After 9pm: any gyoza £4",
+   "when": "Fri & Sat from 9pm",
+   "href": "order.html",
+   "schedule": {
+    "days": [
+     5,
+     6
+    ],
+    "from": "21:00",
+    "to": "23:30"
+   },
+   "promo": {
+    "productIds": [
+     "pork-gyoza",
+     "veg-gyoza"
+    ],
+    "price": 4,
+    "label": "Late gyoza £4"
+   }
+  },
+  {
+   "id": "free-delivery",
+   "bar": "Free delivery on orders over £30, from both kitchens",
+   "href": "locations.html#map"
+  },
+  {
+   "id": "first-order",
+   "bar": "10% off your order with code ARCHES10 at checkout",
+   "href": "order.html"
+  },
+  {
+   "id": "drop",
+   "bar": "New dish every Thursday at 5pm, until it sells out",
+   "when": "Thursdays",
+   "href": "events.html"
+  }
+ ]
 }
