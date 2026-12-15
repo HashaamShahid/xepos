@@ -113,7 +113,7 @@ Only the guest's first name and booking details are kept in localStorage, never 
 
 16 pages: home, food menu, drinks menu, order ahead, checkout, order confirmation and tracking, rewards, log in, account, gallery, about, find us, allergens, privacy, terms and 404. Café layout family: its own header (open status in the bar) and footer (hours, newsletter).
 
-- Hero: type a name and pick a usual. The takeaway cup redraws with barista marks for the milk, shots and syrup, and the name written on it, and "Order a…" opens that drink with those options chosen. The name is kept in this browser tab only (sessionStorage) and fills the checkout name field.
+- Hero: type a name and pick a usual. A photographed takeaway cup gets the name written on it in marker, with the barista's code underneath for the drink, milk, shots and syrup ("FW · O"), and "Order a…" opens that drink with those options chosen. The name is kept in this browser tab only (sessionStorage) and fills the checkout name field.
 - Today at the bar: a chart of what's served when (coffee all day, breakfast until 11:30, lunch from 12:00) with a "now" marker. After closing it shows tomorrow.
 - Serving windows are live: while the café is open, breakfast items become "Finished for today" after 11:30 and lunch shows "From 12:00".
 - Drinks menu as a price list by cup size (8oz and 12oz), with Add buttons. On phones each drink stacks into its own row.
@@ -149,7 +149,7 @@ Only the guest's first name and booking details are kept in localStorage, never 
 
 Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
 
-The Coffee Club: all 46 menu items have free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted in `assets/images/products/` as WebP at 480, 800 and 1200px wide (about 5.4 MB in all). Each product's `photo` entry in `data/menu.json` keeps the alt text, credit link and original Unsplash id; removing it brings back the drawing. The drawn takeaway cup stays in the homepage hero and the account page, because it shows the customer's name and barista marks.
+The Coffee Club: all 46 menu items have free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted in `assets/images/products/` as WebP at 480, 800 and 1200px wide (about 5.4 MB in all). Each product's `photo` entry in `data/menu.json` keeps the alt text, credit link and original Unsplash id; removing it brings back the drawing. The named cup in the homepage hero and on the account page is a photograph (Mockup Graphics on Unsplash, `assets/images/photos/cup-*.webp`) with the name and drink code laid over it as live SVG text, so it changes as the name is typed. The photo and where the writing sits are in `content.json → cupPhoto`.
 
 The Coffee Club's café photographs (gallery, about page) are drawn placeholders for now, each labelled "Photograph to come", with a shot brief in `data/media.json`. Swapping in licensed photos means adding a WebP set and replacing that entry; no page changes are needed.
 

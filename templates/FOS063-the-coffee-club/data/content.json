@@ -13,6 +13,11 @@
     { "label": "Cortado", "productId": "cortado", "preset": {} },
     { "label": "Chai latte", "productId": "chai-latte", "preset": { "size": "12oz" } }
   ],
+  "cupPhoto": {
+    "id": "cup", "widths": [480, 800, 1200], "width": 1600, "height": 2000, "alt": "A plain white takeaway cup with a black lid",
+    "credit": "Mockup Graphics on Unsplash", "creditUrl": "https://unsplash.com/photos/coffee-cup-with-black-lid-n8YZ00cIcB8", "unsplashId": "n8YZ00cIcB8",
+    "writing": { "cx": 815, "nameY": 937, "codeY": 1147 }
+  },
   "guestCoffee": {
     "name": "Kenya Gachatha", "producer": "Gachatha Farmers' Co-operative", "region": "Nyeri", "altitude": "1,800 metres",
     "variety": "SL28 and SL34", "process": "Washed", "notes": ["Blackcurrant", "Hibiscus", "Brown sugar"],

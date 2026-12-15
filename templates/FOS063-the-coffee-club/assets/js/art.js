@@ -160,6 +160,44 @@ export function cupSvg(art, { name = '', large = false, label = '' } = {}) {
   return svg(body, { label, box });
 }
 
+/**
+ * The named cup as a photograph: a plain takeaway cup (Unsplash, see content.json → cupPhoto) with
+ * the name and the barista's drink code written over it in marker. The writing is an SVG laid over
+ * the photo in the photo's own pixel coordinates (content.json → cupPhoto.width and height), so it scales with the image and
+ * stays live text that changes as the name is typed. Multiply blending lets the paper texture and
+ * shading show through the ink, and makes the studio-white backdrop take the page colour.
+ */
+export function cupCode(art) {
+  const m = marksFor(art);
+  const size = cupSize(art);
+  return [m.DRINK, m.MILK, m.SHOTS && `${m.SHOTS} shot`, m.SYRUP, m.DECAF && 'DECAF', m.CUSTOM, size === 12 && '12oz'].filter(Boolean).join(' · ');
+}
+
+export function cupPhoto(photo, { name = '', code = '', label = '', sizes = '(min-width: 960px) 38vw, 300px', eager = false } = {}) {
+  const src = (w) => `assets/images/photos/${photo.id}-${w}.webp`;
+  const n = String(name).slice(0, 12);
+  // Permanent Marker runs about 0.62em a character; keep the name inside the cup's 640px of flat paper.
+  const fs = n ? Math.min(210, Math.round(640 / (Math.max(3, n.length) * 0.62))) : 0;
+  const cs = code ? Math.min(92, Math.round(560 / (Math.max(6, code.length) * 0.6))) : 0;
+  const { cx, nameY, codeY } = photo.writing;
+  // The camera looks slightly down on the cup, so a line written round it bows downward in the middle.
+  const arc = (id, y, half, sag) => `<path id="${id}" d="M${cx - half} ${y - sag} Q${cx} ${y + sag} ${cx + half} ${y - sag}" fill="none"/>`;
+  const cy = codeY + (n ? 0 : -140);
+  return `<figure class="cup-photo" role="img" aria-label="${esc(label || photo.alt)}">
+    <img src="${src(800)}" srcset="${photo.widths.map((w) => `${src(w)} ${w}w`).join(', ')}" sizes="${sizes}" width="${photo.width}" height="${photo.height}" alt=""${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">
+    <svg class="cup-photo__ink" viewBox="0 0 ${photo.width} ${photo.height}" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="cup-ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+        ${arc('cup-line-1', nameY, 430, 26)}${arc('cup-line-2', cy, 400, 22)}
+      </defs>
+      <g filter="url(#cup-ink)">
+      ${n ? `<text font-family="${MARKER}" font-size="${fs}" transform="rotate(-6 ${cx} ${nameY})"><textPath href="#cup-line-1" startOffset="50%" text-anchor="middle">${esc(n)}</textPath></text>` : ''}
+      ${code ? `<text class="cup-photo__code" font-family="${MARKER}" font-size="${cs}" transform="rotate(-3 ${cx} ${cy})"><textPath href="#cup-line-2" startOffset="52%" text-anchor="middle">${esc(code)}</textPath></text>` : ''}
+      </g>
+    </svg>
+  </figure>`;
+}
+
 /* ---------- food ---------- */
 const plate = (cx = 120, rx = 98) => `${shadow(rx * 0.9, cx)}<ellipse cx="${cx}" cy="${G - 6}" rx="${rx}" ry="12" fill="${CHALK}" stroke="${INK}" stroke-width="1.8"/><ellipse cx="${cx}" cy="${G - 8}" rx="${rx * 0.72}" ry="7" fill="none" stroke="${INK}" stroke-opacity=".12"/>${[[-60, -4], [-22, -2], [30, -5], [68, -3], [5, -9]].map(([x, y]) => `<circle cx="${cx + x}" cy="${G - 6 + y}" r="1" fill="${INK}" opacity=".35"/>`).join('')}`;
 const B = G - 14; // top of a plate

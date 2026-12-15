@@ -108,13 +108,19 @@ body{font-size:1.02rem;line-height:1.55}
 .usual__go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
 .usual__ready{margin:0;font-size:.95rem;color:var(--color-muted)}
 .usual__ready strong{color:var(--ink)}
-.cup-hero__cup{position:relative;z-index:1;align-self:end;margin-bottom:6px}
-.cup-hero__cup .art{width:min(100%,560px);height:auto;margin-inline:auto}
-.cup-hero__cup .art text{transition:opacity .25s ease}
+/* The cup is a photograph. Multiply makes its studio-white backdrop take the page and counter colours,
+   and lets the paper show through the marker. The blend sits on the column (a stacking context of its own). */
+.cup-hero__cup{position:relative;z-index:1;align-self:end;margin-bottom:-18px;mix-blend-mode:multiply;pointer-events:none}
+.cup-photo{position:relative;margin:0 auto;width:min(100%,620px)}
+.cup-photo img{display:block;width:100%;height:auto}
+.cup-photo__ink{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cup-photo__ink text{fill:#1E1A17;opacity:.9}
+.cup-photo__ink .cup-photo__code{fill:#7A3F14;opacity:.85}
 @media (max-width:899px){
   .cup-hero__grid{grid-template-columns:1fr}
   .cup-hero__text{padding-bottom:0}
-  .cup-hero__cup{order:-1;max-width:300px;margin:0 auto -4px}
+  /* the photo has studio white round the cup: let it overlap the text, where it blends away */
+  .cup-hero__cup{order:-1;max-width:300px;margin:-28px auto -84px}
   .usual__row{grid-template-columns:1fr}
 }
 
@@ -345,7 +351,7 @@ body{font-size:1.02rem;line-height:1.55}
 .dash__card{padding:22px;border-radius:var(--card-radius);background:var(--chalk);box-shadow:var(--shadow-card)}
 .dash__card--wide{padding:0;background:none;box-shadow:none}
 .usual-card{display:grid;gap:10px;margin-top:8px}
-.usual-card__art{width:120px;height:120px;margin-inline:auto}
+.usual-card__art{width:180px;margin:-14px auto -34px;mix-blend-mode:multiply}
 .usual-card p{margin:0;font-weight:600;text-align:center}
 .usual-card small{display:block;font-weight:400;color:var(--color-muted)}
 .account__lower{margin-top:24px}
@@ -443,7 +449,7 @@ body{font-size:1.02rem;line-height:1.55}
 .mbar__item[aria-current="page"]{color:var(--kraft)}
 .mbar__item--primary{background:var(--bean)}
 
-@media (prefers-reduced-motion:reduce){.pcard,.cup-hero__cup .art text{transition:none}}
+@media (prefers-reduced-motion:reduce){.pcard{transition:none}}
 
 /* ---------- narrow screens: chart ticks and price tables ---------- */
 .dayline__ticks span{min-width:0;overflow:hidden;white-space:nowrap}

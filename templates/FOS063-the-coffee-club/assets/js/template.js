@@ -11,7 +11,7 @@ import { initTracking } from '../../../../shared/js/tracking.js';
 import { initOfferBar } from '../../../../shared/js/offer-bar.js';
 import { initForm } from '../../../../shared/js/forms.js';
 import { initGallery } from '../../../../shared/js/media.js';
-import { cupSvg, renderMedia, setCupName, getCupName } from './art.js';
+import { cupPhoto, cupCode, renderMedia, setCupName, getCupName } from './art.js';
 
 const page = document.body.dataset.page;
 const NAME_KEY = 'foodos:FOS063:cup-name';
@@ -245,7 +245,12 @@ const PAGES = {
     };
     const paint = () => {
       const u = usuals[current]; const p = menu.byId[u.productId]; const name = getCupName();
-      $('[data-hero-cup]').innerHTML = cupSvg(artFor(p, selectionsFor(p, u.preset)), { name, large: true, label: `${u.label} in a takeaway cup${name ? `, with ${name} written on it` : ''}` });
+      const code = cupCode(artFor(p, selectionsFor(p, u.preset)));
+      const ink = $('[data-hero-cup] .cup-photo__ink');
+      const html = cupPhoto(content.cupPhoto, { name, code, eager: true, label: `${u.label} in a takeaway cup${name ? `, with ${name} written on it` : ''}` });
+      // after the first paint only the writing changes, so the photo never reloads or flickers
+      if (ink) { const tmp = document.createElement('div'); tmp.innerHTML = html; ink.replaceWith($('.cup-photo__ink', tmp)); $('[data-hero-cup] .cup-photo').setAttribute('aria-label', $('.cup-photo', tmp).getAttribute('aria-label')); }
+      else $('[data-hero-cup]').innerHTML = html;
       $('[data-usual-go]').textContent = `Order ${article(u.label)} ${u.label.toLowerCase()}`;
     };
     $('[data-usuals]').addEventListener('click', (e) => {
@@ -340,7 +345,7 @@ const PAGES = {
     $('[data-member]').textContent = name;
     $('[data-ringcard]').innerHTML = ringCard(loyalty, { name });
     const fw = menu.byId['flat-white'];
-    $('[data-usual-card]').innerHTML = `<div class="usual-card__art" aria-hidden="true">${cupSvg(artFor(fw, { milk: { oat: 1 }, extras: { shot: 1 } }), { name, large: true })}</div>
+    $('[data-usual-card]').innerHTML = `<div class="usual-card__art" aria-hidden="true">${cupPhoto(content.cupPhoto, { name, code: cupCode(artFor(fw, { milk: { oat: 1 }, extras: { shot: 1 } })), sizes: '120px' })}</div>
       <p>Flat white<small>Oat · extra shot</small></p><button type="button" class="btn btn--primary btn--sm" data-order-product="flat-white" data-preset="milk:oat,extras:shot">Order it again</button>`;
     $('[data-favs]').innerHTML = ['cardamom-bun', 'avocado-toast', 'batch-brew'].map((id) => menu.byId[id]).map((p) => `<li>${renderMedia(p)}<span><strong>${esc(p.name)}</strong><br><span class="small muted">${money(p.price)}</span></span>${addBtn(p)}</li>`).join('');
     const orders = Data.getOrders(config.templateId);
