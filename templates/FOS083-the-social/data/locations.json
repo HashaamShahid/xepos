@@ -1,0 +1,29 @@
+{
+  "sample": true,
+  "locations": [
+    {
+      "id": "green-lane",
+      "name": "Green Lane",
+      "city": "Sheffield",
+      "flagship": true,
+      "address": ["41 Green Lane", "Kelham Island", "Sheffield", "S3 8SE"],
+      "telephone": "0114 496 0372",
+      "telephoneHref": "+441144960372",
+      "collection": false,
+      "delivery": false,
+      "deliveryPostcodes": [],
+      "note": "The bar and dining room are on the ground floor, step-free from Green Lane. The Workshop is upstairs (stairs only).",
+      "parking": "Pay-and-display on Alma Street and a car park on Ball Street, both three minutes' walk. Bike racks in the yard.",
+      "transport": "Shalesmoor tram stop (blue and yellow lines) is five minutes' walk. Fifteen minutes on foot from the city centre along the river.",
+      "hours": [
+        { "days": "Mon–Thu", "dayIndexes": [1, 2, 3, 4], "open": "12:00", "close": "23:00", "label": "12:00–23:00" },
+        { "days": "Fri–Sat", "dayIndexes": [5, 6], "open": "12:00", "close": "00:00", "label": "12:00–midnight" },
+        { "days": "Sun", "dayIndexes": [0], "open": "12:00", "close": "22:30", "label": "12:00–22:30" }
+      ],
+      "kitchen": [
+        { "days": "Mon–Sat", "dayIndexes": [1, 2, 3, 4, 5, 6], "label": "12:00–14:30 and 17:30–21:00" },
+        { "days": "Sun", "dayIndexes": [0], "label": "Roasts 12:00–17:30" }
+      ]
+    }
+  ]
+}

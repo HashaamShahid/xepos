@@ -1,0 +1,50 @@
+<!--page {"id":"contact","title":"Find us","description":"The Social, 41 Green Lane, Kelham Island, Sheffield S3 8SE. Opening hours, kitchen times, getting here by tram, parking, dogs, children and accessibility.","active":"contact","jsonld":true} -->
+<section class="phead phead--slim">
+  <div class="wrap">
+    <p class="eyebrow">Find us</p>
+    <h1>41 Green Lane, Kelham Island</h1>
+    <p class="lede" data-open-status></p>
+  </div>
+</section>
+<section class="section section--tight" aria-labelledby="where-h">
+  <div class="wrap contact__grid">
+    <div class="contact__info">
+      <h2 id="where-h" class="h3">Getting here</h2>
+      <address class="contact__addr">The Social<br>41 Green Lane<br>Kelham Island<br>Sheffield S3 8SE</address>
+      <p><a class="link" href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a> · <a class="link" href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <dl class="contact__how">
+        <div><dt>Tram</dt><dd>Shalesmoor stop (blue and yellow lines), five minutes' walk.</dd></div>
+        <div><dt>On foot</dt><dd>Fifteen minutes from the city centre along the River Don.</dd></div>
+        <div><dt>Parking</dt><dd>Pay-and-display on Alma Street and a car park on Ball Street. Bike racks in the yard.</dd></div>
+        <div><dt>Access</dt><dd>Step-free into the bar, dining room, snug, yard and accessible toilet. The Workshop is upstairs, with no lift.</dd></div>
+      </dl>
+      <div class="visit__cols" id="hours">
+        <div><h3 class="h4">Pub</h3><dl class="hours" data-hours></dl></div>
+        <div><h3 class="h4">Kitchen</h3><dl class="hours" data-kitchen></dl></div>
+      </div>
+    </div>
+    <div class="contact__map" data-map></div>
+  </div>
+</section>
+<section class="section section--tile" id="faqs" aria-labelledby="faq-h">
+  <div class="wrap narrow">
+    <h2 id="faq-h">Good to know</h2>
+    <div class="faqs" data-faqs></div>
+  </div>
+</section>
+<section class="section" aria-labelledby="msg-h">
+  <div class="wrap narrow">
+    <h2 id="msg-h">Send us a message</h2>
+    <p class="lede">For bookings, <a class="link" href="reservations.html">book online</a> or call. For anything else, write to us here.</p>
+    <form class="form-grid" data-contact-form novalidate>
+      <div class="err-summary" data-error-summary hidden></div>
+      <div class="form-grid form-grid--2">
+        <div class="field"><label for="c-name">Name <em>*</em></label><input class="input" id="c-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+        <div class="field"><label for="c-email">Email <em>*</em></label><input class="input" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+        <div class="field span-2"><label for="c-msg">Message <em>*</em></label><textarea class="textarea" id="c-msg" name="message" maxlength="1000" data-rules="required" data-label="a message"></textarea></div>
+      </div>
+      <button class="btn btn--primary" type="submit">Send message</button>
+    </form>
+    <div class="success" data-success hidden tabindex="-1"><h3>Thanks, message received</h3><p>We'd reply within a day on the live site. Demo: nothing was sent.</p></div>
+  </div>
+</section>

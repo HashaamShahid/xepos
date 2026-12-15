@@ -1,0 +1,368 @@
+{
+ "sample": true,
+ "note": "Sample drinks list. Breweries and beers are fictional.",
+ "cask": {
+  "intro": "Six hand pulls, kept at 11–13°C and served through a sparkler unless you ask. Ask to try before you buy.",
+  "on": [
+   {
+    "id": "bitter",
+    "name": "Green Lane Bitter",
+    "brewery": "Don Valley Brewing, brewed for us",
+    "style": "Best bitter",
+    "abv": 3.9,
+    "srm": 14,
+    "pint": 4.6,
+    "half": 2.4,
+    "note": "Toffee, orange peel and a dry finish. Our house beer.",
+    "since": 2
+   },
+   {
+    "id": "pale",
+    "name": "Shalesmoor Pale",
+    "brewery": "Little Mester Brewing",
+    "style": "Pale ale",
+    "abv": 4.2,
+    "srm": 5,
+    "pint": 4.9,
+    "half": 2.5,
+    "note": "Grapefruit and pine, light and very easy.",
+    "since": 1
+   },
+   {
+    "id": "gold",
+    "name": "Riverside Gold",
+    "brewery": "Wicker Arches Brewery",
+    "style": "Golden ale",
+    "abv": 4,
+    "srm": 4,
+    "pint": 4.8,
+    "half": 2.5,
+    "note": "Honey, lemon and a soft bitterness.",
+    "since": 3
+   },
+   {
+    "id": "mild",
+    "name": "Moorland Mild",
+    "brewery": "Peak Moor Brewery",
+    "style": "Dark mild",
+    "abv": 3.4,
+    "srm": 22,
+    "pint": 4.2,
+    "half": 2.2,
+    "note": "Chocolate and dark fruit, gentle and low in alcohol.",
+    "since": 1
+   },
+   {
+    "id": "porter",
+    "name": "Forge Porter",
+    "brewery": "Little Mester Brewing",
+    "style": "Porter",
+    "abv": 5,
+    "srm": 33,
+    "pint": 5.1,
+    "half": 2.6,
+    "note": "Coffee, black treacle and a little smoke.",
+    "since": 2
+   },
+   {
+    "id": "ipa",
+    "name": "Seven Hills IPA",
+    "brewery": "Furnace Hill Brewery",
+    "style": "IPA",
+    "abv": 5.6,
+    "srm": 7,
+    "pint": 5.4,
+    "half": 2.8,
+    "note": "Mango and resin, with a big bitter finish.",
+    "since": 0
+   }
+  ],
+  "next": [
+   {
+    "name": "Old Smithy",
+    "brewery": "Peak Moor Brewery",
+    "style": "Winter warmer",
+    "abv": 6,
+    "srm": 24,
+    "when": "Resting in the cellar, on from Friday"
+   },
+   {
+    "name": "Rolling Mill Rye",
+    "brewery": "Wicker Arches Brewery",
+    "style": "Red rye ale",
+    "abv": 4.8,
+    "srm": 16,
+    "when": "Next week"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "keg",
+   "name": "Keg and cider",
+   "cols": [
+    "Pint",
+    "Half"
+   ],
+   "items": [
+    {
+     "name": "Kelham Lager",
+     "detail": "Pilsner, Furnace Hill Brewery · 4.6%",
+     "srm": 3,
+     "prices": [
+      5.8,
+      3
+     ]
+    },
+    {
+     "name": "Night Shift Stout",
+     "detail": "Oatmeal stout, Little Mester Brewing · 4.5%",
+     "srm": 38,
+     "prices": [
+      5.7,
+      3
+     ]
+    },
+    {
+     "name": "Haze Pale",
+     "detail": "Hazy pale, Wicker Arches Brewery · 5.2%",
+     "srm": 5,
+     "prices": [
+      6.4,
+      3.3
+     ]
+    },
+    {
+     "name": "Weissbier",
+     "detail": "Wheat beer, Peak Moor Brewery · 5.0%",
+     "srm": 4,
+     "prices": [
+      5.9,
+      3.1
+     ]
+    },
+    {
+     "name": "Dry cider",
+     "detail": "Herefordshire apples · 5.5%",
+     "srm": 3,
+     "prices": [
+      5.8,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "name": "Wine",
+   "cols": [
+    "125ml",
+    "175ml",
+    "250ml",
+    "Bottle"
+   ],
+   "items": [
+    {
+     "group": "White"
+    },
+    {
+     "name": "Picpoul de Pinet",
+     "detail": "Languedoc, France. Crisp and salty, good with fish",
+     "prices": [
+      5.2,
+      7.2,
+      9.6,
+      28
+     ]
+    },
+    {
+     "name": "Sauvignon Blanc",
+     "detail": "Marlborough, New Zealand",
+     "prices": [
+      6.2,
+      8.6,
+      11.4,
+      34
+     ]
+    },
+    {
+     "name": "Albariño",
+     "detail": "Rías Baixas, Spain",
+     "prices": [
+      6.6,
+      9.2,
+      12.2,
+      36
+     ]
+    },
+    {
+     "name": "Bacchus",
+     "detail": "Kent, England",
+     "prices": [
+      null,
+      10.5,
+      null,
+      42
+     ]
+    },
+    {
+     "group": "Rosé"
+    },
+    {
+     "name": "Côtes de Provence",
+     "detail": "Provence, France",
+     "prices": [
+      6.2,
+      8.6,
+      11.4,
+      34
+     ]
+    },
+    {
+     "group": "Red"
+    },
+    {
+     "name": "Montepulciano d’Abruzzo",
+     "detail": "Abruzzo, Italy. Soft and plummy",
+     "prices": [
+      5.2,
+      7.2,
+      9.6,
+      28
+     ]
+    },
+    {
+     "name": "Malbec",
+     "detail": "Mendoza, Argentina. For the steak",
+     "prices": [
+      6.4,
+      8.8,
+      11.8,
+      35
+     ]
+    },
+    {
+     "name": "Rioja Crianza",
+     "detail": "Rioja, Spain",
+     "prices": [
+      6.6,
+      9.2,
+      12.2,
+      36
+     ]
+    },
+    {
+     "group": "Sparkling"
+    },
+    {
+     "name": "Prosecco",
+     "detail": "Veneto, Italy",
+     "prices": [
+      7,
+      null,
+      null,
+      34
+     ]
+    },
+    {
+     "name": "English sparkling",
+     "detail": "Sussex, England",
+     "prices": [
+      11,
+      null,
+      null,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cocktails",
+   "name": "Cocktails",
+   "cols": [
+    "Price"
+   ],
+   "items": [
+    {
+     "name": "Negroni",
+     "detail": "Gin, Campari-style bitter, sweet vermouth, orange",
+     "prices": [
+      10
+     ]
+    },
+    {
+     "name": "Rhubarb gin fizz",
+     "detail": "Yorkshire rhubarb, lemon, soda",
+     "prices": [
+      10
+     ]
+    },
+    {
+     "name": "Espresso martini",
+     "detail": "Vodka, coffee liqueur, a fresh espresso",
+     "prices": [
+      11
+     ]
+    },
+    {
+     "name": "Old fashioned",
+     "detail": "Bourbon, demerara, bitters",
+     "prices": [
+      11
+     ]
+    },
+    {
+     "name": "Hot buttered rum",
+     "detail": "Winter only. Spiced rum, brown butter, nutmeg",
+     "prices": [
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "low",
+   "name": "Low and no",
+   "cols": [
+    "Price"
+   ],
+   "items": [
+    {
+     "name": "Alcohol-free pale",
+     "detail": "Furnace Hill Brewery · 0.5%, 330ml can",
+     "prices": [
+      4.2
+     ]
+    },
+    {
+     "name": "Garden spritz",
+     "detail": "Alcohol-free aperitivo, soda, orange",
+     "prices": [
+      6.5
+     ]
+    },
+    {
+     "name": "Fiery ginger beer",
+     "detail": "",
+     "prices": [
+      3.8
+     ]
+    },
+    {
+     "name": "Elderflower pressé",
+     "detail": "",
+     "prices": [
+      3.5
+     ]
+    },
+    {
+     "name": "Coffee and tea",
+     "detail": "Espresso, americano, flat white or a pot of tea",
+     "prices": [
+      3.2
+     ]
+    }
+   ]
+  }
+ ]
+}

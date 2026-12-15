@@ -1,0 +1,53 @@
+<footer class="pftr">
+  <div class="wrap pftr__grid">
+    <div class="pftr__brand">
+      <img src="{{config.business.logo}}" alt="" width="56" height="56">
+      <p class="pftr__name">{{config.business.name}}</p>
+      <p class="pftr__tag">{{config.business.tagline}}</p>
+      <div class="pftr__ctas">
+        <a class="btn btn--accent" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+        <a class="btn btn--line" href="events.html">What's on</a>
+      </div>
+    </div>
+    <div class="pftr__col">
+      <h2>Find us</h2>
+      <address>{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+      <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+    </div>
+    <div class="pftr__col">
+      <h2>Opening hours</h2>
+      <dl class="pftr__hours" data-hours><div><dt>Hours</dt><dd>{{config.business.hoursSummary}}</dd></div></dl>
+      <h3 class="pftr__sub">Kitchen</h3>
+      <dl class="pftr__hours" data-kitchen></dl>
+    </div>
+    <nav class="pftr__col" aria-label="Footer">
+      <h2>The pub</h2>
+      <ul>
+        <li><a href="menu.html">Food menu</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+        <li><a href="events.html">What's on</a></li>
+        <li><a href="private-hire.html">Private hire</a></li>
+        <li><a href="about.html">About the pub</a></li>
+        <li><a href="booking.html">Manage a booking</a></li>
+      </ul>
+    </nav>
+    <div class="pftr__col pftr__news">
+      <h2>What's on, monthly</h2>
+      <p class="small">One email at the start of the month: the guest ales, the supper club menu and the dates worth knowing.</p>
+      <form class="pftr__form" data-newsletter novalidate>
+        <div class="field"><label for="nl-email" class="sr-only">Email address</label>
+          <input class="input" id="nl-email" name="email" type="email" autocomplete="email" placeholder="Your email address" data-rules="required email" data-label="your email address"></div>
+        <button class="btn btn--sm btn--accent" type="submit">Sign up</button>
+      </form>
+      <p class="small" data-success hidden tabindex="-1">You're on the list (demo: nothing was stored).</p>
+    </div>
+  </div>
+  <div class="wrap pftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). Menus, prices, beers, events, availability, reviews and business details are sample content. Photographs from Unsplash. Please drink responsibly.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="allergens.html">Allergens</a></li>
+    </ul>
+  </div>
+</footer>

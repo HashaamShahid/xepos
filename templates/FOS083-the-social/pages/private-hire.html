@@ -1,0 +1,78 @@
+<!--page {"id":"private-hire","title":"Private hire","description":"Private hire at The Social: the Workshop upstairs for 40 seated or 70 standing, the snug, the heated yard or the whole pub. Menus, minimum spends and an enquiry form with a live estimate.","active":"private-hire"} -->
+<section class="phead">
+  <div class="wrap phead__grid">
+    <div>
+      <p class="eyebrow">Private hire</p>
+      <h1>Your own room, our kitchen and bar</h1>
+      <p class="lede">From a birthday in the snug to a wedding party across the whole pub. No room hire fee: you just spend the minimum on food and drink.</p>
+      <div class="phead__ctas"><a class="btn btn--primary" href="#enquire">Check a date</a><a class="link" href="tel:{{config.business.telephoneHref}}">Or call {{config.business.telephone}}</a></div>
+    </div>
+    <div class="phead__photo">[[img party sizes="(min-width: 960px) 40vw, 100vw" eager class="cover"]]</div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="spaces-h">
+  <div class="wrap">
+    <h2 id="spaces-h">The rooms</h2>
+    <div class="spaces" data-spaces></div>
+  </div>
+</section>
+
+<section class="section section--ink" aria-labelledby="plans-h">
+  <div class="wrap">
+    <p class="eyebrow">The building</p>
+    <h2 id="plans-h">How it fits together</h2>
+    <div class="plans">
+      <figure><figcaption>Upstairs</figcaption><div data-plan-upstairs></div></figure>
+      <figure><figcaption>Ground floor</figcaption><div data-plan></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="pk-h">
+  <div class="wrap">
+    <h2 id="pk-h">Food and drink</h2>
+    <p class="lede">Prices per guest. Every menu can be vegetarian, vegan or gluten-free for anyone who needs it.</p>
+    <ul class="packages" data-packages role="list"></ul>
+  </div>
+</section>
+
+<section class="section enquire" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enquire__grid">
+    <form class="enquire__form" data-hire-form novalidate>
+      <h2 id="enq-h">Check a date</h2>
+      <p class="muted">Pick a room, a date and a menu to see the minimum spend and an estimate. We reply within a working day (demo: nothing is sent).</p>
+      <div class="err-summary" data-error-summary hidden></div>
+      <fieldset class="field">
+        <legend>Room <em>*</em></legend>
+        <div class="ropts" data-hire-spaces></div>
+      </fieldset>
+      <div class="form-grid form-grid--2">
+        <div class="field"><label for="h-date">Date <em>*</em></label><input class="input" id="h-date" name="date" type="date" data-rules="required hireDate" data-label="a date"><span class="field__hint" data-hire-date-hint></span></div>
+        <div class="field"><label for="h-guests">Guests <em>*</em></label><input class="input" id="h-guests" name="guests" type="number" inputmode="numeric" min="2" max="220" value="30" data-rules="required hireGuests" data-label="the number of guests"><span class="field__hint" data-hire-guests-hint></span></div>
+      </div>
+      <fieldset class="field">
+        <legend>Food and drink <em>*</em></legend>
+        <div class="ropts ropts--packages" data-hire-packages></div>
+      </fieldset>
+      <div class="form-grid form-grid--2">
+        <div class="field"><label for="h-name">Full name <em>*</em></label><input class="input" id="h-name" name="fullname" autocomplete="name" data-rules="required name" data-label="your full name"></div>
+        <div class="field"><label for="h-phone">Phone <em>*</em></label><input class="input" id="h-phone" name="phone" type="tel" autocomplete="tel" data-rules="required phone" data-label="your phone number"></div>
+        <div class="field span-2"><label for="h-email">Email <em>*</em></label><input class="input" id="h-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+        <div class="field span-2"><label for="h-notes">Tell us about it</label><textarea class="textarea" id="h-notes" name="notes" maxlength="500" placeholder="The occasion, timings, a band or a cake, dietary needs…"></textarea></div>
+      </div>
+      <button class="btn btn--primary" type="submit">Send enquiry</button>
+    </form>
+    <div class="enquire__success success" data-hire-success data-success hidden tabindex="-1">
+      <h2 class="h3">Thanks, we've got it</h2>
+      <p data-hire-success-text></p>
+      <a class="btn btn--ghost" href="private-hire.html">Start another enquiry</a>
+    </div>
+
+    <aside class="estimate" aria-labelledby="est-h">
+      <h2 id="est-h" class="h4">Your estimate</h2>
+      <div data-estimate aria-live="polite"></div>
+      <p class="small muted" data-deposit></p>
+    </aside>
+  </div>
+</section>

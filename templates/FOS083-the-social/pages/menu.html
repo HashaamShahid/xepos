@@ -1,0 +1,37 @@
+<!--page {"id":"menu","title":"Food menu","description":"The Social's food menu: snacks, pub classics cooked from scratch, Sunday roasts, puddings and a children's menu, with dietary codes and allergens.","active":"menu"} -->
+<section class="phead">
+  <div class="wrap phead__grid">
+    <div>
+      <p class="eyebrow">Food</p>
+      <h1>The menu</h1>
+      <p class="lede">Lunch and dinner Monday to Saturday, roasts on Sunday. Everything is cooked here, from the gravy to the ice cream.</p>
+      <p class="phead__meta" data-kitchen-today></p>
+    </div>
+    <div class="phead__photo">[[img kitchen sizes="(min-width: 960px) 40vw, 100vw" eager class="cover"]]</div>
+  </div>
+</section>
+
+<section class="section section--tight menu-page">
+  <div class="wrap menu-page__grid">
+    <nav class="menu-nav" aria-label="Menu sections">
+      <ul data-menu-nav></ul>
+      <div class="menu-diet">
+        <p class="menu-diet__label" id="diet-l">Show dishes that are</p>
+        <div class="chips chips--sm" role="group" aria-labelledby="diet-l" data-diet-filter>
+          <button type="button" aria-pressed="false" data-diet="V">Vegetarian</button>
+          <button type="button" aria-pressed="false" data-diet="VG">Vegan</button>
+          <button type="button" aria-pressed="false" data-diet="GF">Gluten-free</button>
+        </div>
+      </div>
+    </nav>
+    <div class="menu-body">
+      <div data-xmas-menu></div>
+      <div data-menu></div>
+      <p class="menu-key small"><b>V</b> vegetarian · <b>VG</b> vegan · <b>GF</b> no gluten-containing ingredients. Tell us about allergies when you book; our <a class="link" href="allergens.html">allergen guide</a> lists the 14 major allergens in every dish. Sample menu and prices.</p>
+      <div class="menu-cta">
+        <p class="h3">Hungry yet?</p>
+        <a class="btn btn--primary" href="reservations.html">Book a table</a>
+      </div>
+    </div>
+  </div>
+</section>

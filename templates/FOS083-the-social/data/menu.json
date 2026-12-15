@@ -1,0 +1,590 @@
+{
+ "sample": true,
+ "note": "Sample menu, prices and allergens for this demo website.",
+ "allergenKeys": {
+  "celery": "Celery",
+  "gluten": "Gluten",
+  "crustaceans": "Crustaceans",
+  "eggs": "Eggs",
+  "fish": "Fish",
+  "lupin": "Lupin",
+  "milk": "Milk",
+  "molluscs": "Molluscs",
+  "mustard": "Mustard",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "sesame": "Sesame",
+  "soya": "Soya",
+  "sulphites": "Sulphites"
+ },
+ "categories": [
+  {
+   "id": "snacks",
+   "name": "Snacks",
+   "note": "With a pint, or while you choose.",
+   "sortOrder": 1
+  },
+  {
+   "id": "starters",
+   "name": "To start",
+   "sortOrder": 2
+  },
+  {
+   "id": "mains",
+   "name": "Mains",
+   "sortOrder": 3
+  },
+  {
+   "id": "roasts",
+   "name": "Sunday roasts",
+   "note": "Sundays 12:00–17:30, until they run out. Every roast comes with a Yorkshire pudding, roast potatoes, honey-roast carrots, greens and gravy.",
+   "days": [
+    0
+   ],
+   "sortOrder": 4
+  },
+  {
+   "id": "sides",
+   "name": "Sides",
+   "sortOrder": 5
+  },
+  {
+   "id": "puddings",
+   "name": "Puddings",
+   "sortOrder": 6
+  },
+  {
+   "id": "kids",
+   "name": "For under-12s",
+   "note": "Until 7pm. Every kids’ main comes with a scoop of ice cream.",
+   "sortOrder": 7
+  }
+ ],
+ "products": [
+  {
+   "id": "scotch-egg",
+   "categoryId": "snacks",
+   "name": "Scotch egg",
+   "description": "Free-range egg, Moss Valley pork and black pudding, with brown sauce",
+   "price": 7.5,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "mustard",
+    "sulphites"
+   ],
+   "available": true,
+   "photo": "scotch-egg",
+   "labels": [
+    "Favourite"
+   ]
+  },
+  {
+   "id": "crackling",
+   "categoryId": "snacks",
+   "name": "Pork crackling",
+   "description": "Bramley apple sauce",
+   "price": 4.5,
+   "dietary": [
+    "GF"
+   ],
+   "allergens": [
+    "sulphites"
+   ],
+   "available": true
+  },
+  {
+   "id": "sourdough",
+   "categoryId": "snacks",
+   "name": "Sourdough and whipped butter",
+   "description": "Seaweed salt",
+   "price": 4.5,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "available": true
+  },
+  {
+   "id": "whitebait",
+   "categoryId": "snacks",
+   "name": "Whitebait",
+   "description": "Lemon mayonnaise",
+   "price": 7,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "gluten",
+    "eggs",
+    "mustard"
+   ],
+   "available": true
+  },
+  {
+   "id": "olives",
+   "categoryId": "snacks",
+   "name": "Gordal olives",
+   "description": "Orange and fennel",
+   "price": 4.5,
+   "dietary": [
+    "VG",
+    "GF"
+   ],
+   "allergens": [],
+   "available": true
+  },
+  {
+   "id": "soup",
+   "categoryId": "starters",
+   "name": "Soup of the day",
+   "description": "With sourdough and butter. Ask what it is today",
+   "price": 7,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "available": true
+  },
+  {
+   "id": "mackerel",
+   "categoryId": "starters",
+   "name": "Smoked mackerel pâté",
+   "description": "Pickled cucumber, rye toast",
+   "price": 8.5,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "available": true
+  },
+  {
+   "id": "cauliflower",
+   "categoryId": "starters",
+   "name": "Crispy cauliflower",
+   "description": "Curry mayonnaise, pickled red onion",
+   "price": 7.5,
+   "dietary": [
+    "VG"
+   ],
+   "allergens": [
+    "gluten",
+    "mustard",
+    "soya"
+   ],
+   "available": true
+  },
+  {
+   "id": "mussels",
+   "categoryId": "starters",
+   "name": "Mussels, cider and leeks",
+   "description": "Smoked bacon, cream, toasted sourdough. Also as a main with chips",
+   "price": 9.5,
+   "dietary": [],
+   "allergens": [
+    "molluscs",
+    "milk",
+    "gluten",
+    "sulphites",
+    "celery"
+   ],
+   "available": true,
+   "photo": "mussels",
+   "priceMain": 18
+  },
+  {
+   "id": "pie",
+   "categoryId": "mains",
+   "name": "Steak and ale pie",
+   "description": "Braised in our house bitter, with mash or chips, greens and gravy",
+   "price": 17.5,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "celery",
+    "sulphites"
+   ],
+   "available": true,
+   "photo": "pie",
+   "labels": [
+    "Favourite"
+   ]
+  },
+  {
+   "id": "fish",
+   "categoryId": "mains",
+   "name": "Beer-battered haddock",
+   "description": "Hand-cut chips, mushy peas, tartare sauce. Gluten-free batter on request",
+   "price": 17,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "gluten",
+    "eggs",
+    "mustard",
+    "sulphites"
+   ],
+   "available": true,
+   "photo": "fish"
+  },
+  {
+   "id": "burger",
+   "categoryId": "mains",
+   "name": "The Social burger",
+   "description": "Two aged beef patties, Lincolnshire Poacher, pickles, burger sauce, chips",
+   "price": 16,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "sulphites"
+   ],
+   "available": true,
+   "photo": "burger"
+  },
+  {
+   "id": "steak",
+   "categoryId": "mains",
+   "name": "28-day rump steak, 250g",
+   "description": "Hand-cut chips, watercress, peppercorn sauce or béarnaise",
+   "price": 24,
+   "dietary": [
+    "GF"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "sulphites"
+   ],
+   "available": true,
+   "photo": "steak"
+  },
+  {
+   "id": "macaroni",
+   "categoryId": "mains",
+   "name": "Three-cheese macaroni",
+   "description": "Crisp leeks and a sourdough crumb",
+   "price": 14.5,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "mustard"
+   ],
+   "available": true,
+   "photo": "macaroni"
+  },
+  {
+   "id": "hake",
+   "categoryId": "mains",
+   "name": "Hake with brown shrimp butter",
+   "description": "Crushed new potatoes, samphire",
+   "price": 21,
+   "dietary": [
+    "GF"
+   ],
+   "allergens": [
+    "fish",
+    "crustaceans",
+    "milk"
+   ],
+   "available": true
+  },
+  {
+   "id": "squash",
+   "categoryId": "mains",
+   "name": "Roast squash and lentils",
+   "description": "Salsa verde, toasted seeds",
+   "price": 14,
+   "dietary": [
+    "VG",
+    "GF"
+   ],
+   "allergens": [
+    "mustard",
+    "sulphites"
+   ],
+   "available": true
+  },
+  {
+   "id": "roast-beef",
+   "categoryId": "roasts",
+   "name": "Roast rump of beef",
+   "description": "Served pink unless you ask",
+   "price": 19.5,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "celery",
+    "sulphites"
+   ],
+   "available": true,
+   "photo": "roast-beef",
+   "labels": [
+    "Sells out"
+   ]
+  },
+  {
+   "id": "roast-pork",
+   "categoryId": "roasts",
+   "name": "Pork belly and crackling",
+   "description": "Apple sauce",
+   "price": 18,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "celery",
+    "sulphites"
+   ],
+   "available": true
+  },
+  {
+   "id": "roast-chicken",
+   "categoryId": "roasts",
+   "name": "Half a roast chicken",
+   "description": "Bread sauce and sage stuffing",
+   "price": 18,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "celery",
+    "sulphites"
+   ],
+   "available": true
+  },
+  {
+   "id": "nut-roast",
+   "categoryId": "roasts",
+   "name": "Chestnut and mushroom roast",
+   "description": "Vegan gravy, and a vegan Yorkshire pudding",
+   "price": 16,
+   "dietary": [
+    "VG"
+   ],
+   "allergens": [
+    "gluten",
+    "nuts",
+    "celery",
+    "soya",
+    "sulphites"
+   ],
+   "available": true
+  },
+  {
+   "id": "chips",
+   "categoryId": "sides",
+   "name": "Hand-cut chips",
+   "description": "",
+   "price": 4.5,
+   "dietary": [
+    "VG"
+   ],
+   "allergens": [],
+   "available": true
+  },
+  {
+   "id": "cauli-cheese",
+   "categoryId": "sides",
+   "name": "Cauliflower cheese",
+   "description": "",
+   "price": 5.5,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "available": true
+  },
+  {
+   "id": "greens",
+   "categoryId": "sides",
+   "name": "Buttered greens",
+   "description": "",
+   "price": 4.5,
+   "dietary": [
+    "V",
+    "GF"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "available": true
+  },
+  {
+   "id": "yorkshire",
+   "categoryId": "sides",
+   "name": "Extra Yorkshire pudding and gravy",
+   "description": "",
+   "price": 3,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "celery"
+   ],
+   "available": true
+  },
+  {
+   "id": "sticky-toffee",
+   "categoryId": "puddings",
+   "name": "Sticky toffee pudding",
+   "description": "Toffee sauce, vanilla ice cream",
+   "price": 8,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "available": true,
+   "photo": "sticky-toffee",
+   "labels": [
+    "Favourite"
+   ]
+  },
+  {
+   "id": "crumble",
+   "categoryId": "puddings",
+   "name": "Bramley apple crumble",
+   "description": "Custard or ice cream",
+   "price": 7.5,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "available": true,
+   "photo": "crumble"
+  },
+  {
+   "id": "choc-tart",
+   "categoryId": "puddings",
+   "name": "Dark chocolate tart",
+   "description": "Crème fraîche, honeycomb",
+   "price": 8,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "available": true
+  },
+  {
+   "id": "cheeseboard",
+   "categoryId": "puddings",
+   "name": "British cheeses",
+   "description": "Three cheeses from Yorkshire and Derbyshire, chutney, oatcakes",
+   "price": 11,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "milk",
+    "gluten",
+    "sulphites",
+    "celery"
+   ],
+   "available": true,
+   "photo": "cheese"
+  },
+  {
+   "id": "kids-fish",
+   "categoryId": "kids",
+   "name": "Fish fingers, chips and peas",
+   "description": "",
+   "price": 8,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "gluten",
+    "eggs"
+   ],
+   "available": true
+  },
+  {
+   "id": "kids-sausage",
+   "categoryId": "kids",
+   "name": "Sausage and mash",
+   "description": "Gravy and peas",
+   "price": 8,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "milk",
+    "sulphites",
+    "celery"
+   ],
+   "available": true
+  },
+  {
+   "id": "kids-pasta",
+   "categoryId": "kids",
+   "name": "Tomato pasta",
+   "description": "Cheese on top",
+   "price": 7,
+   "dietary": [
+    "V"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "available": true
+  },
+  {
+   "id": "kids-roast",
+   "categoryId": "kids",
+   "name": "Small roast",
+   "description": "Sundays only, beef, chicken or chestnut",
+   "price": 9,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "celery",
+    "sulphites"
+   ],
+   "available": true
+  }
+ ]
+}

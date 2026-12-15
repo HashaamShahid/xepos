@@ -1,0 +1,20 @@
+<header class="hdr hdr--pub" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="40" height="40">
+      <span class="brand__text"><span class="brand__name">{{config.business.name}}</span><span class="brand__sub">Pub and kitchen · {{flagship.address.1}}</span></span>
+    </a>
+    <nav class="hdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul>{{{nav}}}</ul>
+      <p class="hdr__navstatus" data-open-status></p>
+      <a class="btn btn--primary hdr__navcta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </nav>
+    <div class="hdr__actions">
+      <p class="hdr__status" data-open-status></p>
+      <a class="btn btn--primary hdr__cta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

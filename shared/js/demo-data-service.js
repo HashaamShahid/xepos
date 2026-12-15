@@ -215,11 +215,11 @@ function sittingTimes(s) {
 }
 
 /** Bookable dates and their state → FoodOS table availability. */
-export function getDateStatus(rules, iso, party) {
+export function getDateStatus(rules, iso, party, area) {
   const today = isoDate();
   if (iso < today || iso > addDays(today, rules.bookingWindowDays)) return { state: 'outside' };
   if ((rules.closedDates || []).includes(iso)) return { state: 'closed', label: 'Closed' };
-  const day = getAvailability(rules, iso, party);
+  const day = getAvailability(rules, iso, party, area);
   if (!day.sittings.length) return { state: 'closed', label: 'Closed' };
   const slots = day.sittings.flatMap((s) => s.slots);
   const open = slots.filter((t) => t.status !== 'full');
@@ -227,23 +227,27 @@ export function getDateStatus(rules, iso, party) {
   return open.length <= Math.ceil(slots.length / 3) ? { state: 'limited', label: 'Few tables left' } : { state: 'available', label: 'Available' };
 }
 
-/** Times for one date and party size → FoodOS table availability. */
-export function getAvailability(rules, iso, party = 2) {
+/** Times for one date and party size → FoodOS table availability.
+ *  With rules.areas, an area id (bar, snug…) narrows it to that part of the room: its own demand
+ *  offset, its maxParty and, optionally, the sittings it takes. 'any' or no area means anywhere. */
+export function getAvailability(rules, iso, party = 2, area) {
   const dow = dayOfWeek(iso);
-  const busy = rules.demand?.[dow] ?? 0.4;
+  const zone = area && area !== 'any' ? (rules.areas || []).find((a) => a.id === area) : null;
+  if (zone && party > zone.maxParty) return { date: iso, party, area, sittings: [] };
+  const busy = (rules.demand?.[dow] ?? 0.4) + (zone?.demand || 0);
   const now = londonNow();
   const isToday = iso === isoDate();
-  const sittings = rules.sittings.filter((s) => s.days.includes(dow)).map((s) => ({
+  const sittings = rules.sittings.filter((s) => s.days.includes(dow) && (!zone?.sittings || zone.sittings.includes(s.id))).map((s) => ({
     id: s.id, label: s.label,
     slots: sittingTimes(s).filter((t) => !isToday || toMinutes(t) >= now.minutes + rules.minNoticeMinutes).map((time) => {
       const peak = (rules.peakTimes || []).includes(time) ? 0.2 : 0;
       const size = party >= 7 ? 0.25 : party >= 5 ? 0.12 : 0;
       const load = busy + peak + size;
-      const r = seeded(`${iso} ${time} ${s.id}`);
+      const r = seeded(`${iso} ${time} ${s.id}${zone ? ` ${zone.id}` : ''}`);
       return { time, status: r < load - 0.28 ? 'full' : r < load ? 'limited' : 'available' };
     })
   })).filter((s) => s.slots.length);
-  return { date: iso, party, sittings };
+  return { date: iso, party, area, sittings };
 }
 
 export function getBookings(templateId) {

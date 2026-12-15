@@ -1,0 +1,62 @@
+<!--page {"id":"events","title":"What's on","description":"What's on at The Social: the Tuesday quiz, folk sessions, meet-the-brewer nights, the Workshop supper club and Christmas and New Year events. Book a table or buy tickets.","active":"events"} -->
+<section class="phead">
+  <div class="wrap phead__grid">
+    <div>
+      <p class="eyebrow">What's on</p>
+      <h1>Quiz, music, beer and the odd supper club</h1>
+      <p class="lede">The regulars every week, a few ticketed nights a month, and the dates worth knowing at Christmas. Free nights are first come, first served unless it says book.</p>
+    </div>
+    <div class="phead__photo">[[img folk sizes="(min-width: 960px) 40vw, 100vw" eager class="cover"]]</div>
+  </div>
+</section>
+
+<section class="section section--tight events" data-events>
+  <div class="wrap">
+    <div class="events__bar">
+      <div class="chips chips--sm" role="group" aria-label="Show" data-event-filters></div>
+      <p class="small muted" data-event-count aria-live="polite"></p>
+    </div>
+    <div data-event-list></div>
+    <p class="small muted">Sample events, dates and ticket numbers for this demo website.</p>
+  </div>
+
+  <dialog class="dialog tickets" data-ticket-dialog aria-labelledby="tk-title">
+    <form class="tickets__form" data-ticket-form novalidate>
+      <p class="eyebrow" data-tk-date></p>
+      <h2 id="tk-title" class="h3" data-tk-title>Tickets</h2>
+      <p class="small muted" data-tk-meta></p>
+      <div class="err-summary" data-error-summary hidden></div>
+      <div class="tickets__qty">
+        <label for="tk-qty">Tickets</label>
+        <select class="select" id="tk-qty" name="qty"></select>
+        <p class="tickets__total"><span>Total</span> <b data-tk-total></b></p>
+      </div>
+      <div class="form-grid">
+        <div class="field"><label for="tk-name">Full name <em>*</em></label><input class="input" id="tk-name" name="fullname" autocomplete="name" data-rules="required name" data-label="your full name"></div>
+        <div class="field"><label for="tk-email">Email <em>*</em></label><input class="input" id="tk-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"><span class="field__hint">Your tickets are emailed to you. Show them on your phone at the door.</span></div>
+        <div class="field"><label for="tk-diet">Dietary needs</label><input class="input" id="tk-diet" name="dietary" maxlength="200" placeholder="For example: one vegetarian, one nut allergy"></div>
+      </div>
+      <div class="pay-slot">On the live site, you pay on the payment provider's secure page here. This demo never asks for card details and takes no payment.</div>
+      <div class="dialog__actions">
+        <button type="submit" class="btn btn--primary" data-tk-submit>Reserve tickets</button>
+        <button type="button" class="btn btn--ghost" data-tk-close>Cancel</button>
+      </div>
+    </form>
+    <div class="tickets__done" data-ticket-done hidden tabindex="-1">
+      <p class="eyebrow">Demo: no payment taken</p>
+      <h2 class="h3" data-tk-done-title>You're on the list</h2>
+      <p data-tk-done-body></p>
+      <div class="dialog__actions"><button type="button" class="btn btn--primary" data-tk-close>Done</button></div>
+    </div>
+  </dialog>
+</section>
+
+<section class="section section--tile">
+  <div class="wrap cta-band">
+    <div>
+      <h2 class="h3">Planning your own night?</h2>
+      <p>Birthdays, leaving drinks and Christmas parties upstairs in the Workshop, from 20 to 70 people.</p>
+    </div>
+    <a class="btn btn--accent" href="private-hire.html">Private hire</a>
+  </div>
+</section>

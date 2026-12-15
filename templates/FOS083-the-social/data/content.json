@@ -1,0 +1,106 @@
+{
+  "sample": true,
+  "announcements": [
+    { "id": "xmas-parties", "when": "Christmas", "bar": "Christmas parties: a few Workshop dates left before the 24th", "href": "private-hire.html#enquire", "showUntil": "2026-12-23" },
+    { "id": "nye", "when": "31 December", "bar": "New Year's Eve: supper and a band, tickets £55", "href": "events.html#nye", "showUntil": "2026-12-31" },
+    { "id": "quiz", "when": "Tuesdays", "bar": "Quiz every Tuesday from 8pm. Free, teams of up to six", "href": "events.html#quiz-tuesday" },
+    { "id": "roasts", "when": "Sundays", "bar": "Roasts every Sunday from 12 until they're gone", "href": "menu.html#roasts" },
+    { "id": "dogs", "when": "Dogs", "bar": "Dogs welcome in the bar, the snug and the yard", "href": "contact.html#faqs" }
+  ],
+
+  "eventTypes": [
+    { "id": "quiz", "label": "Quiz" },
+    { "id": "music", "label": "Music" },
+    { "id": "food", "label": "Food nights" },
+    { "id": "drink", "label": "Beer and wine" },
+    { "id": "sport", "label": "Sport" },
+    { "id": "seasonal", "label": "Christmas and New Year" }
+  ],
+  "events": [
+    { "id": "quiz-tuesday", "title": "The Tuesday quiz", "type": "quiz", "repeat": { "weekly": [2] }, "start": "20:00", "end": "22:00", "price": 0, "booking": "table", "book": { "sitting": "dinner", "area": "bar", "party": 4 }, "where": "The bar", "photo": "quiz", "blurb": "Six rounds, with a picture round and a music round. Teams of up to six, free to enter, and the winners get a bar tab. Book a table in the bar to be sure of one." },
+    { "id": "pie-night", "title": "Pie and a pint", "type": "food", "repeat": { "weekly": [3] }, "start": "17:30", "end": "21:00", "price": 16, "priceLabel": "£16 for both", "booking": "table", "book": { "sitting": "dinner" }, "where": "Anywhere", "photo": "pie", "blurb": "Any pie from the menu with a pint of cask ale or a glass of house wine." },
+    { "id": "folk", "title": "Folk session", "type": "music", "repeat": { "weekly": [4] }, "start": "20:30", "end": "23:00", "price": 0, "booking": "walk-in", "where": "The snug", "photo": "folk", "blurb": "An open session round the fire. Bring an instrument or just listen. The snug isn't bookable on Thursday nights." },
+    { "id": "match", "title": "Saturday match on the big screen", "type": "sport", "repeat": { "weekly": [6] }, "start": "17:30", "end": "19:30", "price": 0, "booking": "walk-in", "where": "The bar", "photo": "friends", "blurb": "The early-evening football in the bar, sound on. The dining room and the snug stay screen-free." },
+    { "id": "roasts", "title": "Sunday roasts", "type": "food", "repeat": { "weekly": [0] }, "start": "12:00", "end": "17:30", "price": null, "booking": "table", "book": { "sitting": "roast" }, "where": "Anywhere", "photo": "roast-beef", "blurb": "Beef, pork belly, chicken or a chestnut roast, with Yorkshire puddings for everyone. Book ahead: we usually sell out by four." },
+    { "id": "meet-brewer", "title": "Meet the brewer", "type": "drink", "repeat": { "monthly": { "nth": 1, "day": 5 }, "skip": ["01-01"] }, "start": "19:00", "end": "21:00", "price": 15, "booking": "tickets", "capacity": 30, "where": "The Workshop", "photo": "tasting", "blurb": "Five beers on a tasting paddle, poured by the people who brewed them, with snacks from the kitchen. A different local brewery every first Friday." },
+    { "id": "supper-club", "title": "Workshop supper club", "type": "food", "repeat": { "monthly": { "nth": 3, "day": 4 } }, "start": "19:30", "end": "23:00", "price": 45, "booking": "tickets", "capacity": 28, "where": "The Workshop", "photo": "workshop", "blurb": "Five courses at one long table upstairs, built around whatever is best that month. Matched wines £30 extra on the night." },
+    { "id": "last-saturday", "title": "Live on the last Saturday", "type": "music", "repeat": { "monthly": { "nth": -1, "day": 6 } }, "start": "21:00", "end": "23:30", "price": 0, "booking": "walk-in", "where": "The bar", "photo": "folk", "blurb": "A band in the bar on the last Saturday of the month: folk, soul or bluegrass, never too loud to talk over." },
+    { "id": "carols", "title": "Carols at nine", "type": "seasonal", "repeat": { "yearly": "12-24" }, "start": "21:00", "end": "22:00", "price": 0, "booking": "walk-in", "where": "The bar", "photo": "fire", "blurb": "Song sheets on the tables and mince pies on the bar. Everyone sings, nobody is judged." },
+    { "id": "christmas-day", "title": "Christmas Day lunch", "type": "seasonal", "repeat": { "yearly": "12-25" }, "start": "12:00", "end": "16:00", "price": 85, "booking": "tickets", "capacity": 0, "where": "The dining room", "photo": "xmas", "blurb": "Four courses with a glass of fizz. Open for drinks 12 to 4 only, with no other bookings that day." },
+    { "id": "boxing-day", "title": "Boxing Day, open from noon", "type": "seasonal", "repeat": { "yearly": "12-26" }, "start": "12:00", "end": "22:00", "price": 0, "booking": "walk-in", "where": "Everywhere", "photo": "dog", "blurb": "Turkey sandwiches, the football on in the bar and dogs back from their walk along the river." },
+    { "id": "nye", "title": "New Year's Eve: supper and a band", "type": "seasonal", "repeat": { "yearly": "12-31" }, "start": "19:00", "end": "01:00", "price": 55, "booking": "tickets", "capacity": 60, "where": "The Workshop", "photo": "party", "blurb": "Three courses upstairs, then a ceilidh band from ten and a toast at midnight. The bar downstairs stays open as normal for walk-ins." },
+    { "id": "burns", "title": "Burns Night supper", "type": "food", "repeat": { "yearly": "01-25" }, "start": "19:00", "end": "23:00", "price": 38, "booking": "tickets", "capacity": 40, "where": "The Workshop", "photo": "cheese", "blurb": "Haggis, neeps and tatties (with a vegetarian haggis), cranachan, a dram and a reading of the address." }
+  ],
+
+  "privateHire": {
+    "depositNote": "A £100 deposit holds the date, and it comes off your bill.",
+    "spaces": [
+      { "id": "workshop", "name": "The Workshop", "floor": "Upstairs", "seated": 40, "standing": 70, "photo": "workshop", "body": "Where the cutlers worked. One long oak table, its own bar and big windows over Green Lane.", "features": ["Its own bar and bar staff", "Screen, projector and microphone for speeches", "Stairs only, no lift"], "minSpend": { "0": 500, "1": 400, "2": 400, "3": 400, "4": 600, "5": 1200, "6": 1200 } },
+      { "id": "snug", "name": "The snug", "floor": "Ground floor", "seated": 14, "standing": 20, "photo": "snug", "body": "Four tables round the log fire, closed off with a curtain. Good for a birthday or a wake.", "features": ["Log fire", "Dogs welcome", "Step-free from the street"], "minSpend": { "0": 200, "1": 150, "2": 150, "3": 150, "4": 250, "5": 400, "6": 400 } },
+      { "id": "yard", "name": "The yard", "floor": "Ground floor, outside", "seated": 30, "standing": 50, "photo": "yard", "body": "Covered, heated and strung with lights, with blankets for the benches. Ours alone after 6pm.", "features": ["Covered and heated", "Dogs welcome", "Step-free"], "minSpend": { "0": 300, "1": 300, "2": 300, "3": 300, "4": 450, "5": 800, "6": 800 } },
+      { "id": "whole", "name": "The whole pub", "floor": "Every room", "seated": 110, "standing": 220, "photo": "hero", "body": "Weddings, launches and big birthdays. Sunday to Wednesday evenings only, so the regulars don't riot.", "features": ["Sunday to Wednesday evenings", "Your own playlist or band", "Late licence to 1am on request"], "days": [0, 1, 2, 3], "minSpend": { "0": 4000, "1": 3000, "2": 3000, "3": 3000 } }
+    ],
+    "packages": [
+      { "id": "room", "name": "Room only", "price": 0, "body": "Use the room and pay at the bar as you go. Drinks count towards the minimum spend.", "seated": false },
+      { "id": "drinks", "name": "Drinks and snacks", "price": 18, "body": "A drink on arrival, then sausage rolls, scotch eggs and flatbreads brought round.", "seated": false },
+      { "id": "bowl", "name": "Bowl food", "price": 28, "body": "Four small bowls each, brought round: pie and mash, mac and cheese, a curry and crumble.", "seated": false },
+      { "id": "feast", "name": "Sit-down feast", "price": 42, "body": "Sharing boards, then a roast or pies for the table, then puddings.", "seated": true },
+      { "id": "christmas", "name": "Christmas party menu", "price": 36, "body": "Three courses from the Christmas menu with crackers. November and December only.", "seated": true, "months": [11, 12] }
+    ]
+  },
+
+  "christmasMenu": {
+    "showUntil": "2026-12-24",
+    "title": "Christmas menu",
+    "note": "Until 24 December, lunch and dinner. Two courses £30, three courses £36. Pre-order for groups of eight or more.",
+    "courses": [
+      { "name": "To start", "dishes": [
+        { "name": "Spiced parsnip soup", "desc": "Toasted seeds, sourdough", "dietary": ["V"] },
+        { "name": "Chicken liver parfait", "desc": "Spiced pear chutney, toast", "dietary": [] },
+        { "name": "Beetroot-cured salmon", "desc": "Horseradish cream, rye", "dietary": [] }
+      ] },
+      { "name": "Mains", "dishes": [
+        { "name": "Roast turkey", "desc": "Pigs in blankets, stuffing, sprouts, roast potatoes, gravy", "dietary": [] },
+        { "name": "Braised beef featherblade", "desc": "Mash, crispy onions, red wine sauce", "dietary": ["GF"] },
+        { "name": "Chestnut and cranberry wellington", "desc": "All the trimmings, vegan gravy", "dietary": ["VG"] }
+      ] },
+      { "name": "Puddings", "dishes": [
+        { "name": "Christmas pudding", "desc": "Brandy custard", "dietary": ["V"] },
+        { "name": "Chocolate and clementine tart", "desc": "Clotted cream", "dietary": ["V"] }
+      ] }
+    ]
+  },
+
+  "reviews": [
+    { "name": "Hannah R.", "source": "Google", "rating": 5, "text": "The beef was pink, the Yorkshires were the size of my head and there was a dog asleep by the fire. Best Sunday in ages." },
+    { "name": "Marcus T.", "source": "Tripadvisor", "rating": 5, "text": "Proper cask ale kept properly. The pale was perfect, and they let us try two before we chose." },
+    { "name": "Priya K.", "source": "Google", "rating": 4, "text": "We hired the Workshop for a 40th. The team sorted everything and the bowl food went down a storm. Speeches on the big screen were a nice touch." },
+    { "name": "Joe W.", "source": "Google", "rating": 5, "text": "Came for the quiz, stayed for the pie. Lost the quiz. The pie was excellent." }
+  ],
+
+  "faqs": [
+    { "q": "Do you keep tables for walk-ins?", "a": "Yes. About half the tables in the bar are never booked, so you can usually find a seat, except on Sunday afternoons." },
+    { "q": "Are dogs welcome?", "a": "Dogs are welcome in the bar, the snug and the yard, with water bowls and biscuits behind the bar. The dining room is dog-free." },
+    { "q": "Can I bring children?", "a": "Children are welcome until 9pm, and there's a short children's menu and high chairs." },
+    { "q": "Is the pub accessible?", "a": "The bar, dining room, snug, yard and accessible toilet are all step-free from Green Lane. The Workshop is upstairs and there's no lift, so call us and we'll suggest a downstairs room instead." },
+    { "q": "Can you cater for allergies?", "a": "Tell us when you book and tell your server on the day. Our allergen guide lists the 14 major allergens in every dish. Chips are cooked in a shared fryer." },
+    { "q": "How do I book for nine or more?", "a": "Use the private hire enquiry form, or call us. For big groups we'll suggest a room and a set menu so the kitchen can look after everyone at once." }
+  ],
+
+  "story": [
+    { "year": "1888", "text": "Green Lane Works opens: grinders on the ground floor, little mesters (self-employed cutlers) renting benches upstairs." },
+    { "year": "1979", "text": "The last cutler leaves. The building stands empty, then becomes a carpet warehouse." },
+    { "year": "2019", "text": "We open The Social with six hand pulls, a kitchen and the old workshop floor as a room for parties." },
+    { "year": "Now", "text": "Twelve cooks and bar staff, a quiz on Tuesdays and a roast that sells out most Sundays." }
+  ],
+  "team": [
+    { "name": "Dee Hargreaves", "role": "Landlady", "body": "Ran pubs in Leeds and Hebden Bridge before this one. Picks the guest ales and the quiz questions." },
+    { "name": "Sam Okoro", "role": "Head chef", "body": "Cooks from scratch with meat from a farm near Penistone and vegetables from growers in the Peak District." },
+    { "name": "Kit Turner", "role": "Cellar", "body": "Looks after the cask ale: vents it, rests it and won't serve a pint before it's ready." }
+  ],
+  "values": [
+    { "title": "Cask kept properly", "body": "Every cask rests in the cellar until it's clear, and we stop serving it after three days." },
+    { "title": "Cooked here", "body": "Pies, gravy, puddings and the sausage rolls are made in our kitchen. Chips are hand cut." },
+    { "title": "A pub first", "body": "Half the bar is never booked, so you can always just turn up for a pint." }
+  ]
+}

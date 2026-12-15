@@ -1,0 +1,572 @@
+{
+ "note": "Photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/photos/<id>-<width>.webp. Captions are sample copy.",
+ "media": [
+  {
+   "id": "hero",
+   "src": "assets/images/photos/hero",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A busy pub bar with a long carved wooden counter and globe lamps",
+   "caption": "The bar on a Friday, with the globe lamps on",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/two-people-at-a-traditional-pubs-ornate-wooden-bar-gmCxK7_mIRo",
+   "unsplashId": "photo-1779372178480-28385582bf53",
+   "tags": [
+    "The pub"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "snug",
+   "src": "assets/images/photos/snug",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A small lounge with a log fire, round tables and a dog asleep on the rug",
+   "caption": "The snug: four tables, one fire, usually a dog",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/black-and-brown-short-coated-dog-lying-on-red-and-black-area-rug-bIAL7-ZnlLg",
+   "unsplashId": "photo-1588099631365-aacc6480737b",
+   "tags": [
+    "The pub"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "fire",
+   "src": "assets/images/photos/fire",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A pint of bitter on a table in front of an open fire",
+   "caption": "A pint by the fire in the snug",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-on-brown-wooden-table-288MBFi_G7o",
+   "unsplashId": "photo-1600960144142-82fae1c3a471",
+   "tags": [
+    "The pub",
+    "Drinks"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "yard",
+   "src": "assets/images/photos/yard",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A narrow brick yard strung with festoon lights over picnic benches",
+   "caption": "The yard, covered and heated through the winter",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/an-urban-alleyway-with-string-lights-and-pink-picnic-tables-7bACYR_f6FU",
+   "unsplashId": "photo-1781603961163-d2b95c1ac1d7",
+   "tags": [
+    "The pub"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "workshop",
+   "src": "assets/images/photos/workshop",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A long table laid for a candlelit dinner with flowers down the middle",
+   "caption": "The Workshop laid for a supper club",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/long-dining-table-with-festive-flowers-fb0_wj2MZk4",
+   "unsplashId": "photo-1536392706976-e486e2ba97af",
+   "tags": [
+    "Private hire",
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "pint",
+   "src": "assets/images/photos/pint",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A dimpled mug of amber ale on a dark table",
+   "caption": "Best bitter in a dimpled jug",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/brown-liquid-on-clear-glass-mug-rrvAuudnAfg",
+   "unsplashId": "photo-1504502350688-00f5d59bbdeb",
+   "tags": [
+    "Drinks"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "pour",
+   "src": "assets/images/photos/pour",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A pint of pale ale being pulled at the bar",
+   "caption": "Pulling a pint of the pale",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/person-pouring-brown-liquid-on-clear-drinking-glass--Ygu9Qx309s",
+   "unsplashId": "photo-1615332579037-3c44b3660b53",
+   "tags": [
+    "Drinks",
+    "The pub"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "wine",
+   "src": "assets/images/photos/wine",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A hand holding a glass of red wine in a warm, dim room",
+   "caption": "A glass of the house red",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-person-holding-a-glass-of-wine-in-their-hand-TViy-e-14bo",
+   "unsplashId": "photo-1688073364804-f7e58eea2df4",
+   "tags": [
+    "Drinks"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "cocktail",
+   "src": "assets/images/photos/cocktail",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A negroni over a large ice cube with an orange twist",
+   "caption": "Negroni, stirred and over one big cube",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-close-up-of-a-drink-on-a-table-bqPKN2XG98w",
+   "unsplashId": "photo-1671794740068-c5bfb9ba2255",
+   "tags": [
+    "Drinks"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "quiz",
+   "src": "assets/images/photos/quiz",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A hand writing answers on a quiz sheet with a pencil",
+   "caption": "Round three of the Tuesday quiz",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/person-holding-white-printer-paper-8T-lK9FkzyI",
+   "unsplashId": "photo-1585432959315-d9342fd58eb6",
+   "tags": [
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "folk",
+   "src": "assets/images/photos/folk",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A fiddle being played close up",
+   "caption": "The Thursday folk session",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-person-playing-a-violin-nuzRE0nylSM",
+   "unsplashId": "photo-1657673740035-ba6dac93c845",
+   "tags": [
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "xmas",
+   "src": "assets/images/photos/xmas",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Friends raising glasses of red wine over a candlelit festive table",
+   "caption": "A Christmas party in the Workshop",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/festive-dinner-toast-with-wine-glasses-7BpuzmcxlHU",
+   "unsplashId": "photo-1601118964938-228a89955311",
+   "tags": [
+    "Events",
+    "Private hire"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "kitchen",
+   "src": "assets/images/photos/kitchen",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A chef with tattooed arms placing garnish on a plate",
+   "caption": "Plating at the pass",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/person-putting-food-on-plate-cQbOSRpElxw",
+   "unsplashId": "photo-1577106263724-2c8e03bfe9cf",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "friends",
+   "src": "assets/images/photos/friends",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Friends clinking pints of lager across a table",
+   "caption": "Friday, half past five",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-group-of-people-toasting-with-glasses-of-beer-bnhxR0twbac",
+   "unsplashId": "photo-1698925724585-80e161c60a9a",
+   "tags": [
+    "The pub",
+    "Drinks"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "dog",
+   "src": "assets/images/photos/dog",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A spaniel sitting at the bar next to its owner",
+   "caption": "Regulars come in all shapes",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/brown-short-coated-dog-on-brown-wooden-table-Evbn9CU12UU",
+   "unsplashId": "photo-1592468257654-74160c844866",
+   "tags": [
+    "The pub"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "party",
+   "src": "assets/images/photos/party",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A long table of guests sharing food under flowers and fairy lights",
+   "caption": "A birthday supper for thirty",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/people-gathered-around-a-long-table-with-food-and-flowers-exM4xC7Gugk",
+   "unsplashId": "photo-1761092315416-ed229b18e3d6",
+   "tags": [
+    "Private hire",
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "tasting",
+   "src": "assets/images/photos/tasting",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Five small glasses of beer, pale to dark, on a wooden paddle",
+   "caption": "A tasting paddle at a meet-the-brewer night",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-row-of-beer-glasses-sitting-on-top-of-a-wooden-tray-vt0O0Av96R4",
+   "unsplashId": "photo-1687771454203-97d0b08bbeb2",
+   "tags": [
+    "Drinks",
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "roast-beef",
+   "src": "assets/images/photos/roast-beef",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Roast beef with a Yorkshire pudding, carrots, greens and gravy",
+   "caption": "Sunday roast beef with all the trimmings",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-veggies-VqTwBiaiSsk",
+   "unsplashId": "photo-1635897411141-7bd2b9c6ab16",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "scotch-egg",
+   "src": "assets/images/photos/scotch-egg",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A scotch egg cut in half showing a soft orange yolk",
+   "caption": "Scotch egg, still runny",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/cordon-bleu-in-white-bowl-mXaNs5aYb1c",
+   "unsplashId": "photo-1539625330678-099669b3cee1",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "pie",
+   "src": "assets/images/photos/pie",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A slice of meat pie with chips and gravy",
+   "caption": "Steak and ale pie",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-plate-of-food-_Ei6W_L_2Ak",
+   "unsplashId": "photo-1650917331384-1fd06afa3230",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "fish",
+   "src": "assets/images/photos/fish",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Battered fish and chips with a wedge of lemon",
+   "caption": "Beer-battered haddock and chips",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/cooked-meat-and-french-fries-in-white-disposable-plate-A_tPBct4tz8",
+   "unsplashId": "photo-1579208030886-b937da0925dc",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "steak",
+   "src": "assets/images/photos/steak",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Sliced steak with skin-on chips and herbs",
+   "caption": "Rump steak and chips",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/grilled-meat-on-white-ceramic-plate-pe9dvM1rQkM",
+   "unsplashId": "photo-1600891964092-4316c288032e",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "burger",
+   "src": "assets/images/photos/burger",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A tall burger with cheese, pickles and fries",
+   "caption": "The Social burger",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/burger-with-lettuce-and-fries-DdBRhFS0tVw",
+   "unsplashId": "photo-1619810816144-223f5b027aea",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "mussels",
+   "src": "assets/images/photos/mussels",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A bowl of mussels with toasted sourdough and lemon",
+   "caption": "Mussels with cider and leeks",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-white-plate-topped-with-mussels-and-a-slice-of-lemon-A55vhZCfPsI",
+   "unsplashId": "photo-1710775694428-5f6e66ae6a4c",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "macaroni",
+   "src": "assets/images/photos/macaroni",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A bowl of golden macaroni cheese with chives",
+   "caption": "Three-cheese macaroni",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-white-plate-topped-with-a-bowl-of-macaroni-and-cheese-99snZGfYGn8",
+   "unsplashId": "photo-1712407881629-a8ca82a3c64f",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "cheese",
+   "src": "assets/images/photos/cheese",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A board of British cheeses with grapes and crackers",
+   "caption": "Yorkshire and Derbyshire cheeses",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/a-plate-of-food-rOdM3LQRd50",
+   "unsplashId": "photo-1668094497457-29f4bd775c95",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "sticky-toffee",
+   "src": "assets/images/photos/sticky-toffee",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Toffee sauce poured over a square of sticky toffee pudding with ice cream",
+   "caption": "Sticky toffee pudding",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/caramel-sauce-being-poured-on-dessert-with-ice-cream-ifKtstypv3E",
+   "unsplashId": "photo-1750874695177-93b4ed63be62",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "crumble",
+   "src": "assets/images/photos/crumble",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A small apple crumble tart topped with a scoop of ice cream",
+   "caption": "Bramley apple crumble",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/apple-crumble-tart-topped-with-ice-cream-XPS1pyTNXN4",
+   "unsplashId": "photo-1748621410882-7466fbb84648",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  }
+ ]
+}

@@ -64,3 +64,26 @@ Used by The Artisan, on top of the above:
 ## Reservations
 
 Set rules in `config.reservations`: `refPrefix`, `sittings` (days, `start`, `end`, `interval`, `durationMinutes`), `maxPartyOnline`, `largePartyHref`, `minNoticeMinutes`, `bookingWindowDays`, `closedDates`, `demand` per weekday, `peakTimes`, `guaranteeFromParty`, `noShowFeePerGuest` and `cancellationHours`. `initBookingBar` (hero sentence) and `initReservations` (full page) in `shared/js/reservations.js` read them, so a new restaurant changes JSON only.
+
+### Seating areas
+
+Used by The Social. Add `areas` to `config.reservations` to let guests choose where to sit:
+
+```json
+"areas": [
+  { "id": "snug", "name": "The snug", "phrase": "in the snug", "short": "Four tables round the fire. Dogs welcome.",
+    "maxParty": 4, "tables": 4, "demand": 0.16, "photo": "snug" }
+]
+```
+
+- `maxParty`: the largest table in that room. Rooms too small for the party are disabled, and a room already chosen falls back to "anywhere" if the party grows past it.
+- `demand` (optional, -1 to 1) makes that room busier or quieter than the pub as a whole; `sittings` (optional, a list of sitting ids such as `["dinner"]`) limits which sittings it takes.
+- The booking page needs a `[data-areas]` container. It renders one button per room plus "Anywhere", fires an `areachange` event (`detail.area`, `detail.party`) on the reservations root whenever the choice or party changes, and adds the room to the summary, the payload, the confirmation ticket and the calendar file. `?area=snug` in the URL preselects a room, and changing a booking keeps it.
+- `initBookingBar` shows a room select if the form has one named `area` (options use `phrase`, so the hero reads "a table for two tonight for dinner in the snug").
+- Templates without `areas` are unchanged.
+
+## Pub and bar family
+
+The Social uses `header-pub` (brand with a sub-line, open status, "Book a table", no basket) and `footer-pub` (find us, pub hours in `[data-hours]`, kitchen hours in `[data-kitchen]` from `locations.json → kitchen`, a what's-on email form). Mobile bar icons `ticket` and `beer` were added for it alongside `home`, `menu`, `bag`, `user`, `calendar`, `phone` and `gift`.
+
+Events in `content.json → events` repeat by rule rather than by date: `{"weekly": [2]}` (Tuesdays), `{"monthly": {"nth": 1, "day": 5}}` (first Friday; `nth: -1` is the last), `{"yearly": "12-31"}`, with an optional `skip` list of `MM-DD` dates. `booking` is `table` (links to the booking page with `book.sitting`, `book.area` and `book.party`), `tickets` (needs `price` and `capacity`; capacity 0 shows sold out) or `walk-in`.

@@ -1,0 +1,101 @@
+{
+  "templateId": "FOS083",
+  "templateName": "The Social",
+  "category": "Pubs, bars and lounges",
+  "layoutFamily": "pub-bar",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Social",
+    "tagline": "A pub that cooks, in an old cutlery works on Green Lane.",
+    "description": "Gastropub in Kelham Island, Sheffield. Cask ale kept properly, a kitchen that cooks from scratch, Sunday roasts, a quiz on Tuesdays and an upstairs room for private hire. Book a table online.",
+    "cuisine": "Modern British",
+    "priceRange": "££",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0114 496 0372",
+    "telephoneHref": "+441144960372",
+    "email": "hello@thesocial.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "hoursSummary": "Mon–Thu 12–11 · Fri–Sat 12–midnight · Sun 12–10:30",
+    "social": { "instagram": "#", "facebook": "#" }
+  },
+  "theme": {
+    "primaryColor": "#1B1A17",
+    "secondaryColor": "#1F4A3F",
+    "accentColor": "#D9A441",
+    "backgroundColor": "#E8EBE5",
+    "headingFont": "Bricolage Grotesque",
+    "bodyFont": "Instrument Sans",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Spline+Sans+Mono:wght@400;500&display=swap",
+    "buttonRadius": "3px",
+    "cardRadius": "3px"
+  },
+  "features": {
+    "onlineOrdering": false,
+    "collection": false,
+    "delivery": false,
+    "reservations": true,
+    "privateDining": true,
+    "events": true,
+    "giftCards": false,
+    "loyalty": false,
+    "customerAccounts": false,
+    "multiLocation": false
+  },
+  "reservations": {
+    "refPrefix": "SOC",
+    "bookingWindowDays": 60,
+    "minNoticeMinutes": 60,
+    "maxPartyOnline": 8,
+    "largePartyHref": "private-hire.html",
+    "guaranteeFromParty": 6,
+    "noShowFeePerGuest": 10,
+    "cancellationHours": 24,
+    "sittings": [
+      { "id": "lunch", "label": "Lunch", "days": [1, 2, 3, 4, 5, 6], "start": "12:00", "end": "14:30", "interval": 15, "durationMinutes": 90 },
+      { "id": "dinner", "label": "Dinner", "days": [1, 2, 3, 4, 5, 6], "start": "17:30", "end": "21:00", "interval": 15, "durationMinutes": 120 },
+      { "id": "roast", "label": "Sunday lunch", "days": [0], "start": "12:00", "end": "17:30", "interval": 30, "durationMinutes": 120 }
+    ],
+    "demand": { "0": 0.62, "1": 0.14, "2": 0.32, "3": 0.24, "4": 0.34, "5": 0.56, "6": 0.6 },
+    "peakTimes": ["13:00", "13:30", "14:00", "19:00", "19:15", "19:30", "19:45"],
+    "closedDates": ["2026-12-25", "2027-12-25"],
+    "occasions": ["Birthday", "Anniversary", "Christmas do", "Leaving drinks", "Just because"],
+    "areas": [
+      { "id": "bar", "name": "The bar", "phrase": "in the bar", "short": "High tables and settles by the hand pulls. Livelier on quiz and music nights.", "maxParty": 6, "tables": 7, "demand": -0.06, "photo": "pour" },
+      { "id": "dining", "name": "The dining room", "phrase": "in the dining room", "short": "Quieter, with the best light at lunch. Bookings only, no screens.", "maxParty": 8, "tables": 9, "demand": 0.04, "photo": "hero" },
+      { "id": "snug", "name": "The snug", "phrase": "in the snug", "short": "Four tables round the fire. Dogs welcome.", "maxParty": 4, "tables": 4, "demand": 0.16, "photo": "snug" },
+      { "id": "yard", "name": "The yard", "phrase": "in the yard", "short": "Covered and heated, with blankets on the benches. Dogs welcome.", "maxParty": 8, "tables": 6, "demand": -0.12, "photo": "yard" }
+    ]
+  },
+  "homepage": {
+    "heroStyle": "tonight-ticket",
+    "menuStyle": "plain-list",
+    "headerStyle": "header-pub",
+    "footerStyle": "footer-pub",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-book"
+  },
+  "sharedCss": ["reservations", "media"],
+  "navigation": [
+    { "id": "menu", "label": "Food", "href": "menu.html" },
+    { "id": "drinks", "label": "Drinks", "href": "drinks.html" },
+    { "id": "events", "label": "What's on", "href": "events.html" },
+    { "id": "private-hire", "label": "Private hire", "href": "private-hire.html" },
+    { "id": "gallery", "label": "Gallery", "href": "gallery.html" },
+    { "id": "contact", "label": "Find us", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Book a table", "href": "reservations.html" },
+  "mobileBar": [
+    { "id": "menu", "label": "Food", "href": "menu.html", "icon": "menu" },
+    { "id": "drinks", "label": "Drinks", "href": "drinks.html", "icon": "beer" },
+    { "id": "events", "label": "What's on", "href": "events.html", "icon": "ticket" },
+    { "id": "reservations", "label": "Book", "href": "reservations.html", "icon": "calendar", "primary": true }
+  ],
+  "seo": {
+    "titleSuffix": "The Social | Gastropub, Kelham Island, Sheffield",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

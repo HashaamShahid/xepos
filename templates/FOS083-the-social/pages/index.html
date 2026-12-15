@@ -1,0 +1,122 @@
+<!--page {"id":"home","title":"Pub and kitchen in Kelham Island","description":"The Social, a gastropub on Green Lane in Kelham Island, Sheffield. Cask ale, food cooked from scratch, Sunday roasts, a quiz on Tuesdays and a room upstairs for parties. Book a table online.","active":"home","bodyClass":"is-home","jsonld":true} -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Pub and kitchen · Kelham Island, Sheffield</p>
+      <h1 id="hero-h" class="hero__title">Pints, proper food and a seat by the&nbsp;fire.</h1>
+      <form class="bbar hero__book" data-booking-bar aria-label="Find a table">
+        <span>A table for</span>
+        <span class="bbar__sel"><label class="sr-only" for="bb-party">Number of guests</label><select id="bb-party" name="party"></select></span>
+        <span data-bb-on hidden>on</span>
+        <span class="bbar__sel"><label class="sr-only" for="bb-date">Date</label><select id="bb-date" name="date"></select></span>
+        <span>for</span>
+        <span class="bbar__sel"><label class="sr-only" for="bb-sitting">Lunch or dinner</label><select id="bb-sitting" name="sitting"></select></span>
+        <span class="bbar__sel"><label class="sr-only" for="bb-area">Where to sit</label><select id="bb-area" name="area"></select></span>
+        <button class="btn btn--accent" type="submit">Find a table</button>
+      </form>
+      <p class="hero__meta">Half the bar is never booked, so you can always just turn up. <a href="booking.html">Manage a booking</a></p>
+    </div>
+    <div class="hero__photo">
+      [[img hero sizes="(min-width: 960px) 46vw, 100vw" eager class="cover"]]
+      <aside class="tonight" data-tonight aria-labelledby="tonight-h">
+        <p class="tonight__kicker" id="tonight-h">Today</p>
+        <p class="tonight__date" data-tonight-date></p>
+        <div data-tonight-body><p>Open every day from midday.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section week" aria-labelledby="week-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">What's on</p>
+        <h2 id="week-h">This week at The Social</h2>
+      </div>
+      <a class="link" href="events.html">All events and tickets</a>
+    </div>
+    <ol class="week__days" data-week role="list"></ol>
+  </div>
+</section>
+
+<section class="section section--ink seats" aria-labelledby="seats-h" data-seats>
+  <div class="wrap seats__grid">
+    <div class="seats__intro">
+      <p class="eyebrow">Where to sit</p>
+      <h2 id="seats-h">Four rooms, four different evenings</h2>
+      <p class="lede">The bar for the quiz, the snug for the fire, the dining room for a proper dinner and the yard if you've brought the dog. Choose one when you book.</p>
+      <div class="seats__pick" role="group" aria-label="Show a room" data-seat-buttons></div>
+    </div>
+    <div class="seats__plan">
+      <div class="seats__svg" data-plan></div>
+      <article class="seats__card" data-seat-card aria-live="polite"></article>
+    </div>
+  </div>
+</section>
+
+<section class="section food" aria-labelledby="food-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">From the kitchen</p>
+        <h2 id="food-h">Cooked here, from the gravy up</h2>
+      </div>
+      <a class="link" href="menu.html">The full menu</a>
+    </div>
+    <ul class="dishes" data-dishes role="list"></ul>
+    <p class="food__roast" data-roast-note></p>
+  </div>
+</section>
+
+<section class="section section--tile bar" aria-labelledby="bar-h">
+  <div class="wrap bar__grid">
+    <div>
+      <p class="eyebrow">On the bar now</p>
+      <h2 id="bar-h">Six hand pulls, kept properly</h2>
+      <p class="lede">Every cask rests in the cellar until it's clear and comes off after three days. Ask to try before you choose.</p>
+      <a class="btn btn--accent" href="drinks.html">The whole drinks list</a>
+    </div>
+    <ul class="pumps" data-pumps role="list"></ul>
+  </div>
+</section>
+
+<section class="section hire" aria-labelledby="hire-h">
+  <div class="wrap hire__grid">
+    <div class="hire__photo">[[img workshop sizes="(min-width: 960px) 50vw, 100vw" class="cover"]]</div>
+    <div class="hire__copy">
+      <p class="eyebrow">Private hire</p>
+      <h2 id="hire-h">The Workshop, upstairs</h2>
+      <p class="lede">The old cutlers' floor: one long oak table for 40, its own bar and a screen for the speeches. Or take the snug, the yard or the whole pub.</p>
+      <dl class="facts">
+        <div><dt>Seated</dt><dd>40</dd></div>
+        <div><dt>Standing</dt><dd>70</dd></div>
+        <div><dt>From</dt><dd>£400 min. spend</dd></div>
+      </dl>
+      <div class="hire__ctas"><a class="btn btn--primary" href="private-hire.html#enquire">Enquire about a date</a><a class="link" href="private-hire.html">Rooms and menus</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <h2 id="rev-h" class="h3">What people say <span class="tag">Sample reviews</span></h2>
+    <ul class="revs" data-reviews role="list"></ul>
+  </div>
+</section>
+
+<section class="section visit" aria-labelledby="visit-h">
+  <div class="wrap visit__grid">
+    <div>
+      <p class="eyebrow">Find us</p>
+      <h2 id="visit-h">41 Green Lane, Kelham Island</h2>
+      <p class="lede">Five minutes from Shalesmoor tram stop, fifteen along the river from the city centre.</p>
+      <div class="visit__cols">
+        <div><h3 class="h4">The pub</h3><dl class="hours" data-hours></dl></div>
+        <div><h3 class="h4">The kitchen</h3><dl class="hours" data-kitchen></dl></div>
+      </div>
+      <a class="btn btn--primary" href="contact.html">Getting here</a>
+    </div>
+    <div class="visit__map" data-map></div>
+  </div>
+</section>

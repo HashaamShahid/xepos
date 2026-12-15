@@ -2,13 +2,14 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus five master templates, ready for review:
+**Status:** Phase 1 foundation plus six master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
 - **FOS013 Spice House**: Indian takeaway, ordering by dish number, table bookings and catering
 - **FOS063 The Coffee Club**: coffee shop, order-ahead collection, rewards card and a drinks list by cup size
 - **FOS069 The Artisan**: artisan bakery, order by 2pm for the next morning, product pages, gift boxes and a celebration cake builder
+- **FOS083 The Social**: gastropub, book a table by room on a drawn floor plan, what's on with tickets, cask ale list and private hire with a live estimate
 
 ## Run it
 
@@ -47,6 +48,10 @@ templates/
   FOS069-the-artisan/
     config.json        collection only, order up to 3 baking days ahead with a 2pm cut-off, bakery header/footer
     data/              menu.json (33 bakes with bake days), media.json (13 photos), locations.json (closed Mondays), content.json (board, cakes)
+  FOS083-the-social/
+    config.json        reservations with seating areas (bar, dining room, snug, yard), pub header/footer, no online ordering
+    data/              menu.json (32 dishes), drinks.json (cask ales with colour, keg, wine, cocktails), media.json (28 photos),
+                       locations.json (pub and kitchen hours), content.json (recurring events, private hire rooms and packages)
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -128,6 +133,18 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Celebration cake builder: size, tiers, sponge, filling, finish, toppings, message and dietary needs, with a drawn cake that changes as you build it, a live estimate and a 50% deposit figure. Collection dates need four days' notice (two weeks for two tiers), never a Monday or the Christmas closure. Submits as a demo enquiry.
 - How we bake: the 22-hour sourdough and 3-day croissant drawn to scale, so the long waits look long. Christmas collection shown until 25 December (`showUntil` on the category). Demo code `FIRSTLOAF` takes £2 off.
 
+## The Social (FOS083)
+
+14 pages: home, food menu, drinks, book a table, manage booking, what's on, private hire, gallery, about, find us, allergens, privacy, terms and 404. Pub and bar layout family: its own header (open status, "Book a table") and footer (pub and kitchen hours, a monthly what's-on email). The pub is a fictional gastropub in an old cutlery works in Kelham Island, Sheffield.
+
+- Floor plan: a drawing of the ground floor (bar, dining room, snug, yard) is how you choose where to sit. It appears on the home page and the booking page, where clicking a room picks it, and on private hire with the upstairs Workshop. Rooms come from `reservations.areas` (see the template guide), so a different pub only changes config.
+- Hero: a one-line booking sentence ("A table for two tonight for dinner anywhere") and a "Today/Tonight" card with tonight's events, kitchen hours and the next free tables for two. After the kitchen closes it shows tomorrow.
+- What's on: events repeat by rule (every Tuesday, the first Friday, the last Saturday, 31 December), so the listing never goes stale. Each event is a table booking (opens the booking page with the date, sitting and room filled in), tickets (a dialog with quantity and total, no payment taken), or "just turn up". Ticket numbers are sample and seeded by event and date; Christmas Day shows sold out.
+- Drinks: six cask ales with a pint glass drawn in each beer's colour (SRM), pint and half prices and "tapped yesterday"; then keg, wine by 125/175/250ml and bottle, cocktails and low and no.
+- Food menu with a diet filter (vegetarian, vegan, gluten-free), roasts marked Sundays only, and a Christmas set menu shown until 24 December.
+- Private hire: four spaces with capacities and minimum spend by weekday, five packages, and an enquiry form that checks the date (three days' notice, whole pub Sunday to Wednesday only, Christmas menu November and December only) and guest numbers, with a live estimate (the larger of minimum spend and food).
+- Booking rules: lunch and dinner Monday to Saturday, Sunday roasts 12:00 to 17:30, up to 8 online, tables of 6 or more secured with a card (£10 a head inside 24 hours, placeholder only).
+
 ## Images
 
 Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
@@ -137,6 +154,8 @@ The Coffee Club: all 46 menu items have free-licence Unsplash photographs (Unspl
 The Coffee Club's café photographs (gallery, about page) are drawn placeholders for now, each labelled "Photograph to come", with a shot brief in `data/media.json`. Swapping in licensed photos means adding a WebP set and replacing that entry; no page changes are needed.
 
 The Artisan: all 33 bakes and 13 bakehouse photographs (gallery, home, about, cakes) are free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/products/` and `assets/images/photos/` (about 7.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`.
+
+The Social: 28 free-licence Unsplash photographs (venue, drinks, events and 11 dishes; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 4 MB in all). Photos with visible brewery branding or real pub names were left out. Credits and original ids are in `data/media.json`. The floor plans and the map are drawn SVG (`art.js`).
 
 The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 
