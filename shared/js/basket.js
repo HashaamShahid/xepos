@@ -20,6 +20,14 @@ export const getLines = () => read(key, []);
 export const getContext = () => read(ctxKey, { mode: null, locationId: null, postcode: null, time: 'asap' });
 export const setContext = (patch) => write(ctxKey, { ...getContext(), ...patch });
 export const getState = () => ({ lines: getLines(), context: getContext() });
+
+/** Context patch for a delivery postcode check (Data.checkDeliveryPostcode). A zone brings its own
+ *  fee, minimum order and delivery time; without one the config.ordering defaults apply. */
+export function deliveryContext(res) {
+  if (!res?.ok) return { postcode: null, locationId: null, zoneId: null, deliveryFee: null, minOrder: null, eta: null };
+  const z = res.zone;
+  return { postcode: res.postcode, locationId: res.location.id, zoneId: z?.id ?? null, deliveryFee: z?.fee ?? null, minOrder: z?.minOrder ?? null, eta: z ? [z.etaMin, z.etaMax] : null };
+}
 export const count = (lines = getLines()) => lines.reduce((n, l) => n + l.qty, 0);
 
 /* ---------- pricing ---------- */
@@ -102,7 +110,10 @@ export const clearBasket = () => write(key, []);
 export function totals(lines, context, ordering, { tip = 0, discount = null, reward = null } = {}) {
   const subtotal = round(lines.reduce((s, l) => s + l.unitPrice * l.qty, 0));
   const isDelivery = context.mode === 'delivery';
-  const delivery = isDelivery && subtotal < ordering.freeDeliveryOver ? ordering.deliveryFee : 0;
+  // A delivery zone (deliveryContext) overrides the flat fee and minimum.
+  const fee = context.deliveryFee ?? ordering.deliveryFee;
+  const minimum = context.minOrder ?? ordering.minimumDeliveryOrder;
+  const delivery = isDelivery && (ordering.freeDeliveryOver == null || subtotal < ordering.freeDeliveryOver) ? fee : 0;
   const service = ordering.serviceFeeAppliesTo?.includes(context.mode) ? ordering.serviceFee : 0;
   let discountAmt = 0;
   if (discount?.type === 'percent') discountAmt = round(subtotal * discount.value / 100);
@@ -116,9 +127,9 @@ export function totals(lines, context, ordering, { tip = 0, discount = null, rew
   const gift = ordering.freeGift && subtotal >= ordering.freeGift.over ? ordering.freeGift.label : null;
   const tipAmt = isDelivery ? tip : 0;
   const total = round(Math.max(0, subtotal - discountAmt - rewardAmt - collectionAmt) + delivery + service + tipAmt);
-  const belowMinimum = isDelivery && subtotal < ordering.minimumDeliveryOrder;
-  return { subtotal, delivery, service, discount: discountAmt, reward: rewardAmt, collection: collectionAmt, gift, tip: tipAmt, total, belowMinimum,
-    toFreeDelivery: isDelivery && delivery ? round(ordering.freeDeliveryOver - subtotal) : 0,
+  const belowMinimum = isDelivery && subtotal < minimum;
+  return { subtotal, delivery, service, discount: discountAmt, reward: rewardAmt, collection: collectionAmt, gift, tip: tipAmt, total, belowMinimum, minimum,
+    toFreeDelivery: isDelivery && delivery && ordering.freeDeliveryOver != null ? round(ordering.freeDeliveryOver - subtotal) : 0,
     toGift: ordering.freeGift && !gift ? round(ordering.freeGift.over - subtotal) : 0,
     toCollectionDiscount: cd && context.mode === 'collection' && !collectionAmt ? round((cd.minSubtotal || 0) - subtotal) : 0 };
 }

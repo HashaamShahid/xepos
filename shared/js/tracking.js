@@ -27,9 +27,11 @@ export function initTracking(root, { config }) {
   const params = new URLSearchParams(location.search);
   let order = Data.getOrder(config.templateId, params.get('ref'));
   const sample = !order;
+  // Delivery-only sites (features.collection false) show a delivery sample unless asked otherwise.
+  const sampleMode = params.get('mode') === 'delivery' || (config.features?.collection === false && params.get('mode') !== 'collection') ? 'delivery' : 'collection';
   if (sample) {
-    order = tc.sampleOrder ? { ...tc.sampleOrder, ref: '1042', mode: params.get('mode') === 'delivery' ? 'delivery' : 'collection', time: 'asap', createdAt: new Date().toISOString() } : {
-      ref: '1042', mode: params.get('mode') === 'delivery' ? 'delivery' : 'collection', time: 'asap', firstName: 'Sam',
+    order = tc.sampleOrder ? { ...tc.sampleOrder, ref: '1042', mode: sampleMode, time: 'asap', createdAt: new Date().toISOString() } : {
+      ref: '1042', mode: sampleMode, time: 'asap', firstName: 'Sam',
       locationName: 'Northern Quarter, Manchester', postcode: 'M4 1HN', createdAt: new Date().toISOString(),
       lines: [{ name: 'The District', qty: 2, unitPrice: 8.95, modifiers: [] }, { name: 'District Loaded Fries', qty: 1, unitPrice: 6.45, modifiers: [] }],
       totals: { subtotal: 24.35, total: 24.35 }
@@ -46,7 +48,8 @@ export function initTracking(root, { config }) {
     const steps = STEPS[order.mode];
     const idx = cancelled ? -1 : Math.min(steps.length - 1, Math.floor((Date.now() - start) / 1000 / STEP_SECONDS));
     const where = order.mode === 'delivery' ? `Delivering to ${esc(order.postcode || 'your address')}` : `Collect from ${esc(order.locationName)}`;
-    $('[data-where]', root).innerHTML = `${where} · ${esc(slotLabel(order.time, { asap: 'As soon as possible' }))}`;
+    const asap = order.mode === 'delivery' && order.eta ? `Arriving in ${order.eta[0]}–${order.eta[1]} min` : 'As soon as possible';
+    $('[data-where]', root).innerHTML = `${where} · ${esc(slotLabel(order.time, { asap }))}`;
     $('[data-track]', root).innerHTML = cancelled
       ? `<li class="tstep is-cancelled"><span class="tstep__dot" aria-hidden="true">×</span><div><strong>Order cancelled</strong><p>The restaurant couldn't accept this order. You haven't been charged. Any pre-authorisation is released by your bank within 3–5 working days.</p></div></li>`
       : steps.map((s, i) => `<li class="tstep ${i < idx ? 'is-done' : i === idx ? 'is-now' : ''}" ${i === idx ? 'aria-current="step"' : ''}>

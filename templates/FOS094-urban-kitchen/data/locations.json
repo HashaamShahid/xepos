@@ -1,0 +1,222 @@
+{
+ "sample": true,
+ "note": "Fictional kitchens. Delivery zones are worked out from distance on the area map: zone 1 is the kitchen's own district and its neighbours.",
+ "locations": [
+  {
+   "id": "digbeth",
+   "name": "Digbeth",
+   "city": "Birmingham",
+   "flagship": true,
+   "district": "B5",
+   "address": [
+    "Arch 7, Viaduct Yard",
+    "Digbeth",
+    "Birmingham",
+    "B5 5TT"
+   ],
+   "telephone": "0121 496 0482",
+   "telephoneHref": "+441214960482",
+   "collection": false,
+   "delivery": true,
+   "deliveryZones": [
+    {
+     "id": "digbeth-z1",
+     "label": "Zone 1",
+     "fee": 0.99,
+     "minOrder": 12,
+     "etaMin": 20,
+     "etaMax": 30,
+     "postcodes": [
+      "B1",
+      "B4",
+      "B15",
+      "B5",
+      "B10",
+      "B29",
+      "B12"
+     ]
+    },
+    {
+     "id": "digbeth-z2",
+     "label": "Zone 2",
+     "fee": 1.99,
+     "minOrder": 15,
+     "etaMin": 25,
+     "etaMax": 35,
+     "postcodes": [
+      "B18",
+      "B19",
+      "B7",
+      "B3",
+      "B9",
+      "B17",
+      "B25",
+      "B32",
+      "B11",
+      "B30",
+      "B13",
+      "B28"
+     ]
+    },
+    {
+     "id": "digbeth-z3",
+     "label": "Zone 3",
+     "fee": 2.99,
+     "minOrder": 20,
+     "etaMin": 35,
+     "etaMax": 45,
+     "postcodes": [
+      "B21",
+      "B20",
+      "B6",
+      "B24",
+      "B66",
+      "B8",
+      "B16",
+      "B34",
+      "B33",
+      "B27",
+      "B31",
+      "B92",
+      "B45",
+      "B38",
+      "B14",
+      "B90"
+     ]
+    }
+   ],
+   "prepMinutes": {
+    "delivery": 25
+   },
+   "note": "The first arch. Six cooks, two woks and an extractor you can hear from the canal.",
+   "riders": "E-bikes for zones 1 and 2, scooters for zone 3.",
+   "hours": [
+    {
+     "days": "Mon–Thu",
+     "dayIndexes": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:30",
+     "close": "22:30"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:30",
+     "close": "23:30"
+    },
+    {
+     "days": "Sun",
+     "dayIndexes": [
+      0
+     ],
+     "open": "12:00",
+     "close": "22:00"
+    }
+   ]
+  },
+  {
+   "id": "stirchley",
+   "name": "Stirchley",
+   "city": "Birmingham",
+   "district": "B30",
+   "address": [
+    "Unit 3, Hazelwell Works",
+    "Stirchley",
+    "Birmingham",
+    "B30 2PH"
+   ],
+   "telephone": "0121 496 0517",
+   "telephoneHref": "+441214960517",
+   "collection": false,
+   "delivery": true,
+   "deliveryZones": [
+    {
+     "id": "stirchley-z1",
+     "label": "Zone 1",
+     "fee": 0.99,
+     "minOrder": 12,
+     "etaMin": 20,
+     "etaMax": 30,
+     "postcodes": [
+      "B32",
+      "B29",
+      "B31",
+      "B30",
+      "B13",
+      "B45",
+      "B38"
+     ]
+    },
+    {
+     "id": "stirchley-z2",
+     "label": "Zone 2",
+     "fee": 1.99,
+     "minOrder": 15,
+     "etaMin": 25,
+     "etaMax": 35,
+     "postcodes": [
+      "B17",
+      "B15",
+      "B5",
+      "B12",
+      "B28",
+      "B14"
+     ]
+    },
+    {
+     "id": "stirchley-z3",
+     "label": "Zone 3",
+     "fee": 2.99,
+     "minOrder": 20,
+     "etaMin": 35,
+     "etaMax": 45,
+     "postcodes": [
+      "B16",
+      "B3",
+      "B1",
+      "B4",
+      "B10",
+      "B11",
+      "B92",
+      "B90"
+     ]
+    }
+   ],
+   "prepMinutes": {
+    "delivery": 25
+   },
+   "note": "Opened in 2024 so the south of the city stops waiting forty minutes for a bao.",
+   "riders": "E-bikes for every zone.",
+   "hours": [
+    {
+     "days": "Mon–Fri",
+     "dayIndexes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "open": "17:00",
+     "close": "22:30"
+    },
+    {
+     "days": "Sat–Sun",
+     "dayIndexes": [
+      6,
+      0
+     ],
+     "open": "12:00",
+     "close": "22:30"
+    }
+   ]
+  }
+ ]
+}

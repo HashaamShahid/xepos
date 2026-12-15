@@ -1,0 +1,269 @@
+{
+ "note": "Photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/photos/<id>-<width>.webp. Captions are sample copy.",
+ "media": [
+  {
+   "id": "arches",
+   "src": "assets/images/photos/arches",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Brick railway arches with steel bridges running overhead",
+   "caption": "Viaduct Yard, where the first kitchen is",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/nzUWYKxWsHM",
+   "unsplashId": "photo-1771404880177-9c4d0278fe12",
+   "tags": [
+    "Kitchens"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "wok",
+   "src": "assets/images/photos/wok",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A wok over a burner with flames rising up its side",
+   "caption": "Wok hei: the smoky edge you only get from a very hot pan",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/mcbSkZ3l0xc",
+   "unsplashId": "photo-1575664579788-0ce4503c7e89",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "chef",
+   "src": "assets/images/photos/chef",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A chef in whites tossing a flaming pan in a busy kitchen",
+   "caption": "Friday, 19:40, Digbeth",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/4NQEvxW2_4w",
+   "unsplashId": "photo-1600565193348-f74bd3c7ccdf",
+   "tags": [
+    "Kitchen",
+    "Team"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "kitchen",
+   "src": "assets/images/photos/kitchen",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A cook at a long steel range in a commercial kitchen",
+   "caption": "The Stirchley line before service",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/F9v4iq0RDZ0",
+   "unsplashId": "photo-1771360963016-1408c2de12c4",
+   "tags": [
+    "Kitchen",
+    "Kitchens"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "rider",
+   "src": "assets/images/photos/rider",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A delivery rider on a red scooter at night, blurred city lights behind",
+   "caption": "Zone 3, on a scooter",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/clYlmCaQbzY",
+   "unsplashId": "photo-1617347454431-f49d7ff5c3b1",
+   "tags": [
+    "Delivery"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "rider-bike",
+   "src": "assets/images/photos/rider-bike",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A rider in an orange jacket cycling down a wet street at night with a delivery bag",
+   "caption": "Zones 1 and 2 go by e-bike",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/o_kNmj-6acM",
+   "unsplashId": "photo-1621972750749-0fbb1abb7736",
+   "tags": [
+    "Delivery"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "boxes",
+   "src": "assets/images/photos/boxes",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Three kraft takeaway boxes on a yellow surface",
+   "caption": "Vented boxes, so crispy things stay crispy",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/pxz1DfpNEs0",
+   "unsplashId": "photo-1634976311006-d0bb9a7cc5f0",
+   "tags": [
+    "Packaging"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "handover",
+   "src": "assets/images/photos/handover",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Hands holding a kraft box and two lidded takeaway containers",
+   "caption": "Sauce and broth travel separately",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/SRFOOdORhKw",
+   "unsplashId": "photo-1597974828431-9078248d8cc9",
+   "tags": [
+    "Packaging",
+    "Delivery"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "stall",
+   "src": "assets/images/photos/stall",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A small market stall lit up at night",
+   "caption": "The night market under the arches",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/MubCPfIGQC0",
+   "unsplashId": "photo-1790324322353-e71c311ad973",
+   "tags": [
+    "Pop-ups"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "street",
+   "src": "assets/images/photos/street",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A cook working a street food stall piled with skewers and dishes",
+   "caption": "Pop-up service, where you can watch us cook",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/QAkqxrH6mvc",
+   "unsplashId": "photo-1552912470-ee2e96439539",
+   "tags": [
+    "Pop-ups"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "plating",
+   "src": "assets/images/photos/plating",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A cook sprinkling garnish over a bowl in a dark kitchen",
+   "caption": "Finishing a drop at the pass",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/uAEla_0RCgU",
+   "unsplashId": "photo-1697659602792-31dcb2a5a4ec",
+   "tags": [
+    "Kitchen",
+    "Drops"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "sofa",
+   "src": "assets/images/photos/sofa",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Chopsticks lifting a dumpling from a bowl of noodle soup",
+   "caption": "Twenty-five minutes later, on a sofa in Moseley",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/TJkRqS8BZuk",
+   "unsplashId": "photo-1780733434306-3839e3db07dd",
+   "tags": [
+    "Delivery"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "spread",
+   "src": "assets/images/photos/spread",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Several bowls of rice and noodles seen from above on a dark table",
+   "caption": "A Friday order for four",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/hl4Ulv4IxZA",
+   "unsplashId": "photo-1631100732613-6b65da9a343d",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  }
+ ]
+}

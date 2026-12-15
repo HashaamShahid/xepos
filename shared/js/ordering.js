@@ -271,7 +271,8 @@ export function renderBasket(el, { config, locations, compact = false } = {}) {
     const t = Basket.totals(lines, context, config.ordering);
     const loc = locations.find((l) => l.id === context.locationId);
     const modeTxt = context.mode
-      ? `${context.mode === 'delivery' ? `Delivery to ${esc(context.postcode || '')}` : `Collection from ${esc(loc?.name || '')}`} · ${esc(slotLabel(context.time))}`
+      ? (context.mode === 'delivery' && !context.postcode ? 'Delivery · add your postcode'
+        : `${context.mode === 'delivery' ? `Delivery to ${esc(context.postcode)}` : `Collection from ${esc(loc?.name || '')}`} · ${esc(slotLabel(context.time, context.eta ? { asap: `${context.eta[0]}–${context.eta[1]} min` } : undefined))}`)
       : 'Choose collection or delivery';
     if (!lines.length) {
       el.innerHTML = `<div class="basket__head"><h2 class="basket__title">Your order</h2></div>
@@ -302,7 +303,7 @@ export function renderBasket(el, { config, locations, compact = false } = {}) {
       ${t.toFreeDelivery ? `<p class="basket__note">Spend ${money(t.toFreeDelivery)} more for free delivery.</p>` : ''}
       ${t.toGift > 0 ? `<p class="basket__note">Spend ${money(t.toGift)} more to get ${esc(config.ordering.freeGift.label.toLowerCase())} free.</p>` : ''}
       ${t.toCollectionDiscount > 0 ? `<p class="basket__note">Spend ${money(t.toCollectionDiscount)} more to get ${esc(config.ordering.collectionDiscount.label.toLowerCase())}.</p>` : ''}
-      ${t.belowMinimum ? `<p class="basket__note basket__note--warn">Delivery orders start at ${money(config.ordering.minimumDeliveryOrder)}.</p>` : ''}
+      ${t.belowMinimum ? `<p class="basket__note basket__note--warn">Delivery orders${context.zoneId ? ' to this area' : ''} start at ${money(t.minimum)}.</p>` : ''}
       ${context.mode ? '' : `<p class="basket__note basket__note--warn">Choose collection or delivery before checkout.</p>`}
       <a class="btn btn--primary btn--block basket__go" href="checkout.html" ${!context.mode || t.belowMinimum ? 'aria-disabled="true" data-blocked' : ''}>Go to checkout · ${money(t.total)}</a>`;
   };
@@ -336,7 +337,8 @@ export async function initOrderPage(root) {
   const paintSetup = () => {
     const c = ctx();
     $$('[data-mode]', setup).forEach((b) => b.setAttribute('aria-pressed', String(c.mode === b.dataset.mode)));
-    $('[data-pane="collection"]', setup).hidden = c.mode !== 'collection';
+    const collectionPane = $('[data-pane="collection"]', setup); // absent on delivery-only sites
+    if (collectionPane) collectionPane.hidden = c.mode !== 'collection';
     const deliveryPane = $('[data-pane="delivery"]', setup); // absent on collection-only sites
     if (deliveryPane) deliveryPane.hidden = c.mode !== 'delivery';
     $$('input[name="location"]', setup).forEach((r) => { r.checked = r.value === c.locationId; });
@@ -348,7 +350,8 @@ export async function initOrderPage(root) {
       const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff });
       const prep = loc.prepMinutes[c.mode];
       const select = $('select', timeBox);
-      select.innerHTML = (status.open ? `<option value="asap">ASAP · about ${prep} min</option>` : '')
+      const eta = c.mode === 'delivery' && c.eta ? `${c.eta[0]}–${c.eta[1]} min` : `about ${prep} min`;
+      select.innerHTML = (status.open ? `<option value="asap">ASAP · ${eta}</option>` : '')
         + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
       if (!select.options.length) select.innerHTML = '<option value="">No more slots today</option>';
       const wanted = [...select.options].some((o) => o.value === c.time) ? c.time : select.options[0].value;
@@ -361,7 +364,8 @@ export async function initOrderPage(root) {
       : 'How are you getting your food?';
   };
 
-  $('[data-locations]', setup).innerHTML = locations.map((l) => {
+  const locList = $('[data-locations]', setup);
+  if (locList) locList.innerHTML = locations.map((l) => {
     const s = Data.getOpenStatus(l);
     return `<label class="locopt"><input type="radio" name="location" value="${esc(l.id)}">
       <span class="locopt__body"><strong>${esc(l.name)}</strong> <span class="muted">${esc(l.city)}</span>
@@ -387,21 +391,31 @@ export async function initOrderPage(root) {
     e.preventDefault();
     const out = $('[data-postcode-result]', setup);
     const field = pcForm.closest('.field') || pcForm;
-    const res = await Data.checkDeliveryPostcode(pcForm.postcode.value);
+    // ordering.acceptDistrict lets "B12" stand in for a full postcode until checkout.
+    const res = await Data.checkDeliveryPostcode(pcForm.postcode.value, { partial: Boolean(config.ordering.acceptDistrict) });
     field.classList.toggle('is-invalid', !res.ok);
     if (res.ok) {
-      Basket.setContext({ postcode: res.postcode, locationId: res.location.id });
-      out.innerHTML = `<span class="ok">✓ We deliver to ${esc(res.postcode)} from ${esc(res.location.name)}, ${esc(res.location.city)}.</span>`;
+      Basket.setContext(Basket.deliveryContext(res));
+      const z = res.zone;
+      out.innerHTML = `<span class="ok">✓ We deliver to ${esc(res.postcode)} from ${esc(res.location.name)}, ${esc(res.location.city)}${z ? ` in ${z.etaMin}–${z.etaMax} min, ${z.fee ? `${money(z.fee)} delivery` : 'free delivery'}` : ''}.</span>`;
     } else if (res.reason === 'invalid') {
-      out.textContent = 'Enter a full UK postcode, for example M4 5JD.';
+      out.textContent = config.ordering.acceptDistrict
+        ? `Enter a UK postcode, for example ${config.ordering.postcodeExample || 'M4 5JD'}, or just its first half.`
+        : `Enter a full UK postcode, for example ${config.ordering.postcodeExample || 'M4 5JD'}.`;
     } else {
-      Basket.setContext({ postcode: null, locationId: null });
-      out.innerHTML = `We don't deliver to ${esc(res.postcode)} yet. <button type="button" class="link-btn" data-mode="collection">Switch to collection</button>`;
+      Basket.setContext(Basket.deliveryContext(res));
+      // Delivery-only sites (features.collection false) point to their delivery map instead.
+      const alt = config.features?.collection === false
+        ? (config.ordering.outOfArea ? `<a class="link" href="${esc(config.ordering.outOfArea.href)}">${esc(config.ordering.outOfArea.label)}</a>` : '')
+        : '<button type="button" class="link-btn" data-mode="collection">Switch to collection</button>';
+      out.innerHTML = `We don't deliver to ${esc(res.postcode)} yet. ${alt}`;
     }
   });
   if (ctx().postcode && pcForm) pcForm.postcode.value = ctx().postcode;
   // Collection-only sites (features.delivery false): there is nothing to choose.
   if (config.features?.delivery === false && ctx().mode !== 'collection') Basket.setContext({ mode: 'collection', postcode: null, ...(locations.length === 1 ? { locationId: locations[0].id } : {}) });
+  // Delivery-only sites (dark kitchens, features.collection false): always delivery.
+  if (config.features?.collection === false && ctx().mode !== 'delivery') Basket.setContext({ mode: 'delivery', locationId: ctx().postcode ? ctx().locationId : null });
   if (ctx().mode === 'collection' && !ctx().locationId && locations.length === 1) Basket.setContext({ locationId: locations[0].id });
   Basket.onChange(paintSetup);
   paintSetup();
@@ -487,7 +501,7 @@ export async function initOrderPage(root) {
 
   // deep links: order.html?add=product-id&mode=collection&location=id
   const params = new URLSearchParams(location.search);
-  if (params.get('mode')) Basket.setContext({ mode: params.get('mode'), ...(params.get('location') ? { locationId: params.get('location') } : params.get('mode') === 'collection' && locations.length === 1 ? { locationId: locations[0].id } : {}) });
+  if (params.get('mode') && !(config.features?.collection === false && params.get('mode') === 'collection')) Basket.setContext({ mode: params.get('mode'), ...(params.get('location') ? { locationId: params.get('location') } : params.get('mode') === 'collection' && locations.length === 1 ? { locationId: locations[0].id } : {}) });
   if (params.get('add') && menu.byId[params.get('add')]) openProductModal(menu.byId[params.get('add')]);
 }
 

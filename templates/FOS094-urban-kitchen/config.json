@@ -1,0 +1,110 @@
+{
+  "templateId": "FOS094",
+  "templateName": "Urban Kitchen",
+  "category": "Dark kitchen",
+  "layoutFamily": "delivery",
+  "version": "1.0.0",
+  "business": {
+    "name": "Urban Kitchen",
+    "tagline": "Rice, noodles and bao, delivered from the arches.",
+    "description": "A delivery-only kitchen in Birmingham: rice bowls, noodles and bao from Digbeth and Stirchley, brought to your door by our own riders.",
+    "cuisine": "Pan-Asian",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0121 496 0482",
+    "telephoneHref": "+441214960482",
+    "email": "hello@urbankitchen.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "tiktok": "#"
+    }
+  },
+  "theme": {
+    "primaryColor": "#10131A",
+    "secondaryColor": "#2340D8",
+    "accentColor": "#E5482A",
+    "backgroundColor": "#E3E7EC",
+    "headingFont": "Unbounded",
+    "bodyFont": "Onest",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;800&display=swap",
+    "buttonRadius": "12px",
+    "cardRadius": "16px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": false,
+    "delivery": true,
+    "reservations": false,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": true
+  },
+  "ordering": {
+    "deliveryFee": 1.99,
+    "freeDeliveryOver": 30,
+    "minimumDeliveryOrder": 15,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0, 1, 2, 3],
+    "prepMinutes": { "delivery": 25 },
+    "slotMinutes": 15,
+    "acceptDistrict": true,
+    "postcodeExample": "B12 9QL",
+    "outOfArea": { "href": "locations.html#map", "label": "See where we deliver" },
+    "demoDiscountCodes": { "ARCHES10": { "type": "percent", "value": 10, "label": "10% off your order" } },
+    "emptyBasketText": "Add a bowl, some noodles or a box of bao. Everything is cooked when you order.",
+    "tracking": {
+      "accepted": { "title": "Ticket printed", "body": "The kitchen has your order." },
+      "preparing": { "title": "In the wok", "body": "Your food is being cooked and packed." },
+      "dispatched": { "title": "On the way", "body": "Your rider has left the kitchen." },
+      "delivered": { "title": "Delivered", "body": "Broth first, then noodles. Enjoy it." },
+      "sampleOrder": {
+        "firstName": "Sam",
+        "locationName": "Digbeth, Birmingham",
+        "postcode": "B12 9QL",
+        "eta": [20, 30],
+        "lines": [
+          { "name": "Gochujang chicken bowl", "qty": 1, "unitPrice": 11.5, "modifiers": [] },
+          { "name": "Pork belly bao", "qty": 1, "unitPrice": 8.5, "modifiers": [] },
+          { "name": "Korean fried wings", "qty": 1, "unitPrice": 7.95, "modifiers": [] }
+        ],
+        "totals": { "subtotal": 27.95, "delivery": 0.99, "total": 28.94 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "postcode-area-map",
+    "menuStyle": "inline-menu",
+    "headerStyle": "header-delivery",
+    "footerStyle": "footer-delivery",
+    "topBarStyle": "demo",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Menu", "href": "menu.html" },
+    { "id": "locations", "label": "Where we deliver", "href": "locations.html" },
+    { "id": "events", "label": "Drops & pop-ups", "href": "events.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order online", "href": "order.html" },
+  "secondaryCta": { "label": "Find us", "href": "events.html#popups" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "locations", "label": "Where", "href": "locations.html", "icon": "pin" },
+    { "id": "events", "label": "Drops", "href": "events.html", "icon": "bolt" }
+  ],
+  "sharedCss": ["ordering"],
+  "seo": {
+    "titleSuffix": "Urban Kitchen | Delivery-only rice, noodles & bao in Birmingham",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

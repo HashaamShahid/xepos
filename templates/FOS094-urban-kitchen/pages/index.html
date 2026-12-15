@@ -1,0 +1,85 @@
+<!--page {"id":"home","title":"Rice, noodles & bao delivered in Birmingham","description":"Urban Kitchen is a delivery-only kitchen in Digbeth and Stirchley. Enter your postcode to see your delivery time and fee, then order rice bowls, noodles and bao.","active":"home","bodyClass":"is-home"} -->
+<section class="uhero" aria-labelledby="hero-h">
+  <div class="wrap uhero__grid">
+    <div class="uhero__copy">
+      <p class="eyebrow uhero__eyebrow">Delivery only · Digbeth &amp; Stirchley, Birmingham</p>
+      <h1 id="hero-h" class="uhero__title">Hot from the arches to your door.</h1>
+      <p class="uhero__lede">Rice bowls, noodles and bao, cooked when you order and brought over by our own riders. There's no dining room and no counter: just two kitchens and a map.</p>
+      <form class="pcheck" data-hero-postcode novalidate>
+        <label class="pcheck__label" for="hero-pc">Where are we delivering?</label>
+        <div class="pcheck__row">
+          <input class="input pcheck__input" id="hero-pc" name="postcode" autocomplete="postal-code" placeholder="B12 9QL" spellcheck="false" aria-describedby="hero-pc-hint hero-pc-result">
+          <button class="btn btn--primary pcheck__go" type="submit">Check my area</button>
+        </div>
+        <p class="pcheck__hint" id="hero-pc-hint">A full postcode or just the first half. Try B12, B30 or B23.</p>
+        <div class="pcheck__result" id="hero-pc-result" data-hero-result aria-live="polite"></div>
+      </form>
+    </div>
+    <figure class="uhero__map">
+      <div class="hexmap" data-hexmap></div>
+      <figcaption class="hexmap__legend" data-hexmap-legend></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="menu-now" id="menu" aria-labelledby="menu-h">
+  <div class="menu-now__bar">
+    <div class="wrap menu-now__barin">
+      <h2 id="menu-h" class="menu-now__title">The menu</h2>
+      <nav class="chipnav" aria-label="Menu sections" data-home-catnav></nav>
+    </div>
+  </div>
+  <div class="wrap menu-now__body">
+    <p class="menu-now__note" data-menu-note>Add what you like. We check your address at checkout.</p>
+    <div data-home-menu></div>
+    <p class="small muted menu-now__foot">Prices, calories and allergens are sample content. <a class="link" href="allergens.html">Allergen chart</a> · <a class="link" href="order.html">Search and filter the menu</a></p>
+  </div>
+</section>
+
+<section class="section drop" aria-labelledby="drop-h">
+  <div class="wrap drop__grid" data-drop>
+    <div class="drop__copy">
+      <p class="eyebrow">The Thursday drop</p>
+      <h2 id="drop-h">One new dish a week, until it runs out</h2>
+    </div>
+  </div>
+</section>
+
+<section class="section travel" aria-labelledby="travel-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Built to travel</p>
+      <h2 id="travel-h">Twenty-five minutes in a box is part of the recipe</h2>
+    </div>
+    <ol class="travel__steps" role="list" data-travel></ol>
+  </div>
+</section>
+
+<section class="section reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="section-head section-head--row">
+      <div><p class="eyebrow">Sample reviews</p><h2 id="rev-h">Said on the sofa</h2></div>
+      <p class="muted small">Reviews are sample content for this demo website.</p>
+    </div>
+    <div class="reviews__grid" data-reviews></div>
+  </div>
+</section>
+
+<section class="section findus" aria-labelledby="find-h">
+  <div class="wrap findus__grid">
+    <div class="findus__photo">[[img stall sizes="(max-width: 899px) 100vw, 50vw" class="findus__img"]]</div>
+    <div class="findus__copy">
+      <p class="eyebrow">Find us</p>
+      <h2 id="find-h">Once a month, there are tables</h2>
+      <p>The last Friday of every month we open the yard at Digbeth: a wok station, bao off the steamer and benches under the arches. On the second Sunday we cook at a hatch in Stirchley.</p>
+      <p class="findus__next" data-next-popup></p>
+      <a class="btn btn--ghost" href="events.html#popups">See the pop-ups</a>
+    </div>
+  </div>
+</section>
+
+<a class="gobar" href="checkout.html" data-go-bar hidden>
+  <span class="gobar__count" data-go-count>0 items</span>
+  <span class="gobar__where" data-go-where></span>
+  <span class="gobar__go">Checkout <b data-go-total>£0.00</b></span>
+</a>

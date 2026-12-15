@@ -61,27 +61,31 @@ export async function initCheckout(root, { config, menu }) {
   });
 
   // ---- order type, location, time
-  const locSelect = form.location;
-  locSelect.innerHTML = locations.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}, ${esc(l.city)}</option>`).join('');
-  if (!ctx().mode || (config.features?.delivery === false && ctx().mode !== 'collection')) Basket.setContext({ mode: 'collection', locationId: locations[0].id });
+  const deliveryOnly = config.features?.collection === false; // dark kitchens: no collection at all
+  const locSelect = form.location; // absent on delivery-only sites
+  if (locSelect) locSelect.innerHTML = locations.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}, ${esc(l.city)}</option>`).join('');
+  if (deliveryOnly && ctx().mode !== 'delivery') Basket.setContext({ mode: 'delivery' });
+  else if (!ctx().mode || (config.features?.delivery === false && ctx().mode !== 'collection')) Basket.setContext({ mode: 'collection', locationId: locations[0].id });
   form.postcode.value = ctx().postcode || '';
 
   const paintType = () => {
     const c = ctx();
     form.dataset.mode = c.mode;
     $$('input[name="mode"]', form).forEach((r) => { r.checked = r.value === c.mode; });
-    $('[data-collection-fields]', form).hidden = c.mode !== 'collection';
+    const collectionFields = $('[data-collection-fields]', form);
+    if (collectionFields) collectionFields.hidden = c.mode !== 'collection';
     $('[data-delivery-fields]', form).hidden = c.mode !== 'delivery';
     $('[data-tip-box]', form).hidden = c.mode !== 'delivery';
     if (c.mode === 'collection') {
       if (!locations.some((l) => l.id === c.locationId)) Basket.setContext({ locationId: locations[0].id });
-      locSelect.value = ctx().locationId;
+      if (locSelect) locSelect.value = ctx().locationId;
     }
     const loc = locations.find((l) => l.id === ctx().locationId) || locations[0];
     const status = Data.getOpenStatus(loc);
     const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff });
     const sel = form.time;
-    sel.innerHTML = (status.open ? `<option value="asap">As soon as possible (about ${loc.prepMinutes[c.mode] || 30} min)</option>` : '')
+    const eta = c.mode === 'delivery' && c.eta && c.locationId === loc.id ? `${c.eta[0]}–${c.eta[1]} min` : `about ${loc.prepMinutes[c.mode] || 30} min`;
+    sel.innerHTML = (status.open ? `<option value="asap">As soon as possible (${eta})</option>` : '')
       + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
     if (!sel.options.length) sel.innerHTML = '<option value="">No slots left today. Please try tomorrow.</option>';
     sel.value = [...sel.options].some((o) => o.value === c.time) ? c.time : sel.options[0].value;
@@ -96,9 +100,10 @@ export async function initCheckout(root, { config, menu }) {
     if (t.name === 'tip') { state.tip = Number(t.value); paint(); }
     if (t.name === 'postcode' && ctx().mode === 'delivery') {
       const res = await Data.checkDeliveryPostcode(t.value);
-      const err = res.ok ? '' : res.reason === 'invalid' ? 'Enter a full UK postcode' : `Sorry, we don't deliver to ${res.postcode} yet. Choose collection instead.`;
+      const err = res.ok ? '' : res.reason === 'invalid' ? 'Enter a full UK postcode' : `Sorry, we don't deliver to ${res.postcode} yet.${deliveryOnly ? '' : ' Choose collection instead.'}`;
       setError(t, err);
-      if (res.ok) { t.value = res.postcode; Basket.setContext({ postcode: res.postcode, locationId: res.location.id }); }
+      if (res.ok) { t.value = res.postcode; Basket.setContext(Basket.deliveryContext(res)); }
+      else if (deliveryOnly && res.reason === 'out-of-area') Basket.setContext(Basket.deliveryContext(res));
     }
   });
 
@@ -137,7 +142,7 @@ export async function initCheckout(root, { config, menu }) {
         ${t.tip ? `<div><dt>Rider tip</dt><dd>${money(t.tip)}</dd></div>` : ''}
         <div class="basket__total"><dt>Total to pay</dt><dd>${money(t.total)}</dd></div>
       </dl>
-      ${t.belowMinimum ? `<p class="basket__note basket__note--warn">Delivery orders start at ${money(config.ordering.minimumDeliveryOrder)}. <a href="order.html">Add more</a> or switch to collection.</p>` : ''}`;
+      ${t.belowMinimum ? `<p class="basket__note basket__note--warn">Delivery orders${c.zoneId ? ' to your area' : ''} start at ${money(t.minimum)}. <a href="order.html">Add more</a>${deliveryOnly ? '.' : ' or switch to collection.'}</p>` : ''}`;
     $('[data-place-total]', root).textContent = money(t.total);
     return t;
   }
@@ -185,9 +190,9 @@ export async function initCheckout(root, { config, menu }) {
     if (ctx().mode === 'delivery' && !ctx().postcode && !errors.some((x) => x.input.name === 'postcode')) {
       const res = await Data.checkDeliveryPostcode(form.postcode.value);
       if (!res.ok) { setError(form.postcode, `Sorry, we don't deliver to ${res.postcode || 'that postcode'} yet.`); errors.push({ input: form.postcode, msg: 'Delivery postcode not covered' }); }
-      else Basket.setContext({ postcode: res.postcode, locationId: res.location.id });
+      else Basket.setContext(Basket.deliveryContext(res));
     }
-    if (t.belowMinimum) errors.push({ input: form.mode[0], msg: `Delivery orders start at ${money(config.ordering.minimumDeliveryOrder)}` });
+    if (t.belowMinimum) errors.push({ input: form.mode?.[0] || form.postcode, msg: `Delivery orders start at ${money(t.minimum)}` });
     if (errors.length) {
       box.hidden = false;
       box.innerHTML = `<h2>Check ${errors.length === 1 ? 'one thing' : `${errors.length} things`} before ordering</h2><ul>${errors.map((x) => `<li><a href="#${x.input.id}">${esc(x.msg)}</a></li>`).join('')}</ul>`;
@@ -201,7 +206,7 @@ export async function initCheckout(root, { config, menu }) {
     const loc = locations.find((l) => l.id === c.locationId);
     // Only what tracking needs is kept. No payment data exists in this demo.
     const order = await Data.createOrder(config.templateId, {
-      mode: c.mode, time: c.time, locationId: c.locationId, locationName: loc ? `${loc.name}, ${loc.city}` : '',
+      mode: c.mode, time: c.time, eta: c.mode === 'delivery' ? c.eta || null : null, locationId: c.locationId, locationName: loc ? `${loc.name}, ${loc.city}` : '',
       postcode: c.mode === 'delivery' ? c.postcode : null, firstName: form.fullname.value.trim().split(' ')[0],
       lines: Basket.getLines().map(({ name, qty, unitPrice, modifiers }) => ({ name, qty, unitPrice, modifiers })), totals: { ...t, discountCode: state.discountCode || null },
       payment: form.payment.value

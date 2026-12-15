@@ -1,0 +1,56 @@
+<!--page {"id":"events","title":"Drops & pop-ups","description":"Urban Kitchen's Thursday drop, monthly collab boxes and pop-ups in Digbeth and Stirchley, the only times you can eat with us in person.","active":"events"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow">Drops &amp; pop-ups</p>
+    <h1>New dishes on Thursdays, real tables once a month</h1>
+    <p class="lede">Drops are dishes we're testing, cooked until they run out. Pop-ups are the only time you can eat with us in person.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="this-drop-h">
+  <div class="wrap dropcard" data-drop-card>
+    <h2 id="this-drop-h" class="sr-only">This week's drop</h2>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="soon-h">
+  <div class="wrap">
+    <div class="section-head section-head--row">
+      <div><p class="eyebrow">Next eight weeks</p><h2 id="soon-h">Coming up</h2></div>
+      <div class="seg seg--sm" role="group" aria-label="Show" data-event-filter>
+        <button type="button" aria-pressed="true" data-kind="all">Everything</button>
+        <button type="button" aria-pressed="false" data-kind="drop">Drops</button>
+        <button type="button" aria-pressed="false" data-kind="popup">Pop-ups</button>
+      </div>
+    </div>
+    <ol class="evlist" role="list" data-event-list></ol>
+  </div>
+</section>
+
+<section class="section popups" id="popups" aria-labelledby="popups-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Find us</p>
+      <h2 id="popups-h">Where to eat with us</h2>
+      <p class="lede">No booking. Turn up, queue at the wok, find a bench. Card only.</p>
+    </div>
+    <div class="popups__grid" data-popups></div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="alerts-h">
+  <div class="wrap narrow alerts">
+    <h2 id="alerts-h" class="h3">Get drop alerts</h2>
+    <p>One email when the drop goes live, one when a pop-up is announced. Nothing else.</p>
+    <form class="alerts__form" data-alerts novalidate>
+      <div class="field"><label for="al-email">Email</label><input class="input" id="al-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+      <fieldset class="field alerts__what">
+        <legend>Tell me about</legend>
+        <label class="check"><input type="checkbox" name="drops" checked><span>Thursday drops</span></label>
+        <label class="check"><input type="checkbox" name="popups" checked><span>Pop-ups</span></label>
+      </fieldset>
+      <button class="btn btn--primary" type="submit">Sign up</button>
+    </form>
+    <div class="success" data-success hidden tabindex="-1"><h3 class="h4">You're on the list</h3><p>On the live site you'd get a confirmation email. Demo: nothing was sent or stored.</p></div>
+  </div>
+</section>

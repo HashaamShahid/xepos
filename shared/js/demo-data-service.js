@@ -157,13 +157,35 @@ export function normalisePostcode(value) {
   return m ? { outward: m[1], formatted: `${m[1]} ${m[2]}` } : null;
 }
 
-/** Delivery zone validation → FoodOS delivery zones. Returns the location that delivers there. */
-export async function checkDeliveryPostcode(value) {
-  const pc = normalisePostcode(value);
+/** "B12" from "b12" or "B12 9QL": the outward code (postcode district) alone. */
+export function normaliseDistrict(value) {
+  const full = normalisePostcode(value);
+  if (full) return full;
+  const m = String(value || '').trim().toUpperCase().match(/^([A-Z]{1,2}\d[A-Z\d]?)$/);
+  return m ? { outward: m[1], formatted: m[1], partial: true } : null;
+}
+
+/** Delivery zone validation → FoodOS delivery zones. Returns the location that delivers there.
+ *  A location either lists deliveryPostcodes (one flat fee from config.ordering) or has
+ *  deliveryZones [{ id, label, fee, minOrder, etaMin, etaMax, postcodes }], each with its own
+ *  fee, minimum and delivery time. When two kitchens cover a district, an open one beats a
+ *  closed one and then the faster one wins.
+ *  { partial: true } also accepts a district on its own ("B12"), for area checkers. */
+export async function checkDeliveryPostcode(value, { partial = false } = {}) {
+  const pc = partial ? normaliseDistrict(value) : normalisePostcode(value);
   if (!pc) return { ok: false, reason: 'invalid' };
   const locations = await getLocations();
-  const loc = locations.find((l) => l.delivery && l.deliveryPostcodes.includes(pc.outward));
-  return loc ? { ok: true, postcode: pc.formatted, location: loc } : { ok: false, reason: 'out-of-area', postcode: pc.formatted };
+  const matches = [];
+  for (const l of locations.filter((x) => x.delivery)) {
+    for (const zone of l.deliveryZones || []) if (zone.postcodes.includes(pc.outward)) matches.push({ location: l, zone });
+    if (l.deliveryPostcodes?.includes(pc.outward)) matches.push({ location: l, zone: null });
+  }
+  // A kitchen that is open now beats a closed one; then the faster zone wins.
+  const shut = (m) => (getOpenStatus(m.location).open ? 0 : 1);
+  matches.sort((a, b) => shut(a) - shut(b) || (a.zone?.etaMin ?? 99) - (b.zone?.etaMin ?? 99));
+  const best = matches[0];
+  return best ? { ok: true, postcode: pc.formatted, district: pc.outward, partial: Boolean(pc.partial), location: best.location, zone: best.zone }
+    : { ok: false, reason: 'out-of-area', postcode: pc.formatted, district: pc.outward };
 }
 
 /* ---------- orders (demo only: nothing leaves the browser) ---------- */

@@ -87,3 +87,14 @@ Used by The Social. Add `areas` to `config.reservations` to let guests choose wh
 The Social uses `header-pub` (brand with a sub-line, open status, "Book a table", no basket) and `footer-pub` (find us, pub hours in `[data-hours]`, kitchen hours in `[data-kitchen]` from `locations.json → kitchen`, a what's-on email form). Mobile bar icons `ticket` and `beer` were added for it alongside `home`, `menu`, `bag`, `user`, `calendar`, `phone` and `gift`.
 
 Events in `content.json → events` repeat by rule rather than by date: `{"weekly": [2]}` (Tuesdays), `{"monthly": {"nth": 1, "day": 5}}` (first Friday; `nth: -1` is the last), `{"yearly": "12-31"}`, with an optional `skip` list of `MM-DD` dates. `booking` is `table` (links to the booking page with `book.sitting`, `book.area` and `book.party`), `tickets` (needs `price` and `capacity`; capacity 0 shows sold out) or `walk-in`.
+
+## Delivery only family
+
+Urban Kitchen uses `header-delivery` (brand, nav, a `[data-postcode-pill]` button the template paints with the current postcode and delivery time, basket) and `footer-delivery` (kitchen hours filled into `[data-kitchen-hours]`). Mobile bar icons `pin` and `bolt` were added for it.
+
+- `features.collection: false` makes ordering delivery only: the basket, order page and checkout are always in delivery mode, a `?mode=collection` link is ignored, and the collection pane, location picker and "switch to collection" links can be left out of `order.html` and `checkout.html`. Out-of-area messages link to `ordering.outOfArea` (`{ href, label }`) instead.
+- `ordering.acceptDistrict: true` lets customers check just the first half of a postcode (B12) before giving a full address at checkout. `ordering.postcodeExample` sets the example in hints and errors.
+- Delivery zones: a location can carry `deliveryZones` instead of `deliveryPostcodes`, each `{ id, label, fee, minOrder, etaMin, etaMax, postcodes }`. `checkDeliveryPostcode(value, { partial })` returns the location and zone (an open kitchen first, then the fastest zone). Pass the result to `Basket.deliveryContext(res)` and on to `Basket.setContext`: the zone's fee and minimum then override `ordering.deliveryFee` and `ordering.minimumDeliveryOrder` in `totals()`, and the ASAP slot, basket and tracking show the zone's time. `freeDeliveryOver` still applies on top; set it to `null` for no free delivery.
+- Templates that call `setContext({ postcode, locationId })` directly (Smash District) keep the flat fee and minimum.
+- Events can repeat on a list of dates (`{"dates": ["2027-02-06"]}`) as well as by weekly or monthly rule.
+

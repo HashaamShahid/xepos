@@ -1,0 +1,69 @@
+<!--page {"id":"locations","title":"Where we deliver","description":"Urban Kitchen delivers across central and south Birmingham from kitchens in Digbeth and Stirchley. Check your postcode for delivery time, fee and minimum order.","active":"locations"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow">Where we deliver</p>
+    <h1>Two kitchens, most of Birmingham</h1>
+    <p class="lede">The closer you are to a kitchen, the faster and cheaper it gets. Delivery is free over £30 wherever you are.</p>
+  </div>
+</section>
+
+<section class="section section--tight areamap" id="map" aria-labelledby="map-h">
+  <div class="wrap areamap__grid">
+    <figure class="areamap__fig">
+      <div class="hexmap hexmap--large" data-hexmap></div>
+      <figcaption class="hexmap__legend" data-hexmap-legend></figcaption>
+    </figure>
+    <div class="areamap__side">
+      <h2 id="map-h" class="h3">Check your postcode</h2>
+      <form class="pcheck pcheck--light" data-area-check novalidate>
+        <label class="sr-only" for="area-pc">Your postcode</label>
+        <div class="pcheck__row">
+          <input class="input pcheck__input" id="area-pc" name="postcode" autocomplete="postal-code" placeholder="B12 9QL" spellcheck="false" aria-describedby="area-pc-result">
+          <button class="btn btn--primary" type="submit">Check</button>
+        </div>
+        <div class="pcheck__result" id="area-pc-result" data-area-result aria-live="polite"></div>
+      </form>
+      <table class="zones">
+        <caption>Delivery zones</caption>
+        <thead><tr><th scope="col">Zone</th><th scope="col">Time</th><th scope="col">Fee</th><th scope="col">Minimum</th></tr></thead>
+        <tbody data-zone-rows></tbody>
+      </table>
+      <p class="small muted">Zone 1 is a kitchen's own district and the ones touching it. Times are for an order placed now, and can stretch on a wet Friday.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="districts-h">
+  <div class="wrap">
+    <details class="districts">
+      <summary><span id="districts-h" class="h4">Every district, as a list</span> <span class="muted small">The same information as the map</span></summary>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="districts-h">
+        <table class="dtable districts__table">
+          <thead><tr><th scope="col">District</th><th scope="col">Area</th><th scope="col">Kitchen</th><th scope="col">Delivery time</th><th scope="col">Fee</th><th scope="col">Minimum order</th></tr></thead>
+          <tbody data-district-rows></tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="section kitchens" aria-labelledby="kitchens-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The kitchens</p>
+      <h2 id="kitchens-h">Behind the shutters</h2>
+      <p class="lede">Both are working kitchens with no counter, so you can't collect or eat in. The addresses are for riders and deliveries.</p>
+    </div>
+    <div class="kitchens__grid" data-kitchens></div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap callout">
+    <div>
+      <h2 class="h3">Want to see us cook?</h2>
+      <p>Come to a pop-up: the night market at Digbeth on the last Friday of the month, or the Stirchley street supper on the second Sunday.</p>
+    </div>
+    <a class="btn btn--primary" href="events.html#popups">Find us in person</a>
+  </div>
+</section>

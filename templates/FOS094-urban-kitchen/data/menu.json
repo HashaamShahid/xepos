@@ -1,0 +1,1425 @@
+{
+ "sample": true,
+ "currency": "GBP",
+ "note": "Sample menu. Prices, calories and allergens are demo content: the FoodOS menu service supplies the real ones.",
+ "allergenKeys": {
+  "celery": "Celery",
+  "gluten": "Gluten",
+  "crustaceans": "Crustaceans",
+  "eggs": "Eggs",
+  "fish": "Fish",
+  "lupin": "Lupin",
+  "milk": "Milk",
+  "molluscs": "Molluscs",
+  "mustard": "Mustard",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "sesame": "Sesame",
+  "soya": "Soya",
+  "sulphites": "Sulphites"
+ },
+ "dietaryKeys": {
+  "vegan": "Vegan",
+  "vegetarian": "Vegetarian"
+ },
+ "categories": [
+  {
+   "id": "bowls",
+   "name": "Rice bowls",
+   "short": "Bowls",
+   "blurb": "On short-grain rice unless you swap it. Sauces travel in the bowl, crispy things on top.",
+   "sortOrder": 1
+  },
+  {
+   "id": "noodles",
+   "name": "Noodles",
+   "short": "Noodles",
+   "blurb": "Soups come with the broth in its own pot, so the noodles arrive with some bite.",
+   "sortOrder": 2
+  },
+  {
+   "id": "bao",
+   "name": "Bao",
+   "short": "Bao",
+   "blurb": "Steamed to order, two to a box. Add a third if you are honest with yourself.",
+   "sortOrder": 3
+  },
+  {
+   "id": "small",
+   "name": "Small plates",
+   "short": "Small plates",
+   "blurb": "For the middle of the table, or the whole of a weeknight.",
+   "sortOrder": 4
+  },
+  {
+   "id": "sweet",
+   "name": "Sweet",
+   "short": "Sweet",
+   "blurb": "Packed cold in their own bag.",
+   "sortOrder": 5
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks",
+   "short": "Drinks",
+   "blurb": "Made in the arch each morning.",
+   "sortOrder": 6
+  }
+ ],
+ "modifierLibrary": {
+  "bowl-base": {
+   "id": "base",
+   "name": "Base",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "rice",
+     "name": "Short-grain rice",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "brown-rice",
+     "name": "Brown rice",
+     "price": 0
+    },
+    {
+     "id": "noodles",
+     "name": "Sesame noodles",
+     "price": 1.5
+    },
+    {
+     "id": "greens",
+     "name": "Greens instead of rice",
+     "price": 0
+    }
+   ]
+  },
+  "heat": {
+   "id": "heat",
+   "name": "How hot?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "mild",
+     "name": "Mild",
+     "price": 0
+    },
+    {
+     "id": "as-it-comes",
+     "name": "As it comes",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "hot",
+     "name": "Extra hot",
+     "price": 0
+    }
+   ]
+  },
+  "bowl-extras": {
+   "id": "extras",
+   "name": "Add extras",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 4,
+   "options": [
+    {
+     "id": "x-protein",
+     "name": "Double the main",
+     "price": 3.5
+    },
+    {
+     "id": "x-egg",
+     "name": "Soft egg",
+     "price": 1.2
+    },
+    {
+     "id": "x-kimchi",
+     "name": "Kimchi",
+     "price": 1.5
+    },
+    {
+     "id": "x-chilli-oil",
+     "name": "Chilli oil",
+     "price": 0.5
+    }
+   ]
+  },
+  "bowl-extras-vg": {
+   "id": "extras",
+   "name": "Add extras",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "x-tofu",
+     "name": "Extra crispy tofu",
+     "price": 2.5
+    },
+    {
+     "id": "x-vegan-kimchi",
+     "name": "Vegan kimchi",
+     "price": 1.5
+    },
+    {
+     "id": "x-chilli-oil",
+     "name": "Chilli oil",
+     "price": 0.5
+    }
+   ]
+  },
+  "bowl-hold": {
+   "id": "hold",
+   "name": "Leave anything out?",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "no-egg",
+     "name": "No egg",
+     "price": 0
+    },
+    {
+     "id": "no-pickles",
+     "name": "No pickles",
+     "price": 0
+    },
+    {
+     "id": "no-onion",
+     "name": "No spring onion",
+     "price": 0
+    }
+   ]
+  },
+  "bowl-hold-vg": {
+   "id": "hold",
+   "name": "Leave anything out?",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "no-pickles",
+     "name": "No pickles",
+     "price": 0
+    },
+    {
+     "id": "no-onion",
+     "name": "No spring onion",
+     "price": 0
+    }
+   ]
+  },
+  "noodle-extras": {
+   "id": "extras",
+   "name": "Add extras",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 4,
+   "options": [
+    {
+     "id": "x-egg",
+     "name": "Marinated egg",
+     "price": 1.2
+    },
+    {
+     "id": "x-noodles",
+     "name": "Extra noodles",
+     "price": 1.5
+    },
+    {
+     "id": "x-pak-choi",
+     "name": "Pak choi",
+     "price": 1
+    },
+    {
+     "id": "x-chilli-oil",
+     "name": "Chilli oil",
+     "price": 0.5
+    }
+   ]
+  },
+  "noodle-extras-v": {
+   "id": "extras",
+   "name": "Add extras",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "x-egg",
+     "name": "Marinated egg",
+     "price": 1.2
+    },
+    {
+     "id": "x-noodles",
+     "name": "Extra noodles",
+     "price": 1.5
+    },
+    {
+     "id": "x-chilli-oil",
+     "name": "Chilli oil",
+     "price": 0.5
+    }
+   ]
+  },
+  "noodle-extras-vg": {
+   "id": "extras",
+   "name": "Add extras",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "x-tofu",
+     "name": "Fried tofu",
+     "price": 2
+    },
+    {
+     "id": "x-noodles",
+     "name": "Extra noodles",
+     "price": 1.5
+    },
+    {
+     "id": "x-pak-choi",
+     "name": "Pak choi",
+     "price": 1
+    }
+   ]
+  },
+  "bao-count": {
+   "id": "count",
+   "name": "How many?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "two",
+     "name": "Two bao",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "three",
+     "name": "Three bao",
+     "price": 3.75
+    }
+   ]
+  },
+  "wing-count": {
+   "id": "count",
+   "name": "How many?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "six",
+     "name": "Six wings",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "ten",
+     "name": "Ten wings",
+     "price": 4.5
+    }
+   ]
+  },
+  "wing-glaze": {
+   "id": "glaze",
+   "name": "Glaze",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "sweet-hot",
+     "name": "Sweet-hot gochujang",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "soy-garlic",
+     "name": "Soy garlic (not spicy)",
+     "price": 0
+    },
+    {
+     "id": "half",
+     "name": "Half and half",
+     "price": 0
+    }
+   ]
+  },
+  "edamame-style": {
+   "id": "style",
+   "name": "Style",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "salt",
+     "name": "Flaky salt",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "chilli-garlic",
+     "name": "Chilli and garlic",
+     "price": 0.5
+    }
+   ]
+  },
+  "tea-milk": {
+   "id": "milk",
+   "name": "Milk",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "whole",
+     "name": "Whole milk",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "oat",
+     "name": "Oat milk",
+     "price": 0.4
+    }
+   ]
+  },
+  "tea-sweet": {
+   "id": "sweet",
+   "name": "Sweetness",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "full",
+     "name": "As it comes",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "half",
+     "name": "Half sweet",
+     "price": 0
+    },
+    {
+     "id": "none",
+     "name": "No added sugar",
+     "price": 0
+    }
+   ]
+  }
+ },
+ "products": [
+  {
+   "id": "gochujang-chicken",
+   "categoryId": "bowls",
+   "name": "Gochujang chicken bowl",
+   "description": "Charred chicken thigh in a sticky gochujang glaze, sesame greens, pickled radish and a soft egg.",
+   "price": 11.5,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "soya",
+    "sesame",
+    "eggs"
+   ],
+   "calories": 780,
+   "spicy": 2,
+   "labels": [
+    "Bestseller"
+   ],
+   "featured": true,
+   "modifierGroups": [
+    "bowl-base",
+    "heat",
+    "bowl-extras",
+    "bowl-hold"
+   ],
+   "photo": {
+    "src": "assets/images/photos/gochujang",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Glazed red chicken and vegetables beside rice in a white bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/HU64ydv7xhA",
+    "unsplashId": "photo-1783196736260-dd788dff4132"
+   }
+  },
+  {
+   "id": "crispy-tofu",
+   "categoryId": "bowls",
+   "name": "Crispy tofu & greens bowl",
+   "description": "Cornflour-crisp tofu, tenderstem, edamame, pickled carrot and ginger-spring onion oil.",
+   "price": 10.5,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "soya",
+    "sesame"
+   ],
+   "calories": 640,
+   "featured": true,
+   "modifierGroups": [
+    "bowl-base",
+    "bowl-extras-vg",
+    "bowl-hold-vg"
+   ],
+   "photo": {
+    "src": "assets/images/photos/tofu",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Crisp tofu, green beans and rice in a black bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/0JYC1jm1baM",
+    "unsplashId": "photo-1625540002162-00320b5c6b63"
+   }
+  },
+  {
+   "id": "salmon-don",
+   "categoryId": "bowls",
+   "name": "Torched salmon don",
+   "description": "Soy-cured salmon, torched to order, on sushi rice with cucumber, nori and wasabi mayo.",
+   "price": 13.5,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "soya",
+    "gluten",
+    "eggs",
+    "mustard"
+   ],
+   "calories": 690,
+   "modifierGroups": [
+    "bowl-base",
+    "bowl-extras",
+    "bowl-hold"
+   ],
+   "photo": {
+    "src": "assets/images/photos/salmon",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Salmon on rice in a patterned bowl on a wooden tray",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/gmQ97SRvwuc",
+    "unsplashId": "photo-1781976250747-12841eb3c52b"
+   }
+  },
+  {
+   "id": "bulgogi",
+   "categoryId": "bowls",
+   "name": "Beef bulgogi bowl",
+   "description": "Thin-sliced beef in a pear and soy marinade, kimchi, beansprouts and a soft egg.",
+   "price": 12.5,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "soya",
+    "gluten",
+    "sesame",
+    "eggs",
+    "fish"
+   ],
+   "calories": 820,
+   "spicy": 1,
+   "modifierGroups": [
+    "bowl-base",
+    "heat",
+    "bowl-extras",
+    "bowl-hold"
+   ],
+   "photo": {
+    "src": "assets/images/photos/bulgogi",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Sliced beef, kimchi and vegetables over rice in a dark bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/LndA2Thz58c",
+    "unsplashId": "photo-1677354469663-dc918927fd93"
+   }
+  },
+  {
+   "id": "bibimbap",
+   "categoryId": "bowls",
+   "name": "Bibimbap",
+   "description": "Five seasoned vegetables, gochujang and a crispy fried egg on rice that has had a minute on the plancha.",
+   "price": 10.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "soya",
+    "sesame",
+    "eggs",
+    "gluten"
+   ],
+   "calories": 710,
+   "spicy": 1,
+   "modifierGroups": [
+    "heat",
+    "bowl-extras",
+    "bowl-hold"
+   ],
+   "photo": {
+    "src": "assets/images/photos/bibimbap",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Vegetables and a fried egg on rice in a dark bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/ILwexpeaG_o",
+    "unsplashId": "photo-1693429308125-3be7b105ad56"
+   }
+  },
+  {
+   "id": "katsu-curry",
+   "categoryId": "bowls",
+   "name": "Prawn katsu curry",
+   "description": "Panko king prawns, Japanese curry sauce, rice and pickled red cabbage. Curry packed on the side.",
+   "price": 12.95,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "crustaceans",
+    "gluten",
+    "eggs",
+    "soya",
+    "celery"
+   ],
+   "calories": 910,
+   "modifierGroups": [
+    "bowl-base",
+    "bowl-extras"
+   ],
+   "photo": {
+    "src": "assets/images/photos/katsu",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Breaded prawns over golden curry sauce",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/Ldm1PVh_6Nk",
+    "unsplashId": "photo-1734313252461-7ed90c07befc"
+   }
+  },
+  {
+   "id": "miso-aubergine",
+   "categoryId": "bowls",
+   "name": "Sticky miso aubergine",
+   "description": "Roast aubergine glazed with white miso and maple, on rice with sesame cucumber.",
+   "price": 10,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "soya",
+    "sesame"
+   ],
+   "calories": 590,
+   "labels": [
+    "New"
+   ],
+   "modifierGroups": [
+    "bowl-base",
+    "bowl-extras-vg",
+    "bowl-hold-vg"
+   ],
+   "photo": {
+    "src": "assets/images/photos/aubergine",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Halves of charred, glazed aubergine",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/1yPbO61xjzw",
+    "unsplashId": "photo-1613478881426-deeadee06d78"
+   }
+  },
+  {
+   "id": "dan-dan",
+   "categoryId": "noodles",
+   "name": "Dan dan noodles",
+   "description": "Wheat noodles, crispy pork mince, Sichuan pepper, sesame paste and chilli oil. Stir before you start.",
+   "price": 10.95,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "sesame",
+    "soya",
+    "peanuts"
+   ],
+   "calories": 760,
+   "spicy": 2,
+   "labels": [
+    "Bestseller"
+   ],
+   "featured": true,
+   "modifierGroups": [
+    "heat",
+    "noodle-extras"
+   ],
+   "photo": {
+    "src": "assets/images/photos/dandan",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Noodles with chilli oil and minced pork in a blue bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/-vGMSMYooxA",
+    "unsplashId": "photo-1659948754009-7cd47619a550"
+   }
+  },
+  {
+   "id": "chilli-oil-soup",
+   "categoryId": "noodles",
+   "name": "Chilli oil noodle soup",
+   "description": "Thin wheat noodles in vegetable broth spiked with our own chilli oil, with pak choi. Broth packed separately.",
+   "price": 9.5,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "gluten",
+    "soya",
+    "sesame"
+   ],
+   "calories": 560,
+   "spicy": 3,
+   "modifierGroups": [
+    "noodle-extras-vg"
+   ],
+   "photo": {
+    "src": "assets/images/photos/chilli",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Thin noodles in red chilli broth with pak choi",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/xkn0hq8KRVM",
+    "unsplashId": "photo-1791323067661-664662a198a2"
+   }
+  },
+  {
+   "id": "tonkotsu-ramen",
+   "categoryId": "noodles",
+   "name": "Pork tonkotsu ramen",
+   "description": "Twelve-hour pork broth, chashu belly, marinated egg, bamboo and spring onion. Broth packed separately.",
+   "price": 12.95,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "soya",
+    "sesame"
+   ],
+   "calories": 880,
+   "featured": true,
+   "modifierGroups": [
+    "noodle-extras"
+   ],
+   "photo": {
+    "src": "assets/images/photos/ramen",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Ramen with sliced pork, halved eggs and greens",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/NHEL1M1Cv-A",
+    "unsplashId": "photo-1638866281450-3933540af86a"
+   }
+  },
+  {
+   "id": "beef-udon",
+   "categoryId": "noodles",
+   "name": "Beef & tofu udon",
+   "description": "Thick udon in dashi with soy-simmered beef, fried tofu and spring onion. Broth packed separately.",
+   "price": 11.95,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "fish",
+    "soya"
+   ],
+   "calories": 720,
+   "modifierGroups": [
+    "noodle-extras"
+   ],
+   "photo": {
+    "src": "assets/images/photos/udon",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Udon soup with beef, tofu and spring onion in a blue and white bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/FmZFV2Ba-lk",
+    "unsplashId": "photo-1762752894236-554f9cff2fdb"
+   }
+  },
+  {
+   "id": "sesame-noodles",
+   "categoryId": "noodles",
+   "name": "Sesame stir-fried noodles",
+   "description": "Wok-tossed egg noodles with peppers, cabbage, beansprouts and toasted sesame.",
+   "price": 9.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "sesame",
+    "soya"
+   ],
+   "calories": 640,
+   "modifierGroups": [
+    "heat",
+    "noodle-extras-v"
+   ],
+   "photo": {
+    "src": "assets/images/photos/sesame",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Stir-fried noodles with vegetables and sesame seeds in a black bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/t2XScZ1IGH0",
+    "unsplashId": "photo-1788601299617-3052a7c8fa70"
+   }
+  },
+  {
+   "id": "pork-bao",
+   "categoryId": "bao",
+   "name": "Pork belly bao",
+   "description": "Braised then crisped pork belly, hoisin, pickled cucumber and crushed peanuts.",
+   "price": 8.5,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "soya",
+    "peanuts",
+    "sesame",
+    "milk"
+   ],
+   "calories": 620,
+   "labels": [
+    "Bestseller"
+   ],
+   "featured": true,
+   "modifierGroups": [
+    "bao-count"
+   ],
+   "photo": {
+    "src": "assets/images/photos/pork-bao",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A steamed bao filled with glazed pork belly and lettuce",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/pfQe8jnme0g",
+    "unsplashId": "photo-1709203792324-7b3cb7daa458"
+   }
+  },
+  {
+   "id": "chicken-bao",
+   "categoryId": "bao",
+   "name": "Fried chicken bao",
+   "description": "Buttermilk fried chicken, kimchi slaw, gochujang mayo and crispy shallots.",
+   "price": 8.5,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya",
+    "sesame",
+    "fish"
+   ],
+   "calories": 680,
+   "spicy": 1,
+   "modifierGroups": [
+    "bao-count"
+   ],
+   "photo": {
+    "src": "assets/images/photos/chicken-bao",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A bao stuffed with crispy chicken, herbs and a crumbly topping",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/MGUQUgl55ik",
+    "unsplashId": "photo-1781785164696-0154e4dd70c1"
+   }
+  },
+  {
+   "id": "mushroom-bao",
+   "categoryId": "bao",
+   "name": "Crispy mushroom bao",
+   "description": "Tempura oyster mushrooms, sticky soy, pickled carrot and coriander.",
+   "price": 7.95,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "gluten",
+    "soya",
+    "sesame"
+   ],
+   "calories": 520,
+   "modifierGroups": [
+    "bao-count"
+   ],
+   "photo": {
+    "src": "assets/images/photos/mushroom-bao",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Bao filled with crisp mushrooms and herbs in a small bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/TsNBTLdDUTI",
+    "unsplashId": "photo-1706586347282-c798803fb2ac"
+   }
+  },
+  {
+   "id": "korean-wings",
+   "categoryId": "small",
+   "name": "Korean fried wings",
+   "description": "Double-fried wings in a sweet-hot glaze with sesame and spring onion.",
+   "price": 7.95,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "soya",
+    "sesame"
+   ],
+   "calories": 690,
+   "spicy": 2,
+   "labels": [
+    "Bestseller"
+   ],
+   "featured": true,
+   "modifierGroups": [
+    "wing-count",
+    "wing-glaze"
+   ],
+   "photo": {
+    "src": "assets/images/photos/wings",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Sticky glazed chicken wings in a black pan",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/CgXEzyC2fNA",
+    "unsplashId": "photo-1645371958635-88dd6c8e1be7"
+   }
+  },
+  {
+   "id": "pork-gyoza",
+   "categoryId": "small",
+   "name": "Pork gyoza",
+   "description": "Pan-fried, with a crisp lace skirt and black vinegar dip. Five per box.",
+   "price": 6.5,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "soya",
+    "sesame"
+   ],
+   "calories": 380,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/pork-gyoza",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A row of golden pan-fried dumplings",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/klTf2RN37Ts",
+    "unsplashId": "photo-1738681336104-608b4e7dc3b0"
+   }
+  },
+  {
+   "id": "veg-gyoza",
+   "categoryId": "small",
+   "name": "Vegetable gyoza",
+   "description": "Cabbage, shiitake and chive, pan-fried, with chilli-soy dip. Five per box.",
+   "price": 6,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "gluten",
+    "soya",
+    "sesame"
+   ],
+   "calories": 320,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/veg-gyoza",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Dumplings cooking in a pan",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/szlnBOdoWVw",
+    "unsplashId": "photo-1769610712810-ec91babfccd3"
+   }
+  },
+  {
+   "id": "edamame",
+   "categoryId": "small",
+   "name": "Edamame",
+   "description": "Steamed pods with flaky salt, or tossed in chilli and garlic.",
+   "price": 4.5,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "soya"
+   ],
+   "calories": 190,
+   "modifierGroups": [
+    "edamame-style"
+   ],
+   "photo": {
+    "src": "assets/images/photos/edamame",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Green edamame pods in a white bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/ukkQ2PYm0ew",
+    "unsplashId": "photo-1557621956-ce58555aa0ce"
+   }
+  },
+  {
+   "id": "kimchi-fries",
+   "categoryId": "small",
+   "name": "Kimchi cheese fries",
+   "description": "Skin-on fries, melted cheese, vegan kimchi, gochujang mayo and spring onion.",
+   "price": 6.95,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "soya",
+    "sesame"
+   ],
+   "calories": 740,
+   "spicy": 1,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/fries",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Fries covered in melted cheese, sauce and spring onion",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/I-cgCz5DUi4",
+    "unsplashId": "photo-1700835880456-2e5519fa54d6"
+   }
+  },
+  {
+   "id": "smacked-cucumber",
+   "categoryId": "small",
+   "name": "Smacked cucumber",
+   "description": "Bashed cucumber, black vinegar, garlic and chilli oil. Cold and sharp.",
+   "price": 4.5,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "soya",
+    "sesame",
+    "gluten"
+   ],
+   "calories": 110,
+   "spicy": 1,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/cucumber",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Sliced cucumber in dressing with chopsticks",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/iqaUpk4JwLM",
+    "unsplashId": "photo-1651400374481-555d7e8106d8"
+   }
+  },
+  {
+   "id": "spring-rolls",
+   "categoryId": "small",
+   "name": "Vegetable spring rolls",
+   "description": "Cabbage, carrot and glass noodles, fried crisp, with sweet chilli. Four per box.",
+   "price": 5.5,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "gluten",
+    "soya"
+   ],
+   "calories": 360,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/spring-rolls",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Golden fried spring rolls",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/5L-7s-OSjlo",
+    "unsplashId": "photo-1787273670681-b1886c2807a3"
+   }
+  },
+  {
+   "id": "egg-fried-rice",
+   "categoryId": "small",
+   "name": "Egg fried rice",
+   "description": "Wok-fried with egg, spring onion and a little soy.",
+   "price": 3.95,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "eggs",
+    "soya",
+    "gluten"
+   ],
+   "calories": 420,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/fried-rice",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A mound of fried rice with peas and carrot",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/rQX9eVpSFz8",
+    "unsplashId": "photo-1603133872878-684f208fb84b"
+   }
+  },
+  {
+   "id": "mochi",
+   "categoryId": "sweet",
+   "name": "Mochi ice cream",
+   "description": "Three pieces: matcha, black sesame and strawberry. Packed cold, eat within the hour.",
+   "price": 5.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "sesame"
+   ],
+   "calories": 270,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/mochi",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Three round mochi on a blue plate beside a teapot",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/OTmHU9HdkHo",
+    "unsplashId": "photo-1706350091276-ba994c35cd99"
+   }
+  },
+  {
+   "id": "matcha-cake",
+   "categoryId": "sweet",
+   "name": "Matcha sponge",
+   "description": "Layered matcha sponge with white chocolate cream and a black sesame crumb.",
+   "price": 5.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "gluten",
+    "sesame"
+   ],
+   "calories": 410,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/matcha",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A square of green matcha cake beside a layered matcha drink",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/fjmZp7uaaGM",
+    "unsplashId": "photo-1785546777454-8c6cc1a132c8"
+   }
+  },
+  {
+   "id": "sesame-ice-cream",
+   "categoryId": "sweet",
+   "name": "Black sesame ice cream",
+   "description": "Toasted black sesame ice cream, a 250ml tub. Packed cold.",
+   "price": 4.95,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "sesame"
+   ],
+   "calories": 330,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/ice-cream",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Grey black sesame soft serve in a stone bowl",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/jGUvDnZYg8Q",
+    "unsplashId": "photo-1614681792161-e883a0380275"
+   }
+  },
+  {
+   "id": "yuzu-lemonade",
+   "categoryId": "drinks",
+   "name": "Yuzu lemonade",
+   "description": "Pressed lemon, yuzu and a little mint, made each morning. 330ml.",
+   "price": 3.5,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [],
+   "calories": 120,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/lemonade",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A glass of cloudy lemonade with mint and lemon halves",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/p5EiqkBYIEE",
+    "unsplashId": "photo-1507281549113-040fcfef650e"
+   }
+  },
+  {
+   "id": "iced-lemon-tea",
+   "categoryId": "drinks",
+   "name": "Iced lemon tea",
+   "description": "Cold-brewed black tea with lemon and a little cane sugar. 330ml.",
+   "price": 3.25,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [],
+   "calories": 90,
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/iced-tea",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Iced tea in a glass with lime on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/kbch-i63YTg",
+    "unsplashId": "photo-1556679343-c7306c1976bc"
+   }
+  },
+  {
+   "id": "milk-tea",
+   "categoryId": "drinks",
+   "name": "Brown sugar milk tea",
+   "description": "Black tea, milk and brown sugar tapioca pearls. 500ml, with a wide straw.",
+   "price": 4.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "calories": 340,
+   "modifierGroups": [
+    "tea-milk",
+    "tea-sweet"
+   ],
+   "photo": {
+    "src": "assets/images/photos/milk-tea",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Milk tea with tapioca pearls in a tall glass",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/GzuqroRnf4E",
+    "unsplashId": "photo-1686860792691-d324f79d3fcc"
+   }
+  }
+ ],
+ "photoNote": "Product photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP. Each product's photo carries its credit."
+}

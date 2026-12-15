@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus six master templates, ready for review:
+**Status:** Phase 1 foundation plus seven master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -10,6 +10,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS063 The Coffee Club**: coffee shop, order-ahead collection, rewards card and a drinks list by cup size
 - **FOS069 The Artisan**: artisan bakery, order by 2pm for the next morning, product pages, gift boxes and a celebration cake builder
 - **FOS083 The Social**: gastropub, book a table by room on a drawn floor plan, what's on with tickets, cask ale list and private hire with a live estimate
+- **FOS094 Urban Kitchen**: delivery-only dark kitchen, postcode first on a hex map of the city, delivery zones with their own fee, minimum and time, and a weekly limited drop
 
 ## Run it
 
@@ -52,6 +53,10 @@ templates/
     config.json        reservations with seating areas (bar, dining room, snug, yard), pub header/footer, no online ordering
     data/              menu.json (32 dishes), drinks.json (cask ales with colour, keg, wine, cocktails), media.json (28 photos),
                        locations.json (pub and kitchen hours), content.json (recurring events, private hire rooms and packages)
+  FOS094-urban-kitchen/
+    config.json        delivery only (no collection), postcode district accepted, delivery header/footer
+    data/              menu.json (29 dishes), media.json (13 photos), locations.json (two kitchens with three delivery zones each),
+                       content.json (weekly drops, recurring pop-ups, the hex map of postcode districts)
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -145,6 +150,17 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Private hire: four spaces with capacities and minimum spend by weekday, five packages, and an enquiry form that checks the date (three days' notice, whole pub Sunday to Wednesday only, Christmas menu November and December only) and guest numbers, with a live estimate (the larger of minimum spend and food).
 - Booking rules: lunch and dinner Monday to Saturday, Sunday roasts 12:00 to 17:30, up to 8 online, tables of 6 or more secured with a card (£10 a head inside 24 hours, placeholder only).
 
+## Urban Kitchen (FOS094)
+
+13 pages: home, menu, order online, checkout, order confirmation and tracking, where we deliver, drops and pop-ups, about, contact, allergens, privacy, terms and 404. Delivery layout family: its own header (a postcode button showing the area and delivery time on every page, basket, no account) and footer (each kitchen's hours). The business is a fictional dark kitchen with two delivery-only kitchens in Digbeth and Stirchley, Birmingham.
+
+- Postcode first: the home page opens on one question, "Where are we delivering?". A full postcode or just the district (B12) works. The answer names the kitchen, the zone, the delivery time, fee and minimum order, and the menu follows straight underneath with sticky section links and a checkout bar.
+- Hex map: Birmingham's postcode districts drawn as hexagons, shaded by zone from the nearest kitchen, with districts not yet covered shown dashed. Checking a postcode (or clicking a hex) lights the district and draws the rider's route from the kitchen. It appears on the home page, the where-we-deliver page (with the same data as tables for screen readers) and, small, on the order confirmation.
+- Delivery zones: each kitchen has three zones with their own fee, minimum and time. If two kitchens cover a district, an open one is preferred, then the faster one; when the nearer kitchen is closed the result says so.
+- Out of area: no "switch to collection". It links to an "ask us to come to B23" contact form, filled in from the link.
+- The Thursday drop: one dish a week, 180 portions, live from Thursday 17:00 until sold out (sample countdown). While live it can be added to the basket like any dish. Pop-ups (a monthly night market, a street supper) repeat by rule and list their next two dates.
+- Order confirmation as a printed kitchen ticket, with the route map and "Arriving in 20–30 min".
+
 ## Images
 
 Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
@@ -156,6 +172,8 @@ The Coffee Club's café photographs (gallery, about page) are drawn placeholders
 The Artisan: all 33 bakes and 13 bakehouse photographs (gallery, home, about, cakes) are free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/products/` and `assets/images/photos/` (about 7.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`.
 
 The Social: 28 free-licence Unsplash photographs (venue, drinks, events and 11 dishes; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 4 MB in all). Photos with visible brewery branding or real pub names were left out. Credits and original ids are in `data/media.json`. The floor plans and the map are drawn SVG (`art.js`).
+
+Urban Kitchen: 42 free-licence Unsplash photographs (29 dishes, kitchens, riders and pop-ups; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 5.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`. The hex map is drawn SVG (`art.js`).
 
 The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 

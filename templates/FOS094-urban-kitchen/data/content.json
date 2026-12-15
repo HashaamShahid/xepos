@@ -1,0 +1,522 @@
+{
+ "sample": true,
+ "note": "Sample content: reviews, events, drops and FAQs are demo copy for a fictional business.",
+ "reviews": [
+  {
+   "name": "Aisha K.",
+   "location": "B12, Balsall Heath",
+   "rating": 5,
+   "text": "Twenty-two minutes, and the wings were still loud when I bit them. Broth in its own pot is a small act of genius.",
+   "source": "Google"
+  },
+  {
+   "name": "Tom W.",
+   "location": "B13, Moseley",
+   "rating": 5,
+   "text": "Dan dan noodles every Friday for a year now. The rider knows my dog by name.",
+   "source": "Google"
+  },
+  {
+   "name": "Grace O.",
+   "location": "B30, Stirchley",
+   "rating": 4,
+   "text": "Since the Stirchley kitchen opened it actually arrives hot. I would like a bigger mochi box, please.",
+   "source": "Order feedback"
+  },
+  {
+   "name": "Dev P.",
+   "location": "B5, Digbeth",
+   "rating": 5,
+   "text": "Went to the night market expecting a food truck and found a wok station in a railway arch. I order every week now.",
+   "source": "Google"
+  }
+ ],
+ "travel": [
+  {
+   "title": "Cooked when you order",
+   "body": "Nothing waits under a heat lamp. The ticket prints, the wok goes on.",
+   "photo": "chef"
+  },
+  {
+   "title": "Packed apart",
+   "body": "Broth in its own pot, sauce on the side, crispy things on top in vented boxes.",
+   "photo": "handover"
+  },
+  {
+   "title": "Two drops at most",
+   "body": "Our riders carry one or two orders, never five, and ride straight to you.",
+   "photo": "rider-bike"
+  }
+ ],
+ "drops": [
+  {
+   "id": "biang",
+   "name": "Cumin lamb biang biang",
+   "body": "Hand-pulled belt noodles, cumin lamb, dried chilli and black vinegar.",
+   "price": 12.5,
+   "allergens": [
+    "gluten",
+    "sesame",
+    "soya"
+   ],
+   "dietary": [],
+   "spicy": 2
+  },
+  {
+   "id": "kimchi-udon",
+   "name": "Kimchi carbonara udon",
+   "body": "Udon in kimchi butter with egg yolk and crispy pancetta. Rich, sour and slightly wrong in the best way.",
+   "price": 11.95,
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "fish",
+    "soya"
+   ],
+   "dietary": [],
+   "spicy": 1
+  },
+  {
+   "id": "xo-rice",
+   "name": "XO prawn fried rice",
+   "body": "Our own XO sauce, king prawns and crispy garlic, wok-fried hard.",
+   "price": 12.95,
+   "allergens": [
+    "crustaceans",
+    "fish",
+    "molluscs",
+    "eggs",
+    "soya"
+   ],
+   "dietary": [],
+   "spicy": 1
+  },
+  {
+   "id": "pepper-tofu",
+   "name": "Black pepper tofu",
+   "body": "Silken tofu fried crisp and tossed in black pepper butter. Vegan with oat butter on request.",
+   "price": 10.95,
+   "allergens": [
+    "soya",
+    "milk",
+    "gluten"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "spicy": 1
+  }
+ ],
+ "events": [
+  {
+   "id": "drop",
+   "kind": "drop",
+   "title": "The Thursday drop",
+   "repeat": {
+    "weekly": [
+     4
+    ]
+   },
+   "start": "17:00",
+   "end": "22:30",
+   "where": "Delivered from both kitchens",
+   "portions": 180,
+   "photo": "plating",
+   "body": "One dish that isn't on the menu yet, cooked until it runs out. It usually lasts until Saturday."
+  },
+  {
+   "id": "collab",
+   "kind": "drop",
+   "title": "Collab box",
+   "repeat": {
+    "monthly": {
+     "day": 6,
+     "nth": 1
+    }
+   },
+   "start": "12:00",
+   "end": "22:30",
+   "where": "Delivered from Digbeth",
+   "photo": "spread",
+   "body": "First Saturday of the month: a box made with another Birmingham kitchen, bakery or brewery. Feeds two."
+  },
+  {
+   "id": "night-market",
+   "kind": "popup",
+   "title": "Night market under the arches",
+   "repeat": {
+    "monthly": {
+     "day": 5,
+     "nth": -1
+    },
+    "skip": [
+     "12-25"
+    ]
+   },
+   "start": "17:00",
+   "end": "22:00",
+   "where": "Viaduct Yard, Digbeth, B5 5TT",
+   "photo": "stall",
+   "body": "The one night a month you can eat with us: a wok station in the yard, bao off the steamer and benches under the arches. Card only, no booking.",
+   "note": "No market on Christmas Day."
+  },
+  {
+   "id": "street-supper",
+   "kind": "popup",
+   "title": "Stirchley street supper",
+   "repeat": {
+    "monthly": {
+     "day": 0,
+     "nth": 2
+    }
+   },
+   "start": "12:00",
+   "end": "16:00",
+   "where": "Hazelwell Works yard, Stirchley, B30 2PH",
+   "photo": "street",
+   "body": "Second Sunday: dumplings and noodles from a hatch in the yard. Bring your own box and we take 50p off."
+  },
+  {
+   "id": "lunar-new-year",
+   "kind": "drop",
+   "title": "Lunar New Year feast box",
+   "repeat": {
+    "dates": [
+     "2027-02-06",
+     "2027-02-07",
+     "2028-01-26",
+     "2028-01-27"
+    ]
+   },
+   "start": "12:00",
+   "end": "22:30",
+   "where": "Delivered from both kitchens",
+   "photo": "spread",
+   "body": "Dumplings for luck, long-life noodles, crispy sea bass and orange mochi. Feeds four."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can I collect from the kitchen?",
+   "a": "No. Both kitchens work behind shutters with no counter and nowhere to wait, so everything goes out with our own riders. The pop-ups are the only time we cook where you can see us."
+  },
+  {
+   "q": "Where do you deliver?",
+   "a": "Most of central and south Birmingham, from Digbeth and Stirchley. Check your postcode on the delivery map. If we don't reach you yet, tell us through the contact form: we choose new areas by where people ask from."
+  },
+  {
+   "q": "Why does delivery cost more in some areas?",
+   "a": "The fee follows the distance: £0.99 close to a kitchen, then £1.99 and £2.99 further out. Delivery is free on orders over £30, wherever you are."
+  },
+  {
+   "q": "How does it stay hot?",
+   "a": "Vented boxes so crispy things stay crispy, broth packed apart from noodles, sauces on the side, and riders who carry two orders at most."
+  },
+  {
+   "q": "Who delivers?",
+   "a": "Our own riders, paid by the hour, on e-bikes for the closer zones and scooters for the outer one. Tips go to them in full."
+  },
+  {
+   "q": "I have a food allergy. Can I order?",
+   "a": "Both kitchens use all 14 major allergens, so we can't promise any dish is free from them. Check the allergen chart, then call the kitchen before you order so the cook knows."
+  },
+  {
+   "q": "What is the Thursday drop?",
+   "a": "A dish we are testing before it goes on the menu. It goes live at 17:00 on Thursday and stays until it sells out. Sign up for drop alerts on the Drops page."
+  },
+  {
+   "q": "Something was wrong with my order.",
+   "a": "Send us the order number through the contact form, or call the kitchen while it's still warm. Refunds go back to the card you paid with and take 3 to 5 working days."
+  }
+ ],
+ "story": {
+  "title": "We never had a dining room",
+  "paras": [
+   "Urban Kitchen started in 2021 in one railway arch in Digbeth, with a borrowed wok burner and a delivery area you could walk across in ten minutes. There was no money for a restaurant and, it turned out, no need for one.",
+   "We cook the food we wanted at ten at night after a late shift: rice bowls, noodles, bao. Every dish has to survive twenty-five minutes in a box and still be worth eating. That rules a lot out, and makes everything else better.",
+   "There are two kitchens now, in Digbeth and Stirchley, and about thirty cooks and riders between them. There are still no tables. If you want to watch us cook, come to the night market."
+  ],
+  "facts": [
+   {
+    "n": "2",
+    "label": "kitchens, no dining rooms"
+   },
+   {
+    "n": "31",
+    "label": "cooks and riders"
+   },
+   {
+    "n": "24 min",
+    "label": "average delivery last month (sample)"
+   }
+  ]
+ },
+ "areaMap": {
+  "note": "Postcode districts on an odd-r hex grid (r = row north to south, c = column west to east). Not to scale.",
+  "kitchens": [
+   {
+    "id": "digbeth",
+    "pc": "B5"
+   },
+   {
+    "id": "stirchley",
+    "pc": "B30"
+   }
+  ],
+  "hexes": [
+   {
+    "pc": "B42",
+    "name": "Perry Barr",
+    "r": 0,
+    "c": 2
+   },
+   {
+    "pc": "B44",
+    "name": "Kingstanding",
+    "r": 0,
+    "c": 3
+   },
+   {
+    "pc": "B23",
+    "name": "Erdington",
+    "r": 0,
+    "c": 4
+   },
+   {
+    "pc": "B73",
+    "name": "Boldmere",
+    "r": 0,
+    "c": 5
+   },
+   {
+    "pc": "B21",
+    "name": "Handsworth",
+    "r": 1,
+    "c": 1
+   },
+   {
+    "pc": "B20",
+    "name": "Handsworth Wood",
+    "r": 1,
+    "c": 2
+   },
+   {
+    "pc": "B6",
+    "name": "Aston",
+    "r": 1,
+    "c": 3
+   },
+   {
+    "pc": "B24",
+    "name": "Tyburn",
+    "r": 1,
+    "c": 4
+   },
+   {
+    "pc": "B35",
+    "name": "Castle Vale",
+    "r": 1,
+    "c": 5
+   },
+   {
+    "pc": "B66",
+    "name": "Smethwick",
+    "r": 2,
+    "c": 1
+   },
+   {
+    "pc": "B18",
+    "name": "Hockley",
+    "r": 2,
+    "c": 2
+   },
+   {
+    "pc": "B19",
+    "name": "Newtown",
+    "r": 2,
+    "c": 3
+   },
+   {
+    "pc": "B7",
+    "name": "Nechells",
+    "r": 2,
+    "c": 4
+   },
+   {
+    "pc": "B8",
+    "name": "Saltley",
+    "r": 2,
+    "c": 5
+   },
+   {
+    "pc": "B36",
+    "name": "Hodge Hill",
+    "r": 2,
+    "c": 6
+   },
+   {
+    "pc": "B16",
+    "name": "Ladywood",
+    "r": 3,
+    "c": 0
+   },
+   {
+    "pc": "B3",
+    "name": "Jewellery Quarter",
+    "r": 3,
+    "c": 1
+   },
+   {
+    "pc": "B1",
+    "name": "City Centre",
+    "r": 3,
+    "c": 2
+   },
+   {
+    "pc": "B4",
+    "name": "Eastside",
+    "r": 3,
+    "c": 3
+   },
+   {
+    "pc": "B9",
+    "name": "Bordesley Green",
+    "r": 3,
+    "c": 4
+   },
+   {
+    "pc": "B34",
+    "name": "Shard End",
+    "r": 3,
+    "c": 5
+   },
+   {
+    "pc": "B17",
+    "name": "Harborne",
+    "r": 4,
+    "c": 1
+   },
+   {
+    "pc": "B15",
+    "name": "Edgbaston",
+    "r": 4,
+    "c": 2
+   },
+   {
+    "pc": "B5",
+    "name": "Digbeth",
+    "r": 4,
+    "c": 3
+   },
+   {
+    "pc": "B10",
+    "name": "Small Heath",
+    "r": 4,
+    "c": 4
+   },
+   {
+    "pc": "B25",
+    "name": "Yardley",
+    "r": 4,
+    "c": 5
+   },
+   {
+    "pc": "B33",
+    "name": "Stechford",
+    "r": 4,
+    "c": 6
+   },
+   {
+    "pc": "B32",
+    "name": "Quinton",
+    "r": 5,
+    "c": 1
+   },
+   {
+    "pc": "B29",
+    "name": "Selly Oak",
+    "r": 5,
+    "c": 2
+   },
+   {
+    "pc": "B12",
+    "name": "Balsall Heath",
+    "r": 5,
+    "c": 3
+   },
+   {
+    "pc": "B11",
+    "name": "Sparkhill",
+    "r": 5,
+    "c": 4
+   },
+   {
+    "pc": "B27",
+    "name": "Acocks Green",
+    "r": 5,
+    "c": 5
+   },
+   {
+    "pc": "B26",
+    "name": "Sheldon",
+    "r": 5,
+    "c": 6
+   },
+   {
+    "pc": "B31",
+    "name": "Northfield",
+    "r": 6,
+    "c": 1
+   },
+   {
+    "pc": "B30",
+    "name": "Stirchley",
+    "r": 6,
+    "c": 2
+   },
+   {
+    "pc": "B13",
+    "name": "Moseley",
+    "r": 6,
+    "c": 3
+   },
+   {
+    "pc": "B28",
+    "name": "Hall Green",
+    "r": 6,
+    "c": 4
+   },
+   {
+    "pc": "B92",
+    "name": "Olton",
+    "r": 6,
+    "c": 5
+   },
+   {
+    "pc": "B45",
+    "name": "Rubery",
+    "r": 7,
+    "c": 1
+   },
+   {
+    "pc": "B38",
+    "name": "Kings Norton",
+    "r": 7,
+    "c": 2
+   },
+   {
+    "pc": "B14",
+    "name": "Kings Heath",
+    "r": 7,
+    "c": 3
+   },
+   {
+    "pc": "B90",
+    "name": "Shirley",
+    "r": 7,
+    "c": 4
+   }
+  ]
+ }
+}
