@@ -1,0 +1,115 @@
+<!--page {"id":"enquiry","title":"Request a quote","description":"Build a quote for your wedding or event with The Occasion: choose a package and your menu, see it set on a menu card and get a price per head straight away.","active":"enquiry","bodyClass":"quote-page"} -->
+<section class="phead phead--quote">
+  <div class="wrap">
+    <p class="eyebrow">Request a quote</p>
+    <h1>Build your menu</h1>
+    <p class="lede">Tell us about the day and choose the food. Your menu card and an estimate update as you go. Nothing is booked until you've seen a written proposal.</p>
+  </div>
+</section>
+
+<div class="wrap quote">
+  <div class="quote__main">
+    <form class="qform" data-quote-form novalidate>
+      <div class="error-summary" data-error-summary tabindex="-1" role="alert" hidden></div>
+
+      <fieldset class="qstep" aria-describedby="q1-hint">
+        <legend class="qstep__title"><span class="qstep__n" aria-hidden="true">1</span>The occasion</legend>
+        <p class="qstep__hint" id="q1-hint">We need at least three weeks' notice, and we take bookings up to three years ahead.</p>
+        <div class="form-grid">
+          <fieldset class="field qtype">
+            <legend>What are you planning? <em aria-hidden="true">*</em></legend>
+            <div class="qtype__opts">
+              <label class="chipopt"><input type="radio" name="type" value="wedding" checked><span>A wedding</span></label>
+              <label class="chipopt"><input type="radio" name="type" value="celebration"><span>A celebration</span></label>
+              <label class="chipopt"><input type="radio" name="type" value="corporate"><span>A corporate event</span></label>
+            </div>
+          </fieldset>
+          <div class="form-grid form-grid--2">
+            <div class="field"><label for="q-date">Date <em aria-hidden="true">*</em></label><input class="input" id="q-date" name="date" type="date" data-rules="required eventDate" data-label="the date" aria-describedby="q-date-status"><p class="field__hint qavail" id="q-date-status" data-date-status aria-live="polite"></p></div>
+            <div class="field"><label for="q-guests">Day guests <em aria-hidden="true">*</em></label><input class="input" id="q-guests" name="guests" type="number" inputmode="numeric" min="20" max="400" value="100" data-rules="required range guestsMin" data-label="the number of guests" aria-describedby="q-guests-hint"><small class="field__hint" id="q-guests-hint" data-guests-hint>Adults at the wedding breakfast.</small></div>
+            <div class="field"><label for="q-evening">Extra evening guests <small class="muted">(optional)</small></label><input class="input" id="q-evening" name="evening" type="number" inputmode="numeric" min="0" max="400" value="0" data-rules="range"><small class="field__hint">Guests who join after the meal.</small></div>
+            <div class="field"><label for="q-children">Children under 12 <small class="muted">(optional)</small></label><input class="input" id="q-children" name="children" type="number" inputmode="numeric" min="0" max="60" value="0" data-rules="range"><small class="field__hint">£22 each, with their own menu.</small></div>
+            <div class="field"><label for="q-venue">Venue <small class="muted">(if you have one)</small></label><input class="input" id="q-venue" name="venue" autocomplete="off" list="venue-list" placeholder="e.g. Larkfield Barn" maxlength="80"><datalist id="venue-list" data-venue-list></datalist></div>
+            <div class="field"><label for="q-town">Town or village</label><input class="input" id="q-town" name="town" autocomplete="off" placeholder="e.g. Box" maxlength="60"></div>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="qstep">
+        <legend class="qstep__title"><span class="qstep__n" aria-hidden="true">2</span>Package</legend>
+        <p class="qstep__hint">Each package sets how many canapés you get and how the meal is served. You can change it later.</p>
+        <div class="pkgopts" data-package-options></div>
+      </fieldset>
+
+      <fieldset class="qstep" aria-describedby="q3-hint">
+        <legend class="qstep__title"><span class="qstep__n" aria-hidden="true">3</span>The menu</legend>
+        <p class="qstep__hint" id="q3-hint" data-season-note>Choose a date to see that season's dishes. V vegetarian, VG vegan, GF gluten-free.</p>
+        <div data-menu-choices></div>
+      </fieldset>
+
+      <fieldset class="qstep">
+        <legend class="qstep__title"><span class="qstep__n" aria-hidden="true">4</span>Drinks &amp; extras</legend>
+        <div class="form-grid">
+          <fieldset class="field">
+            <legend>Drinks</legend>
+            <div class="optlist" data-drinks></div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Extras</legend>
+            <div class="optlist">
+              <label class="opt"><input type="checkbox" name="cheese" value="1"><span class="opt__body"><span class="opt__name">Cheese course</span><span class="opt__meta" data-extra-price="cheese"></span><span class="opt__desc">Three West Country cheeses, chutney and oatcakes, after pudding.</span></span></label>
+              <label class="opt"><input type="checkbox" name="hire" value="1"><span class="opt__body"><span class="opt__name">China, glassware &amp; linen</span><span class="opt__meta" data-extra-price="hire"></span><span class="opt__desc">If your venue doesn't have its own.</span></span></label>
+            </div>
+          </fieldset>
+        </div>
+      </fieldset>
+
+      <fieldset class="qstep">
+        <legend class="qstep__title"><span class="qstep__n" aria-hidden="true">5</span>About you</legend>
+        <div class="form-grid form-grid--2">
+          <div class="field span-2"><label for="q-names">Names for the menu card</label><input class="input" id="q-names" name="names" maxlength="40" placeholder="e.g. Hannah &amp; James" aria-describedby="q-names-hint"><small class="field__hint" id="q-names-hint">Or the name of the occasion, like "Priya's fortieth".</small></div>
+          <div class="field"><label for="q-name">Your name <em aria-hidden="true">*</em></label><input class="input" id="q-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+          <div class="field"><label for="q-email">Email <em aria-hidden="true">*</em></label><input class="input" id="q-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+          <div class="field"><label for="q-phone">Phone <small class="muted">(optional)</small></label><input class="input" id="q-phone" name="phone" type="tel" autocomplete="tel" data-rules="phone"></div>
+          <div class="field"><label for="q-heard">How did you hear about us? <small class="muted">(optional)</small></label><select class="select" id="q-heard" name="heard"><option value="">Choose one</option><option>Our venue recommended you</option><option>A friend or a guest</option><option>Instagram or Pinterest</option><option>A wedding fair</option><option>Search</option></select></div>
+          <div class="field span-2"><label for="q-msg">Anything else? <small class="muted">(optional)</small></label><textarea class="textarea" id="q-msg" name="message" rows="4" maxlength="800" placeholder="Dietary needs, the feel of the day, a dish your gran made…"></textarea><small class="field__hint" data-count-for="message"></small></div>
+          <label class="check field span-2"><input type="checkbox" name="consent" data-rules="required" data-msg-required="Tick the box so we can reply to your enquiry"><span>You can use these details to reply to my enquiry and send a proposal. <a href="privacy.html">Privacy policy</a> <em aria-hidden="true">*</em></span></label>
+        </div>
+      </fieldset>
+
+      <div class="qform__submit">
+        <button class="btn btn--primary btn--lg" type="submit">Send my enquiry</button>
+        <p class="small muted">Demo website: nothing is sent or stored. On a live site, Rosa would reply within two working days.</p>
+      </div>
+    </form>
+
+    <div class="qdone" data-success hidden tabindex="-1">
+      <p class="eyebrow">Enquiry received</p>
+      <h2 data-done-title>Thank you. We'll be in touch.</h2>
+      <p class="lede" data-done-text></p>
+      <dl class="qdone__facts" data-done-facts></dl>
+      <p class="qdone__actions"><button class="btn btn--primary" type="button" data-print>Print your menu card</button><a class="btn btn--ghost" href="menus.html">Read the full menus</a><button class="link-btn" type="button" data-restart>Start another quote</button></p>
+    </div>
+  </div>
+
+  <aside class="quote__aside" id="quote-card" aria-labelledby="qcard-h">
+    <h2 class="sr-only" id="qcard-h">Your menu card and estimate</h2>
+    <div class="quote__sticky">
+      <div data-menu-card="live" aria-live="off"></div>
+      <section class="estimate" aria-labelledby="est-h">
+        <div class="estimate__head">
+          <h3 class="estimate__title" id="est-h">Estimate</h3>
+          <p class="estimate__season" data-est-season></p>
+        </div>
+        <dl class="estimate__lines" data-est-lines></dl>
+        <div class="estimate__total">
+          <p><span>Total</span><strong data-est-total>£0</strong></p>
+          <p class="estimate__ph"><span data-est-head>£0</span> per guest</p>
+        </div>
+        <p class="estimate__note" data-est-note>Sample prices including VAT. Your proposal confirms the final price. A 25% deposit holds the date.</p>
+        <p class="sr-only" aria-live="polite" data-est-live></p>
+      </section>
+    </div>
+  </aside>
+</div>
+<a class="qbar" href="#quote-card" data-qbar><span><span class="qbar__label">Estimate</span> <strong data-qbar-total>£0</strong></span><span data-qbar-head>£0 a guest</span><span class="qbar__go">See menu card</span></a>

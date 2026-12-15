@@ -1,0 +1,770 @@
+{
+ "sample": true,
+ "note": "Sample event menus. Dishes change with the season; allergens shown are sample information.",
+ "dietKeys": {
+  "v": "Vegetarian",
+  "vg": "Vegan",
+  "gf": "Gluten-free"
+ },
+ "seasons": {
+  "ss": "Spring & summer (April to September)",
+  "aw": "Autumn & winter (October to March)",
+  "all": "All year"
+ },
+ "sections": [
+  {
+   "id": "canapes",
+   "name": "Canapés",
+   "blurb": "Passed on trays while photographs happen. Packages include four to eight; extras are £3.20 a head each.",
+   "dishes": [
+    {
+     "id": "crab",
+     "name": "Crab, apple and dill on a rye crisp",
+     "desc": "Cornish white crab, green apple, crème fraîche.",
+     "diet": [],
+     "allergens": [
+      "crustaceans",
+      "gluten",
+      "milk"
+     ],
+     "season": "ss"
+    },
+    {
+     "id": "tartare",
+     "name": "Beef tartare, smoked egg yolk",
+     "desc": "On a potato crisp, with chives.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "eggs",
+      "mustard",
+      "sulphites"
+     ],
+     "season": "all"
+    },
+    {
+     "id": "goats",
+     "name": "Whipped goat's cheese, roast beetroot, hazelnut",
+     "desc": "On a beetroot crisp.",
+     "diet": [
+      "v",
+      "gf"
+     ],
+     "allergens": [
+      "milk",
+      "nuts"
+     ],
+     "season": "aw"
+    },
+    {
+     "id": "tartlet",
+     "name": "Heritage tomato tartlet, basil",
+     "desc": "Shortcrust, tomato jam, Isle of Wight tomatoes.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+     ],
+     "season": "ss"
+    },
+    {
+     "id": "trout",
+     "name": "Smoked trout, horseradish, pickled cucumber",
+     "desc": "On a buckwheat blini.",
+     "diet": [],
+     "allergens": [
+      "fish",
+      "gluten",
+      "milk",
+      "eggs"
+     ],
+     "season": "all"
+    },
+    {
+     "id": "arancini",
+     "name": "Pea and mint arancini, lemon aioli",
+     "desc": "Crisp outside, soft inside.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+     ],
+     "season": "ss"
+    },
+    {
+     "id": "croquette",
+     "name": "Wild mushroom and tarragon croquette",
+     "desc": "With truffle mayonnaise.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+     ],
+     "season": "aw"
+    },
+    {
+     "id": "kofta",
+     "name": "Lamb kofta, harissa yoghurt",
+     "desc": "On a cocktail stick, with mint.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "milk",
+      "sesame"
+     ],
+     "season": "all"
+    },
+    {
+     "id": "parfait",
+     "name": "Chicken liver parfait, onion jam, brioche",
+     "desc": "A Madeira-glazed parfait on toasted brioche.",
+     "diet": [],
+     "allergens": [
+      "gluten",
+      "milk",
+      "eggs",
+      "sulphites"
+     ],
+     "season": "aw"
+    },
+    {
+     "id": "pork",
+     "name": "Crispy pork belly, cider and apple glaze",
+     "desc": "Slow-cooked, then crackled.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "sulphites"
+     ],
+     "season": "aw"
+    },
+    {
+     "id": "asparagus",
+     "name": "Asparagus, air-dried ham, hollandaise",
+     "desc": "May and June only.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "eggs",
+      "milk"
+     ],
+     "season": "ss"
+    },
+    {
+     "id": "cucumber",
+     "name": "Cucumber cup, smoked aubergine, pomegranate",
+     "desc": "Cold and bright.",
+     "diet": [
+      "vg",
+      "gf"
+     ],
+     "allergens": [
+      "sesame"
+     ],
+     "season": "all"
+    },
+    {
+     "id": "brie",
+     "name": "Somerset brie, cranberry, walnut tartlet",
+     "desc": "Warm from the oven.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk",
+      "nuts"
+     ],
+     "season": "aw"
+    },
+    {
+     "id": "courgette",
+     "name": "Tempura courgette flower, honey",
+     "desc": "Stuffed with ricotta and lemon.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk"
+     ],
+     "season": "ss"
+    },
+    {
+     "id": "salmon",
+     "name": "Miso-glazed salmon skewer",
+     "desc": "With pickled ginger.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "fish",
+      "soya",
+      "sesame"
+     ],
+     "season": "all"
+    },
+    {
+     "id": "tostada",
+     "name": "Charred corn, chipotle and lime tostada",
+     "desc": "With avocado.",
+     "diet": [
+      "vg",
+      "gf"
+     ],
+     "allergens": [],
+     "season": "ss"
+    }
+   ]
+  },
+  {
+   "id": "starters",
+   "name": "Starters",
+   "blurb": "Plated starters arrive together; sharing starters go down the middle of the table.",
+   "dishes": [
+    {
+     "id": "burrata",
+     "name": "Burrata, heritage tomatoes, basil oil",
+     "desc": "With toasted seeds and sea salt.",
+     "diet": [
+      "v",
+      "gf"
+     ],
+     "allergens": [
+      "milk"
+     ],
+     "season": "ss",
+     "serve": "plated"
+    },
+    {
+     "id": "trout-starter",
+     "name": "Chalk stream trout, cucumber, buttermilk, dill",
+     "desc": "Lightly cured, served cold.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "fish",
+      "milk"
+     ],
+     "season": "ss",
+     "serve": "plated"
+    },
+    {
+     "id": "terrine",
+     "name": "Ham hock terrine, piccalilli, sourdough",
+     "desc": "Pressed for two days.",
+     "diet": [],
+     "allergens": [
+      "gluten",
+      "mustard",
+      "sulphites"
+     ],
+     "season": "aw",
+     "serve": "plated"
+    },
+    {
+     "id": "squash",
+     "name": "Roast squash, whipped feta, chilli honey, seeds",
+     "desc": "Warm, with crisp sage.",
+     "diet": [
+      "v",
+      "gf"
+     ],
+     "allergens": [
+      "milk"
+     ],
+     "season": "aw",
+     "serve": "plated"
+    },
+    {
+     "id": "mackerel",
+     "name": "Smoked mackerel pâté, pickled beetroot, rye",
+     "desc": "With horseradish cream.",
+     "diet": [],
+     "allergens": [
+      "fish",
+      "gluten",
+      "milk"
+     ],
+     "season": "aw",
+     "serve": "plated"
+    },
+    {
+     "id": "board",
+     "name": "Bread, butter and the board",
+     "desc": "Sourdough, cultured butter, cured meats, pickles and olives, to share.",
+     "diet": [],
+     "allergens": [
+      "gluten",
+      "milk",
+      "sulphites"
+     ],
+     "season": "all",
+     "serve": "sharing"
+    },
+    {
+     "id": "mezze-starter",
+     "name": "Mezze to share",
+     "desc": "Hummus, smoked aubergine, flatbreads, tabbouleh and falafel.",
+     "diet": [
+      "vg"
+     ],
+     "allergens": [
+      "gluten",
+      "sesame"
+     ],
+     "season": "all",
+     "serve": "sharing"
+    },
+    {
+     "id": "garden",
+     "name": "Garden plates",
+     "desc": "Grilled courgettes, broad beans, ricotta and mint, to share.",
+     "diet": [
+      "v",
+      "gf"
+     ],
+     "allergens": [
+      "milk"
+     ],
+     "season": "ss",
+     "serve": "sharing"
+    }
+   ]
+  },
+  {
+   "id": "mains",
+   "name": "Mains",
+   "blurb": "For a plated main, choose two and guests pre-order; we add a vegetarian dish for anyone who needs it.",
+   "dishes": [
+    {
+     "id": "lamb-rump",
+     "name": "Herb-crusted rump of lamb, Jersey royals, peas, salsa verde",
+     "desc": "Served pink unless you tell us otherwise.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "mustard",
+      "sulphites"
+     ],
+     "season": "ss",
+     "serve": "plated"
+    },
+    {
+     "id": "beef-fillet",
+     "name": "Roast fillet of beef, dauphinoise, glazed carrots, red wine jus",
+     "desc": "Our most-asked-for winter main.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "milk",
+      "sulphites",
+      "celery"
+     ],
+     "season": "aw",
+     "serve": "plated",
+     "supplement": 8
+    },
+    {
+     "id": "chicken",
+     "name": "Corn-fed chicken, wild garlic, crisp potatoes, morels",
+     "desc": "Spring into early summer.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "milk",
+      "sulphites"
+     ],
+     "season": "ss",
+     "serve": "plated"
+    },
+    {
+     "id": "cod",
+     "name": "Roast cod, brown shrimp butter, samphire, new potatoes",
+     "desc": "Day-boat cod from Brixham.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "fish",
+      "crustaceans",
+      "milk"
+     ],
+     "season": "ss",
+     "serve": "plated"
+    },
+    {
+     "id": "duck",
+     "name": "Duck breast, celeriac, blackberry, kale",
+     "desc": "With a port and blackberry sauce.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "celery",
+      "sulphites"
+     ],
+     "season": "aw",
+     "serve": "plated"
+    },
+    {
+     "id": "wellington",
+     "name": "Wild mushroom and chestnut Wellington, red wine sauce",
+     "desc": "In vegan puff pastry. Plated or carved at the table.",
+     "diet": [
+      "vg"
+     ],
+     "allergens": [
+      "gluten",
+      "celery",
+      "sulphites"
+     ],
+     "season": "aw",
+     "serve": "both"
+    },
+    {
+     "id": "risotto",
+     "name": "Asparagus and pea risotto, vegetarian hard cheese",
+     "desc": "With lemon and pea shoots.",
+     "diet": [
+      "v",
+      "gf"
+     ],
+     "allergens": [
+      "milk",
+      "celery"
+     ],
+     "season": "ss",
+     "serve": "plated"
+    },
+    {
+     "id": "roast-chicken",
+     "name": "Whole roast chickens, lemon and thyme",
+     "desc": "Carved at the table, with roast potatoes and greens.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "sulphites"
+     ],
+     "season": "all",
+     "serve": "sharing"
+    },
+    {
+     "id": "lamb-shoulder",
+     "name": "Slow-roast shoulder of lamb, flatbreads, yoghurt, pickled onions",
+     "desc": "Seven hours in the oven.",
+     "diet": [],
+     "allergens": [
+      "gluten",
+      "milk"
+     ],
+     "season": "all",
+     "serve": "sharing"
+    },
+    {
+     "id": "sirloin",
+     "name": "Fire-roasted sirloin, chimichurri, dripping potatoes",
+     "desc": "Cooked over the fire pit outside.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "sulphites"
+     ],
+     "season": "ss",
+     "serve": "sharing",
+     "supplement": 6
+    },
+    {
+     "id": "whole-salmon",
+     "name": "Whole baked salmon, herb mayonnaise, new potatoes",
+     "desc": "The centrepiece of a summer table.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "fish",
+      "eggs",
+      "mustard"
+     ],
+     "season": "ss",
+     "serve": "sharing"
+    },
+    {
+     "id": "tagine",
+     "name": "Squash, chickpea and spinach tagine, herby couscous",
+     "desc": "With harissa and toasted almonds.",
+     "diet": [
+      "vg"
+     ],
+     "allergens": [
+      "gluten",
+      "nuts"
+     ],
+     "season": "all",
+     "serve": "sharing"
+    }
+   ]
+  },
+  {
+   "id": "desserts",
+   "name": "Desserts",
+   "blurb": "Plated, or a dessert table guests wander up to. Your own cake can be served as dessert.",
+   "dishes": [
+    {
+     "id": "posset",
+     "name": "Lemon posset, raspberries, shortbread",
+     "desc": "Sharp, cold and simple.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "milk",
+      "gluten"
+     ],
+     "season": "ss",
+     "serve": "plated"
+    },
+    {
+     "id": "delice",
+     "name": "Dark chocolate delice, salted caramel, crème fraîche",
+     "desc": "With a cocoa nib tuile.",
+     "diet": [
+      "v",
+      "gf"
+     ],
+     "allergens": [
+      "milk",
+      "eggs",
+      "soya"
+     ],
+     "season": "aw",
+     "serve": "plated"
+    },
+    {
+     "id": "pavlova",
+     "name": "Strawberry and elderflower pavlova",
+     "desc": "Crisp outside, soft inside, Somerset strawberries.",
+     "diet": [
+      "v",
+      "gf"
+     ],
+     "allergens": [
+      "eggs",
+      "milk"
+     ],
+     "season": "ss",
+     "serve": "both"
+    },
+    {
+     "id": "sticky-toffee",
+     "name": "Sticky toffee pudding, clotted cream",
+     "desc": "Served warm.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+     ],
+     "season": "aw",
+     "serve": "plated"
+    },
+    {
+     "id": "pear-tart",
+     "name": "Poached pear and almond tart",
+     "desc": "With vanilla custard.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "nuts",
+      "milk",
+      "eggs"
+     ],
+     "season": "aw",
+     "serve": "plated"
+    },
+    {
+     "id": "panna-cotta",
+     "name": "Coconut panna cotta, mango and passion fruit",
+     "desc": "Set with agar.",
+     "diet": [
+      "vg",
+      "gf"
+     ],
+     "allergens": [],
+     "season": "all",
+     "serve": "plated"
+    },
+    {
+     "id": "dessert-table",
+     "name": "The dessert table",
+     "desc": "Small tarts, brownies, choux buns and seasonal fruit, laid out for guests to help themselves.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk",
+      "eggs",
+      "nuts"
+     ],
+     "season": "all",
+     "serve": "table"
+    },
+    {
+     "id": "cake",
+     "name": "Your cake, served as dessert",
+     "desc": "Plated with berries and cream. You supply the cake; we cut and plate it.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "milk"
+     ],
+     "season": "all",
+     "serve": "both"
+    }
+   ]
+  },
+  {
+   "id": "evening",
+   "name": "Evening food",
+   "blurb": "Around nine o'clock, for everyone still dancing. Priced per evening guest.",
+   "dishes": [
+    {
+     "id": "pizza",
+     "name": "Wood-fired pizza from the oven trailer",
+     "desc": "Margherita, nduja and honey, and a seasonal special.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk"
+     ],
+     "season": "all",
+     "price": 14
+    },
+    {
+     "id": "rolls",
+     "name": "Bacon or halloumi rolls",
+     "desc": "In soft floured baps, with ketchup and brown sauce.",
+     "diet": [],
+     "allergens": [
+      "gluten",
+      "milk"
+     ],
+     "season": "all",
+     "price": 9
+    },
+    {
+     "id": "fish-chips",
+     "name": "Fish and chips in cones",
+     "desc": "Beer-battered haddock, chips, tartare sauce.",
+     "diet": [],
+     "allergens": [
+      "fish",
+      "gluten",
+      "eggs",
+      "mustard"
+     ],
+     "season": "all",
+     "price": 13
+    },
+    {
+     "id": "grazing-evening",
+     "name": "Cheese and charcuterie grazing table",
+     "desc": "Laid out at nine, with bread, chutney and grapes.",
+     "diet": [],
+     "allergens": [
+      "milk",
+      "gluten",
+      "sulphites"
+     ],
+     "season": "all",
+     "price": 12
+    },
+    {
+     "id": "fries",
+     "name": "Loaded fries and hot dogs",
+     "desc": "From a stand by the dance floor.",
+     "diet": [],
+     "allergens": [
+      "gluten",
+      "milk",
+      "mustard"
+     ],
+     "season": "all",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "children",
+   "name": "Children",
+   "blurb": "£22 per child under twelve, including a drink and dessert.",
+   "dishes": [
+    {
+     "id": "goujons",
+     "name": "Fish goujons, chips and peas",
+     "desc": "Cut small.",
+     "diet": [],
+     "allergens": [
+      "fish",
+      "gluten",
+      "eggs"
+     ],
+     "season": "all"
+    },
+    {
+     "id": "chicken-mash",
+     "name": "Roast chicken, mash and gravy",
+     "desc": "A smaller version of the grown-up lunch.",
+     "diet": [
+      "gf"
+     ],
+     "allergens": [
+      "milk",
+      "celery"
+     ],
+     "season": "all"
+    },
+    {
+     "id": "pasta",
+     "name": "Pasta with tomato sauce and cheese",
+     "desc": "Cheese on the side.",
+     "diet": [
+      "v"
+     ],
+     "allergens": [
+      "gluten",
+      "milk"
+     ],
+     "season": "all"
+    }
+   ]
+  }
+ ]
+}

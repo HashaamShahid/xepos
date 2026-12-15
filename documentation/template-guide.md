@@ -98,3 +98,13 @@ Urban Kitchen uses `header-delivery` (brand, nav, a `[data-postcode-pill]` butto
 - Templates that call `setContext({ postcode, locationId })` directly (Smash District) keep the flat fee and minimum.
 - Events can repeat on a list of dates (`{"dates": ["2027-02-06"]}`) as well as by weekly or monthly rule.
 
+## Catering family
+
+The Occasion uses `header-catering` (brand with a small strapline, nav, shop basket, "Request a quote") and `footer-catering` (a call to action, the kitchen's address and office hours). Quotes and enquiries are the main action; the shop runs on the shared ordering module.
+
+- `ordering.noticeDays: 2` skips today and tomorrow: the first slot is two open days ahead, or three after `ordering.cutoff`. The ASAP option is left out whenever `noticeDays` is set. Use it with `orderAhead` and `aheadDays` (how many open days to offer).
+- A location's `closedDates` (`["12-25", "2027-01-01"]`, month-day or a full date) are skipped when offering slots, whatever the weekly hours say.
+- Slots a week or more ahead are labelled with the date ("Tue 29 Dec at 10:00") rather than a weekday, which would repeat.
+- `ordering.tracking.holdAhead: true`: an order for another day stops at "accepted" until that day. A `[data-demo="day"]` button on the confirmation page skips ahead for the demo. `tracking.sampleOrder.time` sets the sample order's slot (for example `"+2 11:00"`).
+- The checkout's tip box (`[data-tip-box]`, `[data-tips]`) is optional: leave it out where there's no rider to tip.
+- Event menus live in `data/menus.json` (`getMenus()`): sections of dishes with `diet` codes (v, vg, gf), `allergens`, `season` (ss, aw or all), `serve` (plated, sharing, table or both), and an optional `supplement` or per-guest `price`. Packages, booking rules (teams per day, notice, price bands, extras), venues and tastings are in `content.json`; the template's `estimate()` turns a quote into itemised lines.

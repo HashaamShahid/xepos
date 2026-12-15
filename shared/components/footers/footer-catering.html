@@ -1,0 +1,51 @@
+<footer class="ftr ftr--catering">
+  <div class="wrap ftr__lead">
+    <p class="ftr__ask">Planning something?</p>
+    <div class="ftr__leadcta">
+      <a class="btn btn--light" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <a class="ftr__phone" href="tel:{{config.business.telephoneHref}}">or call {{config.business.telephone}}</a>
+    </div>
+  </div>
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.pinterest}}">Pinterest</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Plan an event">
+      <h2>Plan</h2>
+      <ul>
+        <li><a href="menus.html">Menus</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="enquiry.html">Request a quote</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Shop and company">
+      <h2>Shop &amp; us</h2>
+      <ul>
+        <li><a href="order.html">Shop platters</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col">
+      <h2>The kitchen</h2>
+      <address class="ftr__addr">The Old Creamery, Lansdown Lane<br>Weston, Bath BA1 9BJ</address>
+      <dl class="ftr__hours" data-office-hours><div><dt>Office</dt><dd>Tue–Fri 9–5, Sat 9–1</dd></div></dl>
+      <p><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). Menus, prices, availability, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="allergens.html">Allergens</a></li>
+    </ul>
+  </div>
+</footer>

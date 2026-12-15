@@ -1,0 +1,898 @@
+{
+ "sample": true,
+ "note": "Sample shop for a fictional caterer: platters and boards for collection or local delivery, ordered at least two days ahead.",
+ "allergenKeys": {
+  "celery": "Celery",
+  "gluten": "Gluten",
+  "crustaceans": "Crustaceans",
+  "eggs": "Eggs",
+  "fish": "Fish",
+  "lupin": "Lupin",
+  "milk": "Milk",
+  "molluscs": "Molluscs",
+  "mustard": "Mustard",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "sesame": "Sesame",
+  "soya": "Soya",
+  "sulphites": "Sulphites"
+ },
+ "dietaryKeys": {
+  "vegan": "Vegan",
+  "vegetarian": "Vegetarian"
+ },
+ "categories": [
+  {
+   "id": "boards",
+   "name": "Boards",
+   "short": "Boards",
+   "blurb": "Built on boards you keep. Cheese comes out of the fridge an hour before.",
+   "sortOrder": 1
+  },
+  {
+   "id": "platters",
+   "name": "Savoury platters",
+   "short": "Platters",
+   "blurb": "Ready to serve, or to warm through. Heating notes are on the lid.",
+   "sortOrder": 2
+  },
+  {
+   "id": "canapes",
+   "name": "Canapé boxes",
+   "short": "Canapés",
+   "blurb": "The same canapés we make for weddings, boxed to plate at home.",
+   "sortOrder": 3
+  },
+  {
+   "id": "sweet",
+   "name": "Sweet things",
+   "short": "Sweet",
+   "blurb": "Made the day before you collect.",
+   "sortOrder": 4
+  },
+  {
+   "id": "hampers",
+   "name": "Afternoon tea & hampers",
+   "short": "Hampers",
+   "blurb": "For two, for a garden, for a present.",
+   "sortOrder": 5
+  }
+ ],
+ "modifierLibrary": {
+  "board-size": {
+   "id": "size",
+   "name": "Size",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "medium",
+     "name": "For 8 to 10",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "large",
+     "name": "For 15 to 20",
+     "price": 70
+    },
+    {
+     "id": "table",
+     "name": "Grazing table for 40 (we set it up)",
+     "price": 255
+    }
+   ]
+  },
+  "board-style": {
+   "id": "style",
+   "name": "Style",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "classic",
+     "name": "Classic, with meat and cheese",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "veggie",
+     "name": "Vegetarian",
+     "price": 0
+    }
+   ]
+  },
+  "bread": {
+   "id": "bread",
+   "name": "Bread",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "sourdough",
+     "name": "Sourdough",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "gf",
+     "name": "Gluten-free crackers instead",
+     "price": 2
+    }
+   ]
+  },
+  "mezze-style": {
+   "id": "style",
+   "name": "Make it",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "as-it-comes",
+     "name": "As it comes",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "vegan",
+     "name": "Vegan (labneh swapped for muhammara)",
+     "price": 0
+    }
+   ]
+  },
+  "fillings": {
+   "id": "fillings",
+   "name": "Choose four fillings",
+   "required": true,
+   "minSelections": 4,
+   "maxSelections": 4,
+   "options": [
+    {
+     "id": "egg",
+     "name": "Egg mayonnaise and cress",
+     "price": 0
+    },
+    {
+     "id": "ham",
+     "name": "Ham and grain mustard",
+     "price": 0
+    },
+    {
+     "id": "salmon",
+     "name": "Smoked salmon and cream cheese",
+     "price": 0
+    },
+    {
+     "id": "cucumber",
+     "name": "Cucumber and mint",
+     "price": 0
+    },
+    {
+     "id": "coronation",
+     "name": "Coronation chicken",
+     "price": 0
+    },
+    {
+     "id": "cheddar",
+     "name": "Cheddar and chutney",
+     "price": 0
+    }
+   ]
+  },
+  "quiche-filling": {
+   "id": "filling",
+   "name": "Filling",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "lorraine",
+     "name": "Smoked bacon and Gruyère",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "leek",
+     "name": "Leek, Cheddar and thyme",
+     "price": 0
+    },
+    {
+     "id": "tomato",
+     "name": "Tomato, goat's cheese and basil",
+     "price": 0
+    }
+   ]
+  },
+  "canape-pick": {
+   "id": "canapes",
+   "name": "Choose three canapés",
+   "required": true,
+   "minSelections": 3,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "crab",
+     "name": "Crab, apple and dill on rye",
+     "price": 0
+    },
+    {
+     "id": "trout",
+     "name": "Smoked trout, horseradish, blini",
+     "price": 0
+    },
+    {
+     "id": "goats",
+     "name": "Whipped goat's cheese, beetroot",
+     "price": 0
+    },
+    {
+     "id": "tartlet",
+     "name": "Tomato and basil tartlet",
+     "price": 0
+    },
+    {
+     "id": "kofta",
+     "name": "Lamb kofta, harissa yoghurt",
+     "price": 0
+    },
+    {
+     "id": "parfait",
+     "name": "Chicken liver parfait, brioche",
+     "price": 0
+    }
+   ]
+  },
+  "tea-style": {
+   "id": "style",
+   "name": "Make it",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "classic",
+     "name": "Classic",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "veggie",
+     "name": "Vegetarian",
+     "price": 0
+    },
+    {
+     "id": "fizz",
+     "name": "With a half bottle of English sparkling",
+     "price": 14
+    }
+   ]
+  },
+  "hamper-drink": {
+   "id": "drink",
+   "name": "In the bottle",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "sparkling",
+     "name": "English sparkling wine",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "elderflower",
+     "name": "Sparkling elderflower (alcohol-free)",
+     "price": -8
+    }
+   ]
+  }
+ },
+ "products": [
+  {
+   "id": "grazing-board",
+   "categoryId": "boards",
+   "name": "The grazing board",
+   "description": "Three West Country cheeses, cured meats, sourdough, crackers, fruit, pickles and honeycomb on a board you keep. Serves 8 to 10.",
+   "price": 85,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "milk",
+    "gluten",
+    "sulphites",
+    "nuts",
+    "celery"
+   ],
+   "serves": "8–10",
+   "labels": [
+    "Most ordered"
+   ],
+   "featured": true,
+   "modifierGroups": [
+    "board-size",
+    "board-style"
+   ],
+   "photo": {
+    "src": "assets/images/photos/grazing-board",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A large board crowded with cheese, cured meat, grapes and berries",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/ZEbv45y6t1Y",
+    "unsplashId": "photo-1784294460349-591c4cd81400"
+   }
+  },
+  {
+   "id": "charcuterie",
+   "categoryId": "boards",
+   "name": "Charcuterie board",
+   "description": "Coppa, fennel salami, air-dried ham and chorizo from a Somerset curer, with cornichons, olives and bread. Serves 6.",
+   "price": 48,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "sulphites",
+    "milk"
+   ],
+   "serves": "6",
+   "modifierGroups": [
+    "bread"
+   ],
+   "photo": {
+    "src": "assets/images/photos/charcuterie",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Sliced cured meats, olives, bread and cheese on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/FHNJO45Qx_k",
+    "unsplashId": "photo-1616631124348-c63521eb484c"
+   }
+  },
+  {
+   "id": "cheese",
+   "categoryId": "boards",
+   "name": "West Country cheese board",
+   "description": "Four cheeses from within forty miles, chutney, quince, oatcakes and grapes. Serves 8.",
+   "price": 52,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "gluten",
+    "sulphites"
+   ],
+   "serves": "8",
+   "featured": true,
+   "modifierGroups": [
+    "bread"
+   ],
+   "photo": {
+    "src": "assets/images/photos/cheese",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Wedges of hard and soft cheese with flowers on a wooden board",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/_L5MGd0w1FQ",
+    "unsplashId": "photo-1627935722051-395636b0d8a5"
+   }
+  },
+  {
+   "id": "mezze",
+   "categoryId": "boards",
+   "name": "Mezze board",
+   "description": "Hummus, smoked aubergine, beetroot labneh, falafel, olives, pickled chillies and warm flatbreads. Serves 6.",
+   "price": 42,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "sesame",
+    "gluten",
+    "milk"
+   ],
+   "serves": "6",
+   "modifierGroups": [
+    "mezze-style"
+   ],
+   "photo": {
+    "src": "assets/images/photos/mezze",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Small bowls of dips, olives and pickles around flatbreads",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/zyeyksoJf78",
+    "unsplashId": "photo-1767114915974-3481fa23cbb0"
+   }
+  },
+  {
+   "id": "smoked-salmon",
+   "categoryId": "platters",
+   "name": "Oak-smoked salmon side",
+   "description": "A whole side of salmon smoked over oak, sliced and laid back together, with lemon, capers and brown bread. Serves 10.",
+   "price": 58,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "gluten",
+    "milk"
+   ],
+   "serves": "10",
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/smoked-salmon",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Sliced smoked salmon with dill on a long white platter",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/0tcBufJZ-pE",
+    "unsplashId": "photo-1747633083434-9ad50963593c"
+   }
+  },
+  {
+   "id": "sandwiches",
+   "categoryId": "platters",
+   "name": "Finger sandwich platter",
+   "description": "Thirty-two finger sandwiches on white and malted bread. Choose four fillings.",
+   "price": 36,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "fish",
+    "mustard"
+   ],
+   "serves": "8",
+   "modifierGroups": [
+    "fillings"
+   ],
+   "photo": {
+    "src": "assets/images/photos/sandwiches",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Toasted sandwiches cut into fingers on a tray",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/BtLSvyFcBS4",
+    "unsplashId": "photo-1524062008239-962eb6d3383d"
+   }
+  },
+  {
+   "id": "sausage-rolls",
+   "categoryId": "platters",
+   "name": "Sausage rolls, 24",
+   "description": "Outdoor-reared pork, sage and black pepper in all-butter pastry, glazed and seeded. Hot or cold.",
+   "price": 28,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "sesame"
+   ],
+   "serves": "8–12",
+   "labels": [
+    "Freezes well"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/sausage-rolls",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A tray of seeded sausage rolls fresh from the oven",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/uVkMCdt9aJw",
+    "unsplashId": "photo-1743012492397-c6680eaa2c5d"
+   }
+  },
+  {
+   "id": "pigs",
+   "categoryId": "platters",
+   "name": "Pigs in blankets, 30",
+   "description": "Chipolatas wrapped in dry-cured streaky bacon, with honey and grain mustard to dip.",
+   "price": 24,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "mustard",
+    "sulphites"
+   ],
+   "serves": "10",
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/pigs",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A pig in blanket with poppy seeds falling around it",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/DG8xZTSLz8g",
+    "unsplashId": "photo-1783196736270-4902f85f06f7"
+   }
+  },
+  {
+   "id": "quiche",
+   "categoryId": "platters",
+   "name": "Large quiche",
+   "description": "A deep 25cm tart in shortcrust pastry. Twelve slices.",
+   "price": 32,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "serves": "12",
+   "modifierGroups": [
+    "quiche-filling"
+   ],
+   "photo": {
+    "src": "assets/images/photos/quiche",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A slice of quiche with a green salad on a slate",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/qr-8HqqjqGQ",
+    "unsplashId": "photo-1767065584177-9ceb902eec7a"
+   }
+  },
+  {
+   "id": "salad",
+   "categoryId": "platters",
+   "name": "Seasonal salad bowl",
+   "description": "Leaves, roast squash, chickpeas, avocado, seeds and a lemon and herb dressing, in a bowl to keep. Serves 8.",
+   "price": 26,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [
+    "mustard"
+   ],
+   "serves": "8",
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/salad",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A bowl of leaves, tomatoes, chickpeas and avocado",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/IGfIGP5ONV0",
+    "unsplashId": "photo-1512621776951-a57141f2eefd"
+   }
+  },
+  {
+   "id": "canape-box",
+   "categoryId": "canapes",
+   "name": "Canapé box, 24 pieces",
+   "description": "Three of our wedding canapés, eight of each, ready to plate. Choose your three.",
+   "price": 54,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "crustaceans",
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "serves": "8",
+   "featured": true,
+   "modifierGroups": [
+    "canape-pick"
+   ],
+   "photo": {
+    "src": "assets/images/photos/canape-box",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Canapés with salmon, prawns and caviar arranged in rows",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/N1svTVXKz2s",
+    "unsplashId": "photo-1780134758247-f780bcb9dca5"
+   }
+  },
+  {
+   "id": "blinis",
+   "categoryId": "canapes",
+   "name": "Smoked salmon blinis, 24",
+   "description": "Buckwheat blinis, crème fraîche, oak-smoked salmon and dill.",
+   "price": 38,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "fish",
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "serves": "8",
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/blinis",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Plates of salmon and caviar blinis on a dark table",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/gBcmEmrSq84",
+    "unsplashId": "photo-1797328181895-9fb682722f02"
+   }
+  },
+  {
+   "id": "fruit",
+   "categoryId": "sweet",
+   "name": "Fruit platter",
+   "description": "Whatever is best that week: berries, stone fruit, melon and citrus. Serves 10.",
+   "price": 34,
+   "available": true,
+   "dietary": [
+    "vegan"
+   ],
+   "allergens": [],
+   "serves": "10",
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/fruit",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A round platter of peaches, cherries and strawberries in rings",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/5PgHboIliNU",
+    "unsplashId": "photo-1785025785021-e54329850346"
+   }
+  },
+  {
+   "id": "brownies",
+   "categoryId": "sweet",
+   "name": "Brownie tray, 16",
+   "description": "Dark chocolate brownies, crisp on top and soft in the middle, dusted with sugar.",
+   "price": 30,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "gluten",
+    "soya"
+   ],
+   "serves": "16",
+   "labels": [
+    "Freezes well"
+   ],
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/brownies",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Square chocolate brownies dusted with icing sugar",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/JNdKjjB1FXk",
+    "unsplashId": "photo-1762922425478-7049c54bfbec"
+   }
+  },
+  {
+   "id": "lemon-tart",
+   "categoryId": "sweet",
+   "name": "Lemon tart",
+   "description": "A 25cm sweet pastry case filled with sharp lemon cream. With raspberries and crème fraîche. Serves 12.",
+   "price": 36,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "gluten"
+   ],
+   "serves": "12",
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/lemon-tart",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Slices of lemon tart topped with raspberries and cream",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/XarViByL7ME",
+    "unsplashId": "photo-1768236360495-8c32c6645590"
+   }
+  },
+  {
+   "id": "cookies",
+   "categoryId": "sweet",
+   "name": "Cookie box, 12",
+   "description": "Brown butter and dark chocolate, oat and sour cherry, and almond. In a box with a ribbon.",
+   "price": 18,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "gluten",
+    "nuts",
+    "soya"
+   ],
+   "serves": "6–12",
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/cookies",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A gift box of large cookies with chocolate and almonds",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/xEH_fJlVs2Y",
+    "unsplashId": "photo-1772651392135-b891a5e4f8a3"
+   }
+  },
+  {
+   "id": "afternoon-tea",
+   "categoryId": "hampers",
+   "name": "Afternoon tea for two",
+   "description": "Finger sandwiches, scones with clotted cream and jam, and four small cakes each, on a stand to return.",
+   "price": 48,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "eggs",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "serves": "2",
+   "featured": true,
+   "modifierGroups": [
+    "tea-style"
+   ],
+   "photo": {
+    "src": "assets/images/photos/afternoon-tea",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "Cake stands of pastries and sandwiches between plates",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/-zwPBwEOZis",
+    "unsplashId": "photo-1576831438461-6d0e6a13b0ce"
+   }
+  },
+  {
+   "id": "hamper",
+   "categoryId": "hampers",
+   "name": "Picnic hamper for two",
+   "description": "Sausage rolls, a small quiche, salad, cheese, crackers, brownies and a bottle of English sparkling wine, in a wicker basket.",
+   "price": 85,
+   "available": true,
+   "dietary": [],
+   "allergens": [
+    "milk",
+    "eggs",
+    "gluten",
+    "sulphites"
+   ],
+   "serves": "2",
+   "labels": [
+    "Summer"
+   ],
+   "modifierGroups": [
+    "hamper-drink"
+   ],
+   "photo": {
+    "src": "assets/images/photos/hamper",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 900,
+    "alt": "A wicker basket and a bottle of wine on grass in the sun",
+    "credit": "Unsplash",
+    "creditUrl": "https://unsplash.com/photos/GyE2Iuk3j9g",
+    "unsplashId": "photo-1590166774851-bc49b23a18fe"
+   }
+  }
+ ]
+}

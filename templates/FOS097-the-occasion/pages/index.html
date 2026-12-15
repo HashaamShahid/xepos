@@ -1,0 +1,125 @@
+<!--page {"id":"home","title":"Wedding & event caterers in Bath","description":"The Occasion cooks canapés, long-table feasts and plated wedding breakfasts for 40 to 300 guests across Bath, Bristol and the Cotswolds. Check your date and build a quote with a live menu card.","active":"home","bodyClass":"home"} -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Wedding &amp; event caterers · Bath &amp; the Cotswolds</p>
+      <h1 id="hero-h">The wedding breakfast, cooked <em>where you're married.</em></h1>
+      <p class="lede">Canapés on the lawn, long tables passed down by hand, plated dinners for two hundred. We bring the kitchen, cook in the field and leave the venue as we found it.</p>
+      <p class="hero__ctas"><a class="btn btn--primary btn--lg" href="enquiry.html">Request a quote</a><a class="btn btn--ghost btn--lg" href="order.html">Shop online</a></p>
+    </div>
+    <figure class="hero__photo">
+      [[img long-table sizes="(min-width: 900px) 52vw, 100vw" eager class="hero__img"]]
+      <figcaption>A winter wedding breakfast for 120</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <form class="datecheck" data-date-check novalidate aria-labelledby="dc-h">
+      <div class="datecheck__intro">
+        <h2 class="datecheck__title" id="dc-h">Is your date free?</h2>
+        <p>We run three event teams, so we cook for three events on any one day at most.</p>
+      </div>
+      <div class="datecheck__field field">
+        <label for="dc-date">Your date</label>
+        <div class="datecheck__row">
+          <input class="input" id="dc-date" name="date" type="date" required aria-describedby="dc-result">
+          <button class="btn btn--primary" type="submit">Check</button>
+        </div>
+      </div>
+      <div class="datecheck__result" id="dc-result" data-date-result aria-live="polite"></div>
+      <div class="datecheck__strip">
+        <p class="datecheck__striplabel" id="sat-h">Saturdays in June 2027</p>
+        <ul class="satstrip" role="list" aria-labelledby="sat-h" data-saturdays></ul>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="section cardsec" aria-labelledby="card-h">
+  <div class="wrap cardsec__grid">
+    <div class="cardsec__copy">
+      <p class="eyebrow">How a quote works</p>
+      <h2 id="card-h">Choose the food, and watch your menu card write itself.</h2>
+      <p class="lede">Pick a package, then the canapés, mains and pudding. The quote builder sets them on a menu card as you go and works out a price per head, with the season and your guest numbers taken into account.</p>
+      <p>Send it to us and Rosa, who runs our events, replies within two working days with a written proposal. The card on the right was built by Hannah and James for 120 guests at Larkfield Barn.</p>
+      <p class="cardsec__cta"><a class="btn btn--primary" href="enquiry.html">Build your menu</a><a class="link" href="menus.html">Read the full menus</a></p>
+    </div>
+    <div class="cardsec__card">
+      <div data-menu-card="sample"></div>
+      <p class="cardsec__est" data-sample-estimate></p>
+    </div>
+  </div>
+</section>
+
+<section class="section services-sec" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="section-head section-head--row">
+      <div><p class="eyebrow">What we cook for</p><h2 id="svc-h">Weddings, mostly. Everything else, gladly.</h2></div>
+      <a class="link" href="services.html">All services</a>
+    </div>
+    <ul class="svclist" role="list" data-services></ul>
+  </div>
+</section>
+
+<section class="section pkgsec" aria-labelledby="pkg-h">
+  <div class="wrap">
+    <div class="section-head section-head--row">
+      <div><p class="eyebrow">Packages</p><h2 id="pkg-h">Four ways to feed a wedding</h2><p class="lede">Prices per guest, including VAT, staff and clearing up. Sample prices for this demo.</p></div>
+      <a class="link" href="packages.html">Compare packages</a>
+    </div>
+    <ul class="pkgrow" role="list" data-packages></ul>
+  </div>
+</section>
+
+<section class="section processsec" aria-labelledby="proc-h">
+  <div class="wrap processsec__grid">
+    <div>
+      <p class="eyebrow">From enquiry to the last dance</p>
+      <h2 id="proc-h">What happens after you ask</h2>
+      <figure class="processsec__photo">[[img plating sizes="(min-width: 900px) 36vw, 100vw"]]<figcaption>The pass, in a marquee kitchen</figcaption></figure>
+    </div>
+    <ol class="process" data-process></ol>
+  </div>
+</section>
+
+<section class="section reviewsec" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Kind words <span class="sample-tag">Sample reviews</span></p><h2 id="rev-h">From couples and hosts</h2></div>
+    <ul class="quotes" role="list" data-reviews></ul>
+  </div>
+</section>
+
+<section class="section venuesec" aria-labelledby="ven-h">
+  <div class="wrap venuesec__grid">
+    <div>
+      <p class="eyebrow">Where we cook</p>
+      <h2 id="ven-h">Venues we know well</h2>
+      <p class="lede">We've cooked at all of these more than once, so we know where the kitchen goes and how far it is to the tables. New venues are welcome: we visit before we quote.</p>
+      <figure class="venuesec__photo">[[img barn sizes="(min-width: 900px) 40vw, 100vw"]]<figcaption>A barn wedding near Box</figcaption></figure>
+    </div>
+    <table class="venues">
+      <caption class="sr-only">Venues we cook at often, with the most seated guests each holds (sample)</caption>
+      <thead><tr><th scope="col">Venue</th><th scope="col">Kind</th><th scope="col">Seats</th></tr></thead>
+      <tbody data-venues></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section shopsec" aria-labelledby="shop-h">
+  <div class="wrap">
+    <div class="section-head section-head--row">
+      <div><p class="eyebrow">Shop online</p><h2 id="shop-h">Not a wedding? Order a board.</h2><p class="lede">Grazing boards, platters and afternoon teas for collection from Bath or local delivery. Order by noon, two days ahead.</p></div>
+      <a class="btn btn--ghost" href="order.html">Shop online</a>
+    </div>
+    <div class="shopgrid" data-shop-featured></div>
+  </div>
+</section>
+
+<section class="section gallerysec" aria-labelledby="gal-h">
+  <div class="wrap">
+    <div class="section-head section-head--row">
+      <div><p class="eyebrow">Gallery</p><h2 id="gal-h">Recent tables</h2></div>
+      <a class="link" href="gallery.html">See the gallery</a>
+    </div>
+    <ul class="galstrip" role="list" data-gallery-strip></ul>
+  </div>
+</section>

@@ -1,0 +1,116 @@
+{
+  "templateId": "FOS097",
+  "templateName": "The Occasion",
+  "category": "Wedding and event catering",
+  "layoutFamily": "catering",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Occasion",
+    "tagline": "Wedding and event caterers in Bath and the Cotswolds.",
+    "description": "Wedding and event caterers based in Bath: canapés, long-table feasts and plated wedding breakfasts across Bath, Bristol and the Cotswolds, plus platters and grazing boards to order online.",
+    "cuisine": "Modern British",
+    "logo": "assets/images/mark.svg",
+    "telephone": "01632 960417",
+    "telephoneHref": "+441632960417",
+    "email": "hello@theoccasion.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "pinterest": "#"
+    }
+  },
+  "theme": {
+    "primaryColor": "#2A1B2E",
+    "secondaryColor": "#7A2E57",
+    "accentColor": "#C9A9B8",
+    "backgroundColor": "#F6F5F7",
+    "headingFont": "Libre Caslon Display",
+    "bodyFont": "Hanken Grotesk",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&display=swap",
+    "buttonRadius": "0px",
+    "cardRadius": "2px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": false,
+    "quotes": true,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 7.5,
+    "freeDeliveryOver": 150,
+    "minimumDeliveryOrder": 60,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0],
+    "prepMinutes": { "collection": 60, "delivery": 90 },
+    "slotMinutes": 60,
+    "orderAhead": true,
+    "aheadDays": 6,
+    "noticeDays": 2,
+    "cutoff": "12:00",
+    "demoDiscountCodes": { "CELEBRATE10": { "type": "percent", "value": 10, "label": "10% off your order" } },
+    "emptyBasketText": "Add a board, a platter or an afternoon tea. Order by noon, two days before you need it.",
+    "tracking": {
+      "holdAhead": true,
+      "received": { "title": "In the order book", "body": "Your order is on the prep sheet for the day you chose." },
+      "accepted": { "title": "On the prep sheet", "body": "The kitchen has counted it in. Boards are built the morning you collect." },
+      "preparing": { "title": "Being made", "body": "Cheese out of the fridge, pastry out of the oven, everything boxed and labelled." },
+      "ready": { "title": "Packed and chilled", "body": "In the cold room by the side door, with your name on the lid." },
+      "dispatched": { "title": "In the van", "body": "Chilled and on its way to you." },
+      "delivered": { "title": "Delivered", "body": "Into your fridge if you're out. Serving notes are on the lid." },
+      "sampleOrder": {
+        "firstName": "Alex",
+        "time": "+2 11:00",
+        "locationName": "The Old Creamery, Bath",
+        "lines": [
+          { "name": "The grazing board", "qty": 1, "unitPrice": 85, "modifiers": [{ "name": "For 8 to 10" }, { "name": "Classic, with meat and cheese" }] },
+          { "name": "Sausage rolls, 24", "qty": 1, "unitPrice": 28, "modifiers": [] },
+          { "name": "Lemon tart", "qty": 1, "unitPrice": 36, "modifiers": [] }
+        ],
+        "totals": { "subtotal": 149, "total": 149 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "editorial-date-check",
+    "menuStyle": "event-menus",
+    "headerStyle": "header-catering",
+    "footerStyle": "footer-catering",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menus", "label": "Menus", "href": "menus.html" },
+    { "id": "packages", "label": "Packages", "href": "packages.html" },
+    { "id": "services", "label": "Services", "href": "services.html" },
+    { "id": "gallery", "label": "Gallery", "href": "gallery.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "order", "label": "Shop", "href": "order.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Request a quote", "href": "enquiry.html" },
+  "secondaryCta": { "label": "Shop online", "href": "order.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "menus", "label": "Menus", "href": "menus.html", "icon": "menu" },
+    { "id": "enquiry", "label": "Quote", "href": "enquiry.html", "icon": "calendar", "primary": true },
+    { "id": "order", "label": "Shop", "href": "order.html", "icon": "bag", "count": true },
+    { "id": "contact", "label": "Contact", "href": "contact.html", "icon": "phone" }
+  ],
+  "sharedCss": ["ordering", "media"],
+  "seo": {
+    "titleSuffix": "The Occasion | Wedding & event caterers, Bath",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

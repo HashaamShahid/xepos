@@ -347,11 +347,11 @@ export async function initOrderPage(root) {
     timeBox.hidden = !(c.mode && loc && (c.mode === 'collection' || c.postcode));
     if (!timeBox.hidden) {
       const status = Data.getOpenStatus(loc);
-      const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff });
+      const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff, noticeDays: config.ordering.noticeDays });
       const prep = loc.prepMinutes[c.mode];
       const select = $('select', timeBox);
       const eta = c.mode === 'delivery' && c.eta ? `${c.eta[0]}–${c.eta[1]} min` : `about ${prep} min`;
-      select.innerHTML = (status.open ? `<option value="asap">ASAP · ${eta}</option>` : '')
+      select.innerHTML = (status.open && !config.ordering.noticeDays ? `<option value="asap">ASAP · ${eta}</option>` : '')
         + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
       if (!select.options.length) select.innerHTML = '<option value="">No more slots today</option>';
       const wanted = [...select.options].some((o) => o.value === c.time) ? c.time : select.options[0].value;

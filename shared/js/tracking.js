@@ -30,7 +30,7 @@ export function initTracking(root, { config }) {
   // Delivery-only sites (features.collection false) show a delivery sample unless asked otherwise.
   const sampleMode = params.get('mode') === 'delivery' || (config.features?.collection === false && params.get('mode') !== 'collection') ? 'delivery' : 'collection';
   if (sample) {
-    order = tc.sampleOrder ? { ...tc.sampleOrder, ref: '1042', mode: sampleMode, time: 'asap', createdAt: new Date().toISOString() } : {
+    order = tc.sampleOrder ? { ...tc.sampleOrder, ref: '1042', mode: sampleMode, time: tc.sampleOrder.time || 'asap', createdAt: new Date().toISOString() } : {
       ref: '1042', mode: sampleMode, time: 'asap', firstName: 'Sam',
       locationName: 'Northern Quarter, Manchester', postcode: 'M4 1HN', createdAt: new Date().toISOString(),
       lines: [{ name: 'The District', qty: 2, unitPrice: 8.95, modifiers: [] }, { name: 'District Loaded Fries', qty: 1, unitPrice: 6.45, modifiers: [] }],
@@ -39,6 +39,8 @@ export function initTracking(root, { config }) {
   }
   let start = Date.now() - Math.min(Date.now() - new Date(order.createdAt).getTime(), 1000);
   let cancelled = false;
+  // tracking.holdAhead: an order for another day waits at "accepted" until that day (demo: [data-demo="day"] skips ahead).
+  let held = Boolean(tc.holdAhead && /^\+\d+ /.test(order.time || ''));
 
   $('[data-ref]', root).textContent = `#${order.ref}`;
   $('[data-hello]', root).textContent = `Thanks${order.firstName ? `, ${order.firstName}` : ''}! Your order is in.`;
@@ -46,7 +48,7 @@ export function initTracking(root, { config }) {
 
   const paint = () => {
     const steps = STEPS[order.mode];
-    const idx = cancelled ? -1 : Math.min(steps.length - 1, Math.floor((Date.now() - start) / 1000 / STEP_SECONDS));
+    const idx = cancelled ? -1 : Math.min(held ? 1 : steps.length - 1, Math.floor((Date.now() - start) / 1000 / STEP_SECONDS));
     const where = order.mode === 'delivery' ? `Delivering to ${esc(order.postcode || 'your address')}` : `Collect from ${esc(order.locationName)}`;
     const asap = order.mode === 'delivery' && order.eta ? `Arriving in ${order.eta[0]}–${order.eta[1]} min` : 'As soon as possible';
     $('[data-where]', root).innerHTML = `${where} · ${esc(slotLabel(order.time, { asap }))}`;
@@ -58,7 +60,7 @@ export function initTracking(root, { config }) {
     const live = $('[data-live]', root);
     const label = cancelled ? 'Order cancelled' : steps[idx].title;
     if (live.textContent !== label) live.textContent = label;
-    return !cancelled && idx < steps.length - 1;
+    return !cancelled && idx < (held ? 1 : steps.length - 1);
   };
 
   $('[data-order-lines]', root).innerHTML = order.lines.map((l) => `<li><span class="sum__qty">${l.qty}×</span><span><strong>${esc(l.name)}</strong>${l.modifiers?.length ? `<small>${l.modifiers.map((m) => esc(m.name)).join(' · ')}</small>` : ''}</span><span>${money(l.unitPrice * l.qty)}</span></li>`).join('');
@@ -84,8 +86,9 @@ export function initTracking(root, { config }) {
   root.addEventListener('click', (e) => {
     const b = e.target.closest('[data-demo]'); if (!b) return;
     const a = b.dataset.demo;
-    if (a === 'restart') { cancelled = false; start = Date.now(); }
+    if (a === 'restart') { cancelled = false; start = Date.now(); held = Boolean(tc.holdAhead && /^\+\d+ /.test(order.time || '')); }
     if (a === 'cancel') cancelled = true;
+    if (a === 'day') { held = false; cancelled = false; start = Date.now() - STEP_SECONDS * 2000; }
     if (a === 'delivery' || a === 'collection') { order.mode = a; cancelled = false; start = Date.now(); }
     run();
   });

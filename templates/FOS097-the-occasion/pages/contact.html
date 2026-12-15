@@ -1,0 +1,67 @@
+<!--page {"id":"contact","title":"Contact & tastings","description":"Contact The Occasion about a wedding, event or shop order, book a place at a tasting evening at our kitchen in Bath, or find answers to common questions.","active":"contact"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Talk to Rosa</h1>
+    <p class="lede">Rosa runs our events and answers every enquiry herself. For a wedding or event, the <a class="link" href="enquiry.html">quote builder</a> is the quickest way to a price.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="reach-h">
+  <div class="wrap contact">
+    <div class="contact__info">
+      <h2 id="reach-h" class="h3">The kitchen</h2>
+      <address class="contact__addr">The Old Creamery, Lansdown Lane<br>Weston, Bath BA1 9BJ</address>
+      <p><a class="link" href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a class="link" href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <h3 class="h4">Office and collection hours</h3>
+      <dl class="hours" data-hours></dl>
+      <p class="small muted" data-open-status></p>
+      <p class="small muted">Tastings and shop collections are at the kitchen. Please book a visit before you come.</p>
+    </div>
+
+    <div class="contact__form">
+      <h2 class="h3" id="msg-h">Send a message</h2>
+      <form class="form-grid" data-contact-form novalidate aria-labelledby="msg-h">
+        <div class="error-summary" data-error-summary hidden></div>
+        <fieldset class="field topic">
+          <legend>What's it about? <em aria-hidden="true">*</em></legend>
+          <div class="topic__opts">
+            <label class="chipopt"><input type="radio" name="topic" value="event" checked><span>An event</span></label>
+            <label class="chipopt"><input type="radio" name="topic" value="tasting"><span>A tasting evening</span></label>
+            <label class="chipopt"><input type="radio" name="topic" value="shop"><span>A shop order</span></label>
+            <label class="chipopt"><input type="radio" name="topic" value="other"><span>Something else</span></label>
+          </div>
+        </fieldset>
+        <p class="topic__note" data-topic-field="event">For a price, the <a class="link" href="enquiry.html">quote builder</a> is quicker. Use this form for questions before you get that far.</p>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="c-name">Name <em aria-hidden="true">*</em></label><input class="input" id="c-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+          <div class="field"><label for="c-email">Email <em aria-hidden="true">*</em></label><input class="input" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+          <div class="field" data-topic-field="tasting" hidden><label for="c-tasting">Tasting evening <em aria-hidden="true">*</em></label><select class="select" id="c-tasting" name="tasting" data-rules="required" data-label="a tasting evening" data-tasting-select></select></div>
+          <div class="field" data-topic-field="tasting" hidden><label for="c-places">Places <em aria-hidden="true">*</em></label><select class="select" id="c-places" name="places"><option value="2">2</option><option value="1">1</option><option value="3">3</option><option value="4">4</option></select></div>
+          <div class="field" data-topic-field="shop" hidden><label for="c-ref">Order number <small class="muted">(if you have it)</small></label><input class="input" id="c-ref" name="ref" inputmode="numeric" placeholder="e.g. 1042" data-rules="orderRef"></div>
+          <div class="field span-2"><label for="c-msg">Message <em aria-hidden="true">*</em></label><textarea class="textarea" id="c-msg" name="message" rows="5" maxlength="1000" data-rules="required" data-label="a message"></textarea><small class="field__hint" data-count-for="message"></small></div>
+        </div>
+        <div><button class="btn btn--primary" type="submit">Send message</button></div>
+      </form>
+      <div class="success" data-success hidden tabindex="-1"><h3 class="h4">Message received</h3><p data-success-text>Rosa would reply within two working days on the live site. Demo: nothing was sent.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tastesec" id="tastings" aria-labelledby="taste-h">
+  <div class="wrap tastesec__grid">
+    <div>
+      <p class="eyebrow">Tasting evenings</p>
+      <h2 id="taste-h">Taste the menu before you choose us</h2>
+      <p class="lede">Twelve guests at one table in our kitchen, eight small courses from next season's menu, and the chance to ask the chef anything. £35 a head, taken off your booking if you go ahead.</p>
+    </div>
+    <ul class="tastings" role="list" data-tastings></ul>
+  </div>
+</section>
+
+<section class="section faqsec" id="faqs" aria-labelledby="faq-h">
+  <div class="wrap narrow">
+    <h2 id="faq-h">Questions people ask</h2>
+    <div class="faqs" data-faqs></div>
+  </div>
+</section>

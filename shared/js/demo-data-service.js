@@ -126,8 +126,10 @@ export function getOpenStatus(location, now = londonNow()) {
 
 /** Collection/delivery time slots → FoodOS order scheduling.
  *  With orderAhead, a day with no slots left offers the next open day's instead, as '+1 07:15' (see slotLabel).
- *  aheadDays (n) also lists the next n open days after today; cutoff ('14:00') closes tomorrow's slots after that time. */
-export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow(), orderAhead = false, aheadDays = 0, cutoff = null } = {}) {
+ *  aheadDays (n) also lists the next n open days after today; cutoff ('14:00') closes tomorrow's slots after that time.
+ *  noticeDays (n) skips today and the days before n: the first slot is n days ahead (a day later after cutoff).
+ *  location.closedDates (['12-25', '2027-01-01']) are skipped whatever the weekly hours say. */
+export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow(), orderAhead = false, aheadDays = 0, cutoff = null, noticeDays = 0 } = {}) {
   const prep = location.prepMinutes?.[mode] || 20;
   const day = (hours, from, prefix = '') => {
     if (!hours) return [];
@@ -136,14 +138,18 @@ export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow
     for (let m = first; m <= toMinutes(hours.close) - 10; m += slotMinutes) out.push(prefix + fromMinutes(m));
     return out;
   };
-  const slots = day(hoursFor(location, now.day), now.minutes + prep);
-  if (!aheadDays && (slots.length || !orderAhead)) return slots;
+  const closed = (n) => {
+    const iso = isoDate(new Date(Date.now() + n * DAY_MS));
+    return (location.closedDates || []).some((d) => d === iso || d === iso.slice(5));
+  };
+  const slots = noticeDays || closed(0) ? [] : day(hoursFor(location, now.day), now.minutes + prep);
+  if (!aheadDays && !noticeDays && (slots.length || !orderAhead)) return slots;
   const pastCutoff = cutoff && now.minutes >= toMinutes(cutoff);
   const want = Math.max(aheadDays, 1);
   const out = aheadDays ? [...slots] : [];
   let found = 0;
-  for (let n = pastCutoff ? 2 : 1; n <= 9 && found < want; n++) {
-    const s = day(hoursFor(location, (now.day + n) % 7), 0, `+${n} `);
+  for (let n = Math.max(1, noticeDays) + (pastCutoff ? 1 : 0); n <= 14 && found < want; n++) {
+    const s = closed(n) ? [] : day(hoursFor(location, (now.day + n) % 7), 0, `+${n} `);
     if (s.length) { out.push(...s); found++; }
   }
   return out;

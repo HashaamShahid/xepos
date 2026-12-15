@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus seven master templates, ready for review:
+**Status:** Phase 1 foundation plus eight master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -11,6 +11,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS069 The Artisan**: artisan bakery, order by 2pm for the next morning, product pages, gift boxes and a celebration cake builder
 - **FOS083 The Social**: gastropub, book a table by room on a drawn floor plan, what's on with tickets, cask ale list and private hire with a live estimate
 - **FOS094 Urban Kitchen**: delivery-only dark kitchen, postcode first on a hex map of the city, delivery zones with their own fee, minimum and time, and a weekly limited drop
+- **FOS097 The Occasion**: wedding and event caterer, a quote builder that sets your menu on a printed-style menu card with a live per-head estimate, a date check against three event teams, and an online shop for platters with two days' notice
 
 ## Run it
 
@@ -57,6 +58,10 @@ templates/
     config.json        delivery only (no collection), postcode district accepted, delivery header/footer
     data/              menu.json (29 dishes), media.json (13 photos), locations.json (two kitchens with three delivery zones each),
                        content.json (weekly drops, recurring pop-ups, the hex map of postcode districts)
+  FOS097-the-occasion/
+    config.json        quotes plus a shop (collection and local delivery, 2 days' notice, noon cut-off), catering header/footer
+    data/              menu.json (18 shop products), menus.json (52 event dishes in 6 sections, by season), media.json (27 photos),
+                       locations.json (one kitchen, closed bank holidays), content.json (packages, booking rules, venues, tastings)
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -162,6 +167,17 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Deals bar: rotating deals at the top of every page from `content.json → offers`. Timed deals (weekday lunch bowls £9, Wing Wednesday, late gyoza on Fri and Sat) change menu and basket prices while they run and show "On now"; preview another time with `?preview-time=2026-12-16T12:30`.
 - Order confirmation as a printed kitchen ticket, with the route map and "Arriving in 20–30 min".
 
+## The Occasion (FOS097)
+
+15 pages: home, menus, packages, services, request a quote, shop, checkout, order confirmation, gallery, about, contact and tastings, allergens, privacy, terms and 404. Catering layout family: its own header (brand, nav, shop basket, "Request a quote") and footer (a "Planning something?" call to action, the kitchen's address and office hours). The business is a fictional wedding and event caterer cooking from a kitchen in Bath.
+
+- Date check: the home page asks "Is your date free?". The business runs three event teams, so a date is free, partly booked or full; the result names the price band (peak Friday or Saturday, weekday, quiet season) and links to a quote for that date, or suggests free dates nearby. Saturdays in June 2027 show as a strip of dots. Demo availability is a steady number per date, weighted by day and season.
+- Quote builder: event type, date, guests (day, evening, children), venue, a package, then canapés, starter, mains, dessert and evening food from the season's menu, drinks and extras. A menu card beside the form sets the choices in type as they're made, with the couple's names in script, and an estimate itemises the package, extra canapés, supplements, the seasonal adjustment, children, evening food, hire and drinks, with a price per guest and the 25% deposit. Checks: three weeks' notice, bookings up to three years ahead, full dates, and each package's minimum guests. The menu card prints on its own. On phones the estimate rides above the mobile bar.
+- Packages: four, compared side by side, with extras and a worked example priced by the same estimate.
+- Menus: 52 dishes in six sections, filtered by season and by vegetarian, vegan and gluten-free, each with sample allergens.
+- Shop: grazing boards, platters, canapé boxes and afternoon teas on the shared ordering module, for collection from the kitchen or delivery around Bath. Orders need two days' notice (three after noon), there's no ASAP option, and the kitchen is closed over Christmas. Discount code CELEBRATE10. The order tracker waits at "On the prep sheet" until the day (demo: "Skip to the day").
+- Contact: topics for an event, a tasting evening (choose an evening and places), a shop order or anything else; upcoming tasting evenings with places left.
+
 ## Images
 
 Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
@@ -175,6 +191,8 @@ The Artisan: all 33 bakes and 13 bakehouse photographs (gallery, home, about, ca
 The Social: 28 free-licence Unsplash photographs (venue, drinks, events and 11 dishes; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 4 MB in all). Photos with visible brewery branding or real pub names were left out. Credits and original ids are in `data/media.json`. The floor plans and the map are drawn SVG (`art.js`).
 
 Urban Kitchen: 42 free-licence Unsplash photographs (29 dishes, kitchens, riders and pop-ups; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 5.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`. The hex map is drawn SVG (`art.js`).
+
+The Occasion: 45 free-licence Unsplash photographs (27 venue, table, food and kitchen shots plus 18 shop products; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 7.9 MB in all). Photos with visible brand names or wording were left out. Credits and original ids are in `data/menu.json` and `data/media.json`.
 
 The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 

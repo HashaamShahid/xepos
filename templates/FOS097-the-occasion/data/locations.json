@@ -1,0 +1,82 @@
+{
+ "sample": true,
+ "note": "A fictional catering kitchen. Collection is by appointment from the kitchen door; delivery covers Bath and the surrounding postcodes.",
+ "locations": [
+  {
+   "id": "kitchen",
+   "name": "The Old Creamery",
+   "city": "Bath",
+   "flagship": true,
+   "address": [
+    "The Old Creamery, Lansdown Lane",
+    "Weston",
+    "Bath",
+    "BA1 9BJ"
+   ],
+   "telephone": "01632 960417",
+   "telephoneHref": "+441632960417",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "BA1",
+    "BA2",
+    "BA3",
+    "BA14",
+    "BA15",
+    "BS31",
+    "SN13",
+    "SN14"
+   ],
+   "prepMinutes": {
+    "collection": 60,
+    "delivery": 90
+   },
+   "closedDates": [
+    "12-24",
+    "12-25",
+    "12-26",
+    "12-31",
+    "01-01"
+   ],
+   "note": "Our kitchen and office, in an old dairy above Weston. Tastings happen here; shop orders are collected from the side door.",
+   "parking": "Four spaces in the yard. Ring the bell by the green door.",
+   "hours": [
+    {
+     "days": "Mon",
+     "dayIndexes": [
+      1
+     ],
+     "closed": true,
+     "label": "Closed (we are usually clearing up after the weekend)"
+    },
+    {
+     "days": "Tue–Fri",
+     "dayIndexes": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "open": "09:00",
+     "close": "17:00"
+    },
+    {
+     "days": "Sat",
+     "dayIndexes": [
+      6
+     ],
+     "open": "09:00",
+     "close": "13:00"
+    },
+    {
+     "days": "Sun",
+     "dayIndexes": [
+      0
+     ],
+     "closed": true,
+     "label": "Closed (out at weddings)"
+    }
+   ]
+  }
+ ]
+}

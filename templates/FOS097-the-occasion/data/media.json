@@ -1,0 +1,550 @@
+{
+ "note": "Photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/photos/<id>-<width>.webp. Captions are sample copy for a fictional caterer.",
+ "media": [
+  {
+   "id": "long-table",
+   "src": "assets/images/photos/long-table",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A long candlelit table laid with white flowers, glassware and gold cutlery",
+   "caption": "A winter wedding breakfast for 120",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/vz4nGr-UlUw",
+   "unsplashId": "photo-1740120424442-ccd013ec9581",
+   "tags": [
+    "Weddings"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "candles",
+   "src": "assets/images/photos/candles",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A dark room with one long table lit by candles and red flowers",
+   "caption": "Forty guests, one table, a lot of candles",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/fb0_wj2MZk4",
+   "unsplashId": "photo-1536392706976-e486e2ba97af",
+   "tags": [
+    "Celebrations"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "garden-table",
+   "src": "assets/images/photos/garden-table",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A long outdoor table with wild flowers in glass vases and folded napkins",
+   "caption": "June, in a walled garden",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/O38Id_cyV4M",
+   "unsplashId": "photo-1519225421980-715cb0215aed",
+   "tags": [
+    "Weddings"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "white-table",
+   "src": "assets/images/photos/white-table",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "White tables and chairs laid under trees, with ribbons hanging from the branches",
+   "caption": "Lunch under the cedar",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/fn0xXL9szcU",
+   "unsplashId": "photo-1533120921505-7f40f5237ee1",
+   "tags": [
+    "Weddings"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "orangery",
+   "src": "assets/images/photos/orangery",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Long wooden tables with hanging flowers inside a glasshouse",
+   "caption": "The orangery, before the doors open",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/iZit-SCQAdA",
+   "unsplashId": "photo-1665607437981-973dcd6a22bb",
+   "tags": [
+    "Weddings"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "toast",
+   "src": "assets/images/photos/toast",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Guests at a long table raising glasses under strings of lights",
+   "caption": "Speeches, then pudding",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/ULHxWq8reao",
+   "unsplashId": "photo-1527529482837-4698179dc6ce",
+   "tags": [
+    "Weddings",
+    "Celebrations"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "supper",
+   "src": "assets/images/photos/supper",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A crowd of guests eating at a long table in a warm restaurant room",
+   "caption": "A fortieth birthday supper",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/KZfUMAgVPCg",
+   "unsplashId": "photo-1670899460364-ebc917bac09a",
+   "tags": [
+    "Celebrations"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "canapes",
+   "src": "assets/images/photos/canapes",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Rows of small canapés topped with salmon, herbs and pastry",
+   "caption": "Canapés go out in waves of four",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/LtXuU8nyQpY",
+   "unsplashId": "photo-1771154136172-0633db70b7dc",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "canape-tray",
+   "src": "assets/images/photos/canape-tray",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A round tray of canapés on blinis and crackers beside champagne glasses",
+   "caption": "Arrival drinks",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/zm1c2nrX8rg",
+   "unsplashId": "photo-1771154139725-f2b0b4891430",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "service",
+   "src": "assets/images/photos/service",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A waiter in a black tuxedo carrying plates through a busy dining room",
+   "caption": "One server for every twelve guests at a plated dinner",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/H9q_XcRpHNo",
+   "unsplashId": "photo-1719573019827-d06944a0c2be",
+   "tags": [
+    "Behind the scenes"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "salmon-plate",
+   "src": "assets/images/photos/salmon-plate",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Salmon fillet with a herb salsa on a dark plate beside a glass of red wine",
+   "caption": "Roast cod is on the summer menu instead",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/awj7sRviVXo",
+   "unsplashId": "photo-1467003909585-2f8a72700288",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "duck",
+   "src": "assets/images/photos/duck",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Sliced duck breast with roasted carrots and a red sauce on a white plate",
+   "caption": "Duck, celeriac and blackberry",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/DZt8M38gJ38",
+   "unsplashId": "photo-1710587384781-cb74c778b076",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "plated",
+   "src": "assets/images/photos/plated",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A plated dish stacked neatly on a grey plate on a wooden table",
+   "caption": "Plating, at a tasting evening",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/jMwvJ5aj5eA",
+   "unsplashId": "photo-1519233991914-26a44330ccd7",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "plating",
+   "src": "assets/images/photos/plating",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A chef using tweezers to place herbs on a small plated dish",
+   "caption": "The pass, in a marquee kitchen",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/q4nWGwVM2Vk",
+   "unsplashId": "photo-1775513153018-0c7ac7899751",
+   "tags": [
+    "Behind the scenes"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "fizz",
+   "src": "assets/images/photos/fizz",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Champagne being poured into a row of flutes",
+   "caption": "Arrival fizz, for 160",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/xzKtOI1Cnxo",
+   "unsplashId": "photo-1580657274234-7339717f4541",
+   "tags": [
+    "Celebrations"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "dinner",
+   "src": "assets/images/photos/dinner",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Guests in evening dress at a formal dinner with floral centrepieces",
+   "caption": "An awards dinner in Bristol",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/y1UbwZS44v0",
+   "unsplashId": "photo-1768508950719-4d76978fdf44",
+   "tags": [
+    "Corporate"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "fire",
+   "src": "assets/images/photos/fire",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A cook turning food on a grill over open flames outdoors",
+   "caption": "Fire-cooked sirloin for a summer party",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/ul_m5dHThaM",
+   "unsplashId": "photo-1534177616072-ef7dc120449d",
+   "tags": [
+    "Food",
+    "Celebrations"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "oven",
+   "src": "assets/images/photos/oven",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A pizza with melting cheese baking in a wood-fired oven",
+   "caption": "The evening oven, at 10pm",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/vHRFraV4U00",
+   "unsplashId": "photo-1622880833523-7cf1c0bd4296",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "dessert-table",
+   "src": "assets/images/photos/dessert-table",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A dessert table with a white cake, small tarts and pampas grass outdoors",
+   "caption": "The dessert table",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/bBeuBlPumos",
+   "unsplashId": "photo-1765946026563-4f9db06eb328",
+   "tags": [
+    "Weddings",
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "menu-card",
+   "src": "assets/images/photos/menu-card",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A place setting with a printed menu card, a gold-rimmed plate and flowers",
+   "caption": "Every enquiry gets a menu card like this one",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/dE7LITitV-s",
+   "unsplashId": "photo-1710587385270-08f30d66bf31",
+   "tags": [
+    "Weddings"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "flowers",
+   "src": "assets/images/photos/flowers",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A long table with bright flower arrangements, candles and wine glasses",
+   "caption": "Tables laid for a corporate summer party",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/aEnH4hJ_Mrs",
+   "unsplashId": "photo-1511795409834-ef04bbd61622",
+   "tags": [
+    "Corporate"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "kitchen",
+   "src": "assets/images/photos/kitchen",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A chef in whites chopping vegetables in a busy commercial kitchen",
+   "caption": "Prep at the Old Creamery",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/y-XZf_TNRms",
+   "unsplashId": "photo-1622021142947-da7dedc7c39a",
+   "tags": [
+    "Behind the scenes"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "marquee",
+   "src": "assets/images/photos/marquee",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A marquee lit up at dusk in a field under a cloudy sky",
+   "caption": "A marquee wedding outside Frome",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/dcb2pog89fQ",
+   "unsplashId": "photo-1519226612673-73c0234437ef",
+   "tags": [
+    "Weddings"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "barn",
+   "src": "assets/images/photos/barn",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A wooden barn with glowing string lights at twilight, tables inside",
+   "caption": "A barn wedding near Box",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/hXprYkqi9bs",
+   "unsplashId": "photo-1780888207019-dd9121069a81",
+   "tags": [
+    "Weddings"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "ballroom",
+   "src": "assets/images/photos/ballroom",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A white room hung with fabric and lights, tables laid for a reception",
+   "caption": "A ballroom reception for 200",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/zNsSwsuyP3A",
+   "unsplashId": "photo-1510076857177-7470076d4098",
+   "tags": [
+    "Weddings",
+    "Corporate"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "bar",
+   "src": "assets/images/photos/bar",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A bartender straining a cocktail into a coupe glass",
+   "caption": "The bar, staffed by us, stocked by you or by us",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/36NIGdT_zME",
+   "unsplashId": "photo-1779635593390-8b478382885f",
+   "tags": [
+    "Celebrations",
+    "Corporate"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "grazing",
+   "src": "assets/images/photos/grazing",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A wooden table covered with cheese, bread, olives and dips",
+   "caption": "A grazing table for the evening",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/AVhKEk0tLoQ",
+   "unsplashId": "photo-1653559251018-f59d60ab3223",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  }
+ ]
+}

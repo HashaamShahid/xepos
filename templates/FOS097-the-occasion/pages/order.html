@@ -1,0 +1,77 @@
+<!--page {"id":"order","title":"Shop platters & boards","description":"Order grazing boards, platters, canapé boxes and afternoon teas from The Occasion for collection in Bath or local delivery. Order by noon, two days ahead.","active":"order"} -->
+<section class="shophead">
+  <div class="wrap shophead__inner">
+    <div>
+      <p class="eyebrow">Shop online</p>
+      <h1>The wedding kitchen, for <em>smaller</em> occasions.</h1>
+      <p class="lede">Boards, platters and canapés from the same kitchen that cooks our weddings. Collect from Weston or have them delivered around Bath.</p>
+    </div>
+    <ul class="shophead__rules" role="list">
+      <li><strong>Two days' notice</strong><span>Order by noon, two days before you need it.</span></li>
+      <li><strong>Collect or delivered</strong><span>Free collection. Delivery £7.50 around Bath, free over £150.</span></li>
+      <li><strong>Boards to keep</strong><span>No returns, no deposits, except the afternoon tea stand.</span></li>
+    </ul>
+  </div>
+</section>
+<div class="wrap order-page">
+  <div class="order">
+    <div class="order__main">
+      <section class="setup" id="order-setup" aria-label="Collection or delivery">
+        <div class="setup__top">
+          <p class="setup__summary" data-setup-summary>Collecting or having it delivered?</p>
+          <div class="seg" role="group" aria-label="Order type">
+            <button type="button" data-mode="collection" aria-pressed="false">Collection</button>
+            <button type="button" data-mode="delivery" aria-pressed="false">Delivery</button>
+          </div>
+        </div>
+        <div class="setup__pane" data-pane="collection" hidden>
+          <fieldset style="border:0;margin:0;padding:0">
+            <legend class="label" style="margin-bottom:10px">Collect from</legend>
+            <div class="locopts" data-locations></div>
+          </fieldset>
+        </div>
+        <div class="setup__pane" data-pane="delivery" hidden>
+          <form class="field" data-postcode-form novalidate>
+            <label for="pc">Delivery postcode</label>
+            <div class="pcrow">
+              <input class="input" id="pc" name="postcode" autocomplete="postal-code" placeholder="e.g. BA1 5LS" aria-describedby="pc-result pc-hint">
+              <button class="btn" type="submit">Check</button>
+            </div>
+            <p class="field__hint" id="pc-hint">We deliver to BA1, BA2, BA3, BA14, BA15, BS31, SN13 and SN14. Minimum order £60.</p>
+            <p class="setup__result" id="pc-result" data-postcode-result aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="setup__time" data-time hidden>
+          <label class="field"><span>When do you need it?</span><select class="select" name="time"></select></label>
+          <p data-time-status></p>
+        </div>
+      </section>
+
+      <div class="catbar">
+        <nav class="catbar__nav" aria-label="Shop categories" data-catnav></nav>
+        <div class="tools">
+          <label class="search"><span class="sr-only">Search the shop</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input class="input" type="search" placeholder="Search boards, tarts, canapés…" data-search></label>
+          <div class="tools" role="group" aria-label="Dietary filters" data-diet-filters style="margin:0"></div>
+        </div>
+      </div>
+
+      <div id="order-menu" aria-live="polite"></div>
+      <div class="empty" data-empty hidden>
+        <p class="h3">Nothing matches that.</p>
+        <p class="muted">Try another word or remove a filter.</p>
+        <p style="margin-top:14px"><button class="btn" type="button" data-clear-filters>Clear search &amp; filters</button></p>
+      </div>
+      <p class="small muted" style="margin-top:32px">Prices, products and allergen information are sample content for this demo. <a href="allergens.html">See the full allergen chart</a>.</p>
+    </div>
+
+    <aside class="basket" id="basket" data-basket aria-label="Your basket">
+      <div class="basket__sheethead"><button type="button" data-basket-close aria-label="Close basket">×</button></div>
+      <div class="basket__body" data-basket-body></div>
+    </aside>
+  </div>
+</div>
+<button class="basket-bar" type="button" data-basket-bar aria-controls="basket" aria-expanded="false" hidden>
+  <span>View basket · <span data-bar-count>0 items</span></span><b data-bar-total>£0.00</b>
+</button>

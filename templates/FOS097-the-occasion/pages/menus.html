@@ -1,0 +1,35 @@
+<!--page {"id":"menus","title":"Event menus","description":"The Occasion's wedding and event menus: canapés, starters, mains, desserts, evening food and children's dishes, by season, with dietary codes and allergens.","active":"menus"} -->
+<section class="phead">
+  <div class="wrap phead__split">
+    <div>
+      <p class="eyebrow">Menus · 2027</p>
+      <h1>Cooked to the season, written for the table</h1>
+      <p class="lede">Choose from these for any package. Most dishes change twice a year, so filter by your season. We'll adapt any dish for a guest who needs it.</p>
+    </div>
+    <p class="phead__aside"><a class="btn btn--primary" href="enquiry.html">Build a menu from these</a></p>
+  </div>
+</section>
+
+<div class="menubar">
+  <div class="wrap menubar__inner">
+    <nav class="menubar__nav" aria-label="Menu sections" data-menu-nav></nav>
+    <div class="menubar__filters">
+      <div class="chips" role="group" aria-label="Season" data-season-filter>
+        <button class="chip" type="button" data-season="all" aria-pressed="true">All year</button>
+        <button class="chip" type="button" data-season="ss" aria-pressed="false">Spring &amp; summer</button>
+        <button class="chip" type="button" data-season="aw" aria-pressed="false">Autumn &amp; winter</button>
+      </div>
+      <div class="chips" role="group" aria-label="Dietary" data-diet-filter>
+        <button class="chip" type="button" data-diet="v" aria-pressed="false">Vegetarian</button>
+        <button class="chip" type="button" data-diet="vg" aria-pressed="false">Vegan</button>
+        <button class="chip" type="button" data-diet="gf" aria-pressed="false">Gluten-free</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap menus" data-menus aria-live="polite"></div>
+<div class="wrap">
+  <p class="empty-note" data-menus-empty hidden>No dishes match those filters. <button class="link-btn" type="button" data-menus-clear>Clear filters</button></p>
+  <p class="small muted menus__foot">V vegetarian · VG vegan · GF gluten-free. Menus, prices and allergen information are sample content. Our kitchen handles all fourteen major allergens, so we can't rule out traces. Tell us about every guest's needs at final numbers.</p>
+</div>

@@ -1,0 +1,503 @@
+{
+ "sample": true,
+ "note": "Sample content for a fictional caterer. Reviews, prices, availability and allergens are sample information for this demo.",
+ "announcements": [
+  {
+   "id": "booking",
+   "bar": "Now booking 2027 and 2028 weddings. Saturdays in June 2027 are nearly full",
+   "href": "enquiry.html"
+  },
+  {
+   "id": "tasting",
+   "when": "Thu 18 Feb",
+   "bar": "Tasting evening at the kitchen: four places left",
+   "href": "contact.html#tastings"
+  },
+  {
+   "id": "christmas",
+   "when": "Order by 18 Dec",
+   "bar": "Christmas platters and grazing boards for collection or delivery",
+   "href": "order.html",
+   "showUntil": "2026-12-18"
+  },
+  {
+   "id": "oven",
+   "bar": "New for 2027: wood-fired pizza from the oven trailer as evening food",
+   "href": "menus.html#evening"
+  }
+ ],
+ "booking": {
+  "teamsPerDay": 3,
+  "minNoticeDays": 21,
+  "maxYearsAhead": 3,
+  "minGuests": {
+   "wedding": 40,
+   "celebration": 20,
+   "corporate": 30
+  },
+  "seasons": [
+   {
+    "id": "quiet",
+    "label": "Quiet season",
+    "note": "November and January to March",
+    "adjust": -0.1
+   },
+   {
+    "id": "peak",
+    "label": "Peak Friday or Saturday",
+    "note": "Fridays and Saturdays, May to September",
+    "adjust": 0.1
+   },
+   {
+    "id": "weekday",
+    "label": "Weekday",
+    "note": "Monday to Thursday, April to October and December",
+    "adjust": -0.08
+   },
+   {
+    "id": "standard",
+    "label": "Standard",
+    "note": "Other weekends",
+    "adjust": 0
+   }
+  ],
+  "deposit": 0.25,
+  "extras": {
+   "canape": 3.2,
+   "cheese": 9.5,
+   "hire": 8.5,
+   "child": 22,
+   "drinks": [
+    {
+     "id": "none",
+     "label": "We'll sort drinks ourselves",
+     "price": 0
+    },
+    {
+     "id": "bar-staff",
+     "label": "Staffed bar, your own drinks",
+     "note": "Bar staff, glassware, ice and chilling",
+     "price": 5.5
+    },
+    {
+     "id": "package",
+     "label": "Drinks package",
+     "note": "Arrival fizz, half a bottle of wine with the meal and fizz for the toast",
+     "price": 28
+    }
+   ]
+  }
+ },
+ "packages": [
+  {
+   "id": "garden",
+   "name": "The Garden Party",
+   "price": 54,
+   "minGuests": 30,
+   "tagline": "Relaxed, mostly standing, a lot of passing round.",
+   "canapes": 4,
+   "starter": null,
+   "main": {
+    "serve": "sharing",
+    "choose": 2
+   },
+   "dessert": {
+    "serve": "table",
+    "choose": 1
+   },
+   "cheese": false,
+   "evening": false,
+   "hire": false,
+   "includes": [
+    "Four canapés",
+    "Two sharing mains with salads and breads",
+    "The dessert table",
+    "Service staff, one for every twenty guests",
+    "Compostable plates and wooden cutlery, or upgrade to china"
+   ]
+  },
+  {
+   "id": "long-table",
+   "name": "The Long Table",
+   "price": 78,
+   "minGuests": 40,
+   "featured": true,
+   "tagline": "Our most-booked wedding breakfast: sharing food passed down long tables.",
+   "canapes": 5,
+   "starter": {
+    "serve": "sharing",
+    "choose": 1
+   },
+   "main": {
+    "serve": "sharing",
+    "choose": 2
+   },
+   "dessert": {
+    "serve": "plated",
+    "choose": 1
+   },
+   "cheese": false,
+   "evening": false,
+   "hire": false,
+   "includes": [
+    "Five canapés",
+    "A sharing starter",
+    "Two sharing mains with sides",
+    "A plated dessert",
+    "Tea and coffee",
+    "Service staff, one for every fifteen guests",
+    "An event manager on the day"
+   ]
+  },
+  {
+   "id": "breakfast",
+   "name": "The Wedding Breakfast",
+   "price": 96,
+   "minGuests": 40,
+   "tagline": "Three plated courses, served together, table by table.",
+   "canapes": 6,
+   "starter": {
+    "serve": "plated",
+    "choose": 1
+   },
+   "main": {
+    "serve": "plated",
+    "choose": 2
+   },
+   "dessert": {
+    "serve": "plated",
+    "choose": 1
+   },
+   "cheese": false,
+   "evening": false,
+   "hire": false,
+   "includes": [
+    "Six canapés",
+    "A plated starter",
+    "A choice of two plated mains, pre-ordered",
+    "A plated dessert",
+    "Bread, tea, coffee and petits fours",
+    "Service staff, one for every twelve guests",
+    "An event manager on the day"
+   ]
+  },
+  {
+   "id": "grand",
+   "name": "The Grand Occasion",
+   "price": 128,
+   "minGuests": 60,
+   "tagline": "Everything, from the first canapé to the last pizza at midnight.",
+   "canapes": 8,
+   "starter": {
+    "serve": "plated",
+    "choose": 1
+   },
+   "main": {
+    "serve": "plated",
+    "choose": 2
+   },
+   "dessert": {
+    "serve": "plated",
+    "choose": 1
+   },
+   "cheese": true,
+   "evening": true,
+   "hire": true,
+   "includes": [
+    "Eight canapés",
+    "Three plated courses and a cheese course",
+    "Evening food for every day guest",
+    "China, glassware and linen hire",
+    "Service staff, one for every ten guests",
+    "An event manager from the tasting to the last dance"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "id": "weddings",
+   "name": "Weddings",
+   "photo": "garden-table",
+   "lede": "From the first canapé on the lawn to bacon rolls at midnight.",
+   "body": "Most of what we do. We cook in marquees, barns, orangeries and gardens across Bath, Bristol and the Cotswolds, usually in a field kitchen we bring with us. Every couple gets a tasting, an event manager and a printed menu card to keep.",
+   "points": [
+    "Tasting for two, then a second if you want one",
+    "Final numbers three weeks before",
+    "Dietary needs handled plate by plate, with name cards for the servers"
+   ]
+  },
+  {
+   "id": "celebrations",
+   "name": "Celebrations",
+   "photo": "candles",
+   "lede": "Birthdays, anniversaries, christenings and wakes.",
+   "body": "From twenty people in a sitting room to two hundred in a garden. Long-table suppers are the thing we're asked for most: one table, food passed down it, nobody stuck at the end.",
+   "points": [
+    "From twenty guests",
+    "Sharing menus or a buffet",
+    "We can bring tables, chairs and lighting"
+   ]
+  },
+  {
+   "id": "corporate",
+   "name": "Corporate",
+   "photo": "dinner",
+   "lede": "Awards dinners, summer parties, launches and away days.",
+   "body": "Plated dinners for two hundred, bowl food for a launch, a fire pit and long tables for a summer party. We invoice companies and can work to a per-head budget.",
+   "points": [
+    "Bowl food and standing receptions",
+    "Branded menus and table plans",
+    "Invoices with VAT, purchase orders welcome"
+   ]
+  },
+  {
+   "id": "delivered",
+   "name": "Platters, delivered",
+   "photo": "grazing",
+   "lede": "When you want the food but not the staff.",
+   "body": "Grazing boards, platters, canapé boxes and afternoon teas from our online shop, for collection from the kitchen or delivery around Bath. Order at least two days ahead.",
+   "points": [
+    "From £18",
+    "Two days' notice",
+    "Collect from Weston or have it delivered"
+   ],
+   "href": "order.html",
+   "cta": "Shop online"
+  }
+ ],
+ "process": [
+  {
+   "title": "Tell us about the day",
+   "body": "The date, roughly how many, where, and the sort of food you love. The quote builder gives you a price straight away."
+  },
+  {
+   "title": "A proposal within two working days",
+   "body": "A written proposal and menu, with a firm price. We hold your date for fourteen days while you decide."
+  },
+  {
+   "title": "Book with a deposit",
+   "body": "Twenty-five per cent secures the date. The rest is due a month before."
+  },
+  {
+   "title": "Come and taste it",
+   "body": "A tasting for two at the kitchen in Weston, about four months before. Change anything you like."
+  },
+  {
+   "title": "Final numbers",
+   "body": "Three weeks before: guest numbers, dietary needs and the table plan. Your event manager visits the venue."
+  },
+  {
+   "title": "The day",
+   "body": "We arrive in the morning, build the kitchen, feed you, clear up and leave the venue as we found it."
+  }
+ ],
+ "venues": [
+  {
+   "name": "Larkfield Barn",
+   "place": "Box, Wiltshire",
+   "kind": "Barn",
+   "guests": "180"
+  },
+  {
+   "name": "The Walled Garden at Ashwick",
+   "place": "near Frome",
+   "kind": "Garden and marquee",
+   "guests": "250"
+  },
+  {
+   "name": "Penhallow House",
+   "place": "Freshford",
+   "kind": "Country house",
+   "guests": "120"
+  },
+  {
+   "name": "Stonebrook Mill",
+   "place": "Bradford on Avon",
+   "kind": "Mill and riverside lawn",
+   "guests": "150"
+  },
+  {
+   "name": "Coldharbour Orangery",
+   "place": "Marshfield",
+   "kind": "Orangery",
+   "guests": "90"
+  },
+  {
+   "name": "Hollins Farm",
+   "place": "Chew Valley",
+   "kind": "Marquee field",
+   "guests": "300"
+  },
+  {
+   "name": "The Assembly Room",
+   "place": "Bath",
+   "kind": "Georgian ballroom",
+   "guests": "220"
+  },
+  {
+   "name": "Wharf House",
+   "place": "Bristol",
+   "kind": "Warehouse",
+   "guests": "200"
+  }
+ ],
+ "reviews": [
+  {
+   "name": "Hannah and James",
+   "event": "Wedding, Larkfield Barn, September",
+   "text": "Our guests are still talking about the lamb. The team cleared a barn for 140 people in forty minutes and nobody noticed they were there.",
+   "rating": 5
+  },
+  {
+   "name": "Priya",
+   "event": "Fortieth birthday, at home in Bath",
+   "text": "One long table down the garden and food that kept coming. I didn't lift a finger, which I've been told is a first.",
+   "rating": 5
+  },
+  {
+   "name": "Ellie and Sam",
+   "event": "Wedding, The Walled Garden, June",
+   "text": "They found a vegan pavlova for my sister and a gluten-free canapé for every round. The menu card is framed in our kitchen.",
+   "rating": 5
+  },
+  {
+   "name": "Events team, a Bristol design studio",
+   "event": "Summer party, Wharf House",
+   "text": "Fire pit, long tables and a pizza oven at ten. Two hundred people and one very easy invoice.",
+   "rating": 5
+  }
+ ],
+ "tastings": [
+  {
+   "date": "2027-02-18",
+   "time": "18:30",
+   "places": 4,
+   "menu": "Spring and summer 2027"
+  },
+  {
+   "date": "2027-03-11",
+   "time": "18:30",
+   "places": 10,
+   "menu": "Spring and summer 2027"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "18:30",
+   "places": 12,
+   "menu": "Spring and summer 2027"
+  }
+ ],
+ "story": {
+  "title": "Two people, one van and a wedding in a field",
+  "paras": [
+   "The Occasion started in 2013 when Imogen Hale, a chef, and Tom Achebe, who had run front of house at a Bath restaurant, catered a friend's wedding in a field outside Frome with a hired van and two borrowed ovens.",
+   "Thirteen years later there are three event teams, a kitchen in an old dairy above Weston and about a hundred and forty events a year, most of them weddings. We still cook in fields.",
+   "We buy from people we can drive to: lamb from the Chew Valley, cheese from within forty miles, vegetables from two market gardens near Bradford on Avon, and fish landed at Brixham the day before."
+  ],
+  "facts": [
+   {
+    "n": "140",
+    "label": "events a year"
+   },
+   {
+    "n": "3",
+    "label": "event teams, so three events on one day at most"
+   },
+   {
+    "n": "40",
+    "label": "miles: where most of our produce comes from"
+   }
+  ]
+ },
+ "team": [
+  {
+   "name": "Imogen Hale",
+   "role": "Chef and co-founder",
+   "body": "Trained in London, came home to Somerset. Writes every menu and still cooks most Saturdays."
+  },
+  {
+   "name": "Tom Achebe",
+   "role": "Events and co-founder",
+   "body": "Has seen a marquee blow away and a ceremony moved indoors with ten minutes' notice. Calm about both."
+  },
+  {
+   "name": "Rosa Lindqvist",
+   "role": "Head of events",
+   "body": "Runs the event managers and the calendar. The person who will answer your enquiry."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How far do you travel?",
+   "a": "Anywhere within about fifty miles of Bath without a travel charge. Beyond that we add a travel cost to your proposal."
+  },
+  {
+   "t": "price",
+   "q": "Is there a minimum number of guests?",
+   "a": "Forty for weddings, thirty for corporate events and twenty for private celebrations. For smaller groups, the shop's boards and platters may suit better."
+  },
+  {
+   "q": "Can you cater for dietary needs?",
+   "a": "Yes. Tell us at final numbers and we plate each guest's meal separately, with their name on a card for the servers. We're not a nut-free or gluten-free kitchen, so we can't promise no traces."
+  },
+  {
+   "t": "price",
+   "q": "Do you provide crockery, glasses and linen?",
+   "a": "We can hire them in for you at £8.50 a head (included in the Grand Occasion). Many venues have their own, in which case there's no charge."
+  },
+  {
+   "q": "Do you need a kitchen at the venue?",
+   "a": "No. For marquees and fields we bring a field kitchen in a trailer and need a flat area about four metres by six, close to the dining space, and a water supply."
+  },
+  {
+   "q": "Can we have a tasting?",
+   "a": "Every booked wedding includes a tasting for two at our kitchen, about four months before. Tasting evenings for couples still deciding are listed on the contact page."
+  },
+  {
+   "t": "price",
+   "q": "How do deposits and payment work?",
+   "a": "A twenty-five per cent deposit holds your date. The balance is due four weeks before the event, after final numbers."
+  },
+  {
+   "t": "price",
+   "q": "Do the prices include VAT and staff?",
+   "a": "Package prices include VAT, service staff, an event manager (on most packages) and clearing up. Travel beyond fifty miles and venue-specific costs are quoted separately."
+  },
+  {
+   "t": "price",
+   "q": "Can we bring our own drinks?",
+   "a": "Yes. We can run a staffed bar with your own drinks for £5.50 a head, or supply drinks with our package."
+  },
+  {
+   "q": "How far ahead should we book?",
+   "a": "Summer Saturdays are often booked eighteen months ahead. Weekdays and the quiet season are easier. Check your date at the top of the home page."
+  }
+ ],
+ "sampleProposal": {
+  "names": "Hannah & James",
+  "date": "2027-09-11",
+  "venue": "Larkfield Barn, Box",
+  "guests": 120,
+  "package": "long-table",
+  "choices": {
+   "canapes": [
+    "crab",
+    "tartare",
+    "arancini",
+    "kofta",
+    "cucumber"
+   ],
+   "starters": [
+    "board"
+   ],
+   "mains": [
+    "lamb-shoulder",
+    "whole-salmon"
+   ],
+   "desserts": [
+    "pavlova"
+   ],
+   "evening": "pizza"
+  }
+ }
+}

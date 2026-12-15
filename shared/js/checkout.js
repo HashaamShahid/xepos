@@ -75,17 +75,18 @@ export async function initCheckout(root, { config, menu }) {
     const collectionFields = $('[data-collection-fields]', form);
     if (collectionFields) collectionFields.hidden = c.mode !== 'collection';
     $('[data-delivery-fields]', form).hidden = c.mode !== 'delivery';
-    $('[data-tip-box]', form).hidden = c.mode !== 'delivery';
+    const tipBox = $('[data-tip-box]', form); // absent where there's no one to tip (catering vans)
+    if (tipBox) tipBox.hidden = c.mode !== 'delivery';
     if (c.mode === 'collection') {
       if (!locations.some((l) => l.id === c.locationId)) Basket.setContext({ locationId: locations[0].id });
       if (locSelect) locSelect.value = ctx().locationId;
     }
     const loc = locations.find((l) => l.id === ctx().locationId) || locations[0];
     const status = Data.getOpenStatus(loc);
-    const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff });
+    const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff, noticeDays: config.ordering.noticeDays });
     const sel = form.time;
     const eta = c.mode === 'delivery' && c.eta && c.locationId === loc.id ? `${c.eta[0]}–${c.eta[1]} min` : `about ${loc.prepMinutes[c.mode] || 30} min`;
-    sel.innerHTML = (status.open ? `<option value="asap">As soon as possible (${eta})</option>` : '')
+    sel.innerHTML = (status.open && !config.ordering.noticeDays ? `<option value="asap">As soon as possible (${eta})</option>` : '')
       + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
     if (!sel.options.length) sel.innerHTML = '<option value="">No slots left today. Please try tomorrow.</option>';
     sel.value = [...sel.options].some((o) => o.value === c.time) ? c.time : sel.options[0].value;
@@ -108,7 +109,8 @@ export async function initCheckout(root, { config, menu }) {
   });
 
   // ---- tips
-  $('[data-tips]', form).innerHTML = config.ordering.tips.map((v, i) =>
+  const tipList = $('[data-tips]', form);
+  if (tipList) tipList.innerHTML = config.ordering.tips.map((v, i) =>
     `<label><input type="radio" name="tip" value="${v}" ${i === 0 ? 'checked' : ''}><span>${v ? money(v) : 'No tip'}</span></label>`).join('');
 
   // ---- discount code
