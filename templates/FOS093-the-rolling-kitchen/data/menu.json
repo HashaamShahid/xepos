@@ -1,0 +1,947 @@
+{
+  "sample": true,
+  "currency": "GBP",
+  "note": "Sample menu. Prices, calories and allergens are demo content: the FoodOS menu service supplies the real ones.",
+  "allergenKeys": {
+    "celery": "Celery",
+    "gluten": "Gluten",
+    "crustaceans": "Crustaceans",
+    "eggs": "Eggs",
+    "fish": "Fish",
+    "lupin": "Lupin",
+    "milk": "Milk",
+    "molluscs": "Molluscs",
+    "mustard": "Mustard",
+    "nuts": "Tree nuts",
+    "peanuts": "Peanuts",
+    "sesame": "Sesame",
+    "soya": "Soya",
+    "sulphites": "Sulphites"
+  },
+  "dietaryKeys": {
+    "vegan": "Vegan",
+    "vegetarian": "Vegetarian"
+  },
+  "categories": [
+    {
+      "id": "tacos",
+      "name": "Tacos",
+      "short": "Tacos",
+      "blurb": "Three to a boat on corn tortillas we press every morning. Four if you're hungry.",
+      "sortOrder": 1
+    },
+    {
+      "id": "big",
+      "name": "Burritos & quesadillas",
+      "short": "Burritos",
+      "blurb": "Flour tortillas, seared on the plancha so they hold together on a walk.",
+      "sortOrder": 2
+    },
+    {
+      "id": "sides",
+      "name": "Loaded & sides",
+      "short": "Sides",
+      "blurb": "For sharing, in theory.",
+      "sortOrder": 3
+    },
+    {
+      "id": "sweet",
+      "name": "Sweet",
+      "short": "Sweet",
+      "blurb": "Fried to order, so give us four minutes.",
+      "sortOrder": 4
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "short": "Drinks",
+      "blurb": "Made in the truck each morning. Cans of beer at the evening stops only.",
+      "sortOrder": 5
+    }
+  ],
+  "modifierLibrary": {
+    "taco-count": {
+      "id": "count",
+      "name": "How many?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "three",
+          "name": "Three tacos",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "four",
+          "name": "Make it four",
+          "price": 2.75
+        }
+      ]
+    },
+    "salsa": {
+      "id": "salsa",
+      "name": "Salsa",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "verde",
+          "name": "Salsa verde (mild)",
+          "price": 0
+        },
+        {
+          "id": "roja",
+          "name": "Salsa roja (medium)",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "habanero",
+          "name": "Habanero (properly hot)",
+          "price": 0
+        }
+      ]
+    },
+    "taco-extras": {
+      "id": "extras",
+      "name": "Add extras",
+      "required": false,
+      "minSelections": 0,
+      "maxSelections": 3,
+      "options": [
+        {
+          "id": "x-guac",
+          "name": "Guacamole",
+          "price": 1.5
+        },
+        {
+          "id": "x-cheese",
+          "name": "Melted Oaxaca cheese",
+          "price": 1
+        },
+        {
+          "id": "x-jalapenos",
+          "name": "Pickled jalapeños",
+          "price": 0.5
+        }
+      ]
+    },
+    "taco-extras-vg": {
+      "id": "extras",
+      "name": "Add extras",
+      "required": false,
+      "minSelections": 0,
+      "maxSelections": 2,
+      "options": [
+        {
+          "id": "x-guac",
+          "name": "Guacamole",
+          "price": 1.5
+        },
+        {
+          "id": "x-jalapenos",
+          "name": "Pickled jalapeños",
+          "price": 0.5
+        }
+      ]
+    },
+    "taco-hold": {
+      "id": "hold",
+      "name": "Leave anything out?",
+      "required": false,
+      "minSelections": 0,
+      "maxSelections": 2,
+      "options": [
+        {
+          "id": "no-onion",
+          "name": "No onion",
+          "price": 0
+        },
+        {
+          "id": "no-coriander",
+          "name": "No coriander",
+          "price": 0
+        }
+      ]
+    },
+    "burrito-fill": {
+      "id": "fill",
+      "name": "Filling",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "birria",
+          "name": "Beef birria",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "pastor",
+          "name": "Pork al pastor",
+          "price": 0
+        },
+        {
+          "id": "chicken",
+          "name": "Chipotle chicken",
+          "price": 0
+        },
+        {
+          "id": "mushroom",
+          "name": "Mushroom al pastor",
+          "price": 0
+        }
+      ]
+    },
+    "burrito-extras": {
+      "id": "extras",
+      "name": "Add extras",
+      "required": false,
+      "minSelections": 0,
+      "maxSelections": 3,
+      "options": [
+        {
+          "id": "x-guac",
+          "name": "Guacamole",
+          "price": 1.5
+        },
+        {
+          "id": "x-double",
+          "name": "Double filling",
+          "price": 3
+        },
+        {
+          "id": "x-jalapenos",
+          "name": "Pickled jalapeños",
+          "price": 0.5
+        }
+      ]
+    },
+    "burrito-extras-vg": {
+      "id": "extras",
+      "name": "Add extras",
+      "required": false,
+      "minSelections": 0,
+      "maxSelections": 2,
+      "options": [
+        {
+          "id": "x-guac",
+          "name": "Guacamole",
+          "price": 1.5
+        },
+        {
+          "id": "x-jalapenos",
+          "name": "Pickled jalapeños",
+          "price": 0.5
+        }
+      ]
+    },
+    "fries-top": {
+      "id": "top",
+      "name": "Topping",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "birria",
+          "name": "Beef birria",
+          "price": 1.5,
+          "default": true
+        },
+        {
+          "id": "pastor",
+          "name": "Pork al pastor",
+          "price": 1.5
+        },
+        {
+          "id": "none",
+          "name": "Just the cheese (vegetarian)",
+          "price": 0
+        }
+      ]
+    },
+    "churro-dip": {
+      "id": "dip",
+      "name": "Dip",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "chocolate",
+          "name": "Dark chocolate",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "cajeta",
+          "name": "Cajeta (goat's milk caramel)",
+          "price": 0.5
+        }
+      ]
+    },
+    "agua-flavour": {
+      "id": "flavour",
+      "name": "Flavour",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "watermelon",
+          "name": "Watermelon",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "hibiscus",
+          "name": "Hibiscus (jamaica)",
+          "price": 0
+        },
+        {
+          "id": "horchata",
+          "name": "Horchata (rice and cinnamon, contains milk)",
+          "price": 0.5
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": "birria-tacos",
+      "categoryId": "tacos",
+      "name": "Beef birria tacos",
+      "description": "Beef shin braised for eight hours with guajillo and ancho, dunked and crisped on the plancha, with a cup of the broth for dipping.",
+      "price": 9.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "celery"
+      ],
+      "calories": 690,
+      "spicy": 1,
+      "labels": [
+        "Bestseller"
+      ],
+      "featured": true,
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/birria-tacos",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Three beef birria tacos topped with chopped onion and coriander",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/z_PfaGzeN9E",
+        "unsplashId": "photo-1599974579688-8dbdd335c77f"
+      }
+    },
+    {
+      "id": "al-pastor",
+      "categoryId": "tacos",
+      "name": "Pork al pastor tacos",
+      "description": "Achiote pork shoulder, shaved off the plancha, with charred pineapple salsa and white onion.",
+      "price": 9,
+      "available": true,
+      "dietary": [],
+      "allergens": [],
+      "calories": 640,
+      "spicy": 1,
+      "featured": true,
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/al-pastor",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Pork al pastor tacos with pineapple salsa, lime being squeezed over",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/lP5MCM6nZ5A",
+        "unsplashId": "photo-1565299585323-38d6b0865b47"
+      }
+    },
+    {
+      "id": "chipotle-chicken",
+      "categoryId": "tacos",
+      "name": "Chipotle chicken tacos",
+      "description": "Smoky chicken thigh, pico de gallo, coriander and a lot of lime.",
+      "price": 8.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "eggs"
+      ],
+      "calories": 580,
+      "spicy": 1,
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/chipotle-chicken",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Three chipotle chicken tacos with lime wedges in a takeaway box",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/4xwEQ6IIubA",
+        "unsplashId": "photo-1768716575089-7ba787da9afb"
+      }
+    },
+    {
+      "id": "pibil",
+      "categoryId": "tacos",
+      "name": "Cochinita pibil tacos",
+      "description": "Pork slow-cooked in sour orange and achiote, with pink pickled onions and habanero on the side.",
+      "price": 9,
+      "available": true,
+      "dietary": [],
+      "allergens": [],
+      "calories": 620,
+      "spicy": 2,
+      "labels": [
+        "New"
+      ],
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/pibil",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Slow-cooked pork tacos with pink pickled onions and lime",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/2hBUvhe81mU",
+        "unsplashId": "photo-1512838243191-e81e8f66f1fd"
+      }
+    },
+    {
+      "id": "baja-fish",
+      "categoryId": "tacos",
+      "name": "Baja fish tacos",
+      "description": "Beer-battered hake, chipotle mayo, shredded cabbage and avocado.",
+      "price": 9.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "fish",
+        "gluten",
+        "eggs"
+      ],
+      "calories": 710,
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/baja-fish",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Crispy battered fish with chipotle mayo, avocado and salsa",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/t9M7FQbOr0A",
+        "unsplashId": "photo-1761314015019-158b483dfdf9"
+      },
+      "featured": true
+    },
+    {
+      "id": "mushroom-tacos",
+      "categoryId": "tacos",
+      "name": "Mushroom al pastor tacos",
+      "description": "Oyster mushrooms in the al pastor marinade, crisped hard, with pineapple salsa.",
+      "price": 8.5,
+      "available": true,
+      "dietary": [
+        "vegan"
+      ],
+      "allergens": [],
+      "calories": 470,
+      "featured": true,
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras-vg",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/mushroom-tacos",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A hand holding a mushroom taco against a dark background",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/s6SOj6uYjXI",
+        "unsplashId": "photo-1545093149-618ce3bcf49d"
+      }
+    },
+    {
+      "id": "halloumi-tacos",
+      "categoryId": "tacos",
+      "name": "Charred halloumi tacos",
+      "description": "Halloumi seared on the plancha, salsa verde, pickled red onion and toasted pumpkin seeds.",
+      "price": 8.5,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "calories": 560,
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/halloumi-tacos",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Three charred halloumi tacos on a wooden board with lime",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/_j4S4V2C8ew",
+        "unsplashId": "photo-1648437595587-e6a8b0cdf1f9"
+      }
+    },
+    {
+      "id": "crispy-beef",
+      "categoryId": "tacos",
+      "name": "Tacos dorados",
+      "description": "Folded, stuffed with spiced beef and fried crisp, topped with onion, coriander and crema.",
+      "price": 9,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk"
+      ],
+      "calories": 760,
+      "modifierGroups": [
+        "taco-count",
+        "salsa",
+        "taco-extras",
+        "taco-hold"
+      ],
+      "photo": {
+        "src": "assets/images/photos/crispy-beef",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Crispy fried beef tacos topped with diced onion and coriander",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/tlfjDBm-fXc",
+        "unsplashId": "photo-1768967145720-1eae9fe6ecb7"
+      }
+    },
+    {
+      "id": "big-burrito",
+      "categoryId": "big",
+      "name": "The big burrito",
+      "description": "Your choice of filling, rice, black beans, cheese, pico and crema, rolled tight and seared shut.",
+      "price": 10.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk",
+        "gluten"
+      ],
+      "calories": 980,
+      "labels": [
+        "Bestseller"
+      ],
+      "featured": true,
+      "modifierGroups": [
+        "burrito-fill",
+        "salsa",
+        "burrito-extras"
+      ],
+      "photo": {
+        "src": "assets/images/photos/big-burrito",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A beef and rice burrito cut in half, with salsa on the side",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/BqV9zOdio6A",
+        "unsplashId": "photo-1731090389603-d63060ee08a6"
+      }
+    },
+    {
+      "id": "bean-burrito",
+      "categoryId": "big",
+      "name": "Black bean burrito",
+      "description": "Black beans, roast squash, rice, slaw and chipotle crema made with oat cream.",
+      "price": 9.5,
+      "available": true,
+      "dietary": [
+        "vegan"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "calories": 820,
+      "modifierGroups": [
+        "salsa",
+        "burrito-extras-vg"
+      ],
+      "photo": {
+        "src": "assets/images/photos/bean-burrito",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A black bean burrito cut in half showing slaw and herbs",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/Spp1G283dow",
+        "unsplashId": "photo-1626700051175-6818013e1d4f"
+      }
+    },
+    {
+      "id": "birria-quesadilla",
+      "categoryId": "big",
+      "name": "Birria quesadilla",
+      "description": "Birria beef and melted Oaxaca cheese in a griddled flour tortilla, with broth for dunking.",
+      "price": 10,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk",
+        "gluten",
+        "celery"
+      ],
+      "calories": 890,
+      "spicy": 1,
+      "featured": true,
+      "modifierGroups": [
+        "salsa"
+      ],
+      "photo": {
+        "src": "assets/images/photos/birria-quesadilla",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A birria quesadilla cut in half with salsa and guacamole",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/_BW-YmENFcM",
+        "unsplashId": "photo-1673990349292-ed2dfa7988c9"
+      }
+    },
+    {
+      "id": "cheese-quesadilla",
+      "categoryId": "big",
+      "name": "Cheese & jalapeño quesadilla",
+      "description": "Oaxaca and cheddar with pickled jalapeños, cut into wedges, with salsa and crema to dip.",
+      "price": 8,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk",
+        "gluten"
+      ],
+      "calories": 760,
+      "spicy": 1,
+      "modifierGroups": [
+        "salsa"
+      ],
+      "photo": {
+        "src": "assets/images/photos/cheese-quesadilla",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A cheese quesadilla cut into wedges on checked paper with dips",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/NTZpME8URX8",
+        "unsplashId": "photo-1719957770167-bb66133ba808"
+      }
+    },
+    {
+      "id": "loaded-fries",
+      "categoryId": "sides",
+      "name": "Loaded fries",
+      "description": "Skin-on fries, nacho cheese, pico, pickled jalapeños, crema and your choice of topping.",
+      "price": 7.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk"
+      ],
+      "calories": 840,
+      "featured": true,
+      "modifierGroups": [
+        "fries-top"
+      ],
+      "photo": {
+        "src": "assets/images/photos/loaded-fries",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A hand holding a tray of loaded fries over grass",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/4Z9mJ2wIqLk",
+        "unsplashId": "photo-1639744210631-209fce3e256c"
+      }
+    },
+    {
+      "id": "nachos",
+      "categoryId": "sides",
+      "name": "Nachos",
+      "description": "Tortilla chips baked under cheese, with black beans, salsa roja, crema, guacamole and jalapeños.",
+      "price": 8,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "calories": 790,
+      "spicy": 1,
+      "modifierGroups": [],
+      "photo": {
+        "src": "assets/images/photos/nachos",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A tray of nachos with soured cream, salsa and jalapeños",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/WjBp05j8LXI",
+        "unsplashId": "photo-1570466199120-80bba1eabad7"
+      }
+    },
+    {
+      "id": "elote",
+      "categoryId": "sides",
+      "name": "Elote",
+      "description": "Charred corn on the cob rolled in chipotle mayo, feta, lime and chilli salt.",
+      "price": 4.5,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk",
+        "eggs"
+      ],
+      "calories": 310,
+      "modifierGroups": [],
+      "photo": {
+        "src": "assets/images/photos/elote",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Corn on the cob charring on a grill",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/iUzR-vGe7do",
+        "unsplashId": "photo-1722890953219-f05ba09d5b30"
+      }
+    },
+    {
+      "id": "guacamole",
+      "categoryId": "sides",
+      "name": "Guacamole & chips",
+      "description": "Mashed to order with lime, coriander and serrano chilli. Tortilla chips fried that morning.",
+      "price": 5,
+      "available": true,
+      "dietary": [
+        "vegan"
+      ],
+      "allergens": [],
+      "calories": 420,
+      "modifierGroups": [],
+      "photo": {
+        "src": "assets/images/photos/guacamole",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A stone bowl of guacamole beside tortilla chips",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/iiMIegrG3Ag",
+        "unsplashId": "photo-1680992071073-cb1696ba8d3e"
+      }
+    },
+    {
+      "id": "churros",
+      "categoryId": "sweet",
+      "name": "Churros & chocolate",
+      "description": "Five churros rolled in cinnamon sugar, with a pot of thick dark chocolate.",
+      "price": 5,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk",
+        "eggs"
+      ],
+      "calories": 520,
+      "modifierGroups": [
+        "churro-dip"
+      ],
+      "photo": {
+        "src": "assets/images/photos/churros",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Churros on a plate next to a cup of hot chocolate",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/ZO606MdzJi0",
+        "unsplashId": "photo-1702896287488-0a83b9baaab9"
+      },
+      "featured": true
+    },
+    {
+      "id": "agua-fresca",
+      "categoryId": "drinks",
+      "name": "Agua fresca",
+      "description": "Fruit, water, lime and a little sugar, blended that morning. Ask what flavour is on.",
+      "price": 3.5,
+      "available": true,
+      "dietary": [
+        "vegan"
+      ],
+      "allergens": [],
+      "calories": 110,
+      "modifierGroups": [
+        "agua-flavour"
+      ],
+      "photo": {
+        "src": "assets/images/photos/agua-fresca",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "A tall cup of pink agua fresca over ice",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/3xKlQIhDHDk",
+        "unsplashId": "photo-1622268348720-507f204d29b4"
+      }
+    },
+    {
+      "id": "lime-soda",
+      "categoryId": "drinks",
+      "name": "Lime & mint soda",
+      "description": "Fresh lime, mint and soda over ice. Not too sweet.",
+      "price": 3,
+      "available": true,
+      "dietary": [
+        "vegan"
+      ],
+      "allergens": [],
+      "calories": 70,
+      "modifierGroups": [],
+      "photo": {
+        "src": "assets/images/photos/lime-soda",
+        "widths": [
+          480,
+          800,
+          1200
+        ],
+        "width": 1200,
+        "height": 900,
+        "alt": "Soda being poured into a cup of ice, lime and mint",
+        "credit": "Unsplash",
+        "creditUrl": "https://unsplash.com/photos/sMvgbQ9t1mQ",
+        "unsplashId": "photo-1783286972642-17d6609d1738"
+      }
+    }
+  ],
+  "photoNote": "Product photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP. Each product's photo carries its credit."
+}

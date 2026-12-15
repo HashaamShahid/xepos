@@ -1,0 +1,35 @@
+<!--page {"id":"confirmation","title":"Order confirmed","description":"Your Rolling Kitchen order is in. See your number, where the truck is and when it'll be at the hatch.","active":"order"} -->
+<div class="wrap confirm-page">
+  <p class="eyebrow">Order confirmed</p>
+  <h1 class="h2 confirm-page__title" data-hello>Thanks. Your ticket's on the rail.</h1>
+  <p class="basket__note confirm-page__sample" data-sample-note hidden>You're viewing a sample order. Place an order on this demo website to follow your own.</p>
+  <div class="confirm">
+    <section class="cblock confirm__track" aria-labelledby="track-h">
+      <div class="confirm__head">
+        <div class="numberslip"><p class="numberslip__k">Your number</p><p class="numberslip__n" data-ref>#1042</p><p class="numberslip__say">Say it at the hatch</p></div>
+        <p class="confirm__when" data-where></p>
+      </div>
+      <h2 class="sr-only" id="track-h">Order progress</h2>
+      <p class="sr-only" aria-live="polite" data-live></p>
+      <ol class="track" data-track></ol>
+      <div class="democtl">
+        <p>Demo controls: preview other states</p>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="day">Skip to pick-up day</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="restart">Restart</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="cancel">Cancelled</button>
+      </div>
+    </section>
+    <div class="confirm__side">
+      <section class="cblock pickup" aria-labelledby="pick-h" data-pickup>
+        <h2 class="cblock__title" id="pick-h">Where to find us</h2>
+      </section>
+      <section class="cblock" aria-labelledby="osum-h">
+        <h2 class="cblock__title" id="osum-h">What you ordered</h2>
+        <ul class="sum__lines" role="list" data-order-lines></ul>
+        <dl class="basket__totals"><div class="basket__total"><dt>Total paid</dt><dd data-order-total></dd></div></dl>
+        <p class="small muted confirm__help">Running late or need to change something? Text the truck on <a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a> with your number.</p>
+        <p class="confirm__ctas"><a class="btn btn--primary" href="order.html">Order something else</a><a class="btn btn--ghost" href="locations.html">This week's stops</a></p>
+      </section>
+    </div>
+  </div>
+</div>

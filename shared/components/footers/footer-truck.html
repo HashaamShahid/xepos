@@ -1,0 +1,50 @@
+<footer class="ftr ftr--truck">
+  <div class="wrap ftr__route">
+    <div class="ftr__routehead">
+      <p class="ftr__ask">Where's Maggie this week?</p>
+      <a class="btn btn--light" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </div>
+    <ol class="ftr__days" data-footer-route aria-label="This week's stops"></ol>
+  </div>
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.tiktok}}">TikTok</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Eat">
+      <h2>Eat</h2>
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order ahead</a></li>
+        <li><a href="allergens.html">Allergens</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Find and book">
+      <h2>Find &amp; book</h2>
+      <ul>
+        <li><a href="locations.html">This week's stops</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="events.html#hire">Book the truck</a></li>
+        <li><a href="about.html">About Maggie</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col">
+      <h2>The unit</h2>
+      <address class="ftr__addr">Unit 4, Mill Lane<br>Bedminster, Bristol BS3 4LP</address>
+      <p>Truck phone: <a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a></p>
+      <p><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). Stops, menus, prices, events, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>

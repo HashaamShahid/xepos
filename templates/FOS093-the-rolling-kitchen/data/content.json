@@ -1,0 +1,327 @@
+{
+ "sample": true,
+ "note": "Sample content: a fictional food truck. Stops, events, reviews and prices are demo data.",
+ "announcements": [
+  {
+   "id": "winter",
+   "bar": "Weekends at Queen Square winter market until 20 December",
+   "href": "locations.html#winter-market",
+   "showUntil": "2026-12-20"
+  },
+  {
+   "id": "lastnight",
+   "when": "Fri 18 Dec",
+   "bar": "Last night market of the year at the Coachworks, with a DJ and mulled cider",
+   "href": "events.html#coachworks-xmas",
+   "showUntil": "2026-12-18"
+  },
+  {
+   "id": "skip",
+   "bar": "Order ahead and skip the queue: we shout your number at the hatch",
+   "href": "order.html"
+  },
+  {
+   "id": "hire",
+   "bar": "Now booking 2027 weddings, parties and festivals. Book the truck",
+   "href": "events.html#hire"
+  },
+  {
+   "id": "break",
+   "when": "21 Dec – 4 Jan",
+   "bar": "Winter break: back on the road on Tuesday 5 January",
+   "href": "locations.html",
+   "showUntil": "2027-01-04"
+  }
+ ],
+ "truck": {
+  "name": "Maggie",
+  "built": 1968,
+  "breakLabel": "Winter break: back on Tuesday 5 January",
+  "offDays": {
+   "1": "Prep day: tortillas, salsas and braising in the unit",
+   "break": "Winter break"
+  },
+  "unit": "Unit 4, Mill Lane, Bedminster, BS3 4LP"
+ },
+ "summerRoute": [
+  {
+   "day": "Tue–Wed",
+   "stop": "Temple Quay and Prince's Wharf",
+   "note": "Lunch, same as winter"
+  },
+  {
+   "day": "Thu",
+   "stop": "Fieldhouse Brewery yard",
+   "note": "Open until 22:00 from May"
+  },
+  {
+   "day": "Fri",
+   "stop": "The Coachworks night market",
+   "note": "Outdoors from April"
+  },
+  {
+   "day": "Sat–Sun",
+   "stop": "Festivals, weddings and parties",
+   "note": "Booked from January"
+  }
+ ],
+ "events": [
+  {
+   "id": "winter-market",
+   "type": "market",
+   "title": "Queen Square winter market",
+   "from": "2026-11-21",
+   "to": "2026-12-20",
+   "days": "Saturdays 11:00–20:00, Sundays 11:00–18:00",
+   "where": "Queen Square, Bristol",
+   "photo": "winter-walk",
+   "price": "Free entry",
+   "blurb": "Five weekends among the wooden chalets. The birria quesadilla is back for winter, and the churros come with cajeta.",
+   "order": "winter-market"
+  },
+  {
+   "id": "coachworks-xmas",
+   "type": "special",
+   "title": "Last night market of the year",
+   "from": "2026-12-18",
+   "days": "Friday 17:00–22:00",
+   "where": "Coachworks Yard, Easton",
+   "photo": "square-lights",
+   "price": "Free entry",
+   "blurb": "Twelve traders, a DJ from 19:00, mulled cider and our Christmas special: birria tacos with cranberry habanero salsa.",
+   "order": "coachworks"
+  },
+  {
+   "id": "break",
+   "type": "break",
+   "title": "Winter break",
+   "from": "2026-12-21",
+   "to": "2027-01-04",
+   "where": "Maggie's in the garage",
+   "photo": "maggie",
+   "blurb": "We service the van, deep-clean the unit and eat someone else's cooking. Back at Temple Quay on Tuesday 5 January."
+  },
+  {
+   "id": "pairing",
+   "type": "ticketed",
+   "title": "Tacos & thirds at the Fieldhouse",
+   "from": "2027-01-28",
+   "days": "Thursday 19:00–21:00",
+   "where": "Fieldhouse Brewery, Bedminster",
+   "photo": "brewery-garden",
+   "price": "£22 a ticket",
+   "capacity": 40,
+   "left": 11,
+   "blurb": "Three tacos with three thirds of Fieldhouse beer, picked by the head brewer. Seated, forty places."
+  },
+  {
+   "id": "ashton",
+   "type": "festival",
+   "title": "Ashton Fields Food Festival",
+   "from": "2027-05-29",
+   "to": "2027-05-31",
+   "days": "Bank holiday weekend",
+   "where": "Ashton Fields, south Bristol",
+   "photo": "festival-field",
+   "price": "Festival tickets from £12",
+   "blurb": "Three days, sixty traders and our first festival of the year. We bring the four-taco flight."
+  },
+  {
+   "id": "folk",
+   "type": "festival",
+   "title": "Folk on the Downs",
+   "from": "2027-06-19",
+   "to": "2027-06-20",
+   "days": "Saturday and Sunday",
+   "where": "The Downs, Bristol",
+   "photo": "taco-in-hand",
+   "price": "Festival tickets from £35",
+   "blurb": "Two days of fiddles and long queues. We open the hatch at 11:00 and don't shut it until the last set."
+  },
+  {
+   "id": "smoke",
+   "type": "festival",
+   "title": "Somerset Smoke & Cider",
+   "from": "2027-08-07",
+   "to": "2027-08-08",
+   "days": "Saturday and Sunday",
+   "where": "Near Wells, Somerset",
+   "photo": "plancha",
+   "price": "Festival tickets from £18",
+   "blurb": "Fire-cooking festival. We do a whole beef shin birria in a pit, which is ridiculous and very good."
+  },
+  {
+   "id": "taco-off",
+   "type": "festival",
+   "title": "The Bristol Taco-Off",
+   "from": "2027-09-04",
+   "days": "Saturday 12:00–20:00",
+   "where": "Harbourside, Bristol",
+   "photo": "lime-squeeze",
+   "price": "Free entry, tasting tokens £2",
+   "blurb": "Eight trucks, one judge panel and a public vote. We won in 2026 and would like to again."
+  }
+ ],
+ "hire": {
+  "minGuests": 40,
+  "maxGuests": 250,
+  "packages": [
+   {
+    "id": "tacos",
+    "name": "Taco bar",
+    "perHead": 14,
+    "blurb": "Three tacos each from four fillings (one vegan), salsas, one side.",
+    "includes": [
+     "Three tacos a guest",
+     "Four fillings, one vegan",
+     "Three salsas",
+     "Elote or loaded fries"
+    ]
+   },
+   {
+    "id": "fiesta",
+    "name": "The full fiesta",
+    "perHead": 19,
+    "featured": true,
+    "blurb": "Tacos, burritos or quesadillas, two sides and churros for everyone.",
+    "includes": [
+     "Three tacos or a burrito",
+     "Two sides",
+     "Churros & chocolate",
+     "Aguas frescas"
+    ]
+   },
+   {
+    "id": "late",
+    "name": "Late-night tacos",
+    "perHead": 9,
+    "blurb": "Evening food for weddings: two tacos each, served from 21:00.",
+    "includes": [
+     "Two tacos a guest",
+     "Two fillings, one vegan",
+     "Served for 90 minutes"
+    ]
+   }
+  ],
+  "minimumSpend": {
+   "peak": 1200,
+   "standard": 750
+  },
+  "peakNote": "Fridays and Saturdays from May to September",
+  "freeMiles": 15,
+  "perMile": 1.5,
+  "base": "BS3",
+  "deposit": 0.25,
+  "booked": [
+   "2027-05-29",
+   "2027-05-30",
+   "2027-05-31",
+   "2027-06-05",
+   "2027-06-12",
+   "2027-06-19",
+   "2027-06-20",
+   "2027-07-03",
+   "2027-07-10",
+   "2027-07-17",
+   "2027-08-07",
+   "2027-08-08",
+   "2027-08-21",
+   "2027-09-04"
+  ],
+  "occasions": [
+   "Wedding",
+   "Birthday or party",
+   "Office lunch",
+   "Festival or event",
+   "Something else"
+  ]
+ },
+ "reviews": [
+  {
+   "name": "Priya",
+   "where": "Temple Quay, Tuesday",
+   "text": "I order on the bus and walk straight past the queue. The birria broth is the best thing in BS1 on a cold day.",
+   "rating": 5
+  },
+  {
+   "name": "Tom & Ellie",
+   "where": "Our wedding, August",
+   "text": "Late-night tacos at 21:30 was the moment everyone talks about. Maggie looked lovely in the photos too.",
+   "rating": 5
+  },
+  {
+   "name": "Marcus",
+   "where": "Coachworks, Friday",
+   "text": "Mushroom al pastor converted my brother, who has opinions about mushrooms.",
+   "rating": 5
+  },
+  {
+   "name": "Jo",
+   "where": "Queen Square",
+   "text": "Long queue on a Saturday but they shout numbers fast. Ordering ahead is the trick.",
+   "rating": 4
+  }
+ ],
+ "story": {
+  "lede": "Maggie is a 1968 French van that spent forty years delivering bread before we found her in a barn near Frome.",
+  "paras": [
+   "We are Ana and Rhys. Ana grew up eating birria in Guadalajara on Sunday mornings; Rhys cooked on the line in two Bristol kitchens and wanted to work outside. In 2021 we bought Maggie for less than a second-hand car and spent a winter fitting a plancha, a fryer and a fridge into a space the size of a wardrobe.",
+   "The truck is the shop. The kitchen is a unit in Bedminster, where on Mondays we press corn tortillas, braise the beef shin, pickle the onions and make ten litres of each salsa. Everything that goes on the truck is cooked or finished in front of you.",
+   "We go where the lunch crowds and the night markets are, and we post where we are every morning. If you'd like us somewhere new, tell us: half our stops started as an email."
+  ],
+  "facts": [
+   {
+    "k": "Tortillas pressed a week",
+    "v": "4,000"
+   },
+   {
+    "k": "Stops a week in winter",
+    "v": "6"
+   },
+   {
+    "k": "Kilometres on Maggie's clock",
+    "v": "312,000"
+   }
+  ]
+ },
+ "crew": [
+  {
+   "name": "Ana",
+   "role": "Owner, salsas and birria"
+  },
+  {
+   "name": "Rhys",
+   "role": "Owner, plancha and driving"
+  },
+  {
+   "name": "Kemi",
+   "role": "Hatch, orders and the loudest voice in Easton"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How does ordering ahead work?",
+   "a": "Choose the stop and a pick-up time, pay online, and we start cooking ten minutes before. Come to the hatch, give your number and skip the queue."
+  },
+  {
+   "q": "Do you deliver?",
+   "a": "No. The truck is the shop. You can order ahead from any stop on this week's route."
+  },
+  {
+   "q": "What happens if it rains?",
+   "a": "We trade in anything short of a storm. If we ever have to cancel a stop, we email and text everyone with an order and refund in full."
+  },
+  {
+   "q": "Can I pay by card at the hatch?",
+   "a": "Card and phone only, no cash. Orders placed ahead are already paid."
+  },
+  {
+   "q": "What about allergies?",
+   "a": "Everything is cooked in one small kitchen, so we can't promise anything is free from traces of an allergen. Tell us at the hatch and see the allergen chart."
+  },
+  {
+   "q": "Can we book the truck?",
+   "a": "Yes, for weddings, parties, office lunches and festivals from 40 guests. Use the form on the events page for a price."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+<!--page {"id":"locations","title":"Find us","description":"Where The Rolling Kitchen taco truck is parked today and for the next two weeks: weekday lunches, a brewery yard, a Friday night market and the winter market. Order ahead for any stop.","active":"locations"} -->
+<section class="phead phead--photo">
+  <div class="phead__ph">[[img maggie-dusk sizes="100vw" eager]]</div>
+  <div class="wrap phead__in">
+    <p class="eyebrow eyebrow--light">Find us</p>
+    <h1>Where's the truck?</h1>
+    <p class="lede">Five stops a week around Bristol. We post the route every Monday and the stops don't move unless the weather does.</p>
+  </div>
+</section>
+
+<section class="section section--tight nowbar" aria-labelledby="now-h">
+  <div class="wrap nowbar__in" data-now>
+    <h2 class="sr-only" id="now-h">Right now</h2>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="cal-h">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="eyebrow">The next two weeks</p><h2 id="cal-h">Day by day</h2></div>
+      <p class="small muted sechead__link">Times are when the hatch is open.</p>
+    </div>
+    <div class="tablewrap" tabindex="0" role="region" aria-labelledby="cal-h">
+      <table class="cal">
+        <caption class="sr-only">Where the truck is each day for the next fourteen days</caption>
+        <thead><tr><th scope="col">Day</th><th scope="col">Stop</th><th scope="col">Hatch open</th><th scope="col"><span class="sr-only">Order</span></th></tr></thead>
+        <tbody data-calendar></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section stops" aria-labelledby="stops-h">
+  <div class="wrap">
+    <div class="sechead"><div><p class="eyebrow">The stops</p><h2 id="stops-h">Where we park, and how to find us</h2></div></div>
+    <div class="stops__grid" data-stops></div>
+  </div>
+</section>
+
+<section class="section section--tight summer" aria-labelledby="summer-h">
+  <div class="wrap summer__in">
+    <div>
+      <p class="eyebrow">From May</p>
+      <h2 id="summer-h">The summer route</h2>
+      <p class="muted">Lunches stay the same. Weekends go to festivals, weddings and parties, and evenings get longer.</p>
+    </div>
+    <dl class="summer__list" data-summer></dl>
+  </div>
+</section>
+
+<section class="section alerts" aria-labelledby="alerts-h">
+  <div class="wrap alerts__in">
+    <figure class="alerts__ph">[[img taco-box-hands sizes="(min-width: 900px) 40vw, 100vw"]]</figure>
+    <div class="alerts__form">
+      <p class="eyebrow">Follow the truck</p>
+      <h2 id="alerts-h">Get the route every Monday</h2>
+      <p class="muted">Pick the stops you care about. We'll also tell you if one ever has to move.</p>
+      <form class="form-grid" data-alerts-form novalidate>
+        <div class="error-summary" data-error-summary tabindex="-1" role="alert" hidden></div>
+        <fieldset class="field">
+          <legend class="label">Stops <em aria-hidden="true">*</em></legend>
+          <div class="checkgrid" data-alert-stops></div>
+        </fieldset>
+        <fieldset class="field">
+          <legend class="label">How should we tell you?</legend>
+          <div class="seg seg--inline">
+            <label><input type="radio" name="channel" value="email" checked><span>Email</span></label>
+            <label><input type="radio" name="channel" value="sms"><span>Text</span></label>
+          </div>
+        </fieldset>
+        <label class="field" data-channel-email><span>Email <em aria-hidden="true">*</em></span><input class="input" id="alert-email" name="email" type="email" autocomplete="email" data-rules="required email"></label>
+        <label class="field" data-channel-sms hidden><span>Mobile number <em aria-hidden="true">*</em></span><input class="input" id="alert-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" data-rules="required phone"></label>
+        <label class="check field"><input type="checkbox" id="alert-consent" name="consent" required data-rules="required" data-msg-required="Tick the box so we can send you the route."><span>Send me the route and stop changes. I can unsubscribe at any time. <em aria-hidden="true">*</em></span></label>
+        <button class="btn btn--primary" type="submit">Follow the truck</button>
+      </form>
+      <div class="formdone" data-success tabindex="-1" hidden></div>
+    </div>
+  </div>
+</section>

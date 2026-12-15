@@ -107,9 +107,19 @@ export function hoursFor(location, day) {
   return location.hours.find((h) => h.dayIndexes.includes(day) && !h.closed); // an entry with closed: true is shown in hour lists but never opens
 }
 
-/** Opening status → FoodOS location configuration. */
+/** True when a location doesn't trade on that date (ISO), whatever its weekly hours say:
+ *  outside its season (openFrom / openUntil, ISO dates, for residencies and pop-ups) or on one of
+ *  its closedDates (['12-25'] every year, or ['2027-01-01'] once). */
+export function closedOn(location, iso) {
+  if (location.openFrom && iso < location.openFrom) return true;
+  if (location.openUntil && iso > location.openUntil) return true;
+  return (location.closedDates || []).some((d) => d === iso || d === iso.slice(5));
+}
+const isoIn = (n) => isoDate(new Date(Date.now() + n * DAY_MS));
+
+/** Opening status → FoodOS location configuration. Skips closed dates and days out of season. */
 export function getOpenStatus(location, now = londonNow()) {
-  const today = hoursFor(location, now.day);
+  const today = closedOn(location, isoIn(0)) ? null : hoursFor(location, now.day);
   if (today) {
     const open = toMinutes(today.open); const close = toMinutes(today.close);
     if (now.minutes >= open && now.minutes < close) {
@@ -117,9 +127,12 @@ export function getOpenStatus(location, now = londonNow()) {
     }
     if (now.minutes < open) return { open: false, label: `Opens today at ${today.open}`, opensAt: open };
   }
-  for (let n = 1; n <= 7; n++) {
-    const next = hoursFor(location, (now.day + n) % 7);
-    if (next) return { open: false, label: `Closed · opens ${n === 1 ? 'tomorrow' : dayName(n)} at ${next.open}` };
+  for (let n = 1; n <= 21; n++) {
+    const next = closedOn(location, isoIn(n)) ? null : hoursFor(location, (now.day + n) % 7);
+    if (next) {
+      const when = n === 1 ? 'tomorrow' : n < 7 ? dayName(n) : new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${isoIn(n)}T12:00:00Z`));
+      return { open: false, label: `Closed · opens ${when} at ${next.open}` };
+    }
   }
   return { open: false, label: 'Closed' };
 }
@@ -128,7 +141,7 @@ export function getOpenStatus(location, now = londonNow()) {
  *  With orderAhead, a day with no slots left offers the next open day's instead, as '+1 07:15' (see slotLabel).
  *  aheadDays (n) also lists the next n open days after today; cutoff ('14:00') closes tomorrow's slots after that time.
  *  noticeDays (n) skips today and the days before n: the first slot is n days ahead (a day later after cutoff).
- *  location.closedDates (['12-25', '2027-01-01']) are skipped whatever the weekly hours say. */
+ *  Dates a location is closed (closedDates, or outside openFrom / openUntil: see closedOn) are skipped. */
 export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow(), orderAhead = false, aheadDays = 0, cutoff = null, noticeDays = 0 } = {}) {
   const prep = location.prepMinutes?.[mode] || 20;
   const day = (hours, from, prefix = '') => {
@@ -138,10 +151,7 @@ export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow
     for (let m = first; m <= toMinutes(hours.close) - 10; m += slotMinutes) out.push(prefix + fromMinutes(m));
     return out;
   };
-  const closed = (n) => {
-    const iso = isoDate(new Date(Date.now() + n * DAY_MS));
-    return (location.closedDates || []).some((d) => d === iso || d === iso.slice(5));
-  };
+  const closed = (n) => closedOn(location, isoIn(n));
   const slots = noticeDays || closed(0) ? [] : day(hoursFor(location, now.day), now.minutes + prep);
   if (!aheadDays && !noticeDays && (slots.length || !orderAhead)) return slots;
   const pastCutoff = cutoff && now.minutes >= toMinutes(cutoff);

@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus eight master templates, ready for review:
+**Status:** Phase 1 foundation plus nine master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -12,6 +12,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS083 The Social**: gastropub, book a table by room on a drawn floor plan, what's on with tickets, cask ale list and private hire with a live estimate
 - **FOS094 Urban Kitchen**: delivery-only dark kitchen, postcode first, delivery zones with their own fee, minimum and time, and a weekly limited drop
 - **FOS097 The Occasion**: wedding and event caterer, a quote builder that sets your menu on a printed-style menu card with a live per-head estimate, a date check against three event teams, and an online shop for platters with two days' notice
+- **FOS093 The Rolling Kitchen**: taco truck, a weekly route of five stops with "where's the truck today?" on every page, order ahead for any stop on the route, events with tickets, and truck hire with a live price
 
 ## Run it
 
@@ -62,6 +63,10 @@ templates/
     config.json        quotes plus a shop (collection and local delivery, 2 days' notice, noon cut-off), catering header/footer
     data/              menu.json (18 shop products), menus.json (52 event dishes in 6 sections, by season), media.json (27 photos),
                        locations.json (one kitchen, closed bank holidays), content.json (packages, booking rules, venues, tastings)
+  FOS093-the-rolling-kitchen/
+    config.json        collection only, order ahead up to 4 days for the truck's stops, truck header/footer
+    data/              menu.json (19 dishes), media.json (20 photos), locations.json (five stops, one with a winter season,
+                       a Christmas break), content.json (events, truck hire packages and pricing, the summer route)
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -178,6 +183,17 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Shop: grazing boards, platters, canapé boxes and afternoon teas on the shared ordering module, for collection from the kitchen or delivery around Bath. Orders need two days' notice (three after noon), there's no ASAP option, and the kitchen is closed over Christmas. Discount code CELEBRATE10. The order tracker waits at "On the prep sheet" until the day (demo: "Skip to the day").
 - Contact: topics for an event, a tasting evening (choose an evening and places), a shop order or anything else; upcoming tasting evenings with places left.
 
+## The Rolling Kitchen (FOS093)
+
+13 pages: home, menu, order ahead, checkout, order confirmation and tracking, find us, events and hire, about, contact, allergens, privacy, terms and 404. Food truck layout family: its own header (a "where's the truck" pill that says where the truck is now or next, on every page) and footer (the next seven days of the route). The business is a fictional taco truck in Bristol: a 1968 van called Maggie and a prep kitchen in Bedminster.
+
+- The route: each stop is a FoodOS location with its own hours, so one set of data drives the header pill, the home page's "Today" ticket (where, hours, open now or not, next stop, order ahead), the seven-day route strip, the two-week table on find us and the footer. Mondays are prep days.
+- Seasons and breaks: a location can have `openFrom` and `openUntil` (the Saturday and Sunday winter market runs 21 November to 20 December) and `closedDates` (the truck is off from 21 December to 4 January). Opening status and pick-up slots skip those days and say when the next opening is, up to three weeks ahead.
+- Order ahead: collection only, from any stop up to four days ahead, in 10-minute slots. The order page starts on the stop the truck is at today, or its next stop, and each stop says which day it's on. The confirmation is a marigold number slip ("say it at the hatch"), the tracker holds until the pick-up day (demo: "Skip to pick-up day"), and a card shows the stop's photo, address and how to spot the truck. Discount code HATCH10.
+- Find us: right now, the next two weeks day by day, a card per stop (photo, hours, season, how to find the truck, directions, order ahead), the summer route, and "follow the truck" (route alerts by email or text for the stops you choose).
+- Events: markets, night markets, a ticketed pairing night (places left, book through the contact form, filled in from the link) and summer festivals, filtered by type.
+- Truck hire: three packages per guest, then a form with a live price: food for the guests, a top-up to the minimum spend (higher for Friday and Saturday from May to September), travel past the first 15 miles, a price per guest and a 25% deposit. Checks: two weeks' notice, up to two years ahead, already-booked dates, 40 to 250 guests.
+
 ## Images
 
 Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
@@ -193,6 +209,8 @@ The Social: 28 free-licence Unsplash photographs (venue, drinks, events and 11 d
 Urban Kitchen: 42 free-licence Unsplash photographs (29 dishes, kitchens, riders and pop-ups; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 5.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`. There is no drawn artwork: an earlier SVG hex map was replaced with photographs.
 
 The Occasion: 45 free-licence Unsplash photographs (27 venue, table, food and kitchen shots plus 18 shop products; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 7.9 MB in all). Photos with visible brand names or wording were left out. Credits and original ids are in `data/menu.json` and `data/media.json`.
+
+The Rolling Kitchen: 39 free-licence Unsplash photographs (19 dishes plus the truck, stops, events and prep kitchen; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 7.3 MB in all). Trucks and stalls with business names or signs were left out. Credits and original ids are in `data/menu.json` and `data/media.json`.
 
 The Signature: 16 free-licence Unsplash photographs (Unsplash licence, commercial use allowed), self-hosted in `assets/images/photos/` as WebP at 480, 800, 1200 and 1600px wide, plus 2200px for full-width headers (about 11 MB in all; browsers fetch only the size they need). `data/media.json` keeps each photo's alt text, credit link and original Unsplash id. Replacing a photo means dropping in a new `<id>-<width>.webp` set.
 

@@ -1,0 +1,412 @@
+{
+ "note": "Photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/photos/<id>-<width>.webp. Captions are sample copy.",
+ "media": [
+  {
+   "id": "maggie",
+   "src": "assets/images/photos/maggie",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A pale blue vintage van, hatch closed, parked by a white fence on a quiet road",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/9PjF9OSjj7w",
+   "unsplashId": "photo-1732983931947-9496499c9b6f",
+   "caption": "Maggie, parked up on a Monday",
+   "tags": [
+    "Truck"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "maggie-dusk",
+   "src": "assets/images/photos/maggie-dusk",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "The same pale blue van at golden hour beside a white picket fence",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/k6edzSCl5ZA",
+   "unsplashId": "photo-1732984359615-8c4a3cc56075",
+   "caption": "Last light at the Fieldhouse",
+   "tags": [
+    "Truck"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "hatch-tacos",
+   "src": "assets/images/photos/hatch-tacos",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A gloved cook filling a box of tacos with guacamole inside the truck",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/-LPLSgTPlcI",
+   "unsplashId": "photo-1768716812676-d54e17e370ce",
+   "caption": "Three birria, guac on top, going out of the hatch",
+   "tags": [
+    "Truck",
+    "Kitchen"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "market-truck",
+   "src": "assets/images/photos/market-truck",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A food truck painted with flowers serving customers on wet cobbles",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/t8Arlmh7UNE",
+   "unsplashId": "photo-1759503615129-54445a7b2f6a",
+   "caption": "Tuesday lunch: the rain never stops the queue",
+   "tags": [
+    "Stops"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "winter-market",
+   "src": "assets/images/photos/winter-market",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "People queueing at wooden stalls under fairy lights at a winter market",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/d0sB-mg46Cw",
+   "unsplashId": "photo-1765044203136-fa42c59771ff",
+   "caption": "Queen Square winter market",
+   "tags": [
+    "Stops",
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "winter-walk",
+   "src": "assets/images/photos/winter-walk",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Shoppers walking between striped stalls at a Christmas market",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/gPTh6o0xXTQ",
+   "unsplashId": "photo-1733816042364-4422d1aacad5",
+   "caption": "Weekends until 20 December",
+   "tags": [
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "square-lights",
+   "src": "assets/images/photos/square-lights",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "String lights criss-crossing a square at night",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/FLJ0RbKAeSg",
+   "unsplashId": "photo-1770120971749-ad87d832e319",
+   "caption": "Friday nights at the Coachworks",
+   "tags": [
+    "Stops",
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "brewery-garden",
+   "src": "assets/images/photos/brewery-garden",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "String lights over a garden beside a wooden building",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/Q7S2_chkLCo",
+   "unsplashId": "photo-1788290486921-99c08d465e13",
+   "caption": "The Fieldhouse Brewery yard, Thursdays",
+   "tags": [
+    "Stops",
+    "Events"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "festival-field",
+   "src": "assets/images/photos/festival-field",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "People picnicking on a festival field under an orange canopy",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/Hv3mJHwLyvQ",
+   "unsplashId": "photo-1785404565756-1ac780594785",
+   "caption": "Festival season starts in May",
+   "tags": [
+    "Events",
+    "Hire"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "plancha",
+   "src": "assets/images/photos/plancha",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Flames jumping off a flat-top grill as meat cooks",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/oowdwbsj1Lc",
+   "unsplashId": "photo-1789243596878-489b9420c010",
+   "caption": "The plancha at full tilt",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "tortillas",
+   "src": "assets/images/photos/tortillas",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A cook turning fresh tortillas on a hot griddle",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/V4mmnkRYBcw",
+   "unsplashId": "photo-1763951719324-d1ff7eff0f7b",
+   "caption": "Tortillas pressed every morning",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "chillies",
+   "src": "assets/images/photos/chillies",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A heap of red and orange habanero chillies",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/dSbA_96N-SY",
+   "unsplashId": "photo-1788182149209-c56d0c440a37",
+   "caption": "Habaneros for the hot salsa",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "avocados",
+   "src": "assets/images/photos/avocados",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A large pile of ripe avocados",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/HKadFLiM-eo",
+   "unsplashId": "photo-1783553642721-8bc694bb58a6",
+   "caption": "Forty avocados on a market day",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "salsa",
+   "src": "assets/images/photos/salsa",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A jar of red salsa next to fresh tomatoes",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/FzB_512zvP0",
+   "unsplashId": "photo-1472476443507-c7a5948772fc",
+   "caption": "Salsa roja, made in batches of ten litres",
+   "tags": [
+    "Kitchen"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "lime-squeeze",
+   "src": "assets/images/photos/lime-squeeze",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Lime being squeezed over a paper boat of tacos",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/uQx8wPEs8II",
+   "unsplashId": "photo-1640983743761-4f0e0204bc58",
+   "caption": "Lime on everything",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "taco-in-hand",
+   "src": "assets/images/photos/taco-in-hand",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A hand holding a street taco filled with meat and onion",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/zx03pleVJhY",
+   "unsplashId": "photo-1768716697811-75b2ce9c5b54",
+   "caption": "The lean-forward first bite",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "taco-box-hands",
+   "src": "assets/images/photos/taco-box-hands",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Hands lifting tacos out of a takeaway box",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/P720DctQK9I",
+   "unsplashId": "photo-1768716697797-35dffd4b27f7",
+   "caption": "Lunch on a bench at Temple Quay",
+   "tags": [
+    "Food",
+    "Stops"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "taco-making",
+   "src": "assets/images/photos/taco-making",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A cook spooning salsa onto a taco from bowls of toppings",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/naZA08I3Bpk",
+   "unsplashId": "photo-1776715139722-26b9f0b23b3f",
+   "caption": "Building tacos at a private party",
+   "tags": [
+    "Hire",
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "burrito-bite",
+   "src": "assets/images/photos/burrito-bite",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "A woman taking a big bite of a burrito against an orange wall",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/i9pHTYP2VuA",
+   "unsplashId": "photo-1786048273255-beab76cfb7eb",
+   "caption": "The big burrito, two-handed",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  },
+  {
+   "id": "aguas",
+   "src": "assets/images/photos/aguas",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 900,
+   "alt": "Four bright drinks seen from above on a wooden table",
+   "credit": "Unsplash",
+   "creditUrl": "https://unsplash.com/photos/1jrNzT68M6A",
+   "unsplashId": "photo-1766391237554-6d7042d7fbc8",
+   "caption": "Aguas frescas, made fresh each morning",
+   "tags": [
+    "Food"
+   ],
+   "shape": "land"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "templateId": "FOS093",
+  "templateName": "The Rolling Kitchen",
+  "category": "Food truck",
+  "layoutFamily": "food-truck",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Rolling Kitchen",
+    "tagline": "Tacos from a 1968 van called Maggie. Find us, order ahead, skip the queue.",
+    "description": "A taco truck on the road around Bristol: weekday lunches, a brewery yard, a Friday night market and the winter market. Order ahead for any stop and collect at the hatch.",
+    "cuisine": "Mexican street food",
+    "logo": "assets/images/mark.svg",
+    "telephone": "07700 900461",
+    "telephoneHref": "+447700900461",
+    "email": "hola@rollingkitchen.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "tiktok": "#"
+    }
+  },
+  "theme": {
+    "primaryColor": "#1A2238",
+    "secondaryColor": "#C21E5B",
+    "accentColor": "#FFC145",
+    "backgroundColor": "#DCE9EF",
+    "headingFont": "Bungee",
+    "bodyFont": "Rethink Sans",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Bungee&family=DM+Mono:wght@400;500&family=Rethink+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap",
+    "buttonRadius": "999px",
+    "cardRadius": "18px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": false,
+    "reservations": false,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": true,
+    "events": true,
+    "hire": true
+  },
+  "ordering": {
+    "deliveryFee": 0,
+    "freeDeliveryOver": 0,
+    "minimumDeliveryOrder": 0,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0],
+    "prepMinutes": { "collection": 10 },
+    "slotMinutes": 10,
+    "orderAhead": true,
+    "aheadDays": 4,
+    "demoDiscountCodes": { "HATCH10": { "type": "percent", "value": 10, "label": "10% off your order" } },
+    "emptyBasketText": "Pick some tacos. We start cooking ten minutes before your pick-up time.",
+    "tracking": {
+      "holdAhead": true,
+      "received": { "title": "On the rail", "body": "Your ticket is clipped to the rail above the plancha." },
+      "accepted": { "title": "Ticket up", "body": "We've got your order and your pick-up time." },
+      "preparing": { "title": "On the plancha", "body": "Tortillas warming, fillings crisping. About ten minutes." },
+      "ready": { "title": "At the hatch", "body": "Come to the side of the queue and say your number. We'll shout it too." },
+      "sampleOrder": {
+        "firstName": "Sam",
+        "locationName": "Temple Quay, Bristol",
+        "locationId": "temple-quay",
+        "time": "asap",
+        "lines": [
+          { "name": "Beef birria tacos", "qty": 1, "unitPrice": 9.5, "modifiers": [{ "name": "Salsa roja (medium)" }], "productId": "birria-tacos" },
+          { "name": "Elote", "qty": 1, "unitPrice": 4.5, "modifiers": [], "productId": "elote" },
+          { "name": "Lime & mint soda", "qty": 1, "unitPrice": 3, "modifiers": [], "productId": "lime-soda" }
+        ],
+        "totals": { "subtotal": 17, "total": 17 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "truck-photo-today-ticket",
+    "menuStyle": "photo-favourites",
+    "headerStyle": "header-truck",
+    "footerStyle": "footer-truck",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Menu", "href": "menu.html" },
+    { "id": "locations", "label": "Find us", "href": "locations.html" },
+    { "id": "events", "label": "Events & hire", "href": "events.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order ahead", "href": "order.html" },
+  "secondaryCta": { "label": "Find us", "href": "locations.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "locations", "label": "Find us", "href": "locations.html", "icon": "pin" },
+    { "id": "events", "label": "Events", "href": "events.html", "icon": "calendar" }
+  ],
+  "sharedCss": ["ordering", "media"],
+  "seo": {
+    "titleSuffix": "The Rolling Kitchen | Taco truck, Bristol",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

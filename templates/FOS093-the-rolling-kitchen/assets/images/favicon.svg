@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Rolling Kitchen">
+  <circle cx="32" cy="32" r="32" fill="#1A2238"/>
+  <path d="M12 38a20 20 0 0 1 40 0z" fill="#FFC145"/>
+  <path d="M17 36c3-6 7-9 15-9s12 3 15 9" fill="none" stroke="#C21E5B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M22 31l2-4M32 27v-4M42 31l-2-4" stroke="#0D706D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="21" cy="45" r="5" fill="#fff"/><circle cx="21" cy="45" r="2" fill="#1A2238"/>
+  <circle cx="43" cy="45" r="5" fill="#fff"/><circle cx="43" cy="45" r="2" fill="#1A2238"/>
+</svg>

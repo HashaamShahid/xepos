@@ -1,0 +1,266 @@
+{
+ "sample": true,
+ "note": "Fictional stops for one food truck. Each stop is a location with its own hours; the winter market has a season (openFrom / openUntil). closedDates is the winter break.",
+ "locations": [
+  {
+   "city": "Bristol",
+   "telephone": "07700 900461",
+   "telephoneHref": "+447700900461",
+   "collection": true,
+   "delivery": false,
+   "prepMinutes": {
+    "collection": 10
+   },
+   "closedDates": [
+    "12-21",
+    "12-22",
+    "12-23",
+    "12-24",
+    "12-25",
+    "12-26",
+    "12-27",
+    "12-28",
+    "12-29",
+    "12-30",
+    "12-31",
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04"
+   ],
+   "id": "temple-quay",
+   "name": "Temple Quay",
+   "kind": "Lunch",
+   "short": "Temple Quay",
+   "area": "By the footbridge, Temple Quay",
+   "address": [
+    "Temple Quay, by the footbridge",
+    "Bristol",
+    "BS1 6DZ"
+   ],
+   "photo": "taco-box-hands",
+   "note": "Office lunch. We park on the paving by the footbridge and the queue goes along the railings.",
+   "look": "Look for the blue van with the hatch up and a line of lanyards.",
+   "hours": [
+    {
+     "days": "Tue",
+     "dayIndexes": [
+      2
+     ],
+     "open": "11:30",
+     "close": "14:00"
+    }
+   ]
+  },
+  {
+   "city": "Bristol",
+   "telephone": "07700 900461",
+   "telephoneHref": "+447700900461",
+   "collection": true,
+   "delivery": false,
+   "prepMinutes": {
+    "collection": 10
+   },
+   "closedDates": [
+    "12-21",
+    "12-22",
+    "12-23",
+    "12-24",
+    "12-25",
+    "12-26",
+    "12-27",
+    "12-28",
+    "12-29",
+    "12-30",
+    "12-31",
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04"
+   ],
+   "id": "princes-wharf",
+   "name": "Prince's Wharf",
+   "kind": "Lunch",
+   "short": "Harbourside",
+   "area": "Prince's Wharf, Harbourside",
+   "address": [
+    "Prince's Wharf, Harbourside",
+    "Bristol",
+    "BS1 4RN"
+   ],
+   "photo": "market-truck",
+   "note": "Wednesday lunch on the quay, between the cranes and the water. Benches if it's dry.",
+   "look": "We're on the cobbles at the far end, nearest the cranes.",
+   "hours": [
+    {
+     "days": "Wed",
+     "dayIndexes": [
+      3
+     ],
+     "open": "11:30",
+     "close": "14:00"
+    }
+   ]
+  },
+  {
+   "city": "Bristol",
+   "telephone": "07700 900461",
+   "telephoneHref": "+447700900461",
+   "collection": true,
+   "delivery": false,
+   "prepMinutes": {
+    "collection": 10
+   },
+   "closedDates": [
+    "12-21",
+    "12-22",
+    "12-23",
+    "12-24",
+    "12-25",
+    "12-26",
+    "12-27",
+    "12-28",
+    "12-29",
+    "12-30",
+    "12-31",
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04"
+   ],
+   "id": "fieldhouse",
+   "name": "Fieldhouse Brewery",
+   "kind": "Evening",
+   "short": "Fieldhouse",
+   "area": "The yard at Fieldhouse Brewery, Bedminster",
+   "address": [
+    "Unit 4, Mill Lane",
+    "Bedminster, Bristol",
+    "BS3 4LP"
+   ],
+   "photo": "brewery-garden",
+   "note": "Thursday nights in the brewery yard. Buy a pint at the bar, bring it to the hatch.",
+   "look": "Through the gate and round the back, under the lights.",
+   "hours": [
+    {
+     "days": "Thu",
+     "dayIndexes": [
+      4
+     ],
+     "open": "17:00",
+     "close": "21:00"
+    }
+   ]
+  },
+  {
+   "city": "Bristol",
+   "telephone": "07700 900461",
+   "telephoneHref": "+447700900461",
+   "collection": true,
+   "delivery": false,
+   "prepMinutes": {
+    "collection": 10
+   },
+   "closedDates": [
+    "12-21",
+    "12-22",
+    "12-23",
+    "12-24",
+    "12-25",
+    "12-26",
+    "12-27",
+    "12-28",
+    "12-29",
+    "12-30",
+    "12-31",
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04"
+   ],
+   "id": "coachworks",
+   "name": "The Coachworks",
+   "kind": "Night market",
+   "short": "Coachworks",
+   "area": "Coachworks Yard night market, Easton",
+   "address": [
+    "Coachworks Yard, Easton Road",
+    "Easton, Bristol",
+    "BS5 0DZ"
+   ],
+   "photo": "square-lights",
+   "note": "Friday night market with twelve traders, a DJ and heaters. Our longest night of the week.",
+   "look": "Second pitch on the left as you come in, next to the cider bar.",
+   "hours": [
+    {
+     "days": "Fri",
+     "dayIndexes": [
+      5
+     ],
+     "open": "17:00",
+     "close": "22:00"
+    }
+   ]
+  },
+  {
+   "city": "Bristol",
+   "telephone": "07700 900461",
+   "telephoneHref": "+447700900461",
+   "collection": true,
+   "delivery": false,
+   "prepMinutes": {
+    "collection": 10
+   },
+   "closedDates": [
+    "12-21",
+    "12-22",
+    "12-23",
+    "12-24",
+    "12-25",
+    "12-26",
+    "12-27",
+    "12-28",
+    "12-29",
+    "12-30",
+    "12-31",
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04"
+   ],
+   "id": "winter-market",
+   "name": "Queen Square winter market",
+   "kind": "Residency",
+   "short": "Queen Square",
+   "area": "Queen Square, city centre",
+   "address": [
+    "Queen Square",
+    "Bristol",
+    "BS1 4LH"
+   ],
+   "photo": "winter-market",
+   "openFrom": "2026-11-21",
+   "openUntil": "2026-12-20",
+   "note": "Every weekend from 21 November to 20 December, among the wooden chalets. Our birria quesadilla is the winter special.",
+   "look": "North-east corner, opposite the carousel.",
+   "hours": [
+    {
+     "days": "Sat",
+     "dayIndexes": [
+      6
+     ],
+     "open": "11:00",
+     "close": "20:00"
+    },
+    {
+     "days": "Sun",
+     "dayIndexes": [
+      0
+     ],
+     "open": "11:00",
+     "close": "18:00"
+    }
+   ]
+  }
+ ]
+}

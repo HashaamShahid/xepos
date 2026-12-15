@@ -1,0 +1,68 @@
+<!--page {"id":"contact","title":"Contact","description":"Get in touch with The Rolling Kitchen taco truck: suggest a stop, book event tickets, press and general questions. Answers to common questions about ordering ahead.","active":"contact"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Say hola</h1>
+    <p class="lede">The quickest way to reach us when we're trading is a text to the truck. For anything else, use the form and we'll reply within two working days.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap contact__grid">
+    <div class="formcard">
+      <form class="form-grid" data-contact-form novalidate>
+        <div class="error-summary" data-error-summary tabindex="-1" role="alert" hidden></div>
+        <fieldset class="field">
+          <legend class="label">What's it about?</legend>
+          <div class="topics" data-topics>
+            <label class="topic"><input type="radio" name="topic" value="general" checked><span>A question</span></label>
+            <label class="topic"><input type="radio" name="topic" value="stop"><span>Suggest a stop</span></label>
+            <label class="topic"><input type="radio" name="topic" value="tickets"><span>Event tickets</span></label>
+            <label class="topic"><input type="radio" name="topic" value="order"><span>An order</span></label>
+          </div>
+        </fieldset>
+        <div class="form-grid" data-topic-panel="stop" hidden>
+          <label class="field"><span>Where should we park? <em aria-hidden="true">*</em></span><input class="input" id="c-where" name="where" placeholder="e.g. the business park off Avon Street" data-rules="required" data-msg-required="Tell us where you'd like the truck."><small class="field__hint">Offices with 200 or more people, breweries and markets work best.</small></label>
+        </div>
+        <div class="form-grid form-grid--2" data-topic-panel="tickets" hidden>
+          <label class="field"><span>Event</span><select class="select" id="c-event" name="event" data-ticket-events></select></label>
+          <label class="field"><span>Tickets</span><select class="select" id="c-qty" name="qty"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+          <p class="span-2 small muted" data-ticket-note></p>
+        </div>
+        <div class="form-grid" data-topic-panel="order" hidden>
+          <label class="field"><span>Order number</span><input class="input" id="c-ref" name="ref" placeholder="e.g. 1042" inputmode="numeric"></label>
+        </div>
+        <div class="form-grid form-grid--2">
+          <label class="field"><span>Name <em aria-hidden="true">*</em></span><input class="input" id="c-name" name="name" autocomplete="name" required data-rules="required name"></label>
+          <label class="field"><span>Email <em aria-hidden="true">*</em></span><input class="input" id="c-email" name="email" type="email" autocomplete="email" required data-rules="required email"></label>
+          <label class="field span-2"><span>Message <em aria-hidden="true">*</em></span><textarea class="textarea" id="c-msg" name="message" rows="5" maxlength="1000" required data-rules="required" data-msg-required="Write a message."></textarea><small class="field__hint" data-count-for="message"></small></label>
+          <label class="check field span-2"><input type="checkbox" id="c-consent" name="consent" required data-rules="required" data-msg-required="Tick the box so we can reply."><span>Use my details to reply to this message. See the <a href="privacy.html">privacy policy</a>. <em aria-hidden="true">*</em></span></label>
+        </div>
+        <button class="btn btn--primary" type="submit">Send message</button>
+      </form>
+      <div class="formdone" data-success tabindex="-1" hidden></div>
+    </div>
+    <aside class="contact__side">
+      <div class="cblock">
+        <h2 class="cblock__title">Text the truck</h2>
+        <p class="contact__big"><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a></p>
+        <p class="small muted">Answered while we're trading. Texts are best: we can't always pick up mid-rush.</p>
+        <p data-contact-now></p>
+      </div>
+      <div class="cblock">
+        <h2 class="cblock__title">Email</h2>
+        <p><a class="link" href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+        <h2 class="cblock__title contact__h2">The unit</h2>
+        <address>Unit 4, Mill Lane<br>Bedminster, Bristol BS3 4LP</address>
+        <p class="small muted">Our prep kitchen, not a shop. Come to the truck instead.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--tight faq" aria-labelledby="faq-h">
+  <div class="wrap faq__in">
+    <h2 id="faq-h">Questions we get at the hatch</h2>
+    <div class="faq__list" data-faqs></div>
+  </div>
+</section>

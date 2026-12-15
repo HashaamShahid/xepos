@@ -1,0 +1,75 @@
+<!--page {"id":"events","title":"Events & hire","description":"Markets, night markets, ticketed nights and 2027 festivals with The Rolling Kitchen taco truck. Book the truck for weddings, parties and office lunches with a live price.","active":"events"} -->
+<section class="phead phead--photo">
+  <div class="phead__ph">[[img festival-field sizes="100vw" eager]]</div>
+  <div class="wrap phead__in">
+    <p class="eyebrow eyebrow--light">Events &amp; hire</p>
+    <h1>Markets, nights and festivals</h1>
+    <p class="lede">Where to find us beyond the weekly route, and how to have Maggie at your own party.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="ev-h">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="eyebrow">Coming up</p><h2 id="ev-h">Events</h2></div>
+      <div class="chips" role="group" aria-label="Show events" data-ev-filter>
+        <button type="button" class="chip" aria-pressed="true" data-type="all">All</button>
+        <button type="button" class="chip" aria-pressed="false" data-type="market">Markets</button>
+        <button type="button" class="chip" aria-pressed="false" data-type="ticketed">Tickets</button>
+        <button type="button" class="chip" aria-pressed="false" data-type="festival">Festivals</button>
+      </div>
+    </div>
+    <p class="sr-only" aria-live="polite" data-ev-live></p>
+    <ol class="evlist" data-events></ol>
+    <p class="small muted">Events, dates and prices are sample content for this demo.</p>
+  </div>
+</section>
+
+<section class="section hire" id="hire" aria-labelledby="hire-h">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="eyebrow">Book the truck</p><h2 id="hire-h">Maggie at your party</h2></div>
+      <p class="muted sechead__link">40 to 250 guests · Bristol, Bath and Somerset</p>
+    </div>
+    <div class="hirepk" data-hire-packages></div>
+
+    <div class="hireform">
+      <form class="hireform__form" data-hire-form novalidate>
+        <div class="error-summary" data-error-summary tabindex="-1" role="alert" hidden></div>
+        <fieldset class="hstep">
+          <legend class="hstep__title">The event</legend>
+          <div class="form-grid form-grid--2">
+            <label class="field"><span>What's the occasion?</span><select class="select" id="h-occasion" name="occasion" data-occasions></select></label>
+            <label class="field"><span>Date <em aria-hidden="true">*</em></span><input class="input" id="h-date" name="date" type="date" required data-rules="required hireDate" aria-describedby="h-date-note"><small class="field__hint" id="h-date-note" data-date-note aria-live="polite">We'll tell you straight away if it's free.</small></label>
+            <label class="field"><span>Guests <em aria-hidden="true">*</em></span><input class="input" id="h-guests" name="guests" type="number" inputmode="numeric" min="40" max="250" value="80" required data-rules="required guests"><small class="field__hint">From 40 to 250.</small></label>
+            <label class="field"><span>How far from Bristol?</span><select class="select" id="h-miles" name="miles">
+              <option value="10">Within 15 miles</option><option value="25">About 25 miles</option><option value="40">About 40 miles</option><option value="60">About 60 miles</option>
+            </select><small class="field__hint">The first 15 miles are free.</small></label>
+            <label class="field span-2"><span>Venue or town <small class="muted">(optional)</small></span><input class="input" id="h-venue" name="venue" placeholder="e.g. a barn near Chew Magna"></label>
+          </div>
+        </fieldset>
+        <fieldset class="hstep">
+          <legend class="hstep__title">The food</legend>
+          <div class="pkopts" data-hire-options></div>
+        </fieldset>
+        <fieldset class="hstep">
+          <legend class="hstep__title">You</legend>
+          <div class="form-grid form-grid--2">
+            <label class="field span-2"><span>Name <em aria-hidden="true">*</em></span><input class="input" id="h-name" name="name" autocomplete="name" required data-rules="required name"></label>
+            <label class="field"><span>Email <em aria-hidden="true">*</em></span><input class="input" id="h-email" name="email" type="email" autocomplete="email" required data-rules="required email"></label>
+            <label class="field"><span>Phone <small class="muted">(optional)</small></span><input class="input" id="h-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" data-rules="phone"></label>
+            <label class="field span-2"><span>Anything we should know? <small class="muted">(optional)</small></span><textarea class="textarea" id="h-notes" name="notes" rows="3" maxlength="600" placeholder="Timings, dietary needs, whether there's a power supply…"></textarea></label>
+            <label class="check field span-2"><input type="checkbox" id="h-consent" name="consent" required data-rules="required" data-msg-required="Tick the box so we can reply to your enquiry."><span>Use my details to reply to this enquiry. See the <a href="privacy.html">privacy policy</a>. <em aria-hidden="true">*</em></span></label>
+          </div>
+        </fieldset>
+        <button class="btn btn--primary btn--lg" type="submit">Send my enquiry</button>
+      </form>
+      <aside class="quote" aria-labelledby="quote-h">
+        <div class="quote__in" data-quote>
+          <h3 class="quote__title" id="quote-h">Your price</h3>
+        </div>
+      </aside>
+    </div>
+    <div class="formdone formdone--big" data-hire-done tabindex="-1" hidden></div>
+  </div>
+</section>

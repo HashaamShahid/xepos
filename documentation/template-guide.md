@@ -108,3 +108,14 @@ The Occasion uses `header-catering` (brand with a small strapline, nav, shop bas
 - `ordering.tracking.holdAhead: true`: an order for another day stops at "accepted" until that day. A `[data-demo="day"]` button on the confirmation page skips ahead for the demo. `tracking.sampleOrder.time` sets the sample order's slot (for example `"+2 11:00"`).
 - The checkout's tip box (`[data-tip-box]`, `[data-tips]`) is optional: leave it out where there's no rider to tip.
 - Event menus live in `data/menus.json` (`getMenus()`): sections of dishes with `diet` codes (v, vg, gf), `allergens`, `season` (ss, aw or all), `serve` (plated, sharing, table or both), and an optional `supplement` or per-guest `price`. Packages, booking rules (teams per day, notice, price bands, extras), venues and tastings are in `content.json`; the template's `estimate()` turns a quote into itemised lines.
+
+## Food truck family
+
+The Rolling Kitchen uses `header-truck` (brand with a strapline, nav, a `[data-stop-pill]` link the template fills with where the truck is now or next, basket) and `footer-truck` (a "where's the truck this week?" strip filled into `[data-footer-route]`, plus the prep kitchen's address). It runs collection only (`features.delivery: false`), with `orderAhead`, `aheadDays: 4` and `tracking.holdAhead`.
+
+- Each stop on the route is a location with its own weekly `hours`. A stop that trades only part of the year has `openFrom` and `openUntil` (full ISO dates); `closedDates` covers breaks. `closedOn(location, iso)` in `demo-data-service.js` answers "is this stop shut on this date?" for all three.
+- `getOpenStatus` and `getTimeSlots` skip those days. When a location is shut for a while, the status looks up to three weeks ahead and names the date ("Closed · opens Tue 5 Jan at 11:30") instead of a weekday.
+- Extra stop fields the template reads: `kind` (Lunch, Evening, Night market, Residency), `short` (a name that fits the header pill), `area`, `photo` (a `media.json` id), `note` and `look` (how to spot the truck, shown at checkout and on the confirmation).
+- The template's `stopOn(iso)` finds the stop on any date, so the header, home page, find us table and footer all come from the same location data. Days with no stop say "Prep day" or the break's name from `content.json → truck.offDays`.
+- Events (`content.json → events`) carry `from`/`to`, `type` (market, special, ticketed, festival, break), `order` (a stop id for the "Order ahead" link) and, for ticketed nights, `capacity` and `left`. Ticket requests go through the contact form with `?topic=tickets&event=<id>`.
+- Truck hire (`content.json → hire`): per-guest packages, `minimumSpend` (`peak` for Friday and Saturday from May to September, `standard` otherwise), `freeMiles` and `perMile` (charged there and back), `deposit`, `minGuests`/`maxGuests` and `booked` dates. The form adds two custom rules to `RULES`: `hireDate` (two weeks' notice, two years ahead, not booked) and `guests`.
