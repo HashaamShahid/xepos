@@ -10,7 +10,7 @@ import { initCheckout } from '../../../../shared/js/checkout.js';
 import { initTracking } from '../../../../shared/js/tracking.js';
 import { initForm, RULES } from '../../../../shared/js/forms.js';
 import { initOfferBar } from '../../../../shared/js/offer-bar.js';
-import { renderMedia, zoneIndex, hexMapSvg, selectHex, legendHtml } from './art.js';
+import { renderMedia, zoneIndex } from './art.js';
 
 const page = document.body.dataset.page;
 const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>';
@@ -139,35 +139,12 @@ function paintFooterHours() {
   el.innerHTML = S.locations.map((l) => `<div><dt>${esc(l.name)}</dt><dd>${l.hours.map((h) => `${esc(h.days)} ${esc(h.open)}–${esc(h.close)}`).join('<br>')}</dd></div>`).join('');
 }
 
-/** Draws a map into [data-hexmap], lights up the current district and returns a select(pc) function. */
-function mountMap(root, { title, onHex } = {}) {
-  const box = $('[data-hexmap]', root);
-  if (!box) return () => {};
-  const map = S.content.areaMap;
-  box.innerHTML = hexMapSvg(map, S.zones, { title });
-  const legend = $('[data-hexmap-legend]', root);
-  if (legend) legend.innerHTML = legendHtml(S.locations, { money: moneyShort });
-  const select = (pc, kitchenId, animate = true) => {
-    const k = S.locations.find((l) => l.id === kitchenId);
-    selectHex(box, map, pc, k?.district, { animate });
-  };
-  if (onHex) {
-    box.addEventListener('click', (e) => { const g = e.target.closest('.hx'); if (g) onHex(g.dataset.pc); });
-  }
-  const c = Basket.getContext();
-  const pc = c.postcode && Data.normaliseDistrict(c.postcode)?.outward;
-  if (pc) select(pc, c.locationId, false);
-  return select;
-}
-
-/** Postcode form + map pairing (hero and delivery map page). */
-function wireAreaForm(form, out, select, { cta = '' } = {}) {
+/** Postcode form with its result (hero and the where-we-deliver page). */
+function wireAreaForm(form, out, { cta = '' } = {}) {
   const run = async (value) => {
     const res = await checkArea(value);
     out.innerHTML = resultHtml(res, { cta: res.ok ? cta : '' });
     form.querySelector('.pcheck__row')?.classList.toggle('is-invalid', !res.ok);
-    if (res.ok) select(res.district, res.location.id);
-    else select(res.district || null, null);
     return res;
   };
   form.addEventListener('submit', (e) => { e.preventDefault(); run(form.postcode.value); });
@@ -276,9 +253,7 @@ const heat = (p) => (p.spicy ? `<span class="heat" role="img" aria-label="Spice 
 const PAGES = {
   async home({ menu, content }) {
     // Hero: postcode → map → menu
-    const hero = $('.uhero');
-    const select = mountMap(hero, { title: 'Delivery map of Birmingham postcode districts, shaded by delivery time from our two kitchens. The Where we deliver page has the same information as a table.', onHex: (pc) => fill(pc) });
-    const fill = wireAreaForm($('[data-hero-postcode]'), $('[data-hero-result]'), select, { cta: '<a class="btn btn--primary btn--sm pres__go" href="#menu">See the menu <span aria-hidden="true">↓</span></a>' });
+    wireAreaForm($('[data-hero-postcode]'), $('[data-hero-result]'), { cta: '<a class="btn btn--primary btn--sm pres__go" href="#menu">See the menu <span aria-hidden="true">↓</span></a>' });
 
     // The whole menu, straight away
     const nav = $('[data-home-catnav]');
@@ -357,23 +332,16 @@ const PAGES = {
 
   async confirmation({ config }) {
     initTracking(document, { config });
-    // A small map of the ride: the kitchen that cooked it to the district it's going to.
+    // A photo of what's on its way: the first dish in the order.
     const ref = new URLSearchParams(location.search).get('ref');
-    const order = Data.getOrder(config.templateId, ref) || { ...config.ordering.tracking.sampleOrder, locationId: 'digbeth' };
-    const pc = order.postcode && Data.normaliseDistrict(order.postcode)?.outward;
+    const order = Data.getOrder(config.templateId, ref) || config.ordering.tracking.sampleOrder;
+    const dish = order.lines?.map((l) => S.menu.products.find((p) => p.id === l.productId || p.name === l.name)).find((p) => p?.photo);
     const ride = $('[data-ride]');
-    if (pc && ride) {
-      ride.innerHTML = `<div class="hexmap hexmap--mini" data-hexmap></div>`;
-      const select = mountMap(ride, { title: 'Route from the kitchen to you' });
-      select(pc, order.locationId);
-    }
+    if (dish && ride) ride.innerHTML = renderMedia(dish, null);
   },
 
   async locations({ locations }) {
-    const root = $('.areamap');
-    let fill;
-    const select = mountMap(root, { title: 'Delivery map of Birmingham postcode districts, shaded by delivery zone. The table below the map has the same information.', onHex: (pc) => fill(pc) });
-    fill = wireAreaForm($('[data-area-check]'), $('[data-area-result]'), select, { cta: '<a class="btn btn--primary btn--sm pres__go" href="order.html">Start my order</a>' });
+    wireAreaForm($('[data-area-check]'), $('[data-area-result]'), { cta: '<a class="btn btn--primary btn--sm pres__go" href="order.html">Start my order</a>' });
 
     $('[data-zone-rows]').innerHTML = locations[0].deliveryZones.map((z, i) => `<tr><th scope="row"><span class="legend__sw legend__sw--z${i + 1}" aria-hidden="true"></span>${esc(z.label)}</th><td>${eta(z)}</td><td>${money(z.fee)}</td><td>${moneyShort(z.minOrder)}</td></tr>`).join('');
     const num = (pc) => Number(pc.slice(1));

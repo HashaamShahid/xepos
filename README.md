@@ -10,7 +10,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS063 The Coffee Club**: coffee shop, order-ahead collection, rewards card and a drinks list by cup size
 - **FOS069 The Artisan**: artisan bakery, order by 2pm for the next morning, product pages, gift boxes and a celebration cake builder
 - **FOS083 The Social**: gastropub, book a table by room on a drawn floor plan, what's on with tickets, cask ale list and private hire with a live estimate
-- **FOS094 Urban Kitchen**: delivery-only dark kitchen, postcode first on a hex map of the city, delivery zones with their own fee, minimum and time, and a weekly limited drop
+- **FOS094 Urban Kitchen**: delivery-only dark kitchen, postcode first, delivery zones with their own fee, minimum and time, and a weekly limited drop
 - **FOS097 The Occasion**: wedding and event caterer, a quote builder that sets your menu on a printed-style menu card with a live per-head estimate, a date check against three event teams, and an online shop for platters with two days' notice
 
 ## Run it
@@ -57,7 +57,7 @@ templates/
   FOS094-urban-kitchen/
     config.json        delivery only (no collection), postcode district accepted, delivery header/footer
     data/              menu.json (29 dishes), media.json (13 photos), locations.json (two kitchens with three delivery zones each),
-                       content.json (weekly drops, recurring pop-ups, the hex map of postcode districts)
+                       content.json (weekly drops, recurring pop-ups, the postcode districts covered)
   FOS097-the-occasion/
     config.json        quotes plus a shop (collection and local delivery, 2 days' notice, noon cut-off), catering header/footer
     data/              menu.json (18 shop products), menus.json (52 event dishes in 6 sections, by season), media.json (27 photos),
@@ -160,12 +160,12 @@ Only the guest's first name and booking details are kept in localStorage, never 
 13 pages: home, menu, order online, checkout, order confirmation and tracking, where we deliver, drops and pop-ups, about, contact, allergens, privacy, terms and 404. Delivery layout family: its own header (a postcode button showing the area and delivery time on every page, basket, no account) and footer (each kitchen's hours). The business is a fictional dark kitchen with two delivery-only kitchens in Digbeth and Stirchley, Birmingham.
 
 - Postcode first: the home page opens on one question, "Where are we delivering?". A full postcode or just the district (B12) works. The answer names the kitchen, the zone, the delivery time, fee and minimum order, and the menu follows straight underneath with sticky section links and a checkout bar.
-- Hex map: Birmingham's postcode districts drawn as hexagons, shaded by zone from the nearest kitchen, with districts not yet covered shown dashed. Checking a postcode (or clicking a hex) lights the district and draws the rider's route from the kitchen. It appears on the home page, the where-we-deliver page (with the same data as tables for screen readers) and, small, on the order confirmation.
+- Photography first: the home hero is a collage of real food and kitchen photos (a table spread, the wok, a delivered bowl), the where-we-deliver page shows the riders, the arches and the pass, and the order confirmation shows a photo of the first dish ordered. The zones and every district are listed as tables.
 - Delivery zones: each kitchen has three zones with their own fee, minimum and time. If two kitchens cover a district, an open one is preferred, then the faster one; when the nearer kitchen is closed the result says so.
 - Out of area: no "switch to collection". It links to an "ask us to come to B23" contact form, filled in from the link.
 - The Thursday drop: one dish a week, 180 portions, live from Thursday 17:00 until sold out (sample countdown). While live it can be added to the basket like any dish. Pop-ups (a monthly night market, a street supper) repeat by rule and list their next two dates.
 - Deals bar: rotating deals at the top of every page from `content.json → offers`. Timed deals (weekday lunch bowls £9, Wing Wednesday, late gyoza on Fri and Sat) change menu and basket prices while they run and show "On now"; preview another time with `?preview-time=2026-12-16T12:30`.
-- Order confirmation as a printed kitchen ticket, with the route map and "Arriving in 20–30 min".
+- Order confirmation as a printed kitchen ticket, with a photo of the order and "Arriving in 20–30 min".
 
 ## The Occasion (FOS097)
 
@@ -190,7 +190,7 @@ The Artisan: all 33 bakes and 13 bakehouse photographs (gallery, home, about, ca
 
 The Social: 28 free-licence Unsplash photographs (venue, drinks, events and 11 dishes; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 4 MB in all). Photos with visible brewery branding or real pub names were left out. Credits and original ids are in `data/media.json`. The floor plans and the map are drawn SVG (`art.js`).
 
-Urban Kitchen: 42 free-licence Unsplash photographs (29 dishes, kitchens, riders and pop-ups; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 5.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`. The hex map is drawn SVG (`art.js`).
+Urban Kitchen: 42 free-licence Unsplash photographs (29 dishes, kitchens, riders and pop-ups; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 5.9 MB in all). Credits and original ids are in `data/menu.json` and `data/media.json`. There is no drawn artwork: an earlier SVG hex map was replaced with photographs.
 
 The Occasion: 45 free-licence Unsplash photographs (27 venue, table, food and kitchen shots plus 18 shop products; Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted as WebP at 480, 800 and 1200px wide in `assets/images/photos/` (about 7.9 MB in all). Photos with visible brand names or wording were left out. Credits and original ids are in `data/menu.json` and `data/media.json`.
 

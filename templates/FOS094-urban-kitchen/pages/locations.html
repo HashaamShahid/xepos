@@ -9,10 +9,11 @@
 
 <section class="section section--tight areamap" id="map" aria-labelledby="map-h">
   <div class="wrap areamap__grid">
-    <figure class="areamap__fig">
-      <div class="hexmap hexmap--large" data-hexmap></div>
-      <figcaption class="hexmap__legend" data-hexmap-legend></figcaption>
-    </figure>
+    <div class="areamap__photos">
+      <figure class="uphoto uphoto--main">[[img rider-bike sizes="(min-width: 900px) 55vw, 100vw" eager]]<figcaption>Zones 1 and 2 go by e-bike</figcaption></figure>
+      <figure class="uphoto">[[img arches sizes="(min-width: 900px) 27vw, 50vw"]]<figcaption>Viaduct Yard, Digbeth</figcaption></figure>
+      <figure class="uphoto">[[img chef sizes="(min-width: 900px) 27vw, 50vw"]]<figcaption>Friday, 19:40, at the pass</figcaption></figure>
+    </div>
     <div class="areamap__side">
       <h2 id="map-h" class="h3">Check your postcode</h2>
       <form class="pcheck pcheck--light" data-area-check novalidate>
@@ -36,7 +37,7 @@
 <section class="section section--tight" aria-labelledby="districts-h">
   <div class="wrap">
     <details class="districts">
-      <summary><span id="districts-h" class="h4">Every district, as a list</span> <span class="muted small">The same information as the map</span></summary>
+      <summary><span id="districts-h" class="h4">Every district, as a list</span> <span class="muted small">Every district we cover, and the ones we don't yet</span></summary>
       <div class="table-scroll" tabindex="0" role="region" aria-labelledby="districts-h">
         <table class="dtable districts__table">
           <thead><tr><th scope="col">District</th><th scope="col">Area</th><th scope="col">Kitchen</th><th scope="col">Delivery time</th><th scope="col">Fee</th><th scope="col">Minimum order</th></tr></thead>
