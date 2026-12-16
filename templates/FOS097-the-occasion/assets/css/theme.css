@@ -123,15 +123,23 @@ figcaption{margin-top:10px;font:italic .92rem/1.4 var(--font-text);color:var(--c
 .phead__aside{margin:0}
 
 /* ---------- home: hero ---------- */
-.hero{padding-top:clamp(28px,5vw,64px);position:relative}
-.hero__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
-.hero__copy h1{margin:18px 0 22px;font-size:clamp(2.7rem,5.8vw,5.2rem);line-height:1;max-width:13ch}
-.hero__copy h1 em{display:block}
-.hero__copy .lede{margin:0 0 30px;max-width:46ch}
+/* Full-bleed photo behind white type; the date check card overlaps its bottom edge. */
+.hero{position:relative}
+.hero__stage{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(88vh,820px);color:#fff;overflow:hidden;background:var(--plum)}
+.hero__photo{position:absolute;inset:0;z-index:-1;margin:0}
+.hero__img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:heroDrift 18s ease-out both}
+.hero__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,27,46,.86) 0%,rgba(42,27,46,.62) 38%,rgba(42,27,46,.18) 72%,rgba(42,27,46,.05) 100%),linear-gradient(0deg,rgba(42,27,46,.75) 0%,rgba(42,27,46,0) 38%)}
+.hero__photo figcaption{position:absolute;z-index:1;top:clamp(18px,3vw,32px);right:clamp(20px,4vw,48px);margin:0;font:italic .9rem var(--font-text);color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.4)}
+@keyframes heroDrift{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero__copy{padding-block:clamp(72px,10vw,130px) clamp(140px,14vw,190px)}
+.hero__copy .eyebrow{color:#fff;opacity:.9}
+.hero__copy h1{margin:18px 0 22px;font-size:clamp(2.7rem,6.4vw,5.8rem);line-height:1;max-width:13ch;color:#fff;text-shadow:0 2px 24px rgba(20,10,22,.35)}
+.hero__copy h1 em{display:block;color:#fff}
+.hero__copy .lede{margin:0 0 30px;max-width:46ch;color:rgba(255,255,255,.9)}
 .hero__ctas{display:flex;flex-wrap:wrap;gap:12px;margin:0}
-.hero__photo{position:relative}
-.hero__img{display:block;width:100%;aspect-ratio:1/1;max-height:64vh;object-fit:cover}
-.hero__photo figcaption{text-align:right}
+.hero__ctas .btn--ghost{--btn-fg:#fff;--btn-bd:rgba(255,255,255,.85)}
+.hero__ctas .btn--ghost:hover{--btn-bg:#fff;--btn-fg:var(--plum)}
+.hero .datecheck{margin-top:calc(-1 * clamp(96px,10vw,130px))}
 /* The date check sits across the bottom of the hero like a reply card. */
 .datecheck{position:relative;z-index:2;margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.3fr);align-items:start;gap:18px 36px;padding:clamp(22px,3vw,34px);background:var(--paper);box-shadow:var(--shadow-card);border-top:3px solid var(--mulberry)}
 .datecheck__title{margin:0 0 6px;font-size:clamp(1.5rem,2.4vw,1.9rem)}
@@ -345,7 +353,8 @@ figcaption{margin-top:10px;font:italic .92rem/1.4 var(--font-text);color:var(--c
   .pkgopts,.mchoice__opts{grid-template-columns:1fr}
   .qbar__go{display:none}
 }
-@media (prefers-reduced-motion:reduce){.qbar{transition:none}}
+@media (prefers-reduced-motion:reduce){
+  .hero__img{animation:none}.qbar{transition:none}}
 
 /* ---------- menus ---------- */
 .menubar{position:sticky;top:var(--header-h);z-index:20;background:rgba(246,245,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
@@ -554,9 +563,9 @@ figcaption{margin-top:10px;font:italic .92rem/1.4 var(--font-text);color:var(--c
   .ftr__top{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:899px){
-  .hero__grid,.cardsec__grid,.processsec__grid,.venuesec__grid,.svcblock__grid,.story__grid,.sourcesec__grid,.contact,.tastesec__grid,.extrasec__grid,.shophead__inner,.confirm{grid-template-columns:minmax(0,1fr)}
-  .hero__photo{order:-1}
-  .hero__img{aspect-ratio:4/3}
+  .cardsec__grid,.processsec__grid,.venuesec__grid,.svcblock__grid,.story__grid,.sourcesec__grid,.contact,.tastesec__grid,.extrasec__grid,.shophead__inner,.confirm{grid-template-columns:minmax(0,1fr)}
+  .hero__stage{min-height:min(82vh,720px);align-items:flex-end}
+  .hero__photo::after{background:linear-gradient(0deg,rgba(42,27,46,.92) 0%,rgba(42,27,46,.7) 45%,rgba(42,27,46,.25) 100%)}
   .datecheck{grid-template-columns:1fr}
   .svcblock--flip .svcblock__photo{order:0}
   .msec{grid-template-columns:1fr}

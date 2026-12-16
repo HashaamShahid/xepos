@@ -4,13 +4,9 @@
   {
    "id": "long-table",
    "src": "assets/images/photos/long-table",
-   "widths": [
-    480,
-    800,
-    1200
-   ],
-   "width": 1200,
-   "height": 900,
+   "widths": [480, 800, 1200, 1600, 2200],
+   "width": 2200,
+   "height": 1650,
    "alt": "A long candlelit table laid with white flowers, glassware and gold cutlery",
    "caption": "A winter wedding breakfast for 120",
    "credit": "Unsplash",
