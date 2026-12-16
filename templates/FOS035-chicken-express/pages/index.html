@@ -1,0 +1,133 @@
+<!--page {"id":"home","title":"Fried chicken, wings and family buckets","description":"Chicken Express: halal fried chicken, wings, burgers and family buckets from 12 branches across Leeds, Bradford, Halifax, Huddersfield, Wakefield, Manchester and Sheffield. Order online for collection or delivery.","active":"home","jsonld":"restaurant"} -->
+<section class="dealhero" aria-labelledby="deal-h">
+  <div class="dealhero__stripes" aria-hidden="true"></div>
+  <div class="wrap dealhero__inner">
+    <div class="dealhero__copy">
+      <p class="dealhero__day"><span data-deal-day>Today</span>'s deal</p>
+      <h1 id="deal-h" class="dealhero__title" data-deal-title>Fried to order. On the counter in under ten.</h1>
+      <p class="dealhero__body" data-deal-body>Halal fried chicken from twelve branches across Yorkshire, Manchester and Sheffield.</p>
+      <div class="clock" data-clock hidden>
+        <span class="clock__label" data-clock-label>Ends in</span>
+        <span class="clock__digits" role="timer" aria-live="off" data-clock-digits>--:--:--</span>
+      </div>
+      <p class="dealhero__cta">
+        <button class="btn btn--primary btn--big" type="button" data-deal-cta hidden>Order now</button>
+        <a class="btn btn--primary btn--big" href="order.html" data-deal-link>Order now</a>
+        <a class="btn btn--ghost" href="offers.html">See the deal week</a>
+      </p>
+    </div>
+    <div class="dealhero__art">
+      <div class="dealhero__plate" data-deal-art></div>
+      <div class="dealhero__sticker" data-deal-sticker></div>
+    </div>
+  </div>
+  <div class="branchbar">
+    <div class="wrap branchbar__inner">
+      <span class="branchbar__pin" aria-hidden="true"></span>
+      <p data-branchbar>Choose your branch for local prices, menu and opening times.</p>
+      <button class="btn btn--sm btn--light" type="button" data-branch-open>Change branch</button>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track"><span>Fried to order</span><span>7 minutes in the fryer</span><span>HMC halal</span><span>12 branches</span><span>Open till 3am at Harehills, Leeds Road and Rusholme</span><span>Fried to order</span><span>7 minutes in the fryer</span><span>HMC halal</span><span>12 branches</span><span>Open till 3am at Harehills, Leeds Road and Rusholme</span></div>
+</div>
+
+<section class="section startsec" aria-labelledby="start-h">
+  <div class="wrap startsec__inner">
+    <div>
+      <p class="eyebrow">Order online</p>
+      <h2 id="start-h">Collect it hot or get it delivered.</h2>
+      <p class="lede">Collection is ready in about ten minutes at most branches. Delivery is free over £20.</p>
+    </div>
+    <form class="startform" data-start-order novalidate>
+      <div class="seg" role="radiogroup" aria-label="Order type">
+        <label><input type="radio" name="mode" value="collection" checked><span>Collection</span></label>
+        <label><input type="radio" name="mode" value="delivery"><span>Delivery</span></label>
+      </div>
+      <label class="field" data-pc hidden><span>Delivery postcode</span><input class="input" name="postcode" autocomplete="postal-code" placeholder="e.g. LS6 3PX"></label>
+      <button class="btn btn--primary btn--block" type="submit" data-go>Choose a branch</button>
+      <p class="startform__msg" data-msg role="alert" hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="pop-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-pop-where>Most ordered</p>
+        <h2 id="pop-h">What everyone's getting</h2>
+      </div>
+      <a class="btn btn--ghost" href="menu.html">Full menu &amp; prices</a>
+    </div>
+    <div class="pgrid" data-featured></div>
+  </div>
+</section>
+
+<section class="section famsec" aria-labelledby="fam-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Family meals</p>
+        <h2 id="fam-h">Feeding the whole house?</h2>
+      </div>
+      <p>Tell us how many are eating and we'll pick the bucket. Every bucket costs less than buying the same food on its own.</p>
+    </div>
+    <div class="famrow" data-family-teaser></div>
+    <p class="famsec__more"><a class="btn btn--primary" href="family-meals.html">Find the right bucket</a></p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="week-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Deal week</p>
+        <h2 id="week-h">A different deal every day</h2>
+      </div>
+      <a class="btn btn--ghost" href="offers.html">All deals</a>
+    </div>
+    <ol class="weekstrip" data-weekstrip></ol>
+  </div>
+</section>
+
+<section class="section findsec" aria-labelledby="find-h">
+  <div class="wrap findsec__inner">
+    <div>
+      <p class="eyebrow">12 branches</p>
+      <h2 id="find-h">There's one near you</h2>
+      <p class="lede">Leeds, Bradford, Halifax, Huddersfield, Wakefield, Manchester and Sheffield. Three drive-thrus, three open till 3am.</p>
+      <form class="findform" action="locations.html" method="get" role="search">
+        <label class="sr-only" for="find-q">Postcode or town</label>
+        <input class="input" id="find-q" name="q" placeholder="Postcode or town, e.g. BD8 or Halifax" autocomplete="postal-code">
+        <button class="btn btn--primary" type="submit">Find branches</button>
+      </form>
+    </div>
+    <div class="findsec__map" data-mini-map></div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="pts-h">
+  <div class="wrap pointsband">
+    <div>
+      <p class="eyebrow">Express Points</p>
+      <h2 id="pts-h">10 points for every £1.</h2>
+      <p>250 points gets you fries. 700 gets a fillet burger. Points work at every branch.</p>
+    </div>
+    <a class="btn btn--light" href="loyalty.html">How points work</a>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Reviews (sample)</p>
+        <h2 id="rev-h">From the queue</h2>
+      </div>
+    </div>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>

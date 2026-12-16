@@ -1,0 +1,44 @@
+<footer class="ftr ftr--chain">
+  <div class="ftr__stripes" aria-hidden="true"></div>
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.tiktok}}">TikTok</a></li>
+        <li><a href="{{config.business.social.facebook}}">Facebook</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Order">
+      <h2>Order</h2>
+      <ul>
+        <li><a href="order.html">Order now</a></li>
+        <li><a href="menu.html">Menu &amp; prices</a></li>
+        <li><a href="family-meals.html">Family meals</a></li>
+        <li><a href="offers.html">This week's deals</a></li>
+        <li><a href="allergens.html">Allergens</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Branches">
+      <h2>Branches</h2>
+      <ul class="ftr__branches" data-footer-branches>
+        <li><a href="locations.html">All 12 branches</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col">
+      <h2>Talk to us</h2>
+      <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <p class="ftr__hours">Head office, {{flagship.city}}<br>For an order, call the branch you ordered from.</p>
+      <p><a class="ftr__points" href="loyalty.html">Express Points: 10 points for every £1</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). Branches, menu, prices, offers, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="allergens.html">Allergens</a></li>
+    </ul>
+  </div>
+</footer>

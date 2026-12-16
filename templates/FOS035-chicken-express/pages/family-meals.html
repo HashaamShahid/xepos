@@ -1,0 +1,66 @@
+<!--page {"id":"family","title":"Family meals and buckets","description":"Family buckets from Chicken Express: tell us how many are eating and we'll recommend the right bucket, with the saving against buying it separately.","active":"family"} -->
+<section class="phero">
+  <div class="wrap">
+    <p class="eyebrow">Family meals</p>
+    <h1>Who's eating?</h1>
+    <p class="lede">Count heads, pick how hungry everyone is, and we'll recommend a bucket. Every bucket comes with large sides and a bottle for the table.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap famcalc">
+    <form class="famcalc__form" data-famcalc novalidate>
+      <h2 class="h3">Your table</h2>
+      <div class="famcalc__row">
+        <span class="famcalc__label" id="adults-l">Adults and teens</span>
+        <div class="stepper" role="group" aria-labelledby="adults-l">
+          <button type="button" data-step="adults" data-by="-1" aria-label="One fewer adult">−</button>
+          <output data-count="adults" aria-live="polite">3</output>
+          <button type="button" data-step="adults" data-by="1" aria-label="One more adult">+</button>
+        </div>
+      </div>
+      <div class="famcalc__row">
+        <span class="famcalc__label" id="kids-l">Kids under 12</span>
+        <div class="stepper" role="group" aria-labelledby="kids-l">
+          <button type="button" data-step="kids" data-by="-1" aria-label="One fewer child">−</button>
+          <output data-count="kids" aria-live="polite">2</output>
+          <button type="button" data-step="kids" data-by="1" aria-label="One more child">+</button>
+        </div>
+      </div>
+      <fieldset class="famcalc__row famcalc__row--stack">
+        <legend class="famcalc__label">How hungry?</legend>
+        <div class="seg" role="radiogroup">
+          <label><input type="radio" name="appetite" value="0.8"><span>Peckish</span></label>
+          <label><input type="radio" name="appetite" value="1" checked><span>Normal</span></label>
+          <label><input type="radio" name="appetite" value="1.3"><span>Starving</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="famcalc__row famcalc__row--stack">
+        <legend class="famcalc__label">Bones or no bones?</legend>
+        <div class="seg" role="radiogroup">
+          <label><input type="radio" name="bones" value="any" checked><span>Mix of everything</span></label>
+          <label><input type="radio" name="bones" value="nobones"><span>No bones</span></label>
+          <label><input type="radio" name="bones" value="wings"><span>All wings</span></label>
+        </div>
+      </fieldset>
+    </form>
+    <div class="famcalc__result" data-famresult aria-live="polite"></div>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section__head">
+      <div><p class="eyebrow">Every bucket</p><h2>Buckets at <span data-fam-branch>standard prices</span></h2></div>
+      <p>The saving is against buying the same pieces, sides and drinks on their own at this branch.</p>
+    </div>
+    <div class="buckets" data-buckets></div>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap partyband">
+    <div>
+      <h2 class="h3">Ordering for 15 or more?</h2>
+      <p>For birthdays, iftars, match days and office lunches, call your branch at least 24 hours ahead and we'll have 30 or more pieces ready at your collection time.</p>
+    </div>
+    <a class="btn btn--primary" href="contact.html?topic=party">Ask about a party order</a>
+  </div>
+</section>

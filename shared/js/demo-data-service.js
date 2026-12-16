@@ -17,10 +17,21 @@ async function load(path) {
 /** Website configuration → FoodOS website configuration / business profile. */
 export const getConfig = () => load('config.json');
 
-/** Menu, with shared modifier groups resolved → FoodOS menu management + modifier configuration. */
-export async function getMenu() {
+/** Menu, with shared modifier groups resolved → FoodOS menu management + modifier configuration.
+ *  { locationId } gives that branch's local menu (multi-location chains):
+ *  - its price band: locations.json localMenu.band names an entry in menu.json priceBands ({ add: 0.3 })
+ *    added to each product's base price (not to options);
+ *  - what it doesn't sell: products with onlyAt [ids] elsewhere, and localMenu.notSold [ids];
+ *  - offers whose locationIds include it (offers without locationIds run everywhere).
+ *  Without a location, onlyAt products are labelled and branch-only offers are left out. */
+export async function getMenu({ locationId = null } = {}) {
   const raw = await load('data/menu.json');
-  if (raw._resolved) return raw._resolved;
+  raw._resolved ||= {};
+  const key = locationId || '_';
+  if (raw._resolved[key]) return raw._resolved[key];
+  const loc = locationId ? (await getLocations()).find((l) => l.id === locationId) || null : null;
+  const local = loc?.localMenu || {};
+  const band = raw.priceBands?.[local.band]?.add || 0;
   const lib = raw.modifierLibrary || {};
   const products = raw.products.map((p) => ({
     ...p,
@@ -30,16 +41,23 @@ export async function getMenu() {
       return { selectionType: group.maxSelections === 1 ? 'single' : 'multiple', ...group };
     })
   }));
+  for (const p of products) {
+    if (band && !p.fixedPrice) p.price = Math.round((p.price + band) * 100) / 100;
+    const notHere = loc && ((p.onlyAt && !p.onlyAt.includes(loc.id)) || (local.notSold || []).includes(p.id));
+    if (notHere) Object.assign(p, { available: false, unavailableLabel: `Not at ${loc.name}` });
+    else if (!loc && p.onlyAt) p.labels = [...(p.labels || []), p.onlyAtLabel || 'Selected branches'];
+  }
   // Scheduled offers set a promoPrice on their products while they run (UK time).
   for (const offer of await activeOffers()) {
+    if (offer.locationIds && !offer.locationIds.includes(locationId)) continue;
     for (const id of offer.promo.productIds) {
       const p = products.find((x) => x.id === id);
       if (p && offer.promo.price < p.price) Object.assign(p, { promoPrice: offer.promo.price, promoLabel: offer.promo.label || offer.title });
     }
   }
   const categories = [...raw.categories].sort((a, b) => a.sortOrder - b.sortOrder);
-  raw._resolved = { ...raw, categories, products, byId: Object.fromEntries(products.map((p) => [p.id, p])) };
-  return raw._resolved;
+  raw._resolved[key] = { ...raw, _resolved: undefined, locationId, location: loc, priceBand: local.band || null, categories, products, byId: Object.fromEntries(products.map((p) => [p.id, p])) };
+  return raw._resolved[key];
 }
 
 /** Locations → FoodOS multi-site management + location configuration. */
@@ -103,6 +121,9 @@ export function londonNow(date = new Date(), timeZone = 'Europe/London') {
   return { day, minutes: Number(parts.hour) * 60 + Number(parts.minute) };
 }
 
+/** Minutes from midnight a day's hours close at; '03:00' after an '11:00' open is 27:00 (late-night trading). */
+export const closeMinutes = (h) => { const c = toMinutes(h.close); return c <= toMinutes(h.open) ? c + 1440 : c; };
+
 export function hoursFor(location, day) {
   return location.hours.find((h) => h.dayIndexes.includes(day) && !h.closed); // an entry with closed: true is shown in hour lists but never opens
 }
@@ -119,9 +140,14 @@ const isoIn = (n) => isoDate(new Date(Date.now() + n * DAY_MS));
 
 /** Opening status → FoodOS location configuration. Skips closed dates and days out of season. */
 export function getOpenStatus(location, now = londonNow()) {
+  // Still open from last night (e.g. Friday 11:00–03:00 at 01:30 on Saturday).
+  const last = closedOn(location, isoIn(-1)) ? null : hoursFor(location, (now.day + 6) % 7);
+  if (last && closeMinutes(last) > 1440 && now.minutes < closeMinutes(last) - 1440) {
+    return { open: true, label: `Open until ${last.close}`, closesAt: closeMinutes(last) - 1440 };
+  }
   const today = closedOn(location, isoIn(0)) ? null : hoursFor(location, now.day);
   if (today) {
-    const open = toMinutes(today.open); const close = toMinutes(today.close);
+    const open = toMinutes(today.open); const close = closeMinutes(today);
     if (now.minutes >= open && now.minutes < close) {
       return { open: true, label: `Open until ${today.close === '00:00' ? 'midnight' : today.close}`, closesAt: close };
     }
@@ -148,7 +174,8 @@ export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow
     if (!hours) return [];
     const first = Math.ceil(Math.max(toMinutes(hours.open) + prep, from) / slotMinutes) * slotMinutes;
     const out = [];
-    for (let m = first; m <= toMinutes(hours.close) - 10; m += slotMinutes) out.push(prefix + fromMinutes(m));
+    // Late-night hours stop scheduled slots at midnight; ASAP still works while open.
+    for (let m = first; m <= Math.min(closeMinutes(hours), 1440) - 10; m += slotMinutes) out.push(prefix + fromMinutes(m));
     return out;
   };
   const closed = (n) => closedOn(location, isoIn(n));

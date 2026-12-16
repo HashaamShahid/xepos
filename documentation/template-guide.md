@@ -109,6 +109,17 @@ The Occasion uses `header-catering` (brand with a small strapline, nav, shop bas
 - The checkout's tip box (`[data-tip-box]`, `[data-tips]`) is optional: leave it out where there's no rider to tip.
 - Event menus live in `data/menus.json` (`getMenus()`): sections of dishes with `diet` codes (v, vg, gf), `allergens`, `season` (ss, aw or all), `serve` (plated, sharing, table or both), and an optional `supplement` or per-guest `price`. Packages, booking rules (teams per day, notice, price bands, extras), venues and tastings are in `content.json`; the template's `estimate()` turns a quote into itemised lines.
 
+## Multi-location family
+
+Chicken Express uses `header-chain` (a `[data-branch-open]` chip filled into `[data-branch-name]`, `[data-branch-label]` and `[data-branch-dot]`) and `footer-chain` (`[data-footer-branches]`). The chosen branch is the basket context's `locationId`.
+
+- Local menus: `getMenu({ locationId })` returns that branch's menu, cached per branch. A location's `localMenu: { band, notSold: [ids] }` picks a price band from `menu.json → priceBands` (`{ city: { add: 0.3, label } }`, added to each product's base price, not to options; products with `fixedPrice: true` are left alone) and marks products it doesn't sell. A product with `onlyAt: [location ids]` (and an optional `onlyAtLabel`) is sold only there. Products a branch doesn't sell come back with `available: false` and `unavailableLabel` ("Not at Harehills"), which the product card shows on its disabled button. `getMenu()` with no location is the standard menu, with `onlyAt` products labelled.
+- Offers can carry `locationIds`: their promo price applies only in those branches' menus.
+- `refreshMenu(menu)` in `ordering.js` swaps the menu every product grid and the order page draw from and redraws them; `currentMenu()` returns it. The template listens with `Basket.onChange`, loads the new branch's menu, calls `refreshMenu` and `Basket.reprice`, and removes basket lines the branch doesn't sell.
+- The order page's collection pane can use a `<select name="location">` instead of the radio list (better for 12 branches); `initOrderPage` fills and syncs it.
+- Late-night hours: a `close` at or before `open` runs past midnight ("12:00"–"03:00"). `getOpenStatus` counts the early hours as still open from the night before; scheduled slots stop at midnight (ASAP still works while open). `closeMinutes(hours)` gives the close time in minutes from the opening day's midnight.
+- Distances: `content.json → geo` holds approximate centres for postcode districts and towns, used only to sort branches in the demo. A live site would use a geocoding service.
+
 ## Food truck family
 
 The Rolling Kitchen uses `header-truck` (brand with a strapline, nav, a `[data-stop-pill]` link the template fills with where the truck is now or next, basket) and `footer-truck` (a "where's the truck this week?" strip filled into `[data-footer-route]`, plus the prep kitchen's address). It runs collection only (`features.delivery: false`), with `orderAhead`, `aheadDays: 4` and `tracking.holdAhead`.

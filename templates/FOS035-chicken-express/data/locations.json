@@ -1,0 +1,838 @@
+{
+ "sample": true,
+ "priceBands": {
+  "standard": "Standard prices",
+  "city": "City-centre prices (+30p an item)"
+ },
+ "locations": [
+  {
+   "id": "leeds-kirkstall",
+   "name": "Kirkstall Road",
+   "city": "Leeds",
+   "area": "Leeds",
+   "flagship": true,
+   "address": [
+    "318 Kirkstall Road",
+    "Leeds",
+    "LS4 2DX"
+   ],
+   "telephone": "0113 496 0351",
+   "telephoneHref": "+441134960351",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "LS3",
+    "LS4",
+    "LS5",
+    "LS12",
+    "LS13"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 25
+   },
+   "seats": 24,
+   "driveThru": false,
+   "lateNight": false,
+   "grill": true,
+   "opened": 2009,
+   "manager": "Imran",
+   "geo": [
+    53.8064,
+    -1.5826
+   ],
+   "note": "The first Chicken Express, and still the busiest fryer on the chain. The only Leeds branch with a peri grill.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "02:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "leeds-harehills",
+   "name": "Harehills",
+   "city": "Leeds",
+   "area": "Leeds",
+   "flagship": false,
+   "address": [
+    "141 Roundhay Road",
+    "Leeds",
+    "LS8 5AN"
+   ],
+   "telephone": "0113 496 0352",
+   "telephoneHref": "+441134960352",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "LS7",
+    "LS8",
+    "LS9",
+    "LS14",
+    "LS17"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 25
+   },
+   "seats": 0,
+   "driveThru": false,
+   "lateNight": true,
+   "grill": false,
+   "opened": 2012,
+   "manager": "Bilal",
+   "geo": [
+    53.8166,
+    -1.5236
+   ],
+   "note": "Takeaway and delivery only. Open till 3am every night, 4am at weekends.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "12:00",
+     "close": "03:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "12:00",
+     "close": "04:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "leeds-headingley",
+   "name": "Headingley",
+   "city": "Leeds",
+   "area": "Leeds",
+   "flagship": false,
+   "address": [
+    "52 Otley Road",
+    "Leeds",
+    "LS6 3PX"
+   ],
+   "telephone": "0113 496 0353",
+   "telephoneHref": "+441134960353",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "LS2",
+    "LS6",
+    "LS16"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 25
+   },
+   "seats": 18,
+   "driveThru": false,
+   "lateNight": false,
+   "grill": false,
+   "opened": 2015,
+   "manager": "Chloe",
+   "geo": [
+    53.8197,
+    -1.5781
+   ],
+   "note": "Round the corner from the cricket ground. Student Thursday runs here and at Rusholme.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "02:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "leeds-city",
+   "name": "Vicar Lane",
+   "city": "Leeds",
+   "area": "Leeds",
+   "flagship": false,
+   "address": [
+    "27 Vicar Lane",
+    "Leeds",
+    "LS1 6PJ"
+   ],
+   "telephone": "0113 496 0354",
+   "telephoneHref": "+441134960354",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "LS1",
+    "LS10",
+    "LS11"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 25
+   },
+   "seats": 42,
+   "driveThru": false,
+   "lateNight": false,
+   "grill": false,
+   "opened": 2019,
+   "manager": "Daniel",
+   "geo": [
+    53.7987,
+    -1.5395
+   ],
+   "note": "Our biggest dining room, two minutes from Kirkgate Market. City-centre prices apply. Open from 10:30 for the brunch box.",
+   "localMenu": {
+    "band": "city",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Wed",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "open": "10:30",
+     "close": "00:00"
+    },
+    {
+     "days": "Thu",
+     "dayIndexes": [
+      4
+     ],
+     "open": "10:30",
+     "close": "02:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "10:30",
+     "close": "04:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "bradford-leeds-road",
+   "name": "Leeds Road drive-thru",
+   "city": "Bradford",
+   "area": "Bradford",
+   "flagship": false,
+   "address": [
+    "600 Leeds Road",
+    "Bradford",
+    "BD3 9RU"
+   ],
+   "telephone": "0113 496 0355",
+   "telephoneHref": "+441134960355",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "BD1",
+    "BD2",
+    "BD3",
+    "BD4",
+    "BD10"
+   ],
+   "prepMinutes": {
+    "collection": 8,
+    "delivery": 25
+   },
+   "seats": 30,
+   "driveThru": true,
+   "lateNight": true,
+   "grill": false,
+   "opened": 2014,
+   "manager": "Asif",
+   "geo": [
+    53.7939,
+    -1.7231
+   ],
+   "note": "Two-lane drive-thru with parking for 40 cars. Order ahead and use the collection bay.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "12:00",
+     "close": "03:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "12:00",
+     "close": "04:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "bradford-manningham",
+   "name": "Manningham Lane",
+   "city": "Bradford",
+   "area": "Bradford",
+   "flagship": false,
+   "address": [
+    "210 Manningham Lane",
+    "Bradford",
+    "BD8 7HN"
+   ],
+   "telephone": "0113 496 0356",
+   "telephoneHref": "+441134960356",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "BD7",
+    "BD8",
+    "BD9",
+    "BD15"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 25
+   },
+   "seats": 20,
+   "driveThru": false,
+   "lateNight": false,
+   "grill": false,
+   "opened": 2017,
+   "manager": "Sana",
+   "geo": [
+    53.8079,
+    -1.7633
+   ],
+   "note": "Opposite Lister Park. Home of the Bradford masala fries.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "02:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "halifax",
+   "name": "King Cross",
+   "city": "Halifax",
+   "area": "Calderdale",
+   "flagship": false,
+   "address": [
+    "88 King Cross Road",
+    "Halifax",
+    "HX1 3JD"
+   ],
+   "telephone": "0113 496 0357",
+   "telephoneHref": "+441134960357",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "HX1",
+    "HX2",
+    "HX3"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 25
+   },
+   "seats": 12,
+   "driveThru": false,
+   "lateNight": false,
+   "grill": false,
+   "opened": 2018,
+   "manager": "Ryan",
+   "geo": [
+    53.7184,
+    -1.8735
+   ],
+   "note": "Our smallest kitchen: no shake machine yet, so no thick shakes here.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": [
+     "shake-choc",
+     "shake-straw",
+     "shake-biscoff"
+    ]
+   },
+   "hours": [
+    {
+     "days": "Mon–Thu",
+     "dayIndexes": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "23:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Sun",
+     "dayIndexes": [
+      0
+     ],
+     "open": "12:00",
+     "close": "22:30"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "huddersfield",
+   "name": "Wakefield Road drive-thru",
+   "city": "Huddersfield",
+   "area": "Kirklees",
+   "flagship": false,
+   "address": [
+    "190 Wakefield Road",
+    "Huddersfield",
+    "HD5 9AA"
+   ],
+   "telephone": "0113 496 0358",
+   "telephoneHref": "+441134960358",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "HD1",
+    "HD2",
+    "HD5"
+   ],
+   "prepMinutes": {
+    "collection": 8,
+    "delivery": 25
+   },
+   "seats": 26,
+   "driveThru": true,
+   "lateNight": false,
+   "grill": false,
+   "opened": 2020,
+   "manager": "Kelly",
+   "geo": [
+    53.6501,
+    -1.7591
+   ],
+   "note": "Drive-thru off the A629 ring road. No rice boxes here yet.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": [
+     "ricebox-peri",
+     "ricebox-strips"
+    ]
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "02:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "wakefield",
+   "name": "Denby Dale Road drive-thru",
+   "city": "Wakefield",
+   "area": "Wakefield",
+   "flagship": false,
+   "address": [
+    "74 Denby Dale Road",
+    "Wakefield",
+    "WF2 8DY"
+   ],
+   "telephone": "0113 496 0359",
+   "telephoneHref": "+441134960359",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "WF1",
+    "WF2",
+    "WF4"
+   ],
+   "prepMinutes": {
+    "collection": 8,
+    "delivery": 25
+   },
+   "seats": 22,
+   "driveThru": true,
+   "lateNight": false,
+   "grill": false,
+   "opened": 2021,
+   "manager": "Liam",
+   "geo": [
+    53.6747,
+    -1.5134
+   ],
+   "note": "Drive-thru by the station retail park. Thick shakes are coming in the spring.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": [
+     "shake-choc",
+     "shake-straw",
+     "shake-biscoff"
+    ]
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "02:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "manchester-rusholme",
+   "name": "Rusholme",
+   "city": "Manchester",
+   "area": "Manchester",
+   "flagship": false,
+   "address": [
+    "98 Wilmslow Road",
+    "Manchester",
+    "M14 5AL"
+   ],
+   "telephone": "0161 496 0360",
+   "telephoneHref": "+441614960360",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M20"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 30
+   },
+   "seats": 36,
+   "driveThru": false,
+   "lateNight": true,
+   "grill": true,
+   "opened": 2016,
+   "manager": "Hamza",
+   "geo": [
+    53.4549,
+    -2.2253
+   ],
+   "note": "On the Curry Mile, with a peri grill and the masala wings you can only get here.",
+   "localMenu": {
+    "band": "city",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "12:00",
+     "close": "03:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "12:00",
+     "close": "04:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "manchester-cheetham",
+   "name": "Cheetham Hill",
+   "city": "Manchester",
+   "area": "Manchester",
+   "flagship": false,
+   "address": [
+    "402 Cheetham Hill Road",
+    "Manchester",
+    "M8 9LE"
+   ],
+   "telephone": "0161 496 0361",
+   "telephoneHref": "+441614960361",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "M7",
+    "M8",
+    "M9",
+    "M25"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 30
+   },
+   "seats": 16,
+   "driveThru": false,
+   "lateNight": false,
+   "grill": false,
+   "opened": 2022,
+   "manager": "Yusuf",
+   "geo": [
+    53.5115,
+    -2.2389
+   ],
+   "note": "Our newest branch. City-centre prices apply.",
+   "localMenu": {
+    "band": "city",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "02:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  },
+  {
+   "id": "sheffield-london-road",
+   "name": "London Road",
+   "city": "Sheffield",
+   "area": "Sheffield",
+   "flagship": false,
+   "address": [
+    "145 London Road",
+    "Sheffield",
+    "S2 4LH"
+   ],
+   "telephone": "0114 496 0362",
+   "telephoneHref": "+441144960362",
+   "collection": true,
+   "delivery": true,
+   "deliveryPostcodes": [
+    "S1",
+    "S2",
+    "S7",
+    "S8",
+    "S11"
+   ],
+   "prepMinutes": {
+    "collection": 10,
+    "delivery": 25
+   },
+   "seats": 28,
+   "driveThru": false,
+   "lateNight": false,
+   "grill": true,
+   "opened": 2018,
+   "manager": "Ellie",
+   "geo": [
+    53.3678,
+    -1.48
+   ],
+   "note": "Peri grill, a long counter and the late bus stop outside.",
+   "localMenu": {
+    "band": "standard",
+    "notSold": []
+   },
+   "hours": [
+    {
+     "days": "Sun–Thu",
+     "dayIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "open": "11:00",
+     "close": "00:00"
+    },
+    {
+     "days": "Fri–Sat",
+     "dayIndexes": [
+      5,
+      6
+     ],
+     "open": "11:00",
+     "close": "02:00"
+    }
+   ],
+   "closedDates": [
+    "12-25"
+   ]
+  }
+ ]
+}

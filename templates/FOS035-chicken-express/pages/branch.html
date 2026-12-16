@@ -1,0 +1,49 @@
+<!--page {"id":"branch","title":"Branch","description":"Opening hours, address, local menu and deals for a Chicken Express branch.","active":"locations"} -->
+<section class="bhero">
+  <div class="wrap bhero__inner">
+    <div>
+      <p class="eyebrow"><a class="link" href="locations.html">All branches</a> / <span data-b-city>Branch</span></p>
+      <h1 data-b-name>Chicken Express</h1>
+      <p class="status" data-b-status></p>
+      <ul class="tags" role="list" data-b-tags></ul>
+      <p class="bhero__cta">
+        <button class="btn btn--primary btn--big" type="button" data-b-order>Order from this branch</button>
+        <a class="btn btn--ghost" data-b-call href="locations.html">Call</a>
+      </p>
+    </div>
+    <div class="bhero__map" data-b-map></div>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap bgrid">
+    <div>
+      <h2 class="h3">Address</h2>
+      <address data-b-address></address>
+      <p class="small" data-b-delivery></p>
+      <h2 class="h3" style="margin-top:28px">Opening hours</h2>
+      <table class="hours" data-b-hours></table>
+      <p class="small muted" data-b-closed></p>
+    </div>
+    <div>
+      <p class="bnote" data-b-note></p>
+      <h2 class="h3">Only at this branch</h2>
+      <div class="pgrid pgrid--compact" data-b-only></div>
+      <p class="small muted" data-b-only-empty hidden>Nothing exclusive here: the full standard menu.</p>
+      <h2 class="h3" style="margin-top:28px">Not on the menu here</h2>
+      <ul class="notsold" data-b-notsold></ul>
+      <p class="small muted" data-b-band></p>
+    </div>
+  </div>
+</section>
+<section class="section section--tight" data-b-deals-wrap hidden>
+  <div class="wrap">
+    <h2 style="margin-bottom:20px">Deals at this branch</h2>
+    <div class="deals" data-b-deals></div>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap">
+    <h2 style="margin-bottom:20px">Nearby branches</h2>
+    <ol class="finder__list finder__list--row" data-b-nearby></ol>
+  </div>
+</section>

@@ -1,0 +1,861 @@
+{
+ "sample": true,
+ "offers": [
+  {
+   "id": "monday",
+   "day": 1,
+   "kicker": "Every Monday",
+   "title": "2 piece box £4.99",
+   "body": "Two pieces on the bone, fries and a drink. Every Monday at every branch.",
+   "cta": "Get the box",
+   "productId": "box-2pc",
+   "style": "orange",
+   "schedule": {
+    "days": [
+     1
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "box-2pc"
+    ],
+    "price": 4.99,
+    "label": "Meal Deal Monday"
+   },
+   "bar": "Meal Deal Monday: 2 piece box £4.99",
+   "when": "Mondays"
+  },
+  {
+   "id": "tuesday",
+   "day": 2,
+   "kicker": "Every Tuesday",
+   "title": "Tower burger £3.99",
+   "body": "Fillet, hash brown, cheese and hot sauce for £3.99 instead of £5.29.",
+   "cta": "Get the Tower",
+   "productId": "burger-tower",
+   "style": "brown",
+   "schedule": {
+    "days": [
+     2
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "burger-tower"
+    ],
+    "price": 3.99,
+    "label": "Tower Tuesday"
+   },
+   "bar": "Tower Tuesday: Tower burger £3.99",
+   "when": "Tuesdays"
+  },
+  {
+   "id": "wednesday",
+   "day": 3,
+   "kicker": "Every Wednesday",
+   "title": "10 wings £4.99",
+   "body": "Ten wings in any sauce for £4.99 instead of £6.99. Wing Wednesday is the busiest night of our week.",
+   "cta": "Get 10 wings",
+   "productId": "wings-10",
+   "style": "lime",
+   "schedule": {
+    "days": [
+     3
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "wings-10"
+    ],
+    "price": 4.99,
+    "label": "Wing Wednesday"
+   },
+   "bar": "Wing Wednesday: 10 wings £4.99",
+   "when": "Wednesdays"
+  },
+  {
+   "id": "thursday",
+   "day": 4,
+   "kicker": "Every Thursday",
+   "title": "6 strips £4.99",
+   "body": "Six breast strips, original or hot, for £4.99 instead of £6.99.",
+   "cta": "Get 6 strips",
+   "productId": "strips-6",
+   "style": "orange",
+   "schedule": {
+    "days": [
+     4
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "strips-6"
+    ],
+    "price": 4.99,
+    "label": "Strip Thursday"
+   },
+   "bar": "Strip Thursday: 6 strips £4.99",
+   "when": "Thursdays"
+  },
+  {
+   "id": "friday",
+   "day": 5,
+   "kicker": "Every Friday",
+   "title": "12 piece bucket £22.99",
+   "body": "The mega bucket for £22.99 instead of £27.99: twelve pieces, three large sides and two bottles.",
+   "cta": "Get the bucket",
+   "productId": "bucket-12",
+   "style": "brown",
+   "schedule": {
+    "days": [
+     5
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "bucket-12"
+    ],
+    "price": 22.99,
+    "label": "Friday Bucket"
+   },
+   "bar": "Friday Bucket: 12 pieces £22.99",
+   "when": "Fridays"
+  },
+  {
+   "id": "saturday",
+   "day": 6,
+   "kicker": "Saturday from 10pm",
+   "title": "3 piece box £5.49",
+   "body": "Late Saturday: a three piece box for £5.49 from 10pm until midnight, collection or delivery.",
+   "cta": "Get the box",
+   "productId": "box-3pc",
+   "style": "lime",
+   "schedule": {
+    "days": [
+     6
+    ],
+    "from": "22:00",
+    "to": "24:00"
+   },
+   "promo": {
+    "productIds": [
+     "box-3pc"
+    ],
+    "price": 5.49,
+    "label": "Late Saturday"
+   },
+   "bar": "Late Saturday: 3 piece box £5.49 from 10pm",
+   "when": "Sat from 10pm"
+  },
+  {
+   "id": "sunday",
+   "day": 0,
+   "kicker": "Every Sunday",
+   "title": "Family feast £25.99",
+   "body": "Pieces, wings, strips, three large sides and a bottle for £25.99 instead of £31.99.",
+   "cta": "Get the feast",
+   "productId": "family-feast",
+   "style": "orange",
+   "schedule": {
+    "days": [
+     0
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "family-feast"
+    ],
+    "price": 25.99,
+    "label": "Sunday Feast"
+   },
+   "bar": "Sunday Feast: family feast £25.99",
+   "when": "Sundays"
+  },
+  {
+   "id": "christmas-eve",
+   "kicker": "24 December only",
+   "title": "Party bucket £29.99",
+   "body": "Sixteen pieces, four large sides and two bottles for £29.99 on Christmas Eve. Every branch is closed on Christmas Day, so order early: buckets sell out by 7pm.",
+   "cta": "Get the party bucket",
+   "productId": "bucket-16",
+   "style": "brown",
+   "schedule": {
+    "dates": [
+     "12-24"
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "bucket-16"
+    ],
+    "price": 29.99,
+    "label": "Christmas Eve"
+   },
+   "bar": "Christmas Eve: 16 piece party bucket £29.99",
+   "when": "24 December"
+  },
+  {
+   "id": "student",
+   "kicker": "Thursdays · Headingley & Rusholme",
+   "title": "Student 2 piece box £3.99",
+   "body": "Show a student card at the counter, or just order online from these two branches on a Thursday. The price drops automatically.",
+   "cta": "Get the box",
+   "productId": "box-2pc",
+   "style": "lime",
+   "locationIds": [
+    "leeds-headingley",
+    "manchester-rusholme"
+   ],
+   "branches": "Headingley and Rusholme",
+   "schedule": {
+    "days": [
+     4
+    ]
+   },
+   "promo": {
+    "productIds": [
+     "box-2pc"
+    ],
+    "price": 3.99,
+    "label": "Student Thursday"
+   },
+   "bar": "Student Thursday at Headingley & Rusholme: 2 piece box £3.99",
+   "when": "Thursdays"
+  },
+  {
+   "id": "drive-lunch",
+   "kicker": "Weekdays till 4pm · drive-thrus",
+   "title": "Express lunch £4.49",
+   "body": "One piece, two wings, fries and a can for £4.49 at our three drive-thrus: Leeds Road, Wakefield Road and Denby Dale Road.",
+   "cta": "Get Express lunch",
+   "productId": "box-lunch",
+   "style": "cream",
+   "locationIds": [
+    "bradford-leeds-road",
+    "huddersfield",
+    "wakefield"
+   ],
+   "branches": "our three drive-thrus",
+   "schedule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "from": "11:00",
+    "to": "16:00"
+   },
+   "promo": {
+    "productIds": [
+     "box-lunch"
+    ],
+    "price": 4.49,
+    "label": "Drive-thru lunch"
+   },
+   "bar": "Drive-thru lunch: Express lunch £4.49 till 4pm",
+   "when": "Weekdays"
+  },
+  {
+   "id": "first-order",
+   "kicker": "Online only",
+   "title": "10% off your first order",
+   "body": "Use code EXPRESS10 at checkout on your first online order, collection or delivery.",
+   "cta": "Order now",
+   "href": "order.html",
+   "style": "cream",
+   "bar": "New here? 10% off your first order with EXPRESS10"
+  },
+  {
+   "id": "free-delivery",
+   "kicker": "Every day",
+   "title": "Free delivery over £20",
+   "body": "Delivery is £1.99, or free when your food comes to £20 or more. Most buckets get you there on their own.",
+   "cta": "Start a delivery",
+   "href": "order.html?mode=delivery",
+   "style": "cream"
+  }
+ ],
+ "reviews": [
+  {
+   "name": "Aisha K.",
+   "location": "Harehills",
+   "rating": 5,
+   "text": "Ordered at 1am after a shift and it came in 22 minutes, still crunchy. The hot honey wings are dangerous.",
+   "source": "Google"
+  },
+  {
+   "name": "Tom B.",
+   "location": "Kirkstall Road",
+   "rating": 5,
+   "text": "The 8 piece bucket fed four of us with leftovers. Fair price and the slaw is clearly made there, not out of a tub.",
+   "source": "Google"
+  },
+  {
+   "name": "Mehwish R.",
+   "location": "Leeds Road drive-thru",
+   "rating": 4,
+   "text": "Fastest drive-thru on Leeds Road. Ordered ahead on the website and drove straight to the collection bay.",
+   "source": "Tripadvisor"
+  },
+  {
+   "name": "Josh P.",
+   "location": "Rusholme",
+   "rating": 5,
+   "text": "Masala wings are only at the Rusholme branch and they're the best thing on the menu. Student box on Thursdays is a steal.",
+   "source": "Google"
+  },
+  {
+   "name": "Sarah L.",
+   "location": "London Road",
+   "rating": 5,
+   "text": "Half peri chicken with rice and corn. Properly charred, not just orange. Staff remembered my order the second time.",
+   "source": "Google"
+  },
+  {
+   "name": "Danny W.",
+   "location": "Wakefield",
+   "rating": 4,
+   "text": "Good chicken, quick drive-thru. Can't wait for the shakes to arrive in the spring.",
+   "source": "Facebook"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is all your chicken halal?",
+   "a": "Yes. Every branch uses HMC-certified halal chicken, and the certificates are on the wall at each counter."
+  },
+  {
+   "q": "Why are prices different at some branches?",
+   "a": "Vicar Lane, Rusholme and Cheetham Hill pay city-centre rents, so most items cost 30p more there. Choose your branch and every price on the site updates to match."
+  },
+  {
+   "q": "Why can't I order the peri grill?",
+   "a": "Only three branches have a flame grill: Kirkstall Road, Rusholme and London Road. Pick one of them as your branch to order from the grill."
+  },
+  {
+   "q": "How late are you open?",
+   "a": "Harehills, Leeds Road and Rusholme are open until 3am every night and 4am on Fridays and Saturdays. Vicar Lane stays open until 4am at weekends. Opening hours for every branch are on the branches page."
+  },
+  {
+   "q": "Can I order ahead for the drive-thru?",
+   "a": "Yes. Order online for collection from Leeds Road, Wakefield Road or Denby Dale Road, then use the collection bay. Give your order number at the window."
+  },
+  {
+   "q": "Something was wrong with my order",
+   "a": "Call the branch you ordered from with your order number. They can refund or replace it straight away."
+  }
+ ],
+ "loyalty": {
+  "programme": "Express Points",
+  "pointsPerPound": 10,
+  "demoMember": {
+   "firstName": "Sam",
+   "points": 1180,
+   "memberSince": "May 2024",
+   "homeBranch": "leeds-kirkstall",
+   "visits": 23
+  },
+  "rewards": [
+   {
+    "id": "fries",
+    "title": "Regular fries",
+    "points": 250
+   },
+   {
+    "id": "wings",
+    "title": "3 hot wings",
+    "points": 400
+   },
+   {
+    "id": "fillet",
+    "title": "Fillet burger",
+    "points": 700
+   },
+   {
+    "id": "box",
+    "title": "Any meal box",
+    "points": 1100
+   },
+   {
+    "id": "bucket",
+    "title": "8 piece family bucket",
+    "points": 2000
+   }
+  ],
+  "perks": [
+   {
+    "title": "Double points on Mondays",
+    "body": "Every order placed on a Monday earns 20 points per £1."
+   },
+   {
+    "title": "A free box in your birthday month",
+    "body": "Any 2 piece box, any branch, any day that month."
+   },
+   {
+    "title": "Points at every branch",
+    "body": "Collect at Kirkstall, spend at Rusholme. Your card works across all twelve."
+   }
+  ]
+ },
+ "geo": {
+  "note": "Approximate centres of postcode districts and towns, used only to sort branches by distance in this demo.",
+  "postcodes": {
+   "LS1": [
+    53.797,
+    -1.547
+   ],
+   "LS2": [
+    53.806,
+    -1.556
+   ],
+   "LS3": [
+    53.802,
+    -1.565
+   ],
+   "LS4": [
+    53.81,
+    -1.584
+   ],
+   "LS5": [
+    53.823,
+    -1.6
+   ],
+   "LS6": [
+    53.822,
+    -1.573
+   ],
+   "LS7": [
+    53.825,
+    -1.534
+   ],
+   "LS8": [
+    53.825,
+    -1.511
+   ],
+   "LS9": [
+    53.797,
+    -1.509
+   ],
+   "LS10": [
+    53.77,
+    -1.53
+   ],
+   "LS11": [
+    53.778,
+    -1.556
+   ],
+   "LS12": [
+    53.789,
+    -1.597
+   ],
+   "LS13": [
+    53.805,
+    -1.645
+   ],
+   "LS14": [
+    53.826,
+    -1.454
+   ],
+   "LS15": [
+    53.808,
+    -1.452
+   ],
+   "LS16": [
+    53.849,
+    -1.596
+   ],
+   "LS17": [
+    53.856,
+    -1.522
+   ],
+   "LS18": [
+    53.846,
+    -1.646
+   ],
+   "LS19": [
+    53.866,
+    -1.687
+   ],
+   "LS25": [
+    53.783,
+    -1.355
+   ],
+   "LS26": [
+    53.746,
+    -1.459
+   ],
+   "LS27": [
+    53.743,
+    -1.6
+   ],
+   "LS28": [
+    53.802,
+    -1.668
+   ],
+   "BD1": [
+    53.795,
+    -1.752
+   ],
+   "BD2": [
+    53.811,
+    -1.739
+   ],
+   "BD3": [
+    53.796,
+    -1.725
+   ],
+   "BD4": [
+    53.775,
+    -1.725
+   ],
+   "BD5": [
+    53.775,
+    -1.758
+   ],
+   "BD6": [
+    53.76,
+    -1.787
+   ],
+   "BD7": [
+    53.782,
+    -1.784
+   ],
+   "BD8": [
+    53.802,
+    -1.778
+   ],
+   "BD9": [
+    53.812,
+    -1.792
+   ],
+   "BD10": [
+    53.833,
+    -1.723
+   ],
+   "BD15": [
+    53.808,
+    -1.833
+   ],
+   "BD16": [
+    53.848,
+    -1.838
+   ],
+   "BD17": [
+    53.84,
+    -1.766
+   ],
+   "BD18": [
+    53.833,
+    -1.778
+   ],
+   "BD21": [
+    53.867,
+    -1.906
+   ],
+   "HX1": [
+    53.722,
+    -1.865
+   ],
+   "HX2": [
+    53.736,
+    -1.904
+   ],
+   "HX3": [
+    53.722,
+    -1.832
+   ],
+   "HX6": [
+    53.703,
+    -1.914
+   ],
+   "HX7": [
+    53.742,
+    -2.016
+   ],
+   "HD1": [
+    53.646,
+    -1.785
+   ],
+   "HD2": [
+    53.67,
+    -1.777
+   ],
+   "HD3": [
+    53.65,
+    -1.822
+   ],
+   "HD4": [
+    53.623,
+    -1.796
+   ],
+   "HD5": [
+    53.648,
+    -1.744
+   ],
+   "HD6": [
+    53.703,
+    -1.776
+   ],
+   "WF1": [
+    53.684,
+    -1.5
+   ],
+   "WF2": [
+    53.672,
+    -1.525
+   ],
+   "WF3": [
+    53.718,
+    -1.524
+   ],
+   "WF4": [
+    53.64,
+    -1.474
+   ],
+   "WF10": [
+    53.725,
+    -1.354
+   ],
+   "WF13": [
+    53.689,
+    -1.636
+   ],
+   "WF17": [
+    53.712,
+    -1.636
+   ],
+   "M1": [
+    53.478,
+    -2.236
+   ],
+   "M2": [
+    53.48,
+    -2.244
+   ],
+   "M3": [
+    53.484,
+    -2.252
+   ],
+   "M4": [
+    53.485,
+    -2.226
+   ],
+   "M7": [
+    53.504,
+    -2.266
+   ],
+   "M8": [
+    53.511,
+    -2.236
+   ],
+   "M9": [
+    53.521,
+    -2.205
+   ],
+   "M11": [
+    53.48,
+    -2.186
+   ],
+   "M12": [
+    53.465,
+    -2.205
+   ],
+   "M13": [
+    53.463,
+    -2.226
+   ],
+   "M14": [
+    53.448,
+    -2.224
+   ],
+   "M15": [
+    53.465,
+    -2.252
+   ],
+   "M16": [
+    53.453,
+    -2.27
+   ],
+   "M19": [
+    53.432,
+    -2.19
+   ],
+   "M20": [
+    53.428,
+    -2.229
+   ],
+   "M21": [
+    53.441,
+    -2.276
+   ],
+   "M25": [
+    53.537,
+    -2.265
+   ],
+   "M40": [
+    53.507,
+    -2.198
+   ],
+   "S1": [
+    53.381,
+    -1.471
+   ],
+   "S2": [
+    53.369,
+    -1.461
+   ],
+   "S3": [
+    53.389,
+    -1.475
+   ],
+   "S6": [
+    53.396,
+    -1.51
+   ],
+   "S7": [
+    53.354,
+    -1.494
+   ],
+   "S8": [
+    53.341,
+    -1.477
+   ],
+   "S10": [
+    53.381,
+    -1.52
+   ],
+   "S11": [
+    53.364,
+    -1.509
+   ],
+   "S17": [
+    53.317,
+    -1.538
+   ]
+  },
+  "towns": {
+   "Leeds": [
+    53.797,
+    -1.547
+   ],
+   "Bradford": [
+    53.795,
+    -1.752
+   ],
+   "Halifax": [
+    53.722,
+    -1.865
+   ],
+   "Huddersfield": [
+    53.646,
+    -1.785
+   ],
+   "Wakefield": [
+    53.684,
+    -1.5
+   ],
+   "Manchester": [
+    53.48,
+    -2.242
+   ],
+   "Sheffield": [
+    53.381,
+    -1.47
+   ],
+   "Headingley": [
+    53.822,
+    -1.578
+   ],
+   "Harehills": [
+    53.819,
+    -1.52
+   ],
+   "Kirkstall": [
+    53.815,
+    -1.6
+   ],
+   "Rusholme": [
+    53.452,
+    -2.222
+   ],
+   "Cheetham Hill": [
+    53.51,
+    -2.238
+   ],
+   "Manningham": [
+    53.806,
+    -1.772
+   ],
+   "Dewsbury": [
+    53.69,
+    -1.633
+   ],
+   "Batley": [
+    53.716,
+    -1.634
+   ],
+   "Keighley": [
+    53.867,
+    -1.906
+   ],
+   "Pudsey": [
+    53.796,
+    -1.662
+   ],
+   "Salford": [
+    53.488,
+    -2.29
+   ],
+   "Stockport": [
+    53.408,
+    -2.149
+   ],
+   "Rotherham": [
+    53.43,
+    -1.357
+   ],
+   "Barnsley": [
+    53.553,
+    -1.479
+   ],
+   "Brighouse": [
+    53.703,
+    -1.783
+   ],
+   "Otley": [
+    53.905,
+    -1.692
+   ],
+   "Castleford": [
+    53.725,
+    -1.354
+   ],
+   "Fallowfield": [
+    53.443,
+    -2.219
+   ],
+   "Shipley": [
+    53.833,
+    -1.774
+   ],
+   "Horsforth": [
+    53.846,
+    -1.64
+   ],
+   "Morley": [
+    53.743,
+    -1.6
+   ],
+   "Ossett": [
+    53.68,
+    -1.58
+   ],
+   "Elland": [
+    53.685,
+    -1.839
+   ]
+  }
+ }
+}

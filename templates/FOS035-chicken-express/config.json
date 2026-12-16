@@ -1,0 +1,104 @@
+{
+  "templateId": "FOS035",
+  "templateName": "Chicken Express",
+  "category": "Chicken takeaway",
+  "layoutFamily": "multi-location",
+  "version": "1.0.0",
+  "business": {
+    "name": "Chicken Express",
+    "tagline": "Fried to order in under ten minutes. Twelve branches across Yorkshire, Manchester and Sheffield.",
+    "description": "Halal fried chicken, wings, burgers and family buckets from twelve branches across Leeds, Bradford, Calderdale, Kirklees, Wakefield, Manchester and Sheffield. Order online for collection or delivery.",
+    "cuisine": "Fried chicken",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0113 496 0350",
+    "telephoneHref": "+441134960350",
+    "email": "hello@chickenexpress.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": { "instagram": "#", "tiktok": "#", "facebook": "#" }
+  },
+  "theme": {
+    "primaryColor": "#2B1A10",
+    "secondaryColor": "#FF6A13",
+    "accentColor": "#C6F432",
+    "backgroundColor": "#FFF4E2",
+    "headingFont": "Kanit",
+    "bodyFont": "Albert Sans",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=Kanit:ital,wght@0,600;0,800;1,700;1,800;1,900&display=swap",
+    "buttonRadius": "12px",
+    "cardRadius": "20px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": false,
+    "loyalty": true,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": true,
+    "localMenus": true
+  },
+  "ordering": {
+    "deliveryFee": 1.99,
+    "freeDeliveryOver": 20,
+    "minimumDeliveryOrder": 10,
+    "serviceFee": 0.49,
+    "serviceFeeAppliesTo": ["delivery"],
+    "tips": [0, 1, 2, 3],
+    "prepMinutes": { "collection": 8, "delivery": 25 },
+    "slotMinutes": 10,
+    "demoDiscountCodes": { "EXPRESS10": { "type": "percent", "value": 10, "label": "10% off your first order" } },
+    "loyaltyReward": { "id": "free-fillet", "label": "Free fillet burger", "rewardName": "Express Points: fillet burger (700 pts)", "value": 4.29 },
+    "emptyBasketText": "Pick a meal, a bucket or a box of wings. Everything is fried when you order.",
+    "postcodeExample": "LS6 3PX",
+    "tracking": {
+      "preparing": { "title": "In the fryer", "body": "Your chicken is in the pressure fryer. It takes seven minutes, and we don't rush it." },
+      "sampleOrder": {
+        "firstName": "Sam",
+        "locationName": "Kirkstall Road, Leeds",
+        "locationId": "leeds-kirkstall",
+        "time": "asap",
+        "lines": [
+          { "name": "8 piece family bucket", "qty": 1, "unitPrice": 19.99, "modifiers": [{ "name": "4 × Original" }, { "name": "4 × Hot & spicy" }], "productId": "bucket-8" },
+          { "name": "Hot wings (10)", "qty": 1, "unitPrice": 7.49, "modifiers": [{ "name": "Hot honey" }], "productId": "wings-10" }
+        ],
+        "totals": { "subtotal": 27.48, "total": 27.48 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "deal-clock",
+    "menuStyle": "local-menu-cards",
+    "headerStyle": "header-chain",
+    "footerStyle": "footer-chain",
+    "topBarStyle": "offers",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Menu", "href": "menu.html" },
+    { "id": "family", "label": "Family meals", "href": "family-meals.html" },
+    { "id": "offers", "label": "Deals", "href": "offers.html" },
+    { "id": "loyalty", "label": "Express Points", "href": "loyalty.html" },
+    { "id": "locations", "label": "Branches", "href": "locations.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order now", "href": "order.html" },
+  "secondaryCta": { "label": "Find a branch", "href": "locations.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "offers", "label": "Deals", "href": "offers.html", "icon": "bolt" },
+    { "id": "order", "label": "Order now", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "locations", "label": "Branches", "href": "locations.html", "icon": "pin" },
+    { "id": "loyalty", "label": "Points", "href": "loyalty.html", "icon": "gift" }
+  ],
+  "sharedCss": ["ordering"],
+  "seo": {
+    "titleSuffix": "Chicken Express | Fried chicken, 12 branches in Yorkshire and Manchester",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

@@ -1,0 +1,30 @@
+<!--page {"id":"confirmation","title":"Order confirmed","description":"Your Chicken Express order is confirmed. Track it live.","active":"order"} -->
+<div class="wrap" style="padding-block:40px 80px">
+  <p class="eyebrow">Order confirmed</p>
+  <h1 class="h2" style="margin:10px 0 28px" data-hello>Thanks! Your order is in.</h1>
+  <p class="basket__note" data-sample-note hidden style="margin-bottom:20px">You're viewing a sample order. Place an order on this demo website to track your own.</p>
+  <div class="confirm">
+    <section class="ticket" aria-labelledby="track-h">
+      <p class="small muted">Order number</p>
+      <p class="ticket__ref" data-ref>#1042</p>
+      <p style="margin:12px 0 24px;font-weight:700" data-where></p>
+      <h2 class="sr-only" id="track-h">Order progress</h2>
+      <p class="sr-only" aria-live="polite" data-live></p>
+      <ol class="track" data-track></ol>
+      <div class="democtl">
+        <p>Demo controls: preview other tracking states</p>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="restart">Restart</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="collection">Collection view</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="delivery">Delivery view</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-demo="cancel">Cancelled</button>
+      </div>
+    </section>
+    <section class="cblock" aria-labelledby="osum-h">
+      <h2 class="cblock__title" id="osum-h">What you ordered</h2>
+      <ul class="sum__lines" role="list" data-order-lines></ul>
+      <dl class="basket__totals"><div class="basket__total"><dt>Total paid</dt><dd data-order-total></dd></div></dl>
+      <p class="small muted" style="margin-top:14px">Need to change something? Call your branch: the number is on its <a href="locations.html">branch page</a>.</p>
+      <p style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn--primary" href="order.html">Order something else</a><a class="btn btn--ghost" href="loyalty.html">Your Express Points</a></p>
+    </section>
+  </div>
+</div>

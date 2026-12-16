@@ -1,0 +1,41 @@
+<!--page {"id":"contact","title":"Contact us","description":"Contact Chicken Express about an order, a party order, feedback or a branch.","active":"contact"} -->
+<section class="phero">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Talk to us</h1>
+    <p class="lede">About an order from the last hour? Call the branch you ordered from. They can fix it there and then.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap split">
+    <div>
+      <form class="formcard form-grid" data-contact novalidate>
+        <h2 class="h3">Send a message</h2>
+        <label class="field"><span>Name <em aria-hidden="true">*</em></span><input class="input" name="fullname" autocomplete="name" required><p class="field__error" hidden>Enter your name</p></label>
+        <label class="field"><span>Email <em aria-hidden="true">*</em></span><input class="input" name="email" type="email" autocomplete="email" required><p class="field__error" hidden>Enter an email address, for example name@example.com</p></label>
+        <label class="field"><span>What's it about?</span>
+          <select class="select" name="topic" data-topic>
+            <option value="order">An order</option><option value="party">Party or large order</option><option value="feedback">Feedback about a branch</option><option value="jobs">Jobs</option><option value="other">Something else</option>
+          </select></label>
+        <label class="field"><span>Which branch?</span><select class="select" name="branch" data-contact-branch><option value="">Not about a branch</option></select></label>
+        <label class="field" data-order-ref><span>Order number <small class="muted">(optional)</small></span><input class="input" name="ref" inputmode="numeric" placeholder="e.g. 1042"></label>
+        <label class="field"><span>Message <em aria-hidden="true">*</em></span><textarea class="textarea" name="message" rows="5" required></textarea><p class="field__error" hidden>Write a short message</p></label>
+        <button class="btn btn--primary" type="submit">Send message</button>
+        <p class="small muted">Demo form: nothing is sent or stored.</p>
+      </form>
+      <div class="formcard" data-contact-done tabindex="-1" hidden>
+        <h2 class="h3">Message sent</h2>
+        <p style="margin-top:8px" data-contact-done-text>Thanks. Someone will reply within one working day. (Demo: nothing was sent.)</p>
+      </div>
+    </div>
+    <div>
+      <ul class="contact-list" role="list">
+        <li><strong>Head office</strong><br><a class="link" href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a> · <a class="link" href="mailto:{{config.business.email}}">{{config.business.email}}</a><br><span class="small muted">Monday to Friday, 9am to 5pm</span></li>
+        <li><strong>A branch</strong><br>Every branch's number is on its page. <a class="link" href="locations.html">Find a branch</a></li>
+        <li><strong>Allergies</strong><br>See the <a class="link" href="allergens.html">allergen chart</a> and tell the counter when you order.</li>
+      </ul>
+      <h2 class="h3" style="margin:36px 0 12px">Questions</h2>
+      <div class="acc" data-faqs></div>
+    </div>
+  </div>
+</section>

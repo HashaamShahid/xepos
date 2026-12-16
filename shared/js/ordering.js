@@ -9,6 +9,12 @@ let opts = { renderMedia: defaultMedia, menu: null, config: null };
 
 export function configureOrdering(o) { opts = { ...opts, ...o }; }
 
+/* Multi-location chains: when the branch changes, the template loads that branch's local menu
+   (Data.getMenu({ locationId })) and hands it here; every product grid on the page redraws. */
+const redrawers = new Set();
+export function refreshMenu(menu) { opts.menu = menu; redrawers.forEach((fn) => fn()); }
+export const currentMenu = () => opts.menu;
+
 function defaultMedia(product) {
   return product.image
     ? `<img src="${esc(product.image)}" alt="${esc(product.imageAlt || product.name)}" loading="lazy" decoding="async">`
@@ -57,7 +63,7 @@ export function productCard(p, { variant = 'grid' } = {}) {
     ? `<s><span class="sr-only">Was </span>${money(p.price)}</s> <strong><span class="sr-only">now </span>${money(p.promoPrice)}</strong>`
     : `<strong>${money(p.price)}</strong>`;
   const action = !p.available
-    ? `<button class="pcard__add" type="button" disabled>Unavailable</button>`
+    ? `<button class="pcard__add" type="button" disabled>${esc(p.unavailableLabel || 'Unavailable')}</button>`
     : configurable
       ? `<button class="pcard__add" type="button" data-open-product="${esc(p.id)}" aria-label="Choose options for ${esc(p.name)}">Add <span aria-hidden="true">+</span></button>`
       : `<div class="pcard__qty" data-quick="${esc(p.id)}"></div>`;
@@ -91,7 +97,7 @@ function paintQuick(root = document) {
 function bindCardEvents(root) {
   root.addEventListener('click', (e) => {
     const open = e.target.closest('[data-open-product]');
-    if (open) { openProductModal(opts.menu.byId[open.dataset.openProduct]); return; }
+    if (open) { openProductModal(opts.menu.byId[open.dataset.openProduct]); return; } // opts.menu: current branch
     const step = e.target.closest('[data-quick] [data-step]');
     if (step) {
       const wrap = step.closest('[data-quick]');
@@ -342,6 +348,8 @@ export async function initOrderPage(root) {
     const deliveryPane = $('[data-pane="delivery"]', setup); // absent on collection-only sites
     if (deliveryPane) deliveryPane.hidden = c.mode !== 'delivery';
     $$('input[name="location"]', setup).forEach((r) => { r.checked = r.value === c.locationId; });
+    const locSelect = $('select[name="location"]', setup); // chains with many branches use a dropdown
+    if (locSelect && c.locationId) locSelect.value = c.locationId;
     const loc = locations.find((l) => l.id === c.locationId);
     const timeBox = $('[data-time]', setup);
     timeBox.hidden = !(c.mode && loc && (c.mode === 'collection' || c.postcode));
@@ -364,6 +372,8 @@ export async function initOrderPage(root) {
       : 'How are you getting your food?';
   };
 
+  const locSel = $('select[name="location"]', setup);
+  if (locSel) locSel.innerHTML = '<option value="" disabled selected>Choose a branch</option>' + locations.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}, ${esc(l.city)} · ${esc(Data.getOpenStatus(l).label)}</option>`).join('');
   const locList = $('[data-locations]', setup);
   if (locList) locList.innerHTML = locations.map((l) => {
     const s = Data.getOpenStatus(l);
@@ -429,6 +439,7 @@ export async function initOrderPage(root) {
     .map(([k, v]) => `<button type="button" class="chip" aria-pressed="false" data-diet="${esc(k)}">${esc(v)}</button>`).join('');
 
   const drawMenu = () => {
+    const menu = opts.menu; // the current branch's menu (see refreshMenu)
     const q = filters.q.toLowerCase();
     // A number on its own finds that dish (takeaway menus are ordered by number over the phone).
     const num = /^\d+$/.test(q) && menu.products.some((p) => p.number) ? Number(q) : null;
@@ -462,6 +473,7 @@ export async function initOrderPage(root) {
   });
   bindCardEvents(list);
   Basket.onChange(() => paintQuick(list));
+  redrawers.add(drawMenu);
   drawMenu();
 
   // scroll-spy for the category bar
@@ -507,8 +519,10 @@ export async function initOrderPage(root) {
 
 /** Featured products / menu grids outside the order page. */
 export function mountProductGrid(el, products, { variant = 'grid' } = {}) {
-  el.innerHTML = products.map((p) => productCard(p, { variant })).join('');
+  const ids = products.map((p) => p.id);
+  const draw = () => { el.innerHTML = ids.map((id) => opts.menu.byId[id]).filter(Boolean).map((p) => productCard(p, { variant })).join(''); paintQuick(el); };
+  draw();
   bindCardEvents(el);
-  paintQuick(el);
   Basket.onChange(() => paintQuick(el));
+  redrawers.add(draw);
 }

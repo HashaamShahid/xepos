@@ -1,0 +1,30 @@
+<!--page {"id":"locations","title":"Branches","description":"Find your nearest Chicken Express: 12 branches across Leeds, Bradford, Halifax, Huddersfield, Wakefield, Manchester and Sheffield, with opening hours, drive-thrus and late-night opening.","active":"locations"} -->
+<section class="phero">
+  <div class="wrap">
+    <p class="eyebrow">Branches</p>
+    <h1>Find your Chicken Express</h1>
+    <p class="lede">Search by postcode or town. Hours, prices and some menu items differ by branch.</p>
+  </div>
+</section>
+<section class="section section--tight finder">
+  <div class="wrap">
+    <form class="finder__search" data-finder role="search" novalidate>
+      <label class="sr-only" for="finder-q">Postcode or town</label>
+      <input class="input" id="finder-q" name="q" placeholder="Postcode or town, e.g. LS8 or Huddersfield" autocomplete="postal-code">
+      <button class="btn btn--primary" type="submit">Search</button>
+      <button class="btn btn--ghost" type="button" data-geo>Use my location</button>
+    </form>
+    <p class="finder__msg" data-finder-msg aria-live="polite"></p>
+    <div class="chips" role="group" aria-label="Filter branches" data-filters>
+      <button class="chip" type="button" aria-pressed="false" data-filter="open">Open now</button>
+      <button class="chip" type="button" aria-pressed="false" data-filter="driveThru">Drive-thru</button>
+      <button class="chip" type="button" aria-pressed="false" data-filter="lateNight">Open till 3am</button>
+      <button class="chip" type="button" aria-pressed="false" data-filter="grill">Peri grill</button>
+      <button class="chip" type="button" aria-pressed="false" data-filter="seats">Dine-in</button>
+    </div>
+    <div class="finder__body">
+      <div class="finder__map" data-map></div>
+      <ol class="finder__list" data-branches aria-live="polite"></ol>
+    </div>
+  </div>
+</section>

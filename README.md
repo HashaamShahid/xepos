@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus nine master templates, ready for review:
+**Status:** Phase 1 foundation plus ten master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -13,6 +13,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS094 Urban Kitchen**: delivery-only dark kitchen, postcode first, delivery zones with their own fee, minimum and time, and a weekly limited drop
 - **FOS097 The Occasion**: wedding and event caterer, a quote builder that sets your menu on a printed-style menu card with a live per-head estimate, a date check against three event teams, and an online shop for platters with two days' notice
 - **FOS093 The Rolling Kitchen**: taco truck, a weekly route of five stops with "where's the truck today?" on every page, order ahead for any stop on the route, events with tickets, and truck hire with a live price
+- **FOS035 Chicken Express**: fried chicken chain with 12 branches, a branch picker on every page, local menus and prices per branch, a deal clock with a different deal each day, a family bucket finder and a branch finder with a drawn map
 
 ## Run it
 
@@ -67,6 +68,10 @@ templates/
     config.json        collection only, order ahead up to 4 days for the truck's stops, truck header/footer
     data/              menu.json (19 dishes), media.json (20 photos), locations.json (five stops, one with a winter season,
                        a Christmas break), content.json (events, truck hire packages and pricing, the summer route)
+  FOS035-chicken-express/
+    config.json        multi-location chain, collection and delivery, chain header/footer, no reservations
+    data/              menu.json (68 items, price bands, branch-only items), locations.json (12 branches with local menus,
+                       late-night hours past midnight), content.json (deal week, branch-only deals, points, postcode geo)
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -194,9 +199,20 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Events: markets, night markets, a ticketed pairing night (places left, book through the contact form, filled in from the link) and summer festivals, filtered by type.
 - Truck hire: three packages per guest, then a form with a live price: food for the guests, a top-up to the minimum spend (higher for Friday and Saturday from May to September), travel past the first 15 miles, a price per guest and a 25% deposit. Checks: two weeks' notice, up to two years ahead, already-booked dates, 40 to 250 guests.
 
+## Chicken Express (FOS035)
+
+15 pages: home, menu and prices, order, family meals, deals, Express Points, branches, branch page (`branch.html?b=<id>`), contact, checkout, order confirmation and tracking, allergens, privacy, terms and 404. Multi-location layout family: `header-chain` (a branch chip on every page: name, open or closed, click to change) and `footer-chain` (every branch listed). The business is a fictional halal fried chicken chain with 12 branches across Leeds, Bradford, Halifax, Huddersfield, Wakefield, Manchester and Sheffield.
+
+- Branch choice: kept in the basket context, so it follows you across pages. The header picker sorts branches by distance from a postcode district or town. Changing branch anywhere reloads that branch's local menu, redraws every product grid and price, re-prices the basket, and removes anything the new branch doesn't sell (with a message naming it).
+- Local menus: three city-centre branches charge 30p more on most items (a price band); peri grill dishes are sold at three branches only; some branches don't sell shakes or rice boxes; three items are branch exclusives (Rusholme masala wings, Bradford masala fries, Vicar Lane brunch box). The menu page explains where an unavailable item is sold.
+- Deal clock: the home page hero is today's deal with a live countdown to when it ends (or starts, for Saturday's from-10pm deal), on a price sticker. The deals page shows the whole week with today highlighted, branch-only deals (student Thursday at two branches, drive-thru lunch at three) with a "switch to" button, and everyday offers. `?preview-time=2026-12-24T18:00` previews another day.
+- Family meals: "Who's eating?" (adults, kids, appetite, bones or no bones) recommends the cheapest bucket or mix of up to four that feeds everyone, with the price at your branch and the saving against buying the same food separately.
+- Branches: search by postcode district or town (sorted nearest first, in miles), "use my location", filters (open now, drive-thru, open till 3am, peri grill, dine-in), and a drawn map of the region with the M62 and M1 and a pin per branch. Each branch page has hours (including past midnight), delivery districts, what's only sold there, what isn't, its deals and the three nearest branches.
+- Express Points: 10 points per £1, a rewards ladder against the demo member's balance, perks and a weekly-spend calculator. At checkout the demo account can spend 700 points on a fillet burger. Discount code EXPRESS10.
+
 ## Images
 
-Smash District and Spice House: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
+Smash District, Spice House and Chicken Express: product images are SVG illustrations generated from menu data (each template's `art.js`), so the templates are complete with no stock photos. Spice House draws top-down copper bowls, balti dishes, thalis, naans and rice that change with the options chosen. Chicken Express draws thick-outlined stickers (buckets, boxes, wings, strips, burgers, peri chicken, sides and drinks): hot pieces turn red, sauces glaze the wings, a burger made into a box gets fries and a drink, and peri heat darkens the grill. Setting `"image": "assets/images/…webp"` on a product in `menu.json` swaps the illustration for a photograph without code changes.
 
 The Coffee Club: all 46 menu items have free-licence Unsplash photographs (Unsplash licence, commercial use allowed), cropped 4:3 and self-hosted in `assets/images/products/` as WebP at 480, 800 and 1200px wide (about 5.4 MB in all). Each product's `photo` entry in `data/menu.json` keeps the alt text, credit link and original Unsplash id; removing it brings back the drawing. The named cup in the homepage hero and on the account page is a photograph (Mockup Graphics on Unsplash, `assets/images/photos/cup-*.webp`) with the name and drink code laid over it as live SVG text, so it changes as the name is typed. The photo and where the writing sits are in `content.json → cupPhoto`.
 

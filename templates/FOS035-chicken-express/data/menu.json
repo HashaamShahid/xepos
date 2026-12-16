@@ -1,0 +1,3350 @@
+{
+ "sample": true,
+ "currency": "GBP",
+ "priceBands": {
+  "standard": {
+   "add": 0,
+   "label": "Standard prices"
+  },
+  "city": {
+   "add": 0.3,
+   "label": "City-centre prices: 30p more an item"
+  }
+ },
+ "allergenKeys": {
+  "gluten": "Cereals containing gluten",
+  "milk": "Milk",
+  "eggs": "Eggs",
+  "mustard": "Mustard",
+  "sesame": "Sesame",
+  "soya": "Soya",
+  "sulphites": "Sulphites",
+  "celery": "Celery",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "fish": "Fish",
+  "crustaceans": "Crustaceans",
+  "molluscs": "Molluscs",
+  "lupin": "Lupin"
+ },
+ "dietaryKeys": {
+  "halal": "Halal (HMC)",
+  "vegetarian": "Vegetarian",
+  "vegan": "Vegan"
+ },
+ "categories": [
+  {
+   "id": "buckets",
+   "name": "Family buckets",
+   "short": "Buckets",
+   "sortOrder": 1,
+   "blurb": "Big buckets for the table. Mix original and hot pieces however you like."
+  },
+  {
+   "id": "meals",
+   "name": "Meal boxes",
+   "short": "Boxes",
+   "sortOrder": 2,
+   "blurb": "Chicken, a side and a drink in one box. Swap the side or the drink."
+  },
+  {
+   "id": "chicken",
+   "name": "Chicken on the bone",
+   "short": "Chicken",
+   "sortOrder": 3,
+   "blurb": "Thighs, drumsticks and breast, pressure-fried for seven minutes in our 11-spice coating."
+  },
+  {
+   "id": "wings",
+   "name": "Wings",
+   "short": "Wings",
+   "sortOrder": 4,
+   "blurb": "Fried crisp, then tossed in the sauce you pick. Ask for sauce on the side."
+  },
+  {
+   "id": "strips",
+   "name": "Strips & popcorn",
+   "short": "Strips",
+   "sortOrder": 5,
+   "blurb": "Breast fillet, hand-breaded in the morning."
+  },
+  {
+   "id": "burgers",
+   "name": "Burgers & wraps",
+   "short": "Burgers",
+   "sortOrder": 6,
+   "blurb": "Every burger can become a box with fries and a drink."
+  },
+  {
+   "id": "grill",
+   "name": "Peri grill",
+   "short": "Grill",
+   "sortOrder": 7,
+   "blurb": "Flame-grilled chicken marinated for 24 hours. Kirkstall Road, Rusholme and London Road only."
+  },
+  {
+   "id": "riceboxes",
+   "name": "Rice boxes",
+   "short": "Rice",
+   "sortOrder": 8,
+   "blurb": "Spicy rice, chicken, slaw and sauce in one bowl."
+  },
+  {
+   "id": "sides",
+   "name": "Sides",
+   "short": "Sides",
+   "sortOrder": 9,
+   "blurb": "Fries cut and blanched every morning."
+  },
+  {
+   "id": "dips",
+   "name": "Dips",
+   "short": "Dips",
+   "sortOrder": 10,
+   "blurb": "50p each, or three with any bucket."
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks & shakes",
+   "short": "Drinks",
+   "sortOrder": 11,
+   "blurb": "Cans, big bottles for the table and thick shakes."
+  },
+  {
+   "id": "desserts",
+   "name": "Desserts",
+   "short": "Desserts",
+   "sortOrder": 12,
+   "blurb": "Something sweet to finish."
+  }
+ ],
+ "modifierLibrary": {
+  "flavour": {
+   "id": "flavour",
+   "name": "Original or hot?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "original",
+     "name": "Original",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "hot",
+     "name": "Hot & spicy",
+     "price": 0,
+     "art": {
+      "add": [
+       "g-hot"
+      ]
+     }
+    }
+   ]
+  },
+  "wing-sauce": {
+   "id": "sauce",
+   "name": "Pick a sauce",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "plain",
+     "name": "Salt & pepper",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "s-plain"
+      ]
+     }
+    },
+    {
+     "id": "buffalo",
+     "name": "Buffalo",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-buffalo"
+      ]
+     }
+    },
+    {
+     "id": "bbq",
+     "name": "Smoky BBQ",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-bbq"
+      ]
+     }
+    },
+    {
+     "id": "honey",
+     "name": "Hot honey",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-honey"
+      ]
+     }
+    },
+    {
+     "id": "lemon",
+     "name": "Lemon pepper",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-lemon"
+      ]
+     }
+    },
+    {
+     "id": "inferno",
+     "name": "Inferno",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-inferno"
+      ]
+     }
+    }
+   ]
+  },
+  "wing-sauces-2": {
+   "id": "sauce",
+   "name": "Pick up to two sauces",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "plain",
+     "name": "Salt & pepper",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-plain"
+      ]
+     }
+    },
+    {
+     "id": "buffalo",
+     "name": "Buffalo",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "s-buffalo"
+      ]
+     }
+    },
+    {
+     "id": "bbq",
+     "name": "Smoky BBQ",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-bbq"
+      ]
+     }
+    },
+    {
+     "id": "honey",
+     "name": "Hot honey",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-honey"
+      ]
+     }
+    },
+    {
+     "id": "lemon",
+     "name": "Lemon pepper",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-lemon"
+      ]
+     }
+    },
+    {
+     "id": "inferno",
+     "name": "Inferno",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-inferno"
+      ]
+     }
+    }
+   ]
+  },
+  "wing-sauces-3": {
+   "id": "sauce",
+   "name": "Pick up to three sauces",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "plain",
+     "name": "Salt & pepper",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-plain"
+      ]
+     }
+    },
+    {
+     "id": "buffalo",
+     "name": "Buffalo",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "s-buffalo"
+      ]
+     }
+    },
+    {
+     "id": "bbq",
+     "name": "Smoky BBQ",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-bbq"
+      ]
+     }
+    },
+    {
+     "id": "honey",
+     "name": "Hot honey",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-honey"
+      ]
+     }
+    },
+    {
+     "id": "lemon",
+     "name": "Lemon pepper",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-lemon"
+      ]
+     }
+    },
+    {
+     "id": "inferno",
+     "name": "Inferno",
+     "price": 0,
+     "art": {
+      "add": [
+       "s-inferno"
+      ]
+     }
+    }
+   ]
+  },
+  "box-side": {
+   "id": "side",
+   "name": "Your side",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "fries",
+     "name": "Fries",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "side-fries"
+      ]
+     }
+    },
+    {
+     "id": "spicy-fries",
+     "name": "Spicy fries",
+     "price": 0.3,
+     "art": {
+      "add": [
+       "side-spicy"
+      ]
+     }
+    },
+    {
+     "id": "rice",
+     "name": "Spicy rice",
+     "price": 0.4,
+     "art": {
+      "add": [
+       "side-rice"
+      ]
+     }
+    },
+    {
+     "id": "slaw",
+     "name": "Coleslaw",
+     "price": 0,
+     "art": {
+      "add": [
+       "side-slaw"
+      ]
+     }
+    },
+    {
+     "id": "beans",
+     "name": "Beans",
+     "price": 0,
+     "art": {
+      "add": [
+       "side-beans"
+      ]
+     }
+    },
+    {
+     "id": "corn",
+     "name": "Corn cob",
+     "price": 0.3,
+     "art": {
+      "add": [
+       "side-corn"
+      ]
+     }
+    },
+    {
+     "id": "mac",
+     "name": "Mac & cheese",
+     "price": 0.6,
+     "art": {
+      "add": [
+       "side-mac"
+      ]
+     }
+    }
+   ]
+  },
+  "box-drink": {
+   "id": "drink",
+   "name": "Your drink",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "cola",
+     "name": "Cola",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "drink-cola"
+      ]
+     }
+    },
+    {
+     "id": "diet",
+     "name": "Diet cola",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-diet"
+      ]
+     }
+    },
+    {
+     "id": "orange",
+     "name": "Orange fizz",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-orange"
+      ]
+     }
+    },
+    {
+     "id": "lemonade",
+     "name": "Lemonade",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-lemonade"
+      ]
+     }
+    },
+    {
+     "id": "water",
+     "name": "Still water",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-water"
+      ]
+     }
+    },
+    {
+     "id": "shake",
+     "name": "Thick shake (chocolate)",
+     "price": 1.5,
+     "art": {
+      "add": [
+       "drink-shake"
+      ]
+     }
+    }
+   ]
+  },
+  "kids-drink": {
+   "id": "drink",
+   "name": "Kids' drink",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "apple",
+     "name": "Apple juice carton",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "drink-apple"
+      ]
+     }
+    },
+    {
+     "id": "water",
+     "name": "Still water",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-water"
+      ]
+     }
+    }
+   ]
+  },
+  "kids-main": {
+   "id": "main",
+   "name": "Kids' main",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "strips",
+     "name": "2 mini strips",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "popcorn",
+     "name": "Popcorn chicken",
+     "price": 0,
+     "art": {
+      "add": [
+       "main-popcorn"
+      ]
+     }
+    }
+   ]
+  },
+  "dips": {
+   "id": "dips",
+   "name": "Add dips",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "garlic",
+     "name": "Garlic mayo",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "dip-garlic"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot sauce",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "dip-hot"
+      ]
+     }
+    },
+    {
+     "id": "bbq",
+     "name": "BBQ",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "dip-bbq"
+      ]
+     }
+    },
+    {
+     "id": "burger",
+     "name": "Burger sauce",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "dip-burger"
+      ]
+     }
+    },
+    {
+     "id": "chilli",
+     "name": "Sweet chilli",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "dip-chilli"
+      ]
+     }
+    },
+    {
+     "id": "honey",
+     "name": "Hot honey",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "dip-honey"
+      ]
+     }
+    }
+   ]
+  },
+  "make-box": {
+   "id": "box",
+   "name": "Make it a box?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "none",
+     "name": "Just the burger",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "box",
+     "name": "Box: fries and a drink",
+     "price": 2.49,
+     "art": {
+      "add": [
+       "box"
+      ]
+     }
+    },
+    {
+     "id": "box-large",
+     "name": "Big box: spicy fries, 2 wings and a drink",
+     "price": 3.99,
+     "art": {
+      "add": [
+       "box",
+       "box-large"
+      ]
+     }
+    }
+   ]
+  },
+  "burger-extras": {
+   "id": "extras",
+   "name": "Extras",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 4,
+   "options": [
+    {
+     "id": "cheese",
+     "name": "Cheese slice",
+     "price": 0.6,
+     "art": {
+      "add": [
+       "x-cheese"
+      ]
+     }
+    },
+    {
+     "id": "hashbrown",
+     "name": "Hash brown",
+     "price": 0.8,
+     "art": {
+      "add": [
+       "x-hash"
+      ]
+     }
+    },
+    {
+     "id": "jalapenos",
+     "name": "Jalapeños",
+     "price": 0.4,
+     "art": {
+      "add": [
+       "x-jalapeno"
+      ]
+     }
+    },
+    {
+     "id": "fillet",
+     "name": "Extra fillet",
+     "price": 1.8,
+     "art": {
+      "add": [
+       "x-fillet"
+      ]
+     }
+    }
+   ]
+  },
+  "hold": {
+   "id": "hold",
+   "name": "Leave anything off?",
+   "required": false,
+   "minSelections": 0,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "no-lettuce",
+     "name": "No lettuce",
+     "price": 0
+    },
+    {
+     "id": "no-mayo",
+     "name": "No mayo",
+     "price": 0
+    },
+    {
+     "id": "no-sauce",
+     "name": "No hot sauce",
+     "price": 0
+    }
+   ]
+  },
+  "peri-heat": {
+   "id": "heat",
+   "name": "How hot?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "lemon",
+     "name": "Lemon & herb",
+     "price": 0,
+     "art": {
+      "add": [
+       "heat-0"
+      ]
+     }
+    },
+    {
+     "id": "mild",
+     "name": "Mild",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "heat-1"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "heat-2"
+      ]
+     }
+    },
+    {
+     "id": "xhot",
+     "name": "Extra hot",
+     "price": 0,
+     "art": {
+      "add": [
+       "heat-3"
+      ]
+     }
+    }
+   ]
+  },
+  "grill-sides-1": {
+   "id": "sides",
+   "name": "One regular side",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "chips",
+     "name": "Peri chips",
+     "price": 0
+    },
+    {
+     "id": "rice",
+     "name": "Spicy rice",
+     "price": 0
+    },
+    {
+     "id": "slaw",
+     "name": "Coleslaw",
+     "price": 0
+    },
+    {
+     "id": "corn",
+     "name": "Corn cob",
+     "price": 0
+    },
+    {
+     "id": "salad",
+     "name": "Side salad",
+     "price": 0
+    }
+   ]
+  },
+  "grill-sides-2": {
+   "id": "sides",
+   "name": "Two regular sides",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 2,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "chips",
+     "name": "Peri chips",
+     "price": 0
+    },
+    {
+     "id": "rice",
+     "name": "Spicy rice",
+     "price": 0
+    },
+    {
+     "id": "slaw",
+     "name": "Coleslaw",
+     "price": 0
+    },
+    {
+     "id": "corn",
+     "name": "Corn cob",
+     "price": 0
+    },
+    {
+     "id": "salad",
+     "name": "Side salad",
+     "price": 0
+    }
+   ]
+  },
+  "fries-size": {
+   "id": "size",
+   "name": "Size",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "regular",
+     "name": "Regular",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "large",
+     "name": "Large",
+     "price": 0.9,
+     "art": {
+      "add": [
+       "large"
+      ]
+     }
+    }
+   ]
+  },
+  "popcorn-size": {
+   "id": "size",
+   "name": "Size",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "regular",
+     "name": "Regular",
+     "price": 0,
+     "default": true
+    },
+    {
+     "id": "large",
+     "name": "Large",
+     "price": 1.2,
+     "art": {
+      "add": [
+       "large"
+      ]
+     }
+    }
+   ]
+  },
+  "bottle": {
+   "id": "drink",
+   "name": "Which 1.5 litre bottle?",
+   "required": true,
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "cola",
+     "name": "Cola",
+     "price": 0,
+     "default": true,
+     "art": {
+      "add": [
+       "drink-cola"
+      ]
+     }
+    },
+    {
+     "id": "diet",
+     "name": "Diet cola",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-diet"
+      ]
+     }
+    },
+    {
+     "id": "orange",
+     "name": "Orange fizz",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-orange"
+      ]
+     }
+    },
+    {
+     "id": "lemonade",
+     "name": "Lemonade",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-lemonade"
+      ]
+     }
+    }
+   ]
+  },
+  "pieces-8": {
+   "id": "pieces",
+   "name": "Your 8 pieces: original or hot?",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 8,
+   "maxSelections": 8,
+   "options": [
+    {
+     "id": "original",
+     "name": "Original",
+     "price": 0,
+     "art": {
+      "add": [
+       "po"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot & spicy",
+     "price": 0,
+     "art": {
+      "add": [
+       "ph"
+      ]
+     }
+    }
+   ]
+  },
+  "pieces-12": {
+   "id": "pieces",
+   "name": "Your 12 pieces: original or hot?",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 12,
+   "maxSelections": 12,
+   "options": [
+    {
+     "id": "original",
+     "name": "Original",
+     "price": 0,
+     "art": {
+      "add": [
+       "po"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot & spicy",
+     "price": 0,
+     "art": {
+      "add": [
+       "ph"
+      ]
+     }
+    }
+   ]
+  },
+  "pieces-16": {
+   "id": "pieces",
+   "name": "Your 16 pieces: original or hot?",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 16,
+   "maxSelections": 16,
+   "options": [
+    {
+     "id": "original",
+     "name": "Original",
+     "price": 0,
+     "art": {
+      "add": [
+       "po"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot & spicy",
+     "price": 0,
+     "art": {
+      "add": [
+       "ph"
+      ]
+     }
+    }
+   ]
+  },
+  "strips-6": {
+   "id": "strips",
+   "name": "Your 6 strips: original or hot?",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 6,
+   "maxSelections": 6,
+   "options": [
+    {
+     "id": "original",
+     "name": "Original",
+     "price": 0,
+     "art": {
+      "add": [
+       "so"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot & spicy",
+     "price": 0,
+     "art": {
+      "add": [
+       "sh"
+      ]
+     }
+    }
+   ]
+  },
+  "strips-16": {
+   "id": "strips",
+   "name": "Your 16 strips: original or hot?",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 16,
+   "maxSelections": 16,
+   "options": [
+    {
+     "id": "original",
+     "name": "Original",
+     "price": 0,
+     "art": {
+      "add": [
+       "so"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot & spicy",
+     "price": 0,
+     "art": {
+      "add": [
+       "sh"
+      ]
+     }
+    }
+   ]
+  },
+  "sides-2": {
+   "id": "sides",
+   "name": "2 large sides",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 2,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "fries",
+     "name": "Large fries",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-fries"
+      ]
+     }
+    },
+    {
+     "id": "spicy-fries",
+     "name": "Large spicy fries",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "bs-spicy-fries"
+      ]
+     }
+    },
+    {
+     "id": "slaw",
+     "name": "Large coleslaw",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-slaw"
+      ]
+     }
+    },
+    {
+     "id": "beans",
+     "name": "Large beans",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-beans"
+      ]
+     }
+    },
+    {
+     "id": "rice",
+     "name": "Large spicy rice",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "bs-rice"
+      ]
+     }
+    },
+    {
+     "id": "corn",
+     "name": "4 corn cobs",
+     "price": 1.0,
+     "art": {
+      "add": [
+       "bs-corn"
+      ]
+     }
+    },
+    {
+     "id": "mac",
+     "name": "Large mac & cheese",
+     "price": 1.5,
+     "art": {
+      "add": [
+       "bs-mac"
+      ]
+     }
+    }
+   ]
+  },
+  "sides-3": {
+   "id": "sides",
+   "name": "3 large sides",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 3,
+   "maxSelections": 3,
+   "options": [
+    {
+     "id": "fries",
+     "name": "Large fries",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-fries"
+      ]
+     }
+    },
+    {
+     "id": "spicy-fries",
+     "name": "Large spicy fries",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "bs-spicy-fries"
+      ]
+     }
+    },
+    {
+     "id": "slaw",
+     "name": "Large coleslaw",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-slaw"
+      ]
+     }
+    },
+    {
+     "id": "beans",
+     "name": "Large beans",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-beans"
+      ]
+     }
+    },
+    {
+     "id": "rice",
+     "name": "Large spicy rice",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "bs-rice"
+      ]
+     }
+    },
+    {
+     "id": "corn",
+     "name": "4 corn cobs",
+     "price": 1.0,
+     "art": {
+      "add": [
+       "bs-corn"
+      ]
+     }
+    },
+    {
+     "id": "mac",
+     "name": "Large mac & cheese",
+     "price": 1.5,
+     "art": {
+      "add": [
+       "bs-mac"
+      ]
+     }
+    }
+   ]
+  },
+  "sides-4": {
+   "id": "sides",
+   "name": "4 large sides",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 4,
+   "maxSelections": 4,
+   "options": [
+    {
+     "id": "fries",
+     "name": "Large fries",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-fries"
+      ]
+     }
+    },
+    {
+     "id": "spicy-fries",
+     "name": "Large spicy fries",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "bs-spicy-fries"
+      ]
+     }
+    },
+    {
+     "id": "slaw",
+     "name": "Large coleslaw",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-slaw"
+      ]
+     }
+    },
+    {
+     "id": "beans",
+     "name": "Large beans",
+     "price": 0,
+     "art": {
+      "add": [
+       "bs-beans"
+      ]
+     }
+    },
+    {
+     "id": "rice",
+     "name": "Large spicy rice",
+     "price": 0.5,
+     "art": {
+      "add": [
+       "bs-rice"
+      ]
+     }
+    },
+    {
+     "id": "corn",
+     "name": "4 corn cobs",
+     "price": 1.0,
+     "art": {
+      "add": [
+       "bs-corn"
+      ]
+     }
+    },
+    {
+     "id": "mac",
+     "name": "Large mac & cheese",
+     "price": 1.5,
+     "art": {
+      "add": [
+       "bs-mac"
+      ]
+     }
+    }
+   ]
+  },
+  "bottles-1": {
+   "id": "drinks",
+   "name": "1 × 1.5 litre bottle",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 1,
+   "maxSelections": 1,
+   "options": [
+    {
+     "id": "cola",
+     "name": "Cola",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-cola"
+      ]
+     }
+    },
+    {
+     "id": "diet",
+     "name": "Diet cola",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-diet"
+      ]
+     }
+    },
+    {
+     "id": "orange",
+     "name": "Orange fizz",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-orange"
+      ]
+     }
+    },
+    {
+     "id": "lemonade",
+     "name": "Lemonade",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-lemonade"
+      ]
+     }
+    }
+   ]
+  },
+  "bottles-2": {
+   "id": "drinks",
+   "name": "2 × 1.5 litre bottles",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 2,
+   "maxSelections": 2,
+   "options": [
+    {
+     "id": "cola",
+     "name": "Cola",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-cola"
+      ]
+     }
+    },
+    {
+     "id": "diet",
+     "name": "Diet cola",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-diet"
+      ]
+     }
+    },
+    {
+     "id": "orange",
+     "name": "Orange fizz",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-orange"
+      ]
+     }
+    },
+    {
+     "id": "lemonade",
+     "name": "Lemonade",
+     "price": 0,
+     "art": {
+      "add": [
+       "drink-lemonade"
+      ]
+     }
+    }
+   ]
+  },
+  "pieces-6": {
+   "id": "pieces",
+   "name": "Your 6 pieces: original or hot?",
+   "required": true,
+   "selectionType": "quantity",
+   "minSelections": 6,
+   "maxSelections": 6,
+   "options": [
+    {
+     "id": "original",
+     "name": "Original",
+     "price": 0,
+     "art": {
+      "add": [
+       "po"
+      ]
+     }
+    },
+    {
+     "id": "hot",
+     "name": "Hot & spicy",
+     "price": 0,
+     "art": {
+      "add": [
+       "ph"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "products": [
+  {
+   "id": "bucket-8",
+   "categoryId": "buckets",
+   "name": "8 piece family bucket",
+   "description": "Eight pieces on the bone, two large sides and a 1.5 litre bottle.",
+   "price": 19.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "bucket",
+    "pieces": 8,
+    "layers": []
+   },
+   "modifierGroups": [
+    "pieces-8",
+    "sides-2",
+    "bottles-1",
+    "dips"
+   ],
+   "calories": 2960,
+   "featured": true,
+   "labels": [
+    "Most ordered"
+   ],
+   "feeds": "3–4",
+   "serves": [
+    3,
+    4
+   ],
+   "worth": 27.4,
+   "family": {
+    "pieces": 8,
+    "sides": 2,
+    "drinks": 1
+   }
+  },
+  {
+   "id": "bucket-12",
+   "categoryId": "buckets",
+   "name": "12 piece mega bucket",
+   "description": "Twelve pieces, three large sides and two 1.5 litre bottles.",
+   "price": 27.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "bucket",
+    "pieces": 12,
+    "layers": []
+   },
+   "modifierGroups": [
+    "pieces-12",
+    "sides-3",
+    "bottles-2",
+    "dips"
+   ],
+   "calories": 4380,
+   "feeds": "5–6",
+   "serves": [
+    5,
+    6
+   ],
+   "worth": 39.7,
+   "family": {
+    "pieces": 12,
+    "sides": 3,
+    "drinks": 2
+   }
+  },
+  {
+   "id": "bucket-16",
+   "categoryId": "buckets",
+   "name": "16 piece party bucket",
+   "description": "Sixteen pieces, four large sides and two bottles. For birthdays and big match nights.",
+   "price": 35.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "bucket",
+    "pieces": 16,
+    "layers": []
+   },
+   "modifierGroups": [
+    "pieces-16",
+    "sides-4",
+    "bottles-2",
+    "dips"
+   ],
+   "calories": 5790,
+   "feeds": "7–8",
+   "serves": [
+    7,
+    8
+   ],
+   "worth": 51.1,
+   "family": {
+    "pieces": 16,
+    "sides": 4,
+    "drinks": 2
+   }
+  },
+  {
+   "id": "bucket-strips",
+   "categoryId": "buckets",
+   "name": "Strips bucket",
+   "description": "Sixteen breast strips, two large sides, a bottle and three dips. No bones, no fuss.",
+   "price": 22.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "bucket",
+    "strips": 16,
+    "layers": []
+   },
+   "modifierGroups": [
+    "strips-16",
+    "sides-2",
+    "bottles-1"
+   ],
+   "calories": 3120,
+   "feeds": "3–4",
+   "serves": [
+    3,
+    4
+   ],
+   "worth": 30.3,
+   "family": {
+    "strips": 16,
+    "sides": 2,
+    "drinks": 1
+   },
+   "labels": [
+    "Dips included"
+   ]
+  },
+  {
+   "id": "bucket-wings",
+   "categoryId": "buckets",
+   "name": "Wing bucket (30)",
+   "description": "Thirty wings in up to three sauces, two large sides and a bottle.",
+   "price": 24.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "celery",
+    "milk"
+   ],
+   "art": {
+    "type": "bucket",
+    "wings": 30,
+    "layers": []
+   },
+   "modifierGroups": [
+    "wing-sauces-3",
+    "sides-2",
+    "bottles-1",
+    "dips"
+   ],
+   "calories": 3650,
+   "feeds": "4–5",
+   "serves": [
+    4,
+    5
+   ],
+   "worth": 33.6,
+   "family": {
+    "wings": 30,
+    "sides": 2,
+    "drinks": 1
+   }
+  },
+  {
+   "id": "family-feast",
+   "categoryId": "buckets",
+   "name": "Family feast",
+   "description": "Six pieces, eight wings, six strips, three large sides and a bottle. A bit of everything.",
+   "price": 31.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "bucket",
+    "pieces": 6,
+    "wings": 8,
+    "strips": 6,
+    "layers": []
+   },
+   "modifierGroups": [
+    "pieces-6",
+    "wing-sauce",
+    "sides-3",
+    "bottles-1",
+    "dips"
+   ],
+   "calories": 4420,
+   "feeds": "4–5",
+   "serves": [
+    4,
+    5
+   ],
+   "worth": 43.8,
+   "family": {
+    "pieces": 6,
+    "wings": 8,
+    "strips": 6,
+    "sides": 3,
+    "drinks": 1
+   },
+   "labels": [
+    "Sunday deal"
+   ]
+  },
+  {
+   "id": "box-2pc",
+   "categoryId": "meals",
+   "name": "2 piece box",
+   "description": "Two pieces on the bone, a side and a drink.",
+   "price": 6.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "box",
+    "main": "pieces",
+    "n": 2,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "box-side",
+    "box-drink",
+    "dips"
+   ],
+   "calories": 980,
+   "featured": true
+  },
+  {
+   "id": "box-3pc",
+   "categoryId": "meals",
+   "name": "3 piece box",
+   "description": "Three pieces on the bone, a side and a drink.",
+   "price": 7.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "box",
+    "main": "pieces",
+    "n": 3,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "box-side",
+    "box-drink",
+    "dips"
+   ],
+   "calories": 1240
+  },
+  {
+   "id": "box-strips",
+   "categoryId": "meals",
+   "name": "4 strip box",
+   "description": "Four breast strips, a side, a drink and a dip.",
+   "price": 6.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "box",
+    "main": "strips",
+    "n": 4,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "box-side",
+    "box-drink",
+    "dips"
+   ],
+   "calories": 910
+  },
+  {
+   "id": "box-wings",
+   "categoryId": "meals",
+   "name": "6 wing box",
+   "description": "Six wings in the sauce of your choice, a side and a drink.",
+   "price": 6.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "celery",
+    "milk"
+   ],
+   "art": {
+    "type": "box",
+    "main": "wings",
+    "n": 6,
+    "layers": []
+   },
+   "modifierGroups": [
+    "wing-sauce",
+    "box-side",
+    "box-drink",
+    "dips"
+   ],
+   "calories": 940
+  },
+  {
+   "id": "box-fillet",
+   "categoryId": "meals",
+   "name": "Fillet burger box",
+   "description": "Fillet burger, a side and a drink.",
+   "price": 7.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "box",
+    "main": "burger",
+    "n": 1,
+    "layers": []
+   },
+   "modifierGroups": [
+    "burger-extras",
+    "box-side",
+    "box-drink",
+    "dips"
+   ],
+   "calories": 1060
+  },
+  {
+   "id": "box-lunch",
+   "categoryId": "meals",
+   "name": "Express lunch",
+   "description": "One piece, two wings, regular fries and a can. Every day until 4pm.",
+   "price": 5.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "box",
+    "main": "mix",
+    "n": 3,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "box-drink"
+   ],
+   "calories": 870,
+   "labels": [
+    "Till 4pm"
+   ]
+  },
+  {
+   "id": "box-kids",
+   "categoryId": "meals",
+   "name": "Kids' box",
+   "description": "Mini strips or popcorn chicken, small fries, a juice and a sticker sheet.",
+   "price": 3.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "box",
+    "main": "kids",
+    "n": 2,
+    "layers": []
+   },
+   "modifierGroups": [
+    "kids-main",
+    "kids-drink"
+   ],
+   "calories": 520
+  },
+  {
+   "id": "box-brunch",
+   "categoryId": "meals",
+   "name": "Brunch box",
+   "description": "Hash browns, two strips, beans, a hot honey drizzle and a coffee or juice. Vicar Lane, 10:30 till noon.",
+   "price": 5.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "box",
+    "main": "brunch",
+    "n": 2,
+    "layers": []
+   },
+   "modifierGroups": [
+    "box-drink"
+   ],
+   "calories": 760,
+   "onlyAt": [
+    "leeds-city"
+   ],
+   "onlyAtLabel": "Vicar Lane only"
+  },
+  {
+   "id": "pieces-2",
+   "categoryId": "chicken",
+   "name": "2 pieces",
+   "description": "2 pieces on the bone, mixed thigh, drumstick and breast.",
+   "price": 3.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "pieces",
+    "n": 2,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "dips"
+   ],
+   "calories": 520,
+   "featured": false
+  },
+  {
+   "id": "pieces-3",
+   "categoryId": "chicken",
+   "name": "3 pieces",
+   "description": "3 pieces on the bone, mixed thigh, drumstick and breast.",
+   "price": 5.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "pieces",
+    "n": 3,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "dips"
+   ],
+   "calories": 780,
+   "featured": true
+  },
+  {
+   "id": "pieces-5",
+   "categoryId": "chicken",
+   "name": "5 pieces",
+   "description": "5 pieces on the bone, mixed thigh, drumstick and breast.",
+   "price": 8.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "pieces",
+    "n": 5,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "dips"
+   ],
+   "calories": 1300,
+   "featured": false
+  },
+  {
+   "id": "wings-6",
+   "categoryId": "wings",
+   "name": "Wings (6)",
+   "description": "Six wings, fried and tossed in your sauce.",
+   "price": 4.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "celery",
+    "milk"
+   ],
+   "art": {
+    "type": "wings",
+    "n": 6,
+    "layers": []
+   },
+   "modifierGroups": [
+    "wing-sauce",
+    "dips"
+   ],
+   "calories": 560
+  },
+  {
+   "id": "wings-10",
+   "categoryId": "wings",
+   "name": "Wings (10)",
+   "description": "Ten wings, fried and tossed in your sauce.",
+   "price": 6.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "celery",
+    "milk"
+   ],
+   "art": {
+    "type": "wings",
+    "n": 10,
+    "layers": []
+   },
+   "modifierGroups": [
+    "wing-sauce",
+    "dips"
+   ],
+   "calories": 930,
+   "featured": true,
+   "labels": [
+    "Wing Wednesday"
+   ]
+  },
+  {
+   "id": "wings-20",
+   "categoryId": "wings",
+   "name": "Wings (20)",
+   "description": "Twenty wings in up to two sauces. Good for sharing, better for not.",
+   "price": 12.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "celery",
+    "milk"
+   ],
+   "art": {
+    "type": "wings",
+    "n": 20,
+    "layers": []
+   },
+   "modifierGroups": [
+    "wing-sauces-2",
+    "dips"
+   ],
+   "calories": 1860
+  },
+  {
+   "id": "wings-masala",
+   "categoryId": "wings",
+   "name": "Curry Mile masala wings (8)",
+   "description": "Wings in a butter masala glaze with fresh coriander and lime. Only at Rusholme.",
+   "price": 6.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "celery",
+    "milk"
+   ],
+   "art": {
+    "type": "wings",
+    "n": 8,
+    "sauce": "#C2541C",
+    "layers": [
+     "s-masala"
+    ]
+   },
+   "modifierGroups": [
+    "dips"
+   ],
+   "calories": 780,
+   "onlyAt": [
+    "manchester-rusholme"
+   ],
+   "onlyAtLabel": "Rusholme only"
+  },
+  {
+   "id": "strips-3",
+   "categoryId": "strips",
+   "name": "Strips (3)",
+   "description": "Three breast fillet strips.",
+   "price": 3.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "strips",
+    "n": 3,
+    "layers": []
+   },
+   "modifierGroups": [
+    "flavour",
+    "dips"
+   ],
+   "calories": 420
+  },
+  {
+   "id": "strips-6",
+   "categoryId": "strips",
+   "name": "Strips (6)",
+   "description": "Six breast fillet strips.",
+   "price": 6.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "strips",
+    "n": 6,
+    "layers": []
+   },
+   "modifierGroups": [
+    "strips-6",
+    "dips"
+   ],
+   "calories": 840
+  },
+  {
+   "id": "popcorn",
+   "categoryId": "strips",
+   "name": "Popcorn chicken",
+   "description": "Bite-sized breast pieces in a crunchy coating.",
+   "price": 3.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "popcorn",
+    "layers": []
+   },
+   "modifierGroups": [
+    "popcorn-size",
+    "flavour",
+    "dips"
+   ],
+   "calories": 390
+  },
+  {
+   "id": "popcorn-honey",
+   "categoryId": "strips",
+   "name": "Hot honey popcorn",
+   "description": "Popcorn chicken tossed in hot honey and chilli flakes.",
+   "price": 3.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "popcorn",
+    "honey": true,
+    "layers": [
+     "s-honey"
+    ]
+   },
+   "modifierGroups": [
+    "popcorn-size"
+   ],
+   "calories": 450,
+   "labels": [
+    "New"
+   ]
+  },
+  {
+   "id": "burger-fillet",
+   "categoryId": "burgers",
+   "name": "Fillet burger",
+   "description": "Whole breast fillet, lettuce and mayo in a toasted brioche bun.",
+   "price": 4.29,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "burger",
+    "layers": [
+     "bun-top",
+     "mayo",
+     "lettuce",
+     "fillet",
+     "bun-bottom"
+    ]
+   },
+   "modifierGroups": [
+    "make-box",
+    "burger-extras",
+    "hold"
+   ],
+   "calories": 560,
+   "featured": true
+  },
+  {
+   "id": "burger-hot",
+   "categoryId": "burgers",
+   "name": "Hot fillet burger",
+   "description": "Hot & spicy fillet, lettuce, jalapeños and chilli mayo.",
+   "price": 4.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "burger",
+    "layers": [
+     "bun-top",
+     "mayo",
+     "jalapeno",
+     "lettuce",
+     "fillet-hot",
+     "bun-bottom"
+    ]
+   },
+   "modifierGroups": [
+    "make-box",
+    "burger-extras",
+    "hold"
+   ],
+   "calories": 590
+  },
+  {
+   "id": "burger-tower",
+   "categoryId": "burgers",
+   "name": "Tower burger",
+   "description": "Fillet, a crispy hash brown, cheese, lettuce and hot sauce.",
+   "price": 5.29,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "burger",
+    "layers": [
+     "bun-top",
+     "hot",
+     "lettuce",
+     "cheese",
+     "hash",
+     "fillet",
+     "bun-bottom"
+    ]
+   },
+   "modifierGroups": [
+    "make-box",
+    "burger-extras",
+    "hold"
+   ],
+   "calories": 720,
+   "labels": [
+    "Bestseller"
+   ]
+  },
+  {
+   "id": "burger-double",
+   "categoryId": "burgers",
+   "name": "Double stack",
+   "description": "Two fillets, two cheese slices, pickles and burger sauce.",
+   "price": 5.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "burger",
+    "layers": [
+     "bun-top",
+     "sauce",
+     "pickles",
+     "cheese",
+     "fillet",
+     "cheese",
+     "fillet",
+     "bun-bottom"
+    ]
+   },
+   "modifierGroups": [
+    "make-box",
+    "burger-extras",
+    "hold"
+   ],
+   "calories": 890
+  },
+  {
+   "id": "wrap-strip",
+   "categoryId": "burgers",
+   "name": "Strip wrap",
+   "description": "Two strips, lettuce, tomato and garlic mayo in a toasted tortilla.",
+   "price": 4.29,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "wrap",
+    "layers": []
+   },
+   "modifierGroups": [
+    "make-box",
+    "hold"
+   ],
+   "calories": 530
+  },
+  {
+   "id": "wrap-hot",
+   "categoryId": "burgers",
+   "name": "Hot wrap",
+   "description": "Two hot strips, slaw, jalapeños and hot sauce.",
+   "price": 4.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "wrap",
+    "hot": true,
+    "layers": []
+   },
+   "modifierGroups": [
+    "make-box",
+    "hold"
+   ],
+   "calories": 560
+  },
+  {
+   "id": "burger-bean",
+   "categoryId": "burgers",
+   "name": "Spicy bean burger",
+   "description": "Spiced bean and sweetcorn patty, lettuce and chilli mayo. Fried in its own fryer.",
+   "price": 3.79,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya"
+   ],
+   "art": {
+    "type": "burger",
+    "layers": [
+     "bun-top",
+     "mayo",
+     "lettuce",
+     "bean",
+     "bun-bottom"
+    ]
+   },
+   "modifierGroups": [
+    "make-box",
+    "hold"
+   ],
+   "calories": 510
+  },
+  {
+   "id": "peri-quarter",
+   "categoryId": "grill",
+   "name": "Quarter peri chicken",
+   "description": "Leg and thigh, flame-grilled, with one regular side.",
+   "price": 5.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "mustard",
+    "celery"
+   ],
+   "art": {
+    "type": "peri",
+    "cut": "quarter",
+    "layers": []
+   },
+   "modifierGroups": [
+    "peri-heat",
+    "grill-sides-1"
+   ],
+   "calories": 610,
+   "onlyAt": [
+    "leeds-kirkstall",
+    "manchester-rusholme",
+    "sheffield-london-road"
+   ],
+   "onlyAtLabel": "Grill branches only"
+  },
+  {
+   "id": "peri-half",
+   "categoryId": "grill",
+   "name": "Half peri chicken",
+   "description": "Half a chicken, flame-grilled, with two regular sides.",
+   "price": 8.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "mustard",
+    "celery"
+   ],
+   "art": {
+    "type": "peri",
+    "cut": "half",
+    "layers": []
+   },
+   "modifierGroups": [
+    "peri-heat",
+    "grill-sides-2"
+   ],
+   "calories": 980,
+   "featured": true,
+   "onlyAt": [
+    "leeds-kirkstall",
+    "manchester-rusholme",
+    "sheffield-london-road"
+   ],
+   "onlyAtLabel": "Grill branches only"
+  },
+  {
+   "id": "peri-whole",
+   "categoryId": "grill",
+   "name": "Whole peri chicken",
+   "description": "A whole chicken for two or three, flame-grilled. Sides sold separately.",
+   "price": 14.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "mustard",
+    "celery"
+   ],
+   "art": {
+    "type": "peri",
+    "cut": "whole",
+    "layers": []
+   },
+   "modifierGroups": [
+    "peri-heat"
+   ],
+   "calories": 1640,
+   "onlyAt": [
+    "leeds-kirkstall",
+    "manchester-rusholme",
+    "sheffield-london-road"
+   ],
+   "onlyAtLabel": "Grill branches only"
+  },
+  {
+   "id": "peri-burger",
+   "categoryId": "grill",
+   "name": "Peri thigh burger",
+   "description": "Grilled thigh, peri mayo, rocket and pickled onion.",
+   "price": 5.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "mustard",
+    "sesame",
+    "soya",
+    "celery"
+   ],
+   "art": {
+    "type": "burger",
+    "layers": [
+     "bun-top",
+     "mayo",
+     "rocket",
+     "thigh",
+     "bun-bottom"
+    ]
+   },
+   "modifierGroups": [
+    "peri-heat",
+    "make-box"
+   ],
+   "calories": 590,
+   "onlyAt": [
+    "leeds-kirkstall",
+    "manchester-rusholme",
+    "sheffield-london-road"
+   ],
+   "onlyAtLabel": "Grill branches only"
+  },
+  {
+   "id": "ricebox-peri",
+   "categoryId": "riceboxes",
+   "name": "Grilled thigh rice box",
+   "description": "Spicy rice, grilled thigh, slaw and peri mayo.",
+   "price": 6.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "eggs",
+    "mustard",
+    "celery"
+   ],
+   "art": {
+    "type": "ricebox",
+    "top": "thigh",
+    "layers": []
+   },
+   "modifierGroups": [
+    "peri-heat"
+   ],
+   "calories": 780
+  },
+  {
+   "id": "ricebox-strips",
+   "categoryId": "riceboxes",
+   "name": "Strip rice box",
+   "description": "Spicy rice, two hot strips, slaw and sweet chilli.",
+   "price": 5.99,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "mustard",
+    "celery",
+    "milk"
+   ],
+   "art": {
+    "type": "ricebox",
+    "top": "strips",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 820
+  },
+  {
+   "id": "fries",
+   "categoryId": "sides",
+   "name": "Fries",
+   "description": "Skin-on, salted.",
+   "price": 1.99,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "fries",
+    "kind": "plain",
+    "layers": []
+   },
+   "modifierGroups": [
+    "fries-size"
+   ],
+   "calories": 320
+  },
+  {
+   "id": "spicy-fries",
+   "categoryId": "sides",
+   "name": "Spicy fries",
+   "description": "Fries in our red pepper and paprika salt.",
+   "price": 2.29,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [
+    "celery"
+   ],
+   "art": {
+    "type": "fries",
+    "kind": "spicy",
+    "layers": []
+   },
+   "modifierGroups": [
+    "fries-size"
+   ],
+   "calories": 330
+  },
+  {
+   "id": "masala-fries",
+   "categoryId": "sides",
+   "name": "Bradford masala fries",
+   "description": "Fries in masala sauce with green chilli and coriander. Our two Bradford branches only.",
+   "price": 3.49,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "fries",
+    "kind": "masala",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 520,
+   "onlyAt": [
+    "bradford-leeds-road",
+    "bradford-manningham"
+   ],
+   "onlyAtLabel": "Bradford only"
+  },
+  {
+   "id": "loaded-fries",
+   "categoryId": "sides",
+   "name": "Loaded fries",
+   "description": "Fries, popcorn chicken, cheese sauce, jalapeños and hot honey.",
+   "price": 4.49,
+   "available": true,
+   "dietary": [
+    "halal"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+   ],
+   "art": {
+    "type": "fries",
+    "kind": "loaded",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 780
+  },
+  {
+   "id": "slaw",
+   "categoryId": "sides",
+   "name": "Coleslaw",
+   "description": "Made in each kitchen every morning.",
+   "price": 1.49,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "eggs",
+    "mustard"
+   ],
+   "art": {
+    "type": "pot",
+    "fill": "slaw",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 210
+  },
+  {
+   "id": "beans",
+   "categoryId": "sides",
+   "name": "Beans",
+   "description": "BBQ baked beans.",
+   "price": 1.49,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "pot",
+    "fill": "beans",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 140
+  },
+  {
+   "id": "mac",
+   "categoryId": "sides",
+   "name": "Mac & cheese",
+   "description": "Three-cheese sauce and crispy onions.",
+   "price": 2.49,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "mustard"
+   ],
+   "art": {
+    "type": "pot",
+    "fill": "mac",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 390
+  },
+  {
+   "id": "rice",
+   "categoryId": "sides",
+   "name": "Spicy rice",
+   "description": "Peppers, onion and our seasoning.",
+   "price": 1.99,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [
+    "celery"
+   ],
+   "art": {
+    "type": "pot",
+    "fill": "rice",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 260
+  },
+  {
+   "id": "gravy",
+   "categoryId": "sides",
+   "name": "Gravy",
+   "description": "For dipping. You'll see.",
+   "price": 1.29,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "celery"
+   ],
+   "art": {
+    "type": "pot",
+    "fill": "gravy",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 60
+  },
+  {
+   "id": "corn",
+   "categoryId": "sides",
+   "name": "Corn cob",
+   "description": "Buttered and peppered.",
+   "price": 1.49,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "art": {
+    "type": "corn",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 150
+  },
+  {
+   "id": "hashbrowns",
+   "categoryId": "sides",
+   "name": "Hash browns (3)",
+   "description": "Crisp outside, soft inside.",
+   "price": 1.99,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "hash",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 380
+  },
+  {
+   "id": "dip-garlic",
+   "categoryId": "dips",
+   "name": "Garlic mayo",
+   "description": "A 50ml pot.",
+   "price": 0.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "eggs",
+    "mustard"
+   ],
+   "art": {
+    "type": "dip",
+    "colour": "#F3EBD2",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 90,
+   "fixedPrice": true
+  },
+  {
+   "id": "dip-hot",
+   "categoryId": "dips",
+   "name": "Hot sauce",
+   "description": "A 50ml pot.",
+   "price": 0.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "dip",
+    "colour": "#D4351C",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 90,
+   "fixedPrice": true
+  },
+  {
+   "id": "dip-bbq",
+   "categoryId": "dips",
+   "name": "BBQ",
+   "description": "A 50ml pot.",
+   "price": 0.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "mustard"
+   ],
+   "art": {
+    "type": "dip",
+    "colour": "#6B2A10",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 90,
+   "fixedPrice": true
+  },
+  {
+   "id": "dip-burger",
+   "categoryId": "dips",
+   "name": "Burger sauce",
+   "description": "A 50ml pot.",
+   "price": 0.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "eggs",
+    "mustard"
+   ],
+   "art": {
+    "type": "dip",
+    "colour": "#F0A55B",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 90,
+   "fixedPrice": true
+  },
+  {
+   "id": "dip-chilli",
+   "categoryId": "dips",
+   "name": "Sweet chilli",
+   "description": "A 50ml pot.",
+   "price": 0.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "dip",
+    "colour": "#E8452A",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 90,
+   "fixedPrice": true
+  },
+  {
+   "id": "dip-honey",
+   "categoryId": "dips",
+   "name": "Hot honey",
+   "description": "A 50ml pot.",
+   "price": 0.5,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "dip",
+    "colour": "#F2A319",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 90,
+   "fixedPrice": true
+  },
+  {
+   "id": "can-cola",
+   "categoryId": "drinks",
+   "name": "Cola (can)",
+   "description": "330ml can.",
+   "price": 1.29,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "can",
+    "colour": "#5B1A16",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 139
+  },
+  {
+   "id": "can-diet",
+   "categoryId": "drinks",
+   "name": "Diet cola (can)",
+   "description": "330ml can.",
+   "price": 1.29,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "can",
+    "colour": "#BFC3C7",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 1
+  },
+  {
+   "id": "can-orange",
+   "categoryId": "drinks",
+   "name": "Orange fizz (can)",
+   "description": "330ml can.",
+   "price": 1.29,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "can",
+    "colour": "#F07A18",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 139
+  },
+  {
+   "id": "can-lemonade",
+   "categoryId": "drinks",
+   "name": "Lemonade (can)",
+   "description": "330ml can.",
+   "price": 1.29,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "can",
+    "colour": "#D7E4A8",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 139
+  },
+  {
+   "id": "bottle",
+   "categoryId": "drinks",
+   "name": "1.5 litre bottle",
+   "description": "For the table.",
+   "price": 2.99,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "bottle",
+    "layers": []
+   },
+   "modifierGroups": [
+    "bottle"
+   ]
+  },
+  {
+   "id": "water",
+   "categoryId": "drinks",
+   "name": "Still water",
+   "description": "500ml bottle.",
+   "price": 1.09,
+   "available": true,
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "allergens": [],
+   "art": {
+    "type": "bottle",
+    "water": true,
+    "layers": []
+   },
+   "modifierGroups": []
+  },
+  {
+   "id": "shake-choc",
+   "categoryId": "drinks",
+   "name": "Chocolate thick shake",
+   "description": "Thick enough to stand the straw up.",
+   "price": 3.29,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "soya"
+   ],
+   "art": {
+    "type": "shake",
+    "colour": "#6A3A22",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 540
+  },
+  {
+   "id": "shake-straw",
+   "categoryId": "drinks",
+   "name": "Strawberry thick shake",
+   "description": "Thick enough to stand the straw up.",
+   "price": 3.29,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "soya"
+   ],
+   "art": {
+    "type": "shake",
+    "colour": "#F2A0B6",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 540
+  },
+  {
+   "id": "shake-biscoff",
+   "categoryId": "drinks",
+   "name": "Biscuit thick shake",
+   "description": "Thick enough to stand the straw up.",
+   "price": 3.29,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "soya",
+    "gluten"
+   ],
+   "art": {
+    "type": "shake",
+    "colour": "#C98A4B",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 540
+  },
+  {
+   "id": "cookie",
+   "categoryId": "desserts",
+   "name": "Chocolate chunk cookie",
+   "description": "Baked in the afternoon, gone by the evening.",
+   "price": 1.49,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "art": {
+    "type": "cookie",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 310
+  },
+  {
+   "id": "cake",
+   "categoryId": "desserts",
+   "name": "Chocolate fudge cake",
+   "description": "A thick slice, warmed if you ask.",
+   "price": 2.99,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "soya"
+   ],
+   "art": {
+    "type": "cake",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 480
+  },
+  {
+   "id": "sundae",
+   "categoryId": "desserts",
+   "name": "Toffee sundae",
+   "description": "Soft serve, toffee sauce and biscuit crumb.",
+   "price": 2.49,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "soya"
+   ],
+   "art": {
+    "type": "sundae",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 360
+  },
+  {
+   "id": "churros",
+   "categoryId": "desserts",
+   "name": "Churros (5)",
+   "description": "Cinnamon sugar and a chocolate dip.",
+   "price": 2.99,
+   "available": true,
+   "dietary": [
+    "vegetarian"
+   ],
+   "allergens": [
+    "gluten",
+    "milk",
+    "soya"
+   ],
+   "art": {
+    "type": "churros",
+    "layers": []
+   },
+   "modifierGroups": [],
+   "calories": 420
+  }
+ ]
+}
