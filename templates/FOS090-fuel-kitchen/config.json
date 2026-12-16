@@ -1,0 +1,279 @@
+{
+  "templateId": "FOS090",
+  "templateName": "Fuel Kitchen",
+  "category": "Meal preparation",
+  "layoutFamily": "meal-prep",
+  "version": "1.0.0",
+  "business": {
+    "name": "Fuel Kitchen",
+    "strapline": "Meal prep · Ancoats, Manchester",
+    "tagline": "Weighed, labelled meal prep, cooked in Ancoats and delivered across Greater Manchester twice a week.",
+    "description": "A meal-prep kitchen in Ancoats, Manchester. Choose meals for the five days after each drop, see the full nutrition of every one, and have them delivered chilled on Sunday morning or Wednesday evening.",
+    "cuisine": "Meal prep",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0161 496 0734",
+    "telephoneHref": "+441614960734",
+    "email": "hello@fuelkitchen.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "facebook": "#"
+    },
+    "schemaType": "FoodEstablishment",
+    "menuHref": "menu.html",
+    "priceRange": "££"
+  },
+  "theme": {
+    "primaryColor": "#2B44E0",
+    "secondaryColor": "#14181B",
+    "accentColor": "#F2A31B",
+    "backgroundColor": "#F1F3F2",
+    "headingFont": "Archivo",
+    "bodyFont": "Archivo",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Mono:wght@400;500&display=swap",
+    "buttonRadius": "10px",
+    "cardRadius": "14px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": false,
+    "quotes": false,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": false,
+    "subscriptions": true
+  },
+  "ordering": {
+    "deliveryFee": 2.95,
+    "freeDeliveryOver": 50,
+    "minimumDeliveryOrder": 30,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [
+      0
+    ],
+    "prepMinutes": {
+      "collection": 60,
+      "delivery": 60
+    },
+    "slotMinutes": 60,
+    "orderAhead": true,
+    "aheadDays": 14,
+    "postcodeExample": "M4 6JN",
+    "demoDiscountCodes": {
+      "FUEL10": {
+        "type": "percent",
+        "value": 10,
+        "label": "10% off your first week"
+      }
+    },
+    "multibuy": {
+      "label": "Plan discount",
+      "exclude": [
+        "overnight-oats",
+        "protein-pancakes",
+        "frittata-bites",
+        "shakshuka",
+        "chia-pudding",
+        "yoghurt-granola",
+        "protein-balls",
+        "hummus-pot",
+        "edamame",
+        "peanut-flapjack",
+        "egg-pot",
+        "beef-jerky"
+      ],
+      "tiers": [
+        {
+          "min": 6,
+          "percent": 5
+        },
+        {
+          "min": 10,
+          "percent": 10
+        },
+        {
+          "min": 15,
+          "percent": 15
+        }
+      ]
+    },
+    "emptyBasketText": "Your week is empty. Start with a plan, or add meals from the menu.",
+    "shopHref": "order.html",
+    "tracking": {
+      "holdAhead": true,
+      "received": {
+        "title": "On the cook sheet",
+        "body": "Your meals are counted into the cook for your drop. You can change them until the cut-off."
+      },
+      "accepted": {
+        "title": "Shopping list sent",
+        "body": "We order meat, fish and veg for exactly what's been ordered. Nothing is cooked on spec."
+      },
+      "preparing": {
+        "title": "Cooked and blast-chilled",
+        "body": "Cooked the day before your drop, chilled to 3°C within 90 minutes, then weighed, sealed and labelled."
+      },
+      "ready": {
+        "title": "In the cold room",
+        "body": "Labelled with your name and packed in an insulated bag on the collection rack."
+      },
+      "dispatched": {
+        "title": "On the van",
+        "body": "Chilled and on its way. We'll text you a one-hour window on the morning."
+      },
+      "delivered": {
+        "title": "In your fridge",
+        "body": "Put them straight in the fridge. Every lid has a use-by date and heating instructions."
+      },
+      "sampleOrder": {
+        "firstName": "Jordan",
+        "time": "+4 day",
+        "timeLabel": "Sunday, 7–11am",
+        "postcode": "M15 4PS",
+        "locationName": "Fuel Kitchen, Ancoats",
+        "lines": [
+          {
+            "name": "Chicken katsu, sticky rice",
+            "qty": 3,
+            "unitPrice": 7.95,
+            "modifiers": []
+          },
+          {
+            "name": "Lean beef chilli, brown rice",
+            "qty": 2,
+            "unitPrice": 9.7,
+            "modifiers": [
+              {
+                "name": "Large"
+              }
+            ]
+          },
+          {
+            "name": "Harissa chicken, saffron rice",
+            "qty": 3,
+            "unitPrice": 7.75,
+            "modifiers": []
+          },
+          {
+            "name": "Miso salmon, wild rice",
+            "qty": 2,
+            "unitPrice": 8.95,
+            "modifiers": []
+          },
+          {
+            "name": "Protein overnight oats",
+            "qty": 5,
+            "unitPrice": 3.95,
+            "modifiers": []
+          }
+        ],
+        "totals": {
+          "subtotal": 101.2,
+          "multibuy": 8.17,
+          "multibuyPercent": 10,
+          "multibuyLabel": "Plan discount",
+          "total": 93.03
+        }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "nutrition-label",
+    "menuStyle": "week-planner",
+    "headerStyle": "header-prep",
+    "footerStyle": "footer-prep",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    {
+      "id": "menu",
+      "label": "Menu",
+      "href": "menu.html"
+    },
+    {
+      "id": "order",
+      "label": "Build your week",
+      "href": "order.html"
+    },
+    {
+      "id": "plans",
+      "label": "Plans",
+      "href": "plans.html"
+    },
+    {
+      "id": "nutrition",
+      "label": "Nutrition",
+      "href": "nutrition.html"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "href": "contact.html"
+    }
+  ],
+  "primaryCta": {
+    "label": "Build your week",
+    "href": "order.html"
+  },
+  "secondaryCta": {
+    "label": "See the plans",
+    "href": "plans.html"
+  },
+  "mobileBar": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "index.html",
+      "icon": "home"
+    },
+    {
+      "id": "menu",
+      "label": "Menu",
+      "href": "menu.html",
+      "icon": "menu"
+    },
+    {
+      "id": "order",
+      "label": "Your week",
+      "href": "order.html",
+      "icon": "bag",
+      "primary": true,
+      "count": true
+    },
+    {
+      "id": "plans",
+      "label": "Plans",
+      "href": "plans.html",
+      "icon": "calendar"
+    },
+    {
+      "id": "nutrition",
+      "label": "Nutrition",
+      "href": "nutrition.html",
+      "icon": "chart"
+    }
+  ],
+  "sharedCss": [
+    "ordering",
+    "media"
+  ],
+  "seo": {
+    "titleSuffix": "Fuel Kitchen | Meal prep, Manchester",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

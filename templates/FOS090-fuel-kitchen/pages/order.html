@@ -1,0 +1,51 @@
+<!--page {"id":"order","title":"Build your week","description":"Choose meals for the five days after your Fuel Kitchen drop, see how each day adds up against your targets, and build your own meal.","active":"order"} -->
+<section class="phead phead--slim">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Build your week</p>
+    <h1>Build your week</h1>
+    <p class="lede">Choose a drop, then fill the days. Meals keep five days, so each drop covers the five days from when it arrives.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap">
+    <fieldset class="dropsel" data-drop-select>
+      <legend class="label">Your drop</legend>
+      <div class="dropsel__list" data-drop-list></div>
+      <p class="small muted dropsel__note" data-drop-note></p>
+    </fieldset>
+
+    <div class="planner-wrap">
+      <div class="planner-main">
+        <div class="ptools">
+          <p class="ptools__targets" data-target-line></p>
+          <div class="ptools__btns">
+            <button class="btn btn--sm btn--dark" type="button" data-fill>Fill empty slots for my targets</button>
+            <a class="btn btn--sm btn--ghost" href="plans.html">Start from a plan</a>
+            <button class="btn btn--sm btn--ghost" type="button" data-clear-week>Clear the week</button>
+          </div>
+        </div>
+        <div class="planner" data-planner aria-live="polite"></div>
+        <section class="extras" aria-labelledby="extras-h">
+          <h2 class="h4" id="extras-h">Extras</h2>
+          <p class="small muted">For a second person, or for the freezer. Extras count towards the plan discount but not towards the daily totals.</p>
+          <ul class="extras__list" role="list" data-extras></ul>
+          <button class="btn btn--sm btn--ghost" type="button" data-add-extra>Add an extra</button>
+        </section>
+      </div>
+      <aside class="wsum" data-week-summary aria-label="Your week"></aside>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="build" aria-labelledby="build-h">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <p class="eyebrow">Build your own</p>
+        <h2 class="h2" id="build-h">Build a meal</h2>
+      </div>
+      <p class="shead__aside">Weighed and labelled like everything else. It goes into your next empty lunch or dinner.</p>
+    </div>
+    <div class="builder" data-builder></div>
+  </div>
+</section>

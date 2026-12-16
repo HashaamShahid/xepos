@@ -1,0 +1,2672 @@
+{
+ "sample": true,
+ "note": "Sample menu for a fictional meal-prep kitchen in Manchester. Prices, nutrition, ingredients and allergen details are sample content: a real kitchen publishes its own, checked values. Photos are Unsplash photographs that show the kind of dish, not this kitchen’s food.",
+ "allergenKeys": {
+  "celery": "Celery",
+  "gluten": "Gluten",
+  "crustaceans": "Crustaceans",
+  "eggs": "Eggs",
+  "fish": "Fish",
+  "lupin": "Lupin",
+  "milk": "Milk",
+  "molluscs": "Molluscs",
+  "mustard": "Mustard",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "sesame": "Sesame",
+  "soya": "Soya",
+  "sulphites": "Sulphites"
+ },
+ "dietaryKeys": {
+  "vegetarian": "Vegetarian",
+  "vegan": "Vegan"
+ },
+ "referenceIntakes": {
+  "kj": 8400,
+  "kcal": 2000,
+  "fat": 70,
+  "saturates": 20,
+  "sugars": 90,
+  "salt": 6
+ },
+ "categories": [
+  {
+   "id": "mains",
+   "name": "Mains",
+   "blurb": "Lunch and dinner. Cooked on the morning of your drop, blast-chilled and sealed. Four minutes in the microwave.",
+   "sortOrder": 1
+  },
+  {
+   "id": "breakfast",
+   "name": "Breakfasts",
+   "blurb": "Ready when you are: most eat cold from the fridge, the rest take two minutes.",
+   "sortOrder": 2
+  },
+  {
+   "id": "snacks",
+   "name": "Snacks",
+   "blurb": "For the gap between lunch and the gym, or after it.",
+   "sortOrder": 3
+  },
+  {
+   "id": "build",
+   "name": "Build your own",
+   "blurb": "Pick a protein, a carb, your veg and a sauce. We weigh it out like everything else.",
+   "sortOrder": 4
+  }
+ ],
+ "products": [
+  {
+   "id": "chicken-katsu",
+   "categoryId": "mains",
+   "name": "Chicken katsu, sticky rice",
+   "description": "Oven-crisped panko chicken breast over sticky rice, with a mild katsu curry sauce and pink pickled slaw.",
+   "price": 7.95,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 42,
+    "carbs": 58,
+    "sugars": 9,
+    "fat": 11,
+    "saturates": 2.4,
+    "fibre": 5,
+    "salt": 1.6,
+    "kcal": 509,
+    "kj": 2147
+   },
+   "allergens": [
+    "gluten",
+    "eggs",
+    "soya"
+   ],
+   "dietary": [],
+   "labels": [
+    "Most ordered"
+   ],
+   "featured": true,
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Chicken breast (32%), cooked sushi rice, katsu sauce (onion, carrot, apple, curry powder, soy sauce), panko (wheat), egg, red cabbage, rice vinegar.",
+   "photo": {
+    "src": "assets/images/photos/chicken-katsu",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Breaded chicken cutlet over rice in a white bowl",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1679279726946-a158b8bcaa23"
+   }
+  },
+  {
+   "id": "harissa-chicken",
+   "categoryId": "mains",
+   "name": "Harissa chicken, saffron rice",
+   "description": "Thighs and breast marinated in rose harissa, on saffron rice with garlic cavolo nero and a squeeze of lemon.",
+   "price": 7.75,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 44,
+    "carbs": 52,
+    "sugars": 4,
+    "fat": 10,
+    "saturates": 1.8,
+    "fibre": 5,
+    "salt": 1.2,
+    "kcal": 484,
+    "kj": 2042
+   },
+   "allergens": [],
+   "dietary": [],
+   "featured": true,
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Chicken (35%), cooked basmati rice, cavolo nero, harissa (red pepper, chilli, rose, garlic), lemon, saffron.",
+   "photo": {
+    "src": "assets/images/photos/harissa-chicken",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sliced grilled chicken on yellow rice with kale",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1579619002916-88cd4c81a70c"
+   }
+  },
+  {
+   "id": "teriyaki-chicken",
+   "categoryId": "mains",
+   "name": "Sticky teriyaki chicken",
+   "description": "Chicken thigh glazed in our own teriyaki, jasmine rice, pak choi and spring onion.",
+   "price": 7.75,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 390,
+    "protein": 40,
+    "carbs": 60,
+    "sugars": 14,
+    "fat": 7,
+    "saturates": 1.5,
+    "fibre": 3,
+    "salt": 2.1,
+    "kcal": 469,
+    "kj": 1983
+   },
+   "allergens": [
+    "soya",
+    "gluten",
+    "sesame"
+   ],
+   "dietary": [],
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Chicken thigh (33%), cooked jasmine rice, pak choi, teriyaki sauce (soy sauce (wheat), mirin, ginger, honey), sesame seeds, spring onion.",
+   "photo": {
+    "src": "assets/images/photos/teriyaki-chicken",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Glazed chicken pieces with white rice",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1636401870585-a8852371e84a"
+   }
+  },
+  {
+   "id": "beef-chilli",
+   "categoryId": "mains",
+   "name": "Lean beef chilli, brown rice",
+   "description": "Five-percent beef slow-cooked with three beans, chipotle and dark chocolate. Brown rice, lime and coriander.",
+   "price": 7.95,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 420,
+    "protein": 38,
+    "carbs": 55,
+    "sugars": 8,
+    "fat": 12,
+    "saturates": 4.5,
+    "fibre": 11,
+    "salt": 1.4,
+    "kcal": 502,
+    "kj": 2113
+   },
+   "allergens": [
+    "celery"
+   ],
+   "dietary": [],
+   "labels": [
+    "High fibre"
+   ],
+   "featured": true,
+   "spice": 2,
+   "keeps": 5,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Lean beef mince (28%), cooked brown rice, kidney beans, black beans, tomatoes, onion, peppers, celery, chipotle, dark chocolate, lime.",
+   "photo": {
+    "src": "assets/images/photos/beef-chilli",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A bowl of beef and bean chilli with avocado and soured cream",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1658308766948-01c85ade2737"
+   }
+  },
+  {
+   "id": "turkey-meatballs",
+   "categoryId": "mains",
+   "name": "Turkey meatballs, wholewheat spaghetti",
+   "description": "Herby turkey meatballs in a slow tomato and basil sauce, on wholewheat spaghetti with a little parmesan.",
+   "price": 7.75,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 41,
+    "carbs": 54,
+    "sugars": 10,
+    "fat": 12,
+    "saturates": 4.0,
+    "fibre": 8,
+    "salt": 1.5,
+    "kcal": 504,
+    "kj": 2123
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [],
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Turkey thigh mince (30%), cooked wholewheat spaghetti, tomatoes, onion, egg, parmesan (milk), breadcrumbs (wheat), basil, garlic.",
+   "photo": {
+    "src": "assets/images/photos/turkey-meatballs",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Meatballs in tomato sauce on spaghetti",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1515516969-d4008cc6241a"
+   }
+  },
+  {
+   "id": "miso-salmon",
+   "categoryId": "mains",
+   "name": "Miso salmon, wild rice",
+   "description": "Scottish salmon brushed with white miso, on wild and brown rice with rainbow chard and pickled ginger.",
+   "price": 8.95,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 360,
+    "protein": 34,
+    "carbs": 42,
+    "sugars": 6,
+    "fat": 20,
+    "saturates": 3.6,
+    "fibre": 4,
+    "salt": 1.7,
+    "kcal": 492,
+    "kj": 2064
+   },
+   "allergens": [
+    "fish",
+    "soya"
+   ],
+   "dietary": [],
+   "labels": [
+    "Omega-3"
+   ],
+   "featured": true,
+   "keeps": 3,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Salmon (36%) (fish), cooked wild and brown rice, rainbow chard, white miso (soya), pickled ginger, lime.",
+   "photo": {
+    "src": "assets/images/photos/miso-salmon",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A salmon fillet on rice and greens in a glass meal-prep box",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1606858374191-c18040e98ad7"
+   }
+  },
+  {
+   "id": "salmon-poke",
+   "categoryId": "mains",
+   "name": "Salmon poke bowl",
+   "description": "Cured salmon, sushi rice, edamame, cucumber, pickled carrot and nori. Eat it cold, from the fridge.",
+   "price": 8.95,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 32,
+    "carbs": 64,
+    "sugars": 10,
+    "fat": 16,
+    "saturates": 3.0,
+    "fibre": 6,
+    "salt": 2.0,
+    "kcal": 540,
+    "kj": 2272
+   },
+   "allergens": [
+    "fish",
+    "soya",
+    "sesame"
+   ],
+   "dietary": [],
+   "cold": true,
+   "keeps": 3,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Cooked sushi rice, cured salmon (25%) (fish), edamame (soya), cucumber, carrot, nori, sesame seeds, soy and yuzu dressing.",
+   "photo": {
+    "src": "assets/images/photos/salmon-poke",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A poke bowl with salmon, edamame, seaweed and rice",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1602881917445-0b1ba001addf"
+   }
+  },
+  {
+   "id": "burrito-bowl",
+   "categoryId": "mains",
+   "name": "Chipotle chicken burrito bowl",
+   "description": "Chipotle chicken, black beans, charred corn, lime rice, pico de gallo and a crumble of feta.",
+   "price": 7.95,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 410,
+    "protein": 45,
+    "carbs": 58,
+    "sugars": 6,
+    "fat": 11,
+    "saturates": 3.2,
+    "fibre": 12,
+    "salt": 1.5,
+    "kcal": 535,
+    "kj": 2254
+   },
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [],
+   "labels": [
+    "High fibre"
+   ],
+   "featured": true,
+   "spice": 1,
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Chicken breast (30%), cooked rice, black beans, sweetcorn, tomato, red onion, feta (milk), chipotle, lime, coriander.",
+   "photo": {
+    "src": "assets/images/photos/burrito-bowl",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A burrito bowl with chicken, black beans, corn and peppers",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1668665771757-4d42737d295a"
+   }
+  },
+  {
+   "id": "steak-sweet-potato",
+   "categoryId": "mains",
+   "name": "Rump steak, sweet potato wedges",
+   "description": "Seared rump, sliced, with sweet potato wedges, tenderstem broccoli and a sharp chimichurri.",
+   "price": 9.45,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 46,
+    "carbs": 40,
+    "sugars": 10,
+    "fat": 18,
+    "saturates": 5.8,
+    "fibre": 7,
+    "salt": 0.9,
+    "kcal": 520,
+    "kj": 2184
+   },
+   "allergens": [],
+   "dietary": [],
+   "keeps": 3,
+   "reheat": "Microwave for 2 minutes 30 (800W). The steak is cooked medium and stays pink.",
+   "ingredients": "Beef rump (36%), sweet potato, tenderstem broccoli, parsley, olive oil, red wine vinegar, garlic, chilli.",
+   "photo": {
+    "src": "assets/images/photos/steak-sweet-potato",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sliced steak with sweet potato and broccoli",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1585903211716-c5633c87554d"
+   }
+  },
+  {
+   "id": "thai-green-chicken",
+   "categoryId": "mains",
+   "name": "Thai green chicken curry",
+   "description": "Chicken, green beans and Thai aubergine in a green curry with coconut, on jasmine rice.",
+   "price": 7.75,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 38,
+    "carbs": 56,
+    "sugars": 6,
+    "fat": 15,
+    "saturates": 9.5,
+    "fibre": 3,
+    "salt": 1.9,
+    "kcal": 517,
+    "kj": 2177
+   },
+   "allergens": [
+    "fish",
+    "crustaceans"
+   ],
+   "dietary": [],
+   "spice": 2,
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Chicken breast (28%), cooked jasmine rice, coconut milk, green beans, aubergine, green curry paste (chilli, lemongrass, shrimp paste (crustaceans)), fish sauce (fish), lime leaf.",
+   "photo": {
+    "src": "assets/images/photos/thai-green-chicken",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Chicken in a green curry sauce with vegetables",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1668665772043-bdd32e348998"
+   }
+  },
+  {
+   "id": "chicken-tikka",
+   "categoryId": "mains",
+   "name": "Chicken tikka masala, pilau rice",
+   "description": "Tandoori-roasted chicken in a lighter masala made with yoghurt rather than cream. Pilau rice.",
+   "price": 7.75,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 42,
+    "carbs": 60,
+    "sugars": 9,
+    "fat": 13,
+    "saturates": 5.2,
+    "fibre": 4,
+    "salt": 1.8,
+    "kcal": 533,
+    "kj": 2247
+   },
+   "allergens": [
+    "milk",
+    "mustard"
+   ],
+   "dietary": [],
+   "spice": 1,
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Chicken breast (30%), cooked basmati rice, tomatoes, yoghurt (milk), onion, ginger, garlic, garam masala, mustard seeds, coriander.",
+   "photo": {
+    "src": "assets/images/photos/chicken-tikka",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Chicken tikka masala with white rice on a dark plate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1788462613018-40916ff6415c"
+   }
+  },
+  {
+   "id": "beef-ragu",
+   "categoryId": "mains",
+   "name": "Beef shin ragù, wholewheat spaghetti",
+   "description": "Shin of beef braised for six hours with red wine and tomato, pulled through wholewheat spaghetti.",
+   "price": 8.25,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 410,
+    "protein": 40,
+    "carbs": 62,
+    "sugars": 11,
+    "fat": 14,
+    "saturates": 5.5,
+    "fibre": 9,
+    "salt": 1.4,
+    "kcal": 552,
+    "kj": 2324
+   },
+   "allergens": [
+    "gluten",
+    "celery",
+    "sulphites",
+    "milk"
+   ],
+   "dietary": [],
+   "keeps": 5,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Cooked wholewheat spaghetti (wheat), beef shin (27%), tomatoes, carrot, celery, onion, red wine (sulphites), parmesan (milk), rosemary.",
+   "photo": {
+    "src": "assets/images/photos/beef-ragu",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Spaghetti with a rich beef ragu and basil",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1622973536968-3ead9e780960"
+   }
+  },
+  {
+   "id": "chicken-pesto",
+   "categoryId": "mains",
+   "name": "Chicken pesto penne",
+   "description": "Roast chicken, basil pesto, spinach and sun-dried tomato with wholewheat penne.",
+   "price": 7.75,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 43,
+    "carbs": 56,
+    "sugars": 5,
+    "fat": 17,
+    "saturates": 4.2,
+    "fibre": 6,
+    "salt": 1.3,
+    "kcal": 561,
+    "kj": 2360
+   },
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "dietary": [],
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Cooked wholewheat penne (wheat), chicken breast (28%), spinach, basil pesto (basil, olive oil, pine kernels, parmesan (milk)), sun-dried tomatoes.",
+   "photo": {
+    "src": "assets/images/photos/chicken-pesto",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Penne in green pesto in a white bowl",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1616299908398-9af1134ad522"
+   }
+  },
+  {
+   "id": "sesame-tofu",
+   "categoryId": "mains",
+   "name": "Sesame tofu, soba noodles",
+   "description": "Crisp baked tofu in a sticky sesame and chilli glaze, with soba, bean sprouts, carrot and peanut-free crunch.",
+   "price": 7.45,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 24,
+    "carbs": 58,
+    "sugars": 12,
+    "fat": 16,
+    "saturates": 2.2,
+    "fibre": 7,
+    "salt": 2.2,
+    "kcal": 486,
+    "kj": 2042
+   },
+   "allergens": [
+    "soya",
+    "gluten",
+    "sesame"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "spice": 1,
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Cooked soba noodles (buckwheat, wheat), tofu (soya) (30%), bean sprouts, carrot, sesame seeds, soy sauce, chilli, rice vinegar.",
+   "photo": {
+    "src": "assets/images/photos/sesame-tofu",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Glazed tofu with vegetables and chilli in a dark bowl",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1645295659958-88787b48fd03"
+   }
+  },
+  {
+   "id": "falafel-bowl",
+   "categoryId": "mains",
+   "name": "Baked falafel, hummus, tabbouleh",
+   "description": "Herby baked falafel, hummus, bulgur tabbouleh, pickled red cabbage and a tahini drizzle.",
+   "price": 7.25,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 19,
+    "carbs": 62,
+    "sugars": 8,
+    "fat": 21,
+    "saturates": 2.5,
+    "fibre": 14,
+    "salt": 1.6,
+    "kcal": 541,
+    "kj": 2266
+   },
+   "allergens": [
+    "sesame",
+    "gluten"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "cold": true,
+   "keeps": 4,
+   "reheat": "Eat it cold, straight from the fridge. Or warm the falafel for 40 seconds.",
+   "ingredients": "Bulgur wheat, chickpeas, hummus (chickpeas, tahini (sesame)), red cabbage, parsley, mint, tomato, lemon, cumin.",
+   "photo": {
+    "src": "assets/images/photos/falafel-bowl",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Falafel with hummus, red cabbage and greens in a bowl",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1680405531955-8b4981bb1b0c"
+   }
+  },
+  {
+   "id": "power-bowl",
+   "categoryId": "mains",
+   "name": "Chickpea & squash power bowl",
+   "description": "Roast squash and spiced chickpeas, edamame, quinoa, avocado and a lemony tahini dressing.",
+   "price": 7.25,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 22,
+    "carbs": 55,
+    "sugars": 9,
+    "fat": 17,
+    "saturates": 2.4,
+    "fibre": 15,
+    "salt": 1.0,
+    "kcal": 491,
+    "kj": 2058
+   },
+   "allergens": [
+    "sesame",
+    "soya"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "High fibre"
+   ],
+   "cold": true,
+   "keeps": 4,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Cooked quinoa, butternut squash, chickpeas, edamame (soya), avocado, spinach, tahini (sesame), lemon, smoked paprika.",
+   "photo": {
+    "src": "assets/images/photos/power-bowl",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A bowl of chickpeas, edamame, tomatoes and greens",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1542354255-839e272e3408"
+   }
+  },
+  {
+   "id": "prawn-noodles",
+   "categoryId": "mains",
+   "name": "Chilli king prawn noodles",
+   "description": "King prawns tossed with egg noodles, peppers, spring onion and a chilli-garlic sauce.",
+   "price": 8.45,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 30,
+    "carbs": 60,
+    "sugars": 10,
+    "fat": 9,
+    "saturates": 1.4,
+    "fibre": 5,
+    "salt": 2.3,
+    "kcal": 451,
+    "kj": 1903
+   },
+   "allergens": [
+    "crustaceans",
+    "gluten",
+    "eggs",
+    "soya",
+    "sesame"
+   ],
+   "dietary": [],
+   "spice": 2,
+   "keeps": 3,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Cooked egg noodles (wheat, egg), king prawns (25%) (crustaceans), peppers, spring onion, soy sauce, garlic, chilli, sesame oil.",
+   "photo": {
+    "src": "assets/images/photos/prawn-noodles",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Noodles with king prawns and tomatoes in a pan",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1563379926898-05f4575a45d8"
+   }
+  },
+  {
+   "id": "cottage-pie",
+   "categoryId": "mains",
+   "name": "Lean cottage pie, sweet potato mash",
+   "description": "Lean beef and lentils in a rich gravy, topped with sweet potato mash. Garden peas on the side.",
+   "price": 7.45,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 420,
+    "protein": 36,
+    "carbs": 48,
+    "sugars": 12,
+    "fat": 13,
+    "saturates": 5.6,
+    "fibre": 9,
+    "salt": 1.3,
+    "kcal": 471,
+    "kj": 1981
+   },
+   "allergens": [
+    "celery",
+    "milk"
+   ],
+   "dietary": [],
+   "keeps": 5,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Lean beef mince (26%), sweet potato, green lentils, peas, carrot, onion, celery, beef stock, butter (milk), thyme.",
+   "photo": {
+    "src": "assets/images/photos/cottage-pie",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A baked cottage pie in a dish, the top golden",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1696935257293-9ec4f03074a1"
+   }
+  },
+  {
+   "id": "turkey-lasagne",
+   "categoryId": "mains",
+   "name": "Turkey lasagne",
+   "description": "Turkey ragù layered with fresh pasta, a light béchamel and spinach. Comfort without the crash.",
+   "price": 7.75,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 39,
+    "carbs": 46,
+    "sugars": 9,
+    "fat": 14,
+    "saturates": 6.4,
+    "fibre": 5,
+    "salt": 1.5,
+    "kcal": 476,
+    "kj": 2003
+   },
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "celery"
+   ],
+   "dietary": [],
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Turkey mince (27%), fresh pasta (wheat, egg), tomatoes, semi-skimmed milk, spinach, mozzarella (milk), onion, celery, carrot.",
+   "photo": {
+    "src": "assets/images/photos/turkey-lasagne",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A slice of lasagne with basil",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1709429790175-b02bb1b19207"
+   }
+  },
+  {
+   "id": "red-lentil-dahl",
+   "categoryId": "mains",
+   "name": "Red lentil & spinach dahl",
+   "description": "Red lentils with coconut, turmeric and spinach, finished with a mustard-seed tarka. Brown basmati.",
+   "price": 6.95,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 20,
+    "carbs": 70,
+    "sugars": 7,
+    "fat": 10,
+    "saturates": 5.8,
+    "fibre": 13,
+    "salt": 1.1,
+    "kcal": 476,
+    "kj": 2004
+   },
+   "allergens": [
+    "mustard"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "High fibre"
+   ],
+   "spice": 1,
+   "keeps": 5,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Cooked brown basmati rice, red lentils (24%), coconut milk, spinach, tomato, onion, garlic, ginger, turmeric, mustard seeds, cumin.",
+   "photo": {
+    "src": "assets/images/photos/red-lentil-dahl",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A bowl of yellow dahl with onion and lemon",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1626500155537-93690c24099e"
+   }
+  },
+  {
+   "id": "lemon-cod",
+   "categoryId": "mains",
+   "name": "Lemon & dill cod, crushed potatoes",
+   "description": "Cod loin baked with lemon and dill, crushed new potatoes, green beans and a caper butter.",
+   "price": 8.45,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 380,
+    "protein": 35,
+    "carbs": 38,
+    "sugars": 4,
+    "fat": 9,
+    "saturates": 2.8,
+    "fibre": 6,
+    "salt": 1.0,
+    "kcal": 385,
+    "kj": 1622
+   },
+   "allergens": [
+    "fish",
+    "milk"
+   ],
+   "dietary": [],
+   "keeps": 3,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Cod loin (37%) (fish), new potatoes, green beans, butter (milk), lemon, dill, capers.",
+   "photo": {
+    "src": "assets/images/photos/lemon-cod",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A white fish fillet on green vegetables",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1605880319800-4f524f05436c"
+   }
+  },
+  {
+   "id": "beef-bulgogi",
+   "categoryId": "mains",
+   "name": "Korean beef bulgogi, sticky rice",
+   "description": "Thin-sliced beef in a pear and gochujang marinade, with sticky rice and a quick kimchi slaw.",
+   "price": 8.25,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Portion",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "regular",
+       "name": "Regular",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large",
+       "price": 1.75,
+       "scale": {
+        "weight": 1.4,
+        "protein": 1.45,
+        "carbs": 1.45,
+        "sugars": 1.3,
+        "fat": 1.25,
+        "saturates": 1.25,
+        "fibre": 1.35,
+        "salt": 1.3
+       },
+       "note": "Half as much again of the protein and carbs"
+      }
+     ]
+    }
+   ],
+   "nutrition": {
+    "weight": 400,
+    "protein": 38,
+    "carbs": 62,
+    "sugars": 15,
+    "fat": 13,
+    "saturates": 4.6,
+    "fibre": 4,
+    "salt": 2.4,
+    "kcal": 525,
+    "kj": 2213
+   },
+   "allergens": [
+    "soya",
+    "gluten",
+    "sesame"
+   ],
+   "dietary": [],
+   "spice": 1,
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "ingredients": "Cooked rice, beef topside (28%), cabbage, carrot, pear, gochujang (wheat, soya), soy sauce, sesame, garlic, spring onion.",
+   "photo": {
+    "src": "assets/images/photos/beef-bulgogi",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A bowl of beef and rice on a yellow background",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1612259980822-e13d828e1076"
+   }
+  },
+  {
+   "id": "overnight-oats",
+   "categoryId": "breakfast",
+   "name": "Protein overnight oats",
+   "description": "Oats soaked overnight in milk and vanilla whey, with blueberries and a spoon of almond butter.",
+   "price": 3.95,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 250,
+    "protein": 24,
+    "carbs": 48,
+    "sugars": 14,
+    "fat": 9,
+    "saturates": 2.1,
+    "fibre": 7,
+    "salt": 0.3,
+    "kcal": 383,
+    "kj": 1613
+   },
+   "allergens": [
+    "milk",
+    "gluten",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "featured": true,
+   "cold": true,
+   "keeps": 4,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Semi-skimmed milk, oats (gluten), whey protein (milk), blueberries, almond butter (nuts), chia seeds, vanilla.",
+   "photo": {
+    "src": "assets/images/photos/overnight-oats",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A jar of overnight oats held in a hand",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1638777742192-3cccddaea89f"
+   }
+  },
+  {
+   "id": "protein-pancakes",
+   "categoryId": "breakfast",
+   "name": "Protein pancakes, berries",
+   "description": "Three fluffy pancakes made with oats, egg and Greek yoghurt, with a berry compote.",
+   "price": 4.45,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 260,
+    "protein": 30,
+    "carbs": 42,
+    "sugars": 13,
+    "fat": 8,
+    "saturates": 3.0,
+    "fibre": 4,
+    "salt": 0.8,
+    "kcal": 368,
+    "kj": 1552
+   },
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "keeps": 4,
+   "reheat": "Microwave for 1 minute (800W).",
+   "ingredients": "Egg, oat flour (gluten), Greek yoghurt (milk), mixed berries, whey protein (milk), baking powder, maple syrup.",
+   "photo": {
+    "src": "assets/images/photos/protein-pancakes",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A stack of pancakes topped with raspberries",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1587339144367-f1cacbecac82"
+   }
+  },
+  {
+   "id": "frittata-bites",
+   "categoryId": "breakfast",
+   "name": "Egg & veg frittata bites",
+   "description": "Four oven-baked egg bites with peppers, spinach, spring onion and a little cheddar.",
+   "price": 4.25,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 220,
+    "protein": 26,
+    "carbs": 6,
+    "sugars": 4,
+    "fat": 15,
+    "saturates": 5.4,
+    "fibre": 2,
+    "salt": 1.2,
+    "kcal": 267,
+    "kj": 1115
+   },
+   "allergens": [
+    "eggs",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "keeps": 4,
+   "reheat": "Cold, or 1 minute in the microwave.",
+   "ingredients": "Free-range egg (70%), red pepper, spinach, mature cheddar (milk), spring onion, black pepper.",
+   "photo": {
+    "src": "assets/images/photos/frittata-bites",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Baked egg muffins with peppers on a cooling rack",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1518310532637-f5225f94f3c3"
+   }
+  },
+  {
+   "id": "shakshuka",
+   "categoryId": "breakfast",
+   "name": "Shakshuka with feta",
+   "description": "Two eggs baked in spiced tomatoes and peppers, with feta and parsley.",
+   "price": 4.45,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 300,
+    "protein": 21,
+    "carbs": 20,
+    "sugars": 12,
+    "fat": 16,
+    "saturates": 6.0,
+    "fibre": 6,
+    "salt": 1.5,
+    "kcal": 320,
+    "kj": 1337
+   },
+   "allergens": [
+    "eggs",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "spice": 1,
+   "keeps": 3,
+   "reheat": "Microwave for 2 minutes (800W). The yolks firm up as it heats.",
+   "ingredients": "Tomatoes, free-range egg (30%), red pepper, onion, feta (milk), olive oil, cumin, paprika, parsley.",
+   "photo": {
+    "src": "assets/images/photos/shakshuka",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Eggs baked in tomato sauce in a small pan",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1614570218825-c2a3be79b0fd"
+   }
+  },
+  {
+   "id": "chia-pudding",
+   "categoryId": "breakfast",
+   "name": "Coconut chia pudding, mango",
+   "description": "Chia seeds set in coconut milk with vanilla, topped with mango and lime zest.",
+   "price": 3.75,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 220,
+    "protein": 8,
+    "carbs": 28,
+    "sugars": 16,
+    "fat": 14,
+    "saturates": 8.5,
+    "fibre": 10,
+    "salt": 0.1,
+    "kcal": 290,
+    "kj": 1210
+   },
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "cold": true,
+   "keeps": 4,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Coconut drink, chia seeds (18%), mango, coconut yoghurt, maple syrup, vanilla, lime.",
+   "photo": {
+    "src": "assets/images/photos/chia-pudding",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A glass of chia pudding with berries and almonds",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1651256785597-4efe48fd71f9"
+   }
+  },
+  {
+   "id": "yoghurt-granola",
+   "categoryId": "breakfast",
+   "name": "Greek yoghurt & granola",
+   "description": "Thick Greek yoghurt, our high-protein granola and blueberries, packed separately so it stays crunchy.",
+   "price": 3.75,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 240,
+    "protein": 25,
+    "carbs": 34,
+    "sugars": 16,
+    "fat": 9,
+    "saturates": 4.0,
+    "fibre": 4,
+    "salt": 0.3,
+    "kcal": 325,
+    "kj": 1368
+   },
+   "allergens": [
+    "milk",
+    "gluten",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "cold": true,
+   "keeps": 4,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Greek yoghurt (milk) (60%), granola (oats (gluten), almonds (nuts), pea protein, honey), blueberries.",
+   "photo": {
+    "src": "assets/images/photos/yoghurt-granola",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A bowl of yoghurt with blueberries and granola",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1633104060731-32143505bacc"
+   }
+  },
+  {
+   "id": "protein-balls",
+   "categoryId": "snacks",
+   "name": "Cocoa & coconut protein balls",
+   "description": "Three bites of dates, oats, cocoa and whey, rolled in coconut.",
+   "price": 2.75,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 75,
+    "protein": 10,
+    "carbs": 22,
+    "sugars": 14,
+    "fat": 9,
+    "saturates": 4.5,
+    "fibre": 4,
+    "salt": 0.1,
+    "kcal": 217,
+    "kj": 909
+   },
+   "allergens": [
+    "milk",
+    "nuts",
+    "gluten"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "keeps": 10,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Dates, oats (gluten), whey protein (milk), cashew butter (nuts), cocoa, desiccated coconut.",
+   "photo": {
+    "src": "assets/images/photos/protein-balls",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Coconut-coated protein balls in a bowl",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1647532197692-ad9f2ecae422"
+   }
+  },
+  {
+   "id": "hummus-pot",
+   "categoryId": "snacks",
+   "name": "Hummus & crudités",
+   "description": "Our lemony hummus with carrot, cucumber and pepper batons.",
+   "price": 2.5,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 160,
+    "protein": 8,
+    "carbs": 14,
+    "sugars": 5,
+    "fat": 12,
+    "saturates": 1.4,
+    "fibre": 6,
+    "salt": 0.6,
+    "kcal": 208,
+    "kj": 866
+   },
+   "allergens": [
+    "sesame"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "keeps": 4,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Chickpeas, carrot, cucumber, red pepper, tahini (sesame), lemon, olive oil, garlic.",
+   "photo": {
+    "src": "assets/images/photos/hummus-pot",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A bowl of hummus with olive oil beside bread",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1591299177061-2151e53fcaea"
+   }
+  },
+  {
+   "id": "edamame",
+   "categoryId": "snacks",
+   "name": "Chilli-salt edamame",
+   "description": "Steamed edamame in the pod with sea salt and chilli flakes.",
+   "price": 2.25,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 150,
+    "protein": 16,
+    "carbs": 9,
+    "sugars": 3,
+    "fat": 8,
+    "saturates": 1.0,
+    "fibre": 8,
+    "salt": 0.9,
+    "kcal": 188,
+    "kj": 785
+   },
+   "allergens": [
+    "soya"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "keeps": 4,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Edamame beans in pods (soya) (97%), sea salt, chilli flakes.",
+   "photo": {
+    "src": "assets/images/photos/edamame",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Edamame pods in a blue and white bowl",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1557621956-ce58555aa0ce"
+   }
+  },
+  {
+   "id": "peanut-flapjack",
+   "categoryId": "snacks",
+   "name": "Peanut protein flapjack",
+   "description": "A chewy oat bar with peanut butter, whey and a few dark chocolate chips.",
+   "price": 2.5,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 70,
+    "protein": 15,
+    "carbs": 28,
+    "sugars": 11,
+    "fat": 10,
+    "saturates": 3.2,
+    "fibre": 3,
+    "salt": 0.3,
+    "kcal": 268,
+    "kj": 1125
+   },
+   "allergens": [
+    "peanuts",
+    "gluten",
+    "milk",
+    "soya"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "keeps": 14,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Oats (gluten), peanut butter (peanuts), whey protein (milk), honey, dark chocolate (soya lecithin), sea salt.",
+   "photo": {
+    "src": "assets/images/photos/peanut-flapjack",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A granola bar with nuts and dried fruit",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1633360821154-1935fb5671e6"
+   }
+  },
+  {
+   "id": "egg-pot",
+   "categoryId": "snacks",
+   "name": "Two eggs & everything seasoning",
+   "description": "Two soft-boiled free-range eggs on spinach, with a pinch of everything-bagel seasoning.",
+   "price": 2.25,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 130,
+    "protein": 14,
+    "carbs": 1,
+    "sugars": 1,
+    "fat": 11,
+    "saturates": 3.2,
+    "fibre": 1,
+    "salt": 0.6,
+    "kcal": 161,
+    "kj": 670
+   },
+   "allergens": [
+    "eggs",
+    "sesame"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "keeps": 3,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Free-range egg (85%), spinach, sesame seeds, poppy seeds, garlic, onion, sea salt.",
+   "photo": {
+    "src": "assets/images/photos/egg-pot",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Halved boiled eggs on a yellow background",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1577111064880-4601019411fe"
+   }
+  },
+  {
+   "id": "beef-jerky",
+   "categoryId": "snacks",
+   "name": "Teriyaki beef jerky",
+   "description": "Lean British beef, marinated and slow-dried in-house. 40g bag.",
+   "price": 3.25,
+   "available": true,
+   "modifierGroups": [],
+   "nutrition": {
+    "weight": 40,
+    "protein": 18,
+    "carbs": 7,
+    "sugars": 6,
+    "fat": 1.5,
+    "saturates": 0.6,
+    "fibre": 0,
+    "salt": 1.6,
+    "kcal": 114,
+    "kj": 480
+   },
+   "allergens": [
+    "soya",
+    "gluten"
+   ],
+   "dietary": [],
+   "keeps": 30,
+   "reheat": "Eat it cold, straight from the fridge.",
+   "ingredients": "Beef topside, soy sauce (wheat, soya), brown sugar, garlic, ginger, black pepper.",
+   "photo": {
+    "src": "assets/images/photos/beef-jerky",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Strips of dark beef jerky on a wooden board",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1652209695374-7a91c243f12f"
+   }
+  },
+  {
+   "id": "build-your-own",
+   "categoryId": "build",
+   "name": "Build your own",
+   "description": "Your choice of protein, carb, veg and sauce, cooked and weighed out like the rest of the menu.",
+   "price": 6.95,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "protein",
+     "name": "Protein",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "chicken",
+       "name": "Chicken breast",
+       "price": 0,
+       "n": {
+        "weight": 150,
+        "protein": 46.5,
+        "carbs": 0,
+        "sugars": 0,
+        "fat": 3.6,
+        "saturates": 1.0,
+        "fibre": 0,
+        "salt": 0.3
+       },
+       "default": true
+      },
+      {
+       "id": "beef",
+       "name": "Lean beef mince",
+       "price": 0.5,
+       "n": {
+        "weight": 150,
+        "protein": 39,
+        "carbs": 0,
+        "sugars": 0,
+        "fat": 9,
+        "saturates": 3.8,
+        "fibre": 0,
+        "salt": 0.3
+       }
+      },
+      {
+       "id": "salmon",
+       "name": "Salmon fillet",
+       "price": 1.75,
+       "n": {
+        "weight": 130,
+        "protein": 28,
+        "carbs": 0,
+        "sugars": 0,
+        "fat": 17,
+        "saturates": 3.2,
+        "fibre": 0,
+        "salt": 0.2
+       },
+       "allergens": [
+        "fish"
+       ]
+      },
+      {
+       "id": "prawns",
+       "name": "King prawns",
+       "price": 1.75,
+       "n": {
+        "weight": 150,
+        "protein": 27,
+        "carbs": 0.5,
+        "sugars": 0,
+        "fat": 1.8,
+        "saturates": 0.4,
+        "fibre": 0,
+        "salt": 1.1
+       },
+       "allergens": [
+        "crustaceans"
+       ]
+      },
+      {
+       "id": "tofu",
+       "name": "Sesame tofu",
+       "price": 0,
+       "n": {
+        "weight": 180,
+        "protein": 22,
+        "carbs": 4,
+        "sugars": 1,
+        "fat": 13,
+        "saturates": 1.8,
+        "fibre": 2,
+        "salt": 0.5
+       },
+       "allergens": [
+        "soya",
+        "sesame"
+       ],
+       "vegan": true
+      }
+     ],
+     "alwaysSay": true
+    },
+    {
+     "id": "carb",
+     "name": "Carb",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "rice",
+       "name": "Basmati rice",
+       "price": 0,
+       "n": {
+        "weight": 150,
+        "protein": 4.2,
+        "carbs": 42,
+        "sugars": 0,
+        "fat": 0.6,
+        "saturates": 0.1,
+        "fibre": 0.6,
+        "salt": 0
+       },
+       "default": true
+      },
+      {
+       "id": "sweet-potato",
+       "name": "Roast sweet potato",
+       "price": 0,
+       "n": {
+        "weight": 170,
+        "protein": 2.4,
+        "carbs": 30,
+        "sugars": 9,
+        "fat": 4,
+        "saturates": 0.5,
+        "fibre": 4.5,
+        "salt": 0.2
+       }
+      },
+      {
+       "id": "pasta",
+       "name": "Wholewheat penne",
+       "price": 0,
+       "n": {
+        "weight": 150,
+        "protein": 8,
+        "carbs": 45,
+        "sugars": 1.5,
+        "fat": 1.6,
+        "saturates": 0.3,
+        "fibre": 6,
+        "salt": 0
+       },
+       "allergens": [
+        "gluten"
+       ]
+      },
+      {
+       "id": "quinoa",
+       "name": "Quinoa",
+       "price": 0.25,
+       "n": {
+        "weight": 150,
+        "protein": 6,
+        "carbs": 30,
+        "sugars": 1,
+        "fat": 3,
+        "saturates": 0.4,
+        "fibre": 4,
+        "salt": 0
+       }
+      },
+      {
+       "id": "greens",
+       "name": "No carbs, extra greens",
+       "price": 0,
+       "n": {
+        "weight": 150,
+        "protein": 4,
+        "carbs": 7,
+        "sugars": 4,
+        "fat": 0.6,
+        "saturates": 0.1,
+        "fibre": 5,
+        "salt": 0.1
+       }
+      }
+     ],
+     "alwaysSay": true
+    },
+    {
+     "id": "veg",
+     "name": "Veg",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 2,
+     "options": [
+      {
+       "id": "tenderstem",
+       "name": "Tenderstem broccoli",
+       "price": 0,
+       "n": {
+        "weight": 80,
+        "protein": 3.5,
+        "carbs": 3,
+        "sugars": 2,
+        "fat": 0.5,
+        "saturates": 0.1,
+        "fibre": 3,
+        "salt": 0
+       },
+       "default": true
+      },
+      {
+       "id": "green-beans",
+       "name": "Green beans",
+       "price": 0,
+       "n": {
+        "weight": 80,
+        "protein": 1.5,
+        "carbs": 3.5,
+        "sugars": 2.5,
+        "fat": 0.4,
+        "saturates": 0.1,
+        "fibre": 2.5,
+        "salt": 0
+       }
+      },
+      {
+       "id": "peppers",
+       "name": "Roast peppers & red onion",
+       "price": 0,
+       "n": {
+        "weight": 80,
+        "protein": 1,
+        "carbs": 7,
+        "sugars": 5,
+        "fat": 3,
+        "saturates": 0.4,
+        "fibre": 2,
+        "salt": 0.1
+       }
+      },
+      {
+       "id": "pak-choi",
+       "name": "Pak choi",
+       "price": 0,
+       "n": {
+        "weight": 80,
+        "protein": 1.2,
+        "carbs": 1.8,
+        "sugars": 1,
+        "fat": 0.5,
+        "saturates": 0.1,
+        "fibre": 1,
+        "salt": 0.1
+       }
+      },
+      {
+       "id": "slaw",
+       "name": "Red cabbage slaw",
+       "price": 0,
+       "n": {
+        "weight": 80,
+        "protein": 1,
+        "carbs": 5,
+        "sugars": 4,
+        "fat": 0.2,
+        "saturates": 0,
+        "fibre": 2,
+        "salt": 0.1
+       }
+      }
+     ],
+     "alwaysSay": true
+    },
+    {
+     "id": "sauce",
+     "name": "Sauce",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "peri",
+       "name": "Peri-peri",
+       "price": 0,
+       "n": {
+        "weight": 40,
+        "protein": 0.5,
+        "carbs": 4,
+        "sugars": 3,
+        "fat": 5,
+        "saturates": 0.6,
+        "fibre": 0.5,
+        "salt": 0.9
+       },
+       "default": true
+      },
+      {
+       "id": "teriyaki",
+       "name": "Teriyaki",
+       "price": 0,
+       "n": {
+        "weight": 40,
+        "protein": 1,
+        "carbs": 10,
+        "sugars": 8,
+        "fat": 0.2,
+        "saturates": 0,
+        "fibre": 0,
+        "salt": 1.3
+       },
+       "allergens": [
+        "soya",
+        "gluten"
+       ]
+      },
+      {
+       "id": "tikka",
+       "name": "Tikka masala",
+       "price": 0,
+       "n": {
+        "weight": 60,
+        "protein": 1.5,
+        "carbs": 5,
+        "sugars": 3,
+        "fat": 6,
+        "saturates": 2.8,
+        "fibre": 1,
+        "salt": 0.7
+       },
+       "allergens": [
+        "milk"
+       ]
+      },
+      {
+       "id": "chimichurri",
+       "name": "Chimichurri",
+       "price": 0,
+       "n": {
+        "weight": 30,
+        "protein": 0.5,
+        "carbs": 1,
+        "sugars": 0.5,
+        "fat": 9,
+        "saturates": 1.3,
+        "fibre": 0.5,
+        "salt": 0.4
+       }
+      },
+      {
+       "id": "none",
+       "name": "No sauce",
+       "price": 0,
+       "n": {
+        "weight": 0,
+        "protein": 0,
+        "carbs": 0,
+        "sugars": 0,
+        "fat": 0,
+        "saturates": 0,
+        "fibre": 0,
+        "salt": 0
+       }
+      }
+     ],
+     "alwaysSay": true
+    },
+    {
+     "id": "extra",
+     "name": "Extras",
+     "required": false,
+     "minSelections": 0,
+     "maxSelections": 2,
+     "options": [
+      {
+       "id": "double",
+       "name": "Double protein",
+       "price": 2.75,
+       "n": {
+        "weight": 0,
+        "protein": 0,
+        "carbs": 0,
+        "sugars": 0,
+        "fat": 0,
+        "saturates": 0,
+        "fibre": 0,
+        "salt": 0
+       },
+       "double": "protein"
+      },
+      {
+       "id": "more-carb",
+       "name": "Extra carbs",
+       "price": 0.75,
+       "n": {
+        "weight": 0,
+        "protein": 0,
+        "carbs": 0,
+        "sugars": 0,
+        "fat": 0,
+        "saturates": 0,
+        "fibre": 0,
+        "salt": 0
+       },
+       "half": "carb"
+      }
+     ],
+     "alwaysSay": true
+    }
+   ],
+   "allergens": [],
+   "dietary": [],
+   "keeps": 4,
+   "reheat": "Pierce the film. Microwave on full power for 3 minutes (800W), stir, then 1 more minute until piping hot.",
+   "photo": {
+    "src": "assets/images/photos/build-your-own",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Two meal-prep boxes of rice, chickpeas and avocado",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1543353071-c953d88f7033"
+   }
+  }
+ ]
+}

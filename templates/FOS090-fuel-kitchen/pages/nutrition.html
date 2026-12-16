@@ -1,0 +1,77 @@
+<!--page {"id":"nutrition","title":"Nutrition, targets and allergens","description":"Work out your daily calorie and protein targets, read the traffic-light label, compare every Fuel Kitchen meal side by side and check the allergen chart.","active":"nutrition"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Nutrition</p>
+    <h1>Nutrition</h1>
+    <p class="lede">Your targets, how to read our labels, every meal side by side, and the allergens in each.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#calculator">Your targets</a><a href="#labels">Reading the label</a><a href="#table">Every meal</a><a href="#allergens">Allergens</a><a href="#method">How we measure</a>
+    </nav>
+  </div>
+</section>
+
+<section class="section section--tight" id="calculator" aria-labelledby="calc-h">
+  <div class="wrap calc">
+    <form class="calc__form" data-calc novalidate>
+      <h2 class="h3" id="calc-h">Work out your targets</h2>
+      <p class="small muted">An estimate using the Mifflin-St Jeor equation. Not medical advice: if you have a health condition, are pregnant or are under 18, talk to your GP or a dietitian first.</p>
+      <fieldset class="calc__group">
+        <legend class="label">Goal</legend>
+        <div class="seg seg--wide" data-calc-goals></div>
+      </fieldset>
+      <div class="form-grid form-grid--3">
+        <label class="field"><span>Age</span><input class="input" name="age" type="number" inputmode="numeric" min="18" max="90" value="32"></label>
+        <label class="field"><span>Height (cm)</span><input class="input" name="height" type="number" inputmode="numeric" min="130" max="220" value="175"></label>
+        <label class="field"><span>Weight (kg)</span><input class="input" name="weight" type="number" inputmode="decimal" min="35" max="200" step="0.5" value="78"></label>
+      </div>
+      <fieldset class="calc__group">
+        <legend class="label">Equation</legend>
+        <div class="seg">
+          <label><input type="radio" name="sex" value="m" checked><span>Male</span></label>
+          <label><input type="radio" name="sex" value="f"><span>Female</span></label>
+        </div>
+      </fieldset>
+      <label class="field"><span>How active are you?</span><select class="select" name="activity" data-calc-activity></select><small class="field__hint" data-calc-hint></small></label>
+    </form>
+    <div class="calc__out" data-calc-out aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="section section--tint" id="labels" aria-labelledby="lab-h">
+  <div class="wrap labels">
+    <div>
+      <p class="eyebrow">The label</p>
+      <h2 class="h2" id="lab-h">Reading the traffic lights</h2>
+      <p class="lede" data-label-intro></p>
+      <div class="thresholds" data-thresholds></div>
+      <p class="small muted" data-threshold-note></p>
+    </div>
+    <div class="labels__demo" data-label-demo></div>
+  </div>
+</section>
+
+<section class="section" id="table" aria-labelledby="tab-h">
+  <div class="wrap">
+    <div class="shead">
+      <div><p class="eyebrow">Side by side</p><h2 class="h2" id="tab-h">Every meal</h2></div>
+      <div class="tabs" role="group" aria-label="Meal type" data-ntable-tabs></div>
+    </div>
+    <p class="small muted">Per pack, regular size. Select a column heading to sort.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Nutrition of every meal" data-ntable></div>
+  </div>
+</section>
+
+<section class="section section--tint" id="allergens" aria-labelledby="all-h">
+  <div class="wrap">
+    <div class="shead"><div><p class="eyebrow">The 14 allergens</p><h2 class="h2" id="all-h">Allergen chart</h2></div></div>
+    <p class="basket__note">We cook in one kitchen that handles all 14 major allergens, so we can't rule out traces. If you have a severe allergy, ring us on <a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a> before you order.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Allergens in each meal" data-allergen-table></div>
+  </div>
+</section>
+
+<section class="section" id="method" aria-labelledby="meth-h">
+  <div class="wrap">
+    <div class="shead"><div><p class="eyebrow">How we measure</p><h2 class="h2" id="meth-h">Where the numbers come from</h2></div></div>
+    <ul class="facts" role="list" data-method></ul>
+  </div>
+</section>

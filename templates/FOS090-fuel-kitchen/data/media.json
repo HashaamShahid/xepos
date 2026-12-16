@@ -1,0 +1,19 @@
+{
+  "note": "Photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/photos/<id>-<width>.webp. Meal photos sit on each product in menu.json; these are the page photos. They show the kind of food, not this kitchen\u2019s own.",
+  "media": [
+    {"id": "hero-trays", "src": "assets/images/photos/hero-trays", "widths": [800, 1280, 1600], "width": 1600, "height": 1200, "alt": "Meal-prep trays of chicken, eggs, avocado and greens on a table", "credit": "Unsplash", "unsplashId": "photo-1667499745120-f9bcef8f584e"},
+    {"id": "trays-close", "src": "assets/images/photos/trays-close", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "Black meal-prep trays filled with roast vegetables and beans", "credit": "Unsplash", "unsplashId": "photo-1666819691716-827f78d892f3"},
+    {"id": "prep-line", "src": "assets/images/photos/prep-line", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "Three glass boxes of grains, beans and vegetables, packed for the week", "credit": "Unsplash", "unsplashId": "photo-1543352632-5a4b24e4d2a6"},
+    {"id": "fridge", "src": "assets/images/photos/fridge", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "Meal-prep boxes stacked in a fridge beside fresh vegetables", "credit": "Unsplash", "unsplashId": "photo-1606859191214-25806e8e2423"},
+    {"id": "jars", "src": "assets/images/photos/jars", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "Glass jars of oats, rice and chia pudding", "credit": "Unsplash", "unsplashId": "photo-1543352632-fea6d4f83e78"},
+    {"id": "kitchen-line", "src": "assets/images/photos/kitchen-line", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A chef chopping on the line in a stainless steel kitchen", "credit": "Unsplash", "unsplashId": "photo-1622021142947-da7dedc7c39a"},
+    {"id": "kitchen-clean", "src": "assets/images/photos/kitchen-clean", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A bright, empty production kitchen in stainless steel", "credit": "Unsplash", "unsplashId": "photo-1589109807644-924edf14ee09"},
+    {"id": "chef-plates", "src": "assets/images/photos/chef-plates", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A chef finishing a row of plates on the pass", "credit": "Unsplash", "unsplashId": "photo-1581349485608-9469926a8e5e"},
+    {"id": "gym", "src": "assets/images/photos/gym", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A bright gym with rows of dumbbells", "credit": "Unsplash", "unsplashId": "photo-1534438327276-14e5300c3a48"},
+    {"id": "barbell", "src": "assets/images/photos/barbell", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A loaded barbell on a gym floor", "credit": "Unsplash", "unsplashId": "photo-1620188467120-5042ed1eb5da"},
+    {"id": "runner", "src": "assets/images/photos/runner", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A runner on a city road in mid-stride", "credit": "Unsplash", "unsplashId": "photo-1571008887538-b36bb32f4571"},
+    {"id": "van", "src": "assets/images/photos/van", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A white van parked beside a red-brick mill building", "credit": "Unsplash", "unsplashId": "photo-1641199788912-9a7385a35c82"},
+    {"id": "ingredients", "src": "assets/images/photos/ingredients", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A chopping board with eggs, avocado, mushrooms and greens", "credit": "Unsplash", "unsplashId": "photo-1466637574441-749b8f19452f"},
+    {"id": "spread", "src": "assets/images/photos/spread", "widths": [800, 1200], "width": 1200, "height": 900, "alt": "A table of breakfast bowls and plates seen from above", "credit": "Unsplash", "unsplashId": "photo-1767277672167-18105701959b"}
+  ]
+}

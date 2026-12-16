@@ -1,0 +1,82 @@
+{
+ "sample": true,
+ "note": "A fictional meal-prep kitchen. Meals are delivered by our own vans on two drop days a week; zones use whole postcode areas. Collection is from the kitchen during the drop windows.",
+ "locations": [
+  {
+   "id": "ancoats",
+   "name": "Fuel Kitchen",
+   "city": "Manchester",
+   "flagship": true,
+   "address": [
+    "Unit 4, Jersey Street Works",
+    "Jersey Street, Ancoats",
+    "Manchester",
+    "M4 6JN"
+   ],
+   "telephone": "0161 496 0734",
+   "telephoneHref": "+441614960734",
+   "collection": true,
+   "delivery": true,
+   "deliveryZones": [
+    {
+     "id": "city",
+     "label": "Manchester & Salford",
+     "fee": 2.95,
+     "minOrder": 30,
+     "etaMin": 60,
+     "etaMax": 240,
+     "areas": [
+      "M"
+     ]
+    },
+    {
+     "id": "greater",
+     "label": "Greater Manchester & north Cheshire",
+     "fee": 4.95,
+     "minOrder": 40,
+     "etaMin": 120,
+     "etaMax": 240,
+     "areas": [
+      "SK",
+      "OL",
+      "BL",
+      "WN",
+      "WA"
+     ]
+    }
+   ],
+   "prepMinutes": {
+    "collection": 60,
+    "delivery": 60
+   },
+   "closedDates": [
+    "12-24",
+    "12-25",
+    "12-26",
+    "12-27",
+    "12-28",
+    "01-01"
+   ],
+   "note": "Through the green gate on Jersey Street, then the second door on the left. Ring the bell and we'll bring your bag out.",
+   "parking": "Two loading bays outside the gate are fine for five minutes while you collect.",
+   "hours": [
+    {
+     "days": "Sun",
+     "dayIndexes": [
+      0
+     ],
+     "open": "10:00",
+     "close": "13:00"
+    },
+    {
+     "days": "Wed",
+     "dayIndexes": [
+      3
+     ],
+     "open": "16:00",
+     "close": "20:00"
+    }
+   ]
+  }
+ ]
+}

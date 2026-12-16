@@ -143,6 +143,7 @@ export async function initCheckout(root, { config, menu, slotOptions = null }) {
       <ul class="sum__lines" role="list">${lines.map((l) => `<li><span class="sum__qty">${l.qty}×</span><span><strong>${esc(l.name)}</strong>${l.modifiers.length ? `<small>${l.modifiers.map((m) => esc(m.name)).join(' · ')}</small>` : ''}${l.offer ? `<small class="sum__offer">${esc(l.offer)}</small>` : ''}</span><span>${money(l.unitPrice * l.qty)}</span></li>`).join('')}</ul>
       <dl class="basket__totals">
         <div><dt>Subtotal</dt><dd>${money(t.subtotal)}</dd></div>
+        ${t.multibuy ? `<div class="is-saving"><dt>${esc(config.ordering.multibuy.label || 'Multibuy')} (${t.multibuyPercent}% off ${t.multibuyCount})</dt><dd>−${money(t.multibuy)}</dd></div>` : ''}
         ${t.discount ? `<div class="is-saving"><dt>Discount (${esc(state.discountCode)})</dt><dd>−${money(t.discount)}</dd></div>` : ''}
         ${t.reward ? `<div class="is-saving"><dt>${esc(config.ordering.loyaltyReward?.rewardName || 'Reward')}</dt><dd>−${money(t.reward)}</dd></div>` : ''}
         ${t.collection ? `<div class="is-saving"><dt>${esc(config.ordering.collectionDiscount.label)}</dt><dd>−${money(t.collection)}</dd></div>` : ''}
@@ -217,9 +218,9 @@ export async function initCheckout(root, { config, menu, slotOptions = null }) {
     const loc = locations.find((l) => l.id === c.locationId);
     // Only what tracking needs is kept. No payment data exists in this demo.
     const order = await Data.createOrder(config.templateId, {
-      mode: c.mode, time: c.time, eta: c.mode === 'delivery' ? c.eta || null : null, locationId: c.locationId, locationName: loc ? `${loc.name}, ${loc.city}` : '',
+      mode: c.mode, time: c.time, timeLabel: form.time.selectedOptions[0]?.textContent || null, eta: c.mode === 'delivery' ? c.eta || null : null, locationId: c.locationId, locationName: loc ? `${loc.name}, ${loc.city}` : '',
       postcode: c.mode === 'delivery' ? c.postcode : null, firstName: form.fullname.value.trim().split(' ')[0],
-      lines: Basket.getLines().map(({ name, qty, unitPrice, modifiers }) => ({ name, qty, unitPrice, modifiers })), totals: { ...t, discountCode: state.discountCode || null },
+      lines: Basket.getLines().map(({ name, qty, unitPrice, modifiers }) => ({ name, qty, unitPrice, modifiers })), totals: { ...t, discountCode: state.discountCode || null, multibuyLabel: config.ordering.multibuy?.label || null },
       payment: form.payment.value
     });
     Basket.clearBasket();

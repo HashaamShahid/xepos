@@ -1,0 +1,115 @@
+<!--page {"id":"index","title":"Meal prep, weighed and labelled","description":"Fuel Kitchen in Ancoats, Manchester: meal prep with the full nutrition on every lid. Choose five days of meals, delivered chilled on Sunday morning or Wednesday evening.","active":"home","jsonld":true} -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Meal prep · Ancoats, Manchester</p>
+      <h1 id="hero-h" class="hero__title">Cooked Saturday. <span>Weighed to the gram.</span> In your fridge Sunday.</h1>
+      <p class="lede">Choose meals for the five days after each drop. Every one comes with its numbers: calories, protein, carbs, fat, and the traffic-light label you already know how to read.</p>
+      <div class="cutoff" data-cutoff aria-live="off">
+        <span class="cutoff__k" data-cutoff-k>Next drop</span>
+        <strong class="cutoff__big" data-cutoff-day>Sunday</strong>
+        <span class="cutoff__v" data-cutoff-left>Order by Thursday, 11:59pm</span>
+      </div>
+      <p class="hero__ctas"><a class="btn btn--primary" href="order.html">Build your week</a><a class="btn btn--ghost" href="plans.html">See the plans</a></p>
+    </div>
+    <div class="hero__media">
+      [[img hero-trays eager sizes="(max-width: 899px) 100vw, 52vw" class="hero__img"]]
+      <div class="hero__label" data-hero-label>
+        <p class="fopc__meal">Chicken katsu, sticky rice</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <p class="eyebrow" data-menu-week>This week</p>
+        <h2 class="h2" id="menu-h">On the menu</h2>
+      </div>
+      <a class="link link--arrow" href="menu.html" data-menu-count>The full menu</a>
+    </div>
+    <div class="meals meals--row" data-featured></div>
+  </div>
+</section>
+
+<section class="section section--ink" aria-labelledby="week-h">
+  <div class="wrap">
+    <div class="shead shead--ink">
+      <div>
+        <p class="eyebrow">The Sunday drop</p>
+        <h2 class="h2" id="week-h">How a week runs</h2>
+      </div>
+      <p class="shead__aside">The Wednesday drop runs the same way, three days later.</p>
+    </div>
+    <ol class="weekline" role="list" data-weekline></ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="plans-h">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <p class="eyebrow">Plans</p>
+        <h2 class="h2" id="plans-h">Start from a plan, then swap anything</h2>
+      </div>
+      <a class="link link--arrow" href="plans.html">Compare the plans</a>
+    </div>
+    <div class="plans" data-plans-mini></div>
+    <p class="small muted plans__foot" data-plans-foot></p>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="build-h">
+  <div class="wrap split">
+    <div class="split__media">[[img ingredients sizes="(max-width: 899px) 100vw, 45vw" class="split__img"]]</div>
+    <div class="split__copy">
+      <p class="eyebrow">Build your own</p>
+      <h2 class="h2" id="build-h">Your protein, your carb, your sauce</h2>
+      <p class="lede">Five proteins, five carbs, five vegetables and five sauces, weighed and labelled like everything else. The label updates as you choose.</p>
+      <ul class="ticks" role="list">
+        <li>Double protein for £2.75</li>
+        <li>No-carb option with extra greens</li>
+        <li>Counts towards your plan discount</li>
+      </ul>
+      <p><a class="btn btn--primary" href="order.html#build">Build a meal</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="targets-h">
+  <div class="wrap targets-band">
+    <div>
+      <p class="eyebrow">Your numbers</p>
+      <h2 class="h2" id="targets-h">Plan against your own targets</h2>
+      <p class="lede">Work out your daily calories and protein in a minute. The week planner then shows how each day adds up.</p>
+      <p><a class="btn btn--dark" href="nutrition.html#calculator">Work out my targets</a></p>
+    </div>
+    <dl class="targets-card" data-targets-card></dl>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="shead"><div><p class="eyebrow">Sample reviews</p><h2 class="h2" id="rev-h">From the regulars</h2></div></div>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<section class="section section--tint" id="delivery" aria-labelledby="del-h">
+  <div class="wrap deliv">
+    <div>
+      <p class="eyebrow">Delivery</p>
+      <h2 class="h2" id="del-h">Across Greater Manchester, twice a week</h2>
+      <p class="lede">Our own vans, insulated bags and ice packs. Free over £50.</p>
+      <form class="pcform" data-pc-form novalidate>
+        <label class="sr-only" for="pc-home">Your postcode</label>
+        <input class="input" id="pc-home" name="postcode" autocomplete="postal-code" placeholder="Your postcode, e.g. M4 6JN">
+        <button class="btn btn--primary" type="submit">Check</button>
+      </form>
+      <p class="pcform__out" data-pc-out role="status"></p>
+    </div>
+    <div class="drops" data-drop-cards></div>
+  </div>
+</section>

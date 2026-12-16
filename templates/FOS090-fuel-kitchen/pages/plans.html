@@ -1,0 +1,55 @@
+<!--page {"id":"plans","title":"Meal plans","description":"Four Fuel Kitchen meal plans: Lean, Balance, Build and Plant. See each plan's daily calories and protein, its price per day, and a sample five days before you start.","active":"plans"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Plans</p>
+    <h1>Meal plans</h1>
+    <p class="lede">A plan is a starting point: five days of meals that fit a goal. Put it in your week, then swap anything you don't fancy. The more meals, the bigger the plan discount.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="plans plans--pick" role="radiogroup" aria-label="Plan" data-plan-cards></div>
+  </div>
+</section>
+<section class="section section--tight" aria-labelledby="cfg-h">
+  <div class="wrap pcfg" data-plan-config>
+    <div class="pcfg__opts">
+      <h2 class="h3" id="cfg-h" data-cfg-title>Balance</h2>
+      <p class="muted" data-cfg-goal></p>
+      <fieldset class="pcfg__group">
+        <legend class="label">Meals a day</legend>
+        <div class="seg seg--wide" data-cfg-per></div>
+      </fieldset>
+      <fieldset class="pcfg__group">
+        <legend class="label">Drop</legend>
+        <div class="seg seg--wide" data-cfg-drop></div>
+      </fieldset>
+      <fieldset class="pcfg__group">
+        <legend class="label">How often</legend>
+        <div class="seg seg--wide">
+          <label><input type="radio" name="repeat" value="once" checked><span>Just this week</span></label>
+          <label><input type="radio" name="repeat" value="weekly"><span>Every week</span></label>
+        </div>
+        <p class="small muted" data-cfg-repeat-note>One drop. Nothing repeats.</p>
+      </fieldset>
+      <div class="pcfg__total" data-cfg-total></div>
+      <button class="btn btn--primary btn--block" type="button" data-cfg-start>Put this plan in my week</button>
+      <p class="small muted" style="margin-top:10px">It replaces anything already in your week for that drop. You can swap any meal afterwards.</p>
+    </div>
+    <div class="pcfg__preview">
+      <h3 class="h4">Your five days</h3>
+      <div class="wgrid" data-cfg-grid></div>
+    </div>
+  </div>
+</section>
+<section class="section section--tint" aria-labelledby="sub-h">
+  <div class="wrap">
+    <div class="shead"><div><p class="eyebrow">Every week</p><h2 class="h2" id="sub-h">How repeat orders work</h2></div></div>
+    <ul class="facts" role="list">
+      <li><strong>Same plan, new menu</strong><p>Your plan's slots are refilled from each week's menu. You get an email on Monday to swap anything before the cut-off.</p></li>
+      <li><strong>Skip or pause</strong><p>Skip a drop, or pause for as long as you like, any time before the cut-off. No fees.</p></li>
+      <li><strong>Charged at the cut-off</strong><p>Payment is taken when the cut-off passes, not before, so changes are free until then.</p></li>
+      <li><strong>Cancel in one click</strong><p>There's no minimum term. On this demo website nothing repeats and no payment is taken.</p></li>
+    </ul>
+  </div>
+</section>

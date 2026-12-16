@@ -51,7 +51,8 @@ export function initTracking(root, { config }) {
     const idx = cancelled ? -1 : Math.min(held ? 1 : steps.length - 1, Math.floor((Date.now() - start) / 1000 / STEP_SECONDS));
     const where = order.mode === 'delivery' ? `Delivering to ${esc(order.postcode || 'your address')}` : `Collect from ${esc(order.locationName)}`;
     const asap = order.mode === 'delivery' && order.eta ? `Arriving in ${order.eta[0]}–${order.eta[1]} min` : 'As soon as possible';
-    $('[data-where]', root).innerHTML = `${where} · ${esc(slotLabel(order.time, { asap }))}`;
+    // A template's own slot label (checkout keeps the chosen option's text) reads better than the raw value.
+    $('[data-where]', root).innerHTML = `${where} · ${esc(order.timeLabel || slotLabel(order.time, { asap }))}`;
     $('[data-track]', root).innerHTML = cancelled
       ? `<li class="tstep is-cancelled"><span class="tstep__dot" aria-hidden="true">×</span><div><strong>Order cancelled</strong><p>The restaurant couldn't accept this order. You haven't been charged. Any pre-authorisation is released by your bank within 3–5 working days.</p></div></li>`
       : steps.map((s, i) => `<li class="tstep ${i < idx ? 'is-done' : i === idx ? 'is-now' : ''}" ${i === idx ? 'aria-current="step"' : ''}>
@@ -68,6 +69,7 @@ export function initTracking(root, { config }) {
   $('[data-order-total]', root).textContent = money(tot.total);
   // Show how the total was reached when anything changed it (codes, rewards, collection discount, fees).
   const rows = [
+    tot.multibuy && [`${tot.multibuyLabel || 'Multibuy'} (${tot.multibuyPercent}% off)`, -tot.multibuy],
     tot.discount && [`Discount${tot.discountCode ? ` (${tot.discountCode})` : ''}`, -tot.discount],
     tot.reward && [config.ordering.loyaltyReward?.rewardName || 'Reward', -tot.reward],
     tot.collection && [config.ordering.collectionDiscount?.label || 'Collection discount', -tot.collection],

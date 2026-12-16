@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus eleven master templates, ready for review:
+**Status:** Phase 1 foundation plus twelve master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -14,6 +14,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS097 The Occasion**: wedding and event caterer, a quote builder that sets your menu on a printed-style menu card with a live per-head estimate, a date check against three event teams, and an online shop for platters with two days' notice
 - **FOS093 The Rolling Kitchen**: taco truck, a weekly route of five stops with "where's the truck today?" on every page, order ahead for any stop on the route, events with tickets, and truck hire with a live price
 - **FOS100 The Food Market**: specialist food hall with an online shop: aisles with search and filters, weights with UK unit prices, a basket drawer, click & collect, a Norwich van and a UK chilled courier with an order-by countdown, a Christmas feast planner and corporate gifting quotes
+- **FOS090 Fuel Kitchen**: meal prep with two drops a week and a cut-off for each, a five-day week planner measured against your own calorie and protein targets, the UK traffic-light label on every meal, a build-your-own meal with a live label, four meal plans with a plan discount, and a target calculator
 - **FOS035 Chicken Express**: fried chicken chain with 12 branches, a branch picker on every page, local menus and prices per branch, a deal clock with a different deal each day, a family bucket finder and a branch finder with a drawn map
 
 ## Run it
@@ -73,6 +74,11 @@ templates/
     config.json        multi-location chain, collection and delivery, chain header/footer, no reservations
     data/              menu.json (68 items, price bands, branch-only items), locations.json (12 branches with local menus,
                        late-night hours past midnight), content.json (deal week, branch-only deals, points, postcode geo)
+  FOS090-fuel-kitchen/
+    config.json        meal prep: collection and delivery on two drops a week, plan discount (multibuy), prep header/footer
+    data/              menu.json (22 mains, 6 breakfasts, 6 snacks and a build-your-own meal; full nutrition, regular and large),
+                       media.json (14 photos), locations.json (one kitchen, Manchester and Greater Manchester zones, Christmas closure),
+                       content.json (drops and cut-offs, day slots, target calculator, plans, label thresholds, kitchen story)
   FOS100-the-food-market/
     config.json        food retail: collection and delivery (van and courier zones), retail header/footer, quotes, no reservations
     data/              menu.json (50 products in 8 aisles, sizes with weights, makers, food miles, storage, 18+ and Christmas flags),
@@ -206,6 +212,19 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Christmas: pre-order products (the turkey) sell from 15 October to 20 December and are collected or delivered 21–24 December. The feast planner takes a number of guests (and "leftovers") and sizes a whole Christmas dinner, from turkey to fizz; outside the season it plans a Sunday roast. Every Christmas date is listed.
 - Checkout: the template's `slotOptions` gives courier days, van windows or Christmas collection slots; alcohol adds an "I'm 18 or over" box. Discount code MARKET10. The tracker holds an order for another day until that day.
 - Gifting quote: pick a hamper, a number (10 or more) and where they go; the estimate applies 5%, 10% or 15% off by volume and shows how many more you need for the next step.
+
+## Fuel Kitchen (FOS090)
+
+12 pages: home, menu, build your week (planner and build your own), plans, nutrition (targets, the label, every meal, allergens), about, contact and delivery areas, checkout, order confirmation and tracking, privacy, terms and 404. Meal prep layout family: `header-prep` (a next-drop chip that counts down to the cut-off, and a "your week" button with the number of meals) and `footer-prep` (the two drops and their cut-offs, plus the meal and picker sheets). The business is a fictional meal prep kitchen in Ancoats, Manchester, which started cooking for a boxing gym.
+
+- Drops: meals are cooked the day before and delivered on Sunday morning (7–11am, order by Thursday 11:59pm) or Wednesday evening (5–9pm, order by Monday 11:59pm), or collected from the kitchen. Each drop covers the five days from when it arrives. The Sunday drop on 27 December is skipped for the Christmas closure, and every page that lists drops says so.
+- The label: every meal carries the UK front-of-pack traffic-light label ("Each pack contains": energy in kJ and kcal, fat, saturates, sugars and salt, each with its colour and % of the reference intake). Colours follow the per-100g thresholds, and a pack over 100g is also red above the per-portion limit. Cards show a compact version; the hero lets you switch between three meals.
+- Build your week: a five-day planner (breakfast, lunch, dinner and snack) for the drop you choose. Each day shows its calories and protein against your targets. A picker suggests the meals that fit what's left of the day, with filters and portion size. "Fill empty slots for my targets" fills the week to land each day near your calories and protein. Extras are for a second person or the freezer.
+- Plan discount: 5% off 6 mains, 10% off 10 and 15% off 15 (breakfasts and snacks don't count), shown as a ladder in the week summary and itemised at checkout.
+- Build your own: protein, carb, one or two veg, a sauce and up to two extras (double protein, extra carbs). The label, macros, allergens and price update as you choose.
+- Plans: Lean, Balance, Build and Plant, each with daily calories, protein and price per day. Choose meals a day (2, 3 or 4), the drop and once or weekly, preview the five days, then put the plan in your week.
+- Nutrition: a target calculator (Mifflin-St Jeor, activity and goal); only the resulting four numbers are saved, on the device, never age, height or weight. Plus how to read the label, a sortable table of every meal, the allergen chart and how the numbers are measured.
+- Checkout: the drop is the "When" choice (delivery window or collection hours), repeat weekly is a tick box, and discount code FUEL10 applies. The confirmation shows the five days that were ordered; the tracker waits until drop day (demo: "Skip to drop day").
 
 ## The Rolling Kitchen (FOS093)
 

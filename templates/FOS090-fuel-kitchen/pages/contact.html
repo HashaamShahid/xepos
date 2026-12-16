@@ -1,0 +1,70 @@
+<!--page {"id":"contact","title":"Contact and delivery areas","description":"Contact Fuel Kitchen about an order, a plan, allergies or a partner fridge. Check whether we deliver to your postcode.","active":"contact"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+    <h1>Contact us</h1>
+    <p class="lede">The office answers Monday to Friday, 9am–5pm. For anything about tomorrow's drop, ring rather than email.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap contact">
+    <div class="cform-wrap">
+    <form class="cform" data-contact novalidate>
+      <h2 class="h3">Send a message</h2>
+      <fieldset class="field">
+        <legend class="label">What's it about?</legend>
+        <div class="chips chips--radio" data-topics>
+          <label><input type="radio" name="topic" value="order" checked><span>An order</span></label>
+          <label><input type="radio" name="topic" value="plan"><span>A plan or repeat order</span></label>
+          <label><input type="radio" name="topic" value="allergy"><span>Allergies and diets</span></label>
+          <label><input type="radio" name="topic" value="partner"><span>A partner fridge</span></label>
+          <label><input type="radio" name="topic" value="other"><span>Something else</span></label>
+        </div>
+      </fieldset>
+      <div class="form-grid form-grid--2">
+        <label class="field"><span>Name <em aria-hidden="true">*</em></span><input class="input" name="name" autocomplete="name" data-rules="required" data-label="your name"></label>
+        <label class="field"><span>Email <em aria-hidden="true">*</em></span><input class="input" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></label>
+        <label class="field" data-topic-field="order plan"><span>Order number <small class="muted">(if you have one)</small></span><input class="input" name="orderRef" inputmode="numeric" placeholder="e.g. 1042" data-rules="orderRef"></label>
+        <label class="field" data-topic-field="partner" hidden><span>Gym or company</span><input class="input" name="company" autocomplete="organization"></label>
+        <label class="field" data-topic-field="partner" hidden><span>Roughly how many members or staff?</span><input class="input" name="size" inputmode="numeric"></label>
+        <label class="field span-2"><span>Message <em aria-hidden="true">*</em></span><textarea class="textarea" name="message" rows="5" maxlength="1500" data-rules="required" data-label="a message" data-topic-placeholder></textarea></label>
+      </div>
+      <p class="small muted">We use your details only to reply. Please don't send medical records: tell us the allergy or diet and we'll take it from there.</p>
+      <button class="btn btn--primary" type="submit">Send message</button>
+    </form>
+    <div class="cform__ok" data-success hidden tabindex="-1"></div>
+    </div>
+    <aside class="kitchen-card">
+      <h2 class="h4">The kitchen</h2>
+      <address>{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+      <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <dl class="kv">
+        <div><dt>Office</dt><dd>Mon–Fri, 9am–5pm</dd></div>
+        <div><dt>Collect</dt><dd>Sun 10am–1pm<br>Wed 4–8pm</dd></div>
+      </dl>
+      <p class="small muted" data-kitchen-note></p>
+    </aside>
+  </div>
+</section>
+<section class="section section--tint" id="delivery" aria-labelledby="del-h">
+  <div class="wrap deliv">
+    <div>
+      <p class="eyebrow">Delivery areas</p>
+      <h2 class="h2" id="del-h">Do we come to you?</h2>
+      <form class="pcform" data-pc-form novalidate>
+        <label class="sr-only" for="pc-contact">Your postcode</label>
+        <input class="input" id="pc-contact" name="postcode" autocomplete="postal-code" placeholder="Your postcode, e.g. SK4 1AA">
+        <button class="btn btn--primary" type="submit">Check</button>
+      </form>
+      <p class="pcform__out" data-pc-out role="status"></p>
+      <table class="ztable" data-zones></table>
+    </div>
+    <div class="drops" data-drop-cards></div>
+  </div>
+</section>
+<section class="section" aria-labelledby="faq-h">
+  <div class="wrap narrow">
+    <h2 class="h2" id="faq-h">Questions we get every week</h2>
+    <div class="faqs" data-faqs></div>
+  </div>
+</section>

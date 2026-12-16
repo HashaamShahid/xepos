@@ -142,3 +142,17 @@ The Food Market uses `header-retail` (brand with a strapline, a `[data-search-fo
 - `config.ordering.shopHref` is where the checkout's "Add more" link goes (default `order.html`). `config.business.schemaType` (`GroceryStore`) and `menuHref` set the JSON-LD type and menu link.
 - Template data the pages read: `content.delivery` (methods, van windows and cut-off, courier dispatch and delivery days, the Christmas blackout), `content.christmas` (pre-order window and dates), `content.planner` (occasions with date windows, guest limits and item rules: `size` by guest count, `perHead` and `pack`, `per`, `fixed`), `content.makers` and `content.gifting` (volume tiers).
 
+## Meal prep family
+
+Fuel Kitchen uses `header-prep` (`[data-drop-chip]` with `[data-drop-k]` and `[data-drop-v]`, and `[data-week-link]` with `[data-week-count]`) and `footer-prep` (static drop cards, plus two `<dialog class="sheet">` elements: `[data-meal-dialog]` for a meal and `[data-pick-dialog]` for the planner's picker).
+
+- Plan discount: `config.ordering.multibuy` is `{ label, exclude: [productIds], tiers: [{ min, percent }] }`. `totals()` counts the items not excluded, takes the highest tier reached off their value, and returns `multibuy`, `multibuyPercent`, `multibuyCount` and `toMultibuy` (`{ items, percent }` for the next tier, or `null`). Checkout and tracking show it as its own row.
+- `replaceLines([{ product, selections, qty }])` replaces the whole basket in one change event. Fuel Kitchen keeps its own week (`foodos:<templateId>:week`: the drop, the slots by `"<day>:<slot>"` and the extras) and mirrors it into the basket on every change, so checkout, totals and tracking stay shared.
+- Order times with a label: a `slotOptions` choice can be `"+4 day"` with the label "Sunday 20 Dec, 7–11am". The order keeps `timeLabel` (the chosen option's text), which tracking shows in place of the plain day.
+- A modifier group with `alwaysSay: true` names every chosen option in the basket, defaults included (used for the build-your-own meal).
+- Nutrition data: each product has `nutrition` per pack (`weight`, `protein`, `carbs`, `sugars`, `fat`, `saturates`, `fibre`, `salt`, `kcal`, `kj`). A size option can carry `scale` (factors per nutrient, for a large portion). A build-your-own option carries `n` (its own nutrition) and `allergens`; an extra with `double: "protein"` adds the chosen protein again and one with `half: "carb"` adds half the carb. Energy is worked out from the macros with the UK factors (4, 4, 9 and 2 kcal per gram).
+- `menu.referenceIntakes` holds the adult reference intakes for the label's percentages; `content.labels.thresholds` holds the low, high and per-portion limits for fat, saturates, sugars and salt.
+- Drops: `content.prep.drops` lists each drop's weekday, delivery window, collection hours, cut-off weekday and time and the number of days it covers; `blackout` lists skipped dates. The template works out the next drops from these and the location's `closedDates`.
+- Targets: the calculator saves only `{ kcal, protein, carbs, fat, goal }` to `foodos:<templateId>:targets`.
+- The `chart` icon is available for the mobile bar.
+

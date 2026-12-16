@@ -1,0 +1,62 @@
+<footer class="ftr ftr--prep">
+  <div class="wrap ftr__drops" data-footer-drops>
+    <div class="ftr__drop"><p class="ftr__drop-k">Sunday drop</p><p class="ftr__drop-v">7–11am</p><p class="ftr__drop-s">Order by Thursday, 11:59pm</p></div>
+    <div class="ftr__drop"><p class="ftr__drop-k">Wednesday drop</p><p class="ftr__drop-v">5–9pm</p><p class="ftr__drop-s">Order by Monday, 11:59pm</p></div>
+  </div>
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.facebook}}">Facebook</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Order">
+      <h2>Order</h2>
+      <ul>
+        <li><a href="menu.html">This week's menu</a></li>
+        <li><a href="order.html">Build your week</a></li>
+        <li><a href="order.html#build">Build your own meal</a></li>
+        <li><a href="plans.html">Meal plans</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Help">
+      <h2>Help</h2>
+      <ul>
+        <li><a href="nutrition.html">Nutrition &amp; targets</a></li>
+        <li><a href="nutrition.html#allergens">Allergens</a></li>
+        <li><a href="contact.html#delivery">Delivery areas</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col">
+      <h2>The kitchen</h2>
+      <address class="ftr__addr">{{flagship.address.0}}<br>{{flagship.address.1}}, {{flagship.address.2}} {{flagship.address.3}}</address>
+      <p class="ftr__note">Collection: Sunday 10am–1pm, Wednesday 4–8pm</p>
+      <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). Meals, prices, nutrition, allergen details, plans, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="nutrition.html#allergens">Allergens</a></li>
+    </ul>
+  </div>
+</footer>
+<dialog class="sheet" id="meal" aria-labelledby="meal-h" data-meal-dialog>
+  <div class="sheet__head">
+    <h2 class="sheet__title" id="meal-h" data-meal-title>Meal</h2>
+    <button class="sheet__close" type="button" data-sheet-close aria-label="Close">×</button>
+  </div>
+  <div class="sheet__body" data-meal-body></div>
+</dialog>
+<dialog class="sheet sheet--pick" id="pick" aria-labelledby="pick-h" data-pick-dialog>
+  <div class="sheet__head">
+    <h2 class="sheet__title" id="pick-h" data-pick-title>Choose a meal</h2>
+    <button class="sheet__close" type="button" data-sheet-close aria-label="Close">×</button>
+  </div>
+  <div class="sheet__body" data-pick-body></div>
+</dialog>

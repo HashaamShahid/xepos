@@ -1,0 +1,515 @@
+{
+  "sample": true,
+  "note": "All content is sample content for a fictional business: plans, prices, nutrition, reviews, people and dates.",
+  "announcements": [
+    {
+      "id": "xmas",
+      "when": "Christmas",
+      "bar": "Last drop before Christmas is Wednesday 23 Dec. Order by 11:59pm on Monday 21st",
+      "href": "order.html",
+      "showUntil": "2026-12-21"
+    },
+    {
+      "id": "newyear",
+      "when": "January",
+      "bar": "We're back on Wednesday 30 Dec with the January menu",
+      "href": "menu.html",
+      "showUntil": "2027-01-03"
+    },
+    {
+      "id": "multibuy",
+      "bar": "10 meals or more: 10% off. 15 or more: 15% off",
+      "href": "plans.html"
+    },
+    {
+      "id": "build",
+      "bar": "New: build your own meal from five proteins, five carbs and five sauces",
+      "href": "order.html#build"
+    },
+    {
+      "id": "free",
+      "bar": "Free delivery over £50 across Greater Manchester",
+      "href": "contact.html#delivery"
+    }
+  ],
+  "prep": {
+    "drops": [
+      {
+        "id": "sun",
+        "day": 0,
+        "name": "Sunday",
+        "window": [
+          "07:00",
+          "11:00"
+        ],
+        "collect": [
+          "10:00",
+          "13:00"
+        ],
+        "cutoffDay": 4,
+        "cutoff": "23:59",
+        "cooked": "Saturday",
+        "covers": 5
+      },
+      {
+        "id": "wed",
+        "day": 3,
+        "name": "Wednesday",
+        "window": [
+          "17:00",
+          "21:00"
+        ],
+        "collect": [
+          "16:00",
+          "20:00"
+        ],
+        "cutoffDay": 1,
+        "cutoff": "23:59",
+        "cooked": "Tuesday",
+        "covers": 5
+      }
+    ],
+    "blackout": [
+      "2026-12-27"
+    ],
+    "blackoutNote": "No Sunday drop on 27 December. The kitchen closes from 24 to 28 December and the first January drop is Wednesday 30 December.",
+    "keepsDays": 5,
+    "slots": [
+      {
+        "id": "breakfast",
+        "label": "Breakfast",
+        "cat": "breakfast"
+      },
+      {
+        "id": "lunch",
+        "label": "Lunch",
+        "cat": "mains"
+      },
+      {
+        "id": "dinner",
+        "label": "Dinner",
+        "cat": "mains"
+      },
+      {
+        "id": "snack",
+        "label": "Snack",
+        "cat": "snacks"
+      }
+    ],
+    "defaultTargets": {
+      "kcal": 2100,
+      "protein": 150,
+      "carbs": 220,
+      "fat": 70
+    }
+  },
+  "calculator": {
+    "activity": [
+      {
+        "id": "desk",
+        "label": "Mostly sitting",
+        "hint": "Desk job, little exercise",
+        "factor": 1.2
+      },
+      {
+        "id": "light",
+        "label": "Lightly active",
+        "hint": "On your feet, or training 1–2 days a week",
+        "factor": 1.375
+      },
+      {
+        "id": "moderate",
+        "label": "Active",
+        "hint": "Training 3–4 days a week",
+        "factor": 1.55
+      },
+      {
+        "id": "very",
+        "label": "Very active",
+        "hint": "Training 5–6 days a week",
+        "factor": 1.725
+      },
+      {
+        "id": "athlete",
+        "label": "Athlete",
+        "hint": "Twice a day, or a physical job as well",
+        "factor": 1.9
+      }
+    ],
+    "goals": [
+      {
+        "id": "lose",
+        "label": "Lose fat",
+        "adjust": -0.2,
+        "proteinPerKg": 2.0,
+        "fatShare": 0.25,
+        "plan": "lean"
+      },
+      {
+        "id": "maintain",
+        "label": "Maintain",
+        "adjust": 0,
+        "proteinPerKg": 1.6,
+        "fatShare": 0.3,
+        "plan": "balance"
+      },
+      {
+        "id": "build",
+        "label": "Build muscle",
+        "adjust": 0.1,
+        "proteinPerKg": 1.8,
+        "fatShare": 0.25,
+        "plan": "build"
+      }
+    ]
+  },
+  "plans": [
+    {
+      "id": "lean",
+      "name": "Lean",
+      "goal": "Losing fat without losing muscle",
+      "size": "regular",
+      "perDay": 4,
+      "blurb": "Our lighter mains, a high-protein breakfast and a small savoury snack. Leaves room for fruit and milk in your coffee.",
+      "rotation": {
+        "breakfast": [
+          "frittata-bites",
+          "yoghurt-granola",
+          "protein-pancakes",
+          "protein-pancakes",
+          "yoghurt-granola"
+        ],
+        "lunch": [
+          "lemon-cod",
+          "prawn-noodles",
+          "harissa-chicken",
+          "cottage-pie",
+          "turkey-lasagne"
+        ],
+        "dinner": [
+          "teriyaki-chicken",
+          "turkey-lasagne",
+          "lemon-cod",
+          "harissa-chicken",
+          "prawn-noodles"
+        ],
+        "snack": [
+          "egg-pot",
+          "beef-jerky",
+          "edamame",
+          "egg-pot",
+          "beef-jerky"
+        ]
+      }
+    },
+    {
+      "id": "balance",
+      "name": "Balance",
+      "goal": "Eating well on busy weeks",
+      "size": "regular",
+      "perDay": 4,
+      "blurb": "A full spread of the menu at regular size. The plan most people start on.",
+      "popular": true,
+      "rotation": {
+        "breakfast": [
+          "overnight-oats",
+          "protein-pancakes",
+          "yoghurt-granola",
+          "shakshuka",
+          "overnight-oats"
+        ],
+        "lunch": [
+          "harissa-chicken",
+          "burrito-bowl",
+          "chicken-pesto",
+          "salmon-poke",
+          "chicken-katsu"
+        ],
+        "dinner": [
+          "beef-chilli",
+          "miso-salmon",
+          "chicken-tikka",
+          "beef-ragu",
+          "thai-green-chicken"
+        ],
+        "snack": [
+          "protein-balls",
+          "edamame",
+          "hummus-pot",
+          "peanut-flapjack",
+          "egg-pot"
+        ]
+      }
+    },
+    {
+      "id": "build",
+      "name": "Build",
+      "goal": "Gaining muscle and training hard",
+      "size": "large",
+      "perDay": 4,
+      "blurb": "Large mains with half as much again of the protein and carbs, plus a protein breakfast and snack every day.",
+      "rotation": {
+        "breakfast": [
+          "protein-pancakes",
+          "overnight-oats",
+          "protein-pancakes",
+          "frittata-bites",
+          "overnight-oats"
+        ],
+        "lunch": [
+          "burrito-bowl",
+          "chicken-katsu",
+          "steak-sweet-potato",
+          "beef-bulgogi",
+          "harissa-chicken"
+        ],
+        "dinner": [
+          "beef-ragu",
+          "chicken-tikka",
+          "turkey-meatballs",
+          "beef-chilli",
+          "chicken-pesto"
+        ],
+        "snack": [
+          "peanut-flapjack",
+          "beef-jerky",
+          "protein-balls",
+          "peanut-flapjack",
+          "beef-jerky"
+        ]
+      }
+    },
+    {
+      "id": "plant",
+      "name": "Plant",
+      "goal": "Fully vegan, high in fibre",
+      "size": "regular",
+      "perDay": 4,
+      "blurb": "Every meal vegan: tofu, lentils, chickpeas and edamame doing the heavy lifting.",
+      "rotation": {
+        "breakfast": [
+          "chia-pudding",
+          "chia-pudding",
+          "chia-pudding",
+          "chia-pudding",
+          "chia-pudding"
+        ],
+        "lunch": [
+          "power-bowl",
+          "falafel-bowl",
+          "red-lentil-dahl",
+          "power-bowl",
+          "falafel-bowl"
+        ],
+        "dinner": [
+          "sesame-tofu",
+          "red-lentil-dahl",
+          "sesame-tofu",
+          "falafel-bowl",
+          "red-lentil-dahl"
+        ],
+        "snack": [
+          "edamame",
+          "hummus-pot",
+          "edamame",
+          "hummus-pot",
+          "edamame"
+        ]
+      }
+    }
+  ],
+  "week": [
+    {
+      "day": "Thursday",
+      "time": "by 11:59pm",
+      "title": "You order",
+      "body": "Choose meals for the five days after the Sunday drop. Change them as often as you like until the cut-off."
+    },
+    {
+      "day": "Friday",
+      "time": "6am",
+      "title": "We buy for exactly that",
+      "body": "Chicken and beef from a Cheshire farm co-op, fish from Fleetwood, veg from the wholesale market. Nothing is cooked on spec."
+    },
+    {
+      "day": "Saturday",
+      "time": "all day",
+      "title": "Cooked and blast-chilled",
+      "body": "Every portion weighed to within 5 grams, chilled to 3°C in under 90 minutes, sealed and labelled."
+    },
+    {
+      "day": "Sunday",
+      "time": "7–11am",
+      "title": "At your door",
+      "body": "In an insulated bag with ice packs. We text a one-hour window that morning, and leave it somewhere safe if you're out."
+    },
+    {
+      "day": "Thursday",
+      "time": "",
+      "title": "Eat by",
+      "body": "Meals keep five days in the fridge. The Wednesday drop runs the same way: order by Monday, delivered 5–9pm."
+    }
+  ],
+  "labels": {
+    "intro": "Every lid carries the traffic-light label you know from the supermarket, worked out per pack. Green is low, amber is medium and red is high, per 100g.",
+    "thresholds": {
+      "fat": [
+        3,
+        17.5,
+        21
+      ],
+      "saturates": [
+        1.5,
+        5,
+        6
+      ],
+      "sugars": [
+        5,
+        22.5,
+        27
+      ],
+      "salt": [
+        0.3,
+        1.5,
+        1.8
+      ]
+    },
+    "thresholdNote": "Per 100g: low is at or below the first number, high is above the second. A portion over 100g is also red when the whole pack goes over the third number (30% of the reference intake). Based on the UK front-of-pack labelling guidance."
+  },
+  "method": [
+    {
+      "title": "Weighed after cooking",
+      "body": "Each portion is weighed into its tray to within 5 grams of the recipe, so the label matches what's in front of you."
+    },
+    {
+      "title": "Calculated, then checked",
+      "body": "Nutrition is calculated from UK food composition data for every ingredient, cooked weight, and checked by lab analysis twice a year."
+    },
+    {
+      "title": "Energy from the macros",
+      "body": "Energy uses the UK labelling factors: 4 kcal per gram of protein and carbohydrate, 9 per gram of fat and 2 per gram of fibre."
+    },
+    {
+      "title": "Within the tolerances",
+      "body": "Natural foods vary. Labelled values sit within the tolerances UK trading standards allow, usually 20% either way."
+    }
+  ],
+  "story": {
+    "title": "We started cooking for one boxing gym",
+    "body": [
+      "Fuel Kitchen started in 2019 in the back of a boxing gym on Great Ancoats Street: forty tubs a week of chicken and rice for fighters making weight.",
+      "Now it's a proper kitchen under the old cotton mills, twelve cooks, two vans and about 3,000 meals a week. The rules haven't changed: weigh everything, label it honestly, and make it something you'd want to eat on a Thursday."
+    ]
+  },
+  "team": [
+    {
+      "name": "Dan Okafor",
+      "role": "Head chef",
+      "body": "Ran the pass at two Manchester restaurants before deciding he'd rather cook lunch for people who train."
+    },
+    {
+      "name": "Priya Shah",
+      "role": "Nutritionist",
+      "body": "Builds every recipe's numbers and the plans. Answers the questions that come in about allergies and diets."
+    },
+    {
+      "name": "Kofi Mensah",
+      "role": "Drops and vans",
+      "body": "Plans both drop routes and drives the Sunday one. Knows every loading bay in Salford."
+    }
+  ],
+  "packaging": [
+    {
+      "title": "Recyclable trays",
+      "body": "Black PET trays the kerbside recycling can see, with a film lid. No polystyrene."
+    },
+    {
+      "title": "Bags come back",
+      "body": "Leave last week's insulated bag and ice packs out on drop day and the driver takes them back to be cleaned."
+    },
+    {
+      "title": "Cooked to order",
+      "body": "We buy and cook for what's ordered, so almost nothing is thrown away. Leftovers go to a food bank in Ancoats."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Leah, Chorlton",
+      "quote": "The labels are what sold me. I stopped guessing at portion sizes and just eat what's in the tray.",
+      "stars": 5,
+      "plan": "Balance"
+    },
+    {
+      "name": "Tom, Salford Quays",
+      "quote": "Large katsu after a Wednesday session is the best thing in my week. Reheats properly, rice doesn't go hard.",
+      "stars": 5,
+      "plan": "Build"
+    },
+    {
+      "name": "Amira, Didsbury",
+      "quote": "Two of us share the Plant plan. The dahl and the power bowl are on repeat.",
+      "stars": 4,
+      "plan": "Plant"
+    },
+    {
+      "name": "Chris, Stockport",
+      "quote": "Sunday drop, eat by Thursday, order again. It's the only routine I've kept.",
+      "stars": 5,
+      "plan": "Lean"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long do the meals keep?",
+      "a": "Five days in the fridge from your drop, and the use-by date is on every lid. Fish keeps three."
+    },
+    {
+      "q": "Can I freeze them?",
+      "a": "Most mains, yes: freeze them on the day they arrive and defrost overnight in the fridge. The poke, bowls eaten cold and the breakfasts don't freeze well."
+    },
+    {
+      "q": "How do I heat them?",
+      "a": "Pierce the film and microwave for 3 minutes at 800W, stir, then 1 more minute until piping hot. Heating times are on every lid."
+    },
+    {
+      "q": "Can I pause or skip a week?",
+      "a": "Yes. Repeat orders run week to week, and you can skip a drop or pause until the cut-off before it. On this demo website nothing repeats and no payment is taken."
+    },
+    {
+      "q": "Do you cater for allergies?",
+      "a": "Every meal lists the 14 major allergens in bold. We cook everything in one kitchen that handles all of them, so we can't promise a meal is free from traces. Ring us before you order if you have a severe allergy."
+    },
+    {
+      "q": "Is the nutrition accurate?",
+      "a": "Every portion is weighed after cooking and the numbers are calculated from UK food composition data, checked by lab analysis twice a year. Natural foods vary, so expect small differences."
+    },
+    {
+      "q": "Where do you deliver?",
+      "a": "Manchester and Salford (M postcodes) for £2.95, and Stockport, Oldham, Bolton, Wigan and Warrington (SK, OL, BL, WN, WA) for £4.95. Free over £50. You can also collect from the kitchen in Ancoats."
+    }
+  ],
+  "delivery": {
+    "zones": [
+      {
+        "id": "city",
+        "areas": "M postcodes",
+        "label": "Manchester & Salford",
+        "fee": 2.95,
+        "min": 30
+      },
+      {
+        "id": "greater",
+        "areas": "SK, OL, BL, WN and WA",
+        "label": "Stockport, Oldham, Bolton, Wigan & Warrington",
+        "fee": 4.95,
+        "min": 40
+      }
+    ],
+    "free": 50,
+    "notCovered": "We don't deliver further out yet. You're welcome to collect from the kitchen on Sunday 10am–1pm or Wednesday 4–8pm."
+  },
+  "partners": {
+    "title": "Gyms and offices",
+    "body": "We drop to 30 gyms and offices across Manchester. Members order on their own and collect from your fridge, with no delivery charge. Ask us about a partner fridge."
+  }
+}

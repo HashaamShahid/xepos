@@ -1,0 +1,24 @@
+<header class="hdr hdr--prep" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="34" height="34">
+      <span class="brand__text"><span class="brand__name">{{config.business.name}}</span><span class="brand__sub">{{config.business.strapline}}</span></span>
+    </a>
+    <nav class="hdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul>{{{nav}}}</ul>
+    </nav>
+    <div class="hdr__actions">
+      <a class="hdr__drop" href="order.html" data-drop-chip>
+        <span class="hdr__drop-k" data-drop-k>Next drop</span>
+        <span class="hdr__drop-v" data-drop-v>Sunday</span>
+      </a>
+      <a class="hdr__week" href="order.html" data-week-link>
+        <span class="hdr__week-n" data-week-count>0</span>
+        <span class="hdr__week-t">meals<span class="sr-only"> in your week</span></span>
+      </a>
+      <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

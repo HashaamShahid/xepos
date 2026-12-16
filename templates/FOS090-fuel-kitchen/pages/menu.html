@@ -1,0 +1,37 @@
+<!--page {"id":"menu","title":"This week's menu","description":"Every meal on this week's Fuel Kitchen menu with calories, protein, carbs, fat and the UK traffic-light label. Filter by high protein, vegan or under 500 kcal.","active":"menu"} -->
+<section class="phead">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Menu</p>
+    <h1>This week's menu</h1>
+    <p class="lede" data-menu-lede>Twenty-two mains, six breakfasts and six snacks. Every label is per pack.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="mtools" data-menu-tools>
+      <div class="tabs" role="group" aria-label="Meal type" data-menu-tabs></div>
+      <fieldset class="chips" data-menu-filters>
+        <legend class="sr-only">Filter</legend>
+      </fieldset>
+      <div class="mtools__row">
+        <p class="mtools__count" data-menu-count role="status"></p>
+        <label class="mtools__sort"><span>Sort</span>
+          <select class="select" data-menu-sort>
+            <option value="default">Our order</option>
+            <option value="protein">Most protein</option>
+            <option value="kcal">Fewest calories</option>
+            <option value="ppp">Most protein per £</option>
+            <option value="price">Lowest price</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="meals" data-menu-grid></div>
+    <div class="empty" data-menu-empty hidden>
+      <p class="h4">Nothing matches all of those.</p>
+      <p class="muted">Try removing a filter.</p>
+      <button class="btn btn--ghost" type="button" data-menu-clear>Clear filters</button>
+    </div>
+    <p class="small muted menu__note">Nutrition is per pack, regular size. Large mains have half as much again of the protein and carbs. We cook in one kitchen that handles all 14 major allergens. <a class="link" href="nutrition.html#allergens">See the allergen chart</a>.</p>
+  </div>
+</section>

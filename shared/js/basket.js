@@ -63,7 +63,8 @@ export function describeSelections(product, selections = {}) {
     for (const opt of g.options) {
       const q = chosen[opt.id] || 0;
       if (!q) continue;
-      if (opt.default && !opt.price && g.maxSelections === 1 && opt.qty == null) continue; // "Single", "Regular" etc. go unsaid; a weight (qty) is always said
+      // "Single", "Regular" etc. go unsaid; a weight (qty) is always said, and so is every choice in a group marked alwaysSay (a built meal)
+      if (opt.default && !opt.price && g.maxSelections === 1 && opt.qty == null && !g.alwaysSay) continue;
       out.push({ name: q > 1 ? `${q} × ${opt.name}` : opt.name, price: round((opt.price || 0) * q) });
     }
   }
@@ -82,6 +83,15 @@ export function addLine(product, selections, qty = 1, notes = '') {
     offer: product.promoPrice != null ? (product.promoLabel || 'Offer price') : ''
   });
   write(key, lines);
+}
+/** Replaces the whole basket in one write (one change event): [{ product, selections, qty, notes }].
+ *  For templates that keep their own plan of the order, such as a meal-prep week planner. */
+export function replaceLines(items) {
+  write(key, items.map(({ product, selections = {}, qty = 1, notes = '' }) => ({
+    id: Math.random().toString(36).slice(2, 10), sig: JSON.stringify([product.id, selections, notes]), productId: product.id, name: product.name,
+    selections, modifiers: describeSelections(product, selections), unitPrice: unitPrice(product, selections), qty, notes,
+    offer: product.promoPrice != null ? (product.promoLabel || 'Offer price') : ''
+  })));
 }
 export function updateLine(id, patch) {
   write(key, getLines().map((l) => (l.id === id ? { ...l, ...patch } : l)).filter((l) => l.qty > 0));
@@ -125,10 +135,20 @@ export function totals(lines, context, ordering, { tip = 0, discount = null, rew
   const collectionAmt = cd && context.mode === 'collection' && subtotal >= (cd.minSubtotal || 0)
     ? round((subtotal - discountAmt - rewardAmt) * cd.percent / 100) : 0;
   const gift = ordering.freeGift && subtotal >= ordering.freeGift.over ? ordering.freeGift.label : null;
+  // Multibuy (ordering.multibuy): a percentage off once enough items are in the order, by tier, e.g. meal prep
+  // plans. { label, exclude: [productIds that don't count], tiers: [{ min, percent }] }. Applied before other codes.
+  const mb = ordering.multibuy;
+  const mbCount = mb ? lines.reduce((n, l) => n + (mb.exclude?.includes(l.productId) ? 0 : l.qty), 0) : 0;
+  const mbTiers = mb ? [...mb.tiers].sort((a, b) => a.min - b.min) : [];
+  const mbTier = mbTiers.filter((t) => mbCount >= t.min).pop() || null;
+  const mbNext = mbTiers.find((t) => mbCount < t.min) || null;
+  const mbBase = mb ? lines.reduce((s, l) => s + (mb.exclude?.includes(l.productId) ? 0 : l.unitPrice * l.qty), 0) : 0;
+  const multibuyAmt = mbTier ? round(mbBase * mbTier.percent / 100) : 0;
   const tipAmt = isDelivery ? tip : 0;
-  const total = round(Math.max(0, subtotal - discountAmt - rewardAmt - collectionAmt) + delivery + service + tipAmt);
+  const total = round(Math.max(0, subtotal - multibuyAmt - discountAmt - rewardAmt - collectionAmt) + delivery + service + tipAmt);
   const belowMinimum = isDelivery && subtotal < minimum;
-  return { subtotal, delivery, service, discount: discountAmt, reward: rewardAmt, collection: collectionAmt, gift, tip: tipAmt, total, belowMinimum, minimum,
+  return { subtotal, delivery, service, discount: discountAmt, multibuy: multibuyAmt, multibuyPercent: mbTier?.percent || 0, multibuyCount: mbCount,
+    toMultibuy: mbNext ? { items: mbNext.min - mbCount, percent: mbNext.percent } : null, reward: rewardAmt, collection: collectionAmt, gift, tip: tipAmt, total, belowMinimum, minimum,
     toFreeDelivery: isDelivery && delivery && ordering.freeDeliveryOver != null ? round(ordering.freeDeliveryOver - subtotal) : 0,
     toGift: ordering.freeGift && !gift ? round(ordering.freeGift.over - subtotal) : 0,
     toCollectionDiscount: cd && context.mode === 'collection' && !collectionAmt ? round((cd.minSubtotal || 0) - subtotal) : 0 };
