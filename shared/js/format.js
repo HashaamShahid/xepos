@@ -29,6 +29,9 @@ export const pad = (n) => String(n).padStart(2, '0');
 /** Label for an order time: 'asap', '14:30' (today), '+1 07:15' (tomorrow) or '+3 07:30' (that weekday; see getTimeSlots). */
 export function slotLabel(value, { asap = 'ASAP' } = {}) {
   if (!value || value === 'asap') return asap;
+  // '+2 day': a whole day with no time, as a courier delivers ("Thursday", "Tue 29 Dec").
+  const d = /^\+(\d+) day$/.exec(value);
+  if (d) { const n = Number(d[1]); return n === 1 ? 'Tomorrow' : n < 7 ? dayName(n) : shortDate(n); }
   const m = /^\+(\d+) (\d{2}:\d{2})$/.exec(value);
   if (!m) return `Today at ${value}`;
   const n = Number(m[1]);

@@ -1,0 +1,39 @@
+<!--page {"id":"product","title":"Product","description":"A product from The Food Market in Norwich, with its maker, food miles, storage, allergens and delivery times.","active":"shop"} -->
+<div class="wrap pdp-wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="shop.html">Shop</a><span aria-hidden="true">/</span><span data-crumb-aisle></span><span aria-hidden="true">/</span><span data-crumb-name aria-current="page"></span></nav>
+
+  <article class="pdp" data-pdp hidden>
+    <div class="pdp__media" data-pdp-media></div>
+    <div class="pdp__info">
+      <p class="pdp__maker" data-pdp-maker></p>
+      <h1 class="pdp__title" data-pdp-title>Product</h1>
+      <p class="pdp__desc" data-pdp-desc></p>
+      <div class="pdp__groups" data-pdp-groups></div>
+      <p class="tag tag--big"><span class="tag__price" data-pdp-price></span><span class="tag__unit" data-pdp-unit></span></p>
+      <div class="pdp__buy">
+        <div class="stepper" role="group" aria-label="Quantity"><button type="button" data-pdp-minus aria-label="One fewer">−</button><output data-pdp-qty aria-live="polite">1</output><button type="button" data-pdp-plus aria-label="One more">+</button></div>
+        <button class="btn btn--primary pdp__add" type="button" data-pdp-add>Add to basket</button>
+      </div>
+      <p class="small muted" data-pdp-inbasket role="status"></p>
+      <div data-pdp-notes></div>
+      <div class="ticket ticket--wide" data-ticket></div>
+      <dl class="facts" data-pdp-facts></dl>
+      <p class="small muted">Sample product details for a demo website. Allergen information is an example: always check the label.</p>
+    </div>
+  </article>
+
+  <div class="pdp-missing" data-pdp-missing hidden>
+    <h2>We can't find that product</h2>
+    <p class="muted">It may have sold out for the season, or the link may be wrong.</p>
+    <p><a class="btn btn--primary" href="shop.html">Back to the shop</a></p>
+  </div>
+
+  <section class="section section--tight" aria-labelledby="pairs-h" data-pairs-wrap hidden>
+    <h2 class="h3 rowtitle" id="pairs-h">Goes well with</h2>
+    <div class="prods prods--compact" data-pairs></div>
+  </section>
+  <section class="section section--tight" aria-labelledby="more-h">
+    <h2 class="h3 rowtitle" id="more-h" data-more-title>More from this counter</h2>
+    <div class="prods" data-more></div>
+  </section>
+</div>

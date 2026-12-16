@@ -43,7 +43,9 @@ const ICONS = {
   beer: '<path d="M6 7h10v12.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 6 19.5z"/><path d="M16 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M6 7a3 3 0 0 1 3-3c.8-1 3.5-1 4.3.3A2.6 2.6 0 0 1 16 7"/>',
   gift: '<rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8C10 4 6.5 4.5 7 6.5S12 8 12 8zm0 0c2-4 5.5-3.5 5 -1.5S12 8 12 8z"/>',
   pin: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
-  bolt: '<path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/>'
+  bolt: '<path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/>',
+  search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/>',
+  van: '<path d="M2.5 6.5h11v10h-11zM13.5 10h4l3 3.2v3.3h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>'
 };
 const icon = (name) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${ICONS[name] || ''}</svg>`;
 
@@ -64,7 +66,7 @@ function themeCss(theme) {
 function restaurantJsonLd(config, locations) {
   const data = locations.map((l) => ({
     '@context': 'https://schema.org',
-    '@type': 'Restaurant',
+    '@type': config.business.schemaType || 'Restaurant',
     name: `${config.business.name} ${l.name}`,
     servesCuisine: config.business.cuisine || config.category,
     telephone: l.telephone,
@@ -76,7 +78,7 @@ function restaurantJsonLd(config, locations) {
       dayOfWeek: h.dayIndexes.map((d) => ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][d]),
       opens: h.open, closes: h.close
     })),
-    hasMenu: 'menu.html'
+    hasMenu: config.business.menuHref || 'menu.html'
   }));
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
 }

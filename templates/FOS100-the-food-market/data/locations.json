@@ -1,0 +1,48 @@
+{
+ "sample": true,
+ "note": "A fictional food hall. Collection is from the shop; the Norwich van covers the city and nearby villages, and a chilled courier covers mainland UK. Zones use whole postcode areas (areas) with exclusions for addresses the courier can't reach overnight.",
+ "locations": [
+  {
+   "id": "market",
+   "name": "The Food Market",
+   "city": "Norwich",
+   "flagship": true,
+   "address": ["The Old Corn Hall", "12 Exchange Street", "Norwich", "NR2 1AT"],
+   "telephone": "01632 960582",
+   "telephoneHref": "+441632960582",
+   "collection": true,
+   "delivery": true,
+   "deliveryZones": [
+    {
+     "id": "van",
+     "label": "Norwich van",
+     "fee": 3.95,
+     "minOrder": 20,
+     "etaMin": 120,
+     "etaMax": 240,
+     "postcodes": ["NR1", "NR2", "NR3", "NR4", "NR5", "NR6", "NR7", "NR8", "NR13", "NR14", "NR15", "NR18"]
+    },
+    {
+     "id": "courier",
+     "label": "UK chilled courier",
+     "fee": 7.95,
+     "minOrder": 35,
+     "etaMin": 1440,
+     "etaMax": 2880,
+     "areas": ["*"],
+     "excludeAreas": ["BT", "HS", "ZE", "KW", "IV", "JE", "GY", "IM"],
+     "excludeDistricts": ["TR21", "TR22", "TR23", "TR24", "TR25"]
+    }
+   ],
+   "prepMinutes": { "collection": 60, "delivery": 120 },
+   "closedDates": ["12-25", "12-26", "01-01"],
+   "note": "Under the glass roof of the old corn hall, two minutes from the market place. The collection shelf is just inside the Exchange Street door.",
+   "parking": "St Andrew's car park is four minutes' walk. Pull up on Exchange Street for five minutes to collect.",
+   "hours": [
+    { "days": "Mon–Fri", "dayIndexes": [1, 2, 3, 4, 5], "open": "08:00", "close": "18:00" },
+    { "days": "Sat", "dayIndexes": [6], "open": "08:00", "close": "18:00" },
+    { "days": "Sun", "dayIndexes": [0], "open": "10:00", "close": "16:00" }
+   ]
+  }
+ ]
+}

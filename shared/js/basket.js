@@ -63,7 +63,7 @@ export function describeSelections(product, selections = {}) {
     for (const opt of g.options) {
       const q = chosen[opt.id] || 0;
       if (!q) continue;
-      if (opt.default && !opt.price && g.maxSelections === 1) continue; // "Single", "Regular" etc. go unsaid
+      if (opt.default && !opt.price && g.maxSelections === 1 && opt.qty == null) continue; // "Single", "Regular" etc. go unsaid; a weight (qty) is always said
       out.push({ name: q > 1 ? `${q} × ${opt.name}` : opt.name, price: round((opt.price || 0) * q) });
     }
   }

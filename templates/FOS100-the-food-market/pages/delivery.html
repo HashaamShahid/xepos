@@ -1,0 +1,58 @@
+<!--page {"id":"delivery","title":"Delivery and collection","description":"How The Food Market delivers: click and collect in an hour, the Norwich van the same day, or chilled UK courier next day, packed in wool. Charges, cut-off times and Christmas dates.","active":"delivery"} -->
+<section class="phead phead--slim">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Delivery</span></nav>
+    <h1>Delivery &amp; collection</h1>
+    <p class="lede">Collect it from the shop, have our van bring it round in Norwich, or send it chilled to anywhere in mainland UK. Free over £75 either way.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="m-h">
+  <div class="wrap">
+    <h2 id="m-h" class="sr-only">Ways to get your order</h2>
+    <div class="methods" data-methods></div>
+    <form class="pcform pcform--wide" data-pc-form novalidate>
+      <label class="pcform__label" for="del-pc">Which applies to you?</label>
+      <div class="coderow"><input class="input" id="del-pc" name="postcode" autocomplete="postal-code" placeholder="Your postcode, e.g. NR3 1AB"><button class="btn btn--dark" type="submit">Check</button></div>
+      <p class="pcres" data-pc-out role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="section pack" aria-labelledby="pack-h">
+  <div class="wrap pack__grid">
+    <div class="pack__img">[[img delivery-box sizes="(max-width: 899px) 100vw, 45vw"]]</div>
+    <div>
+      <p class="eyebrow">How it travels</p>
+      <h2 id="pack-h">Wool, ice and a cardboard box</h2>
+      <p>Chilled food goes in a box lined with sheep's wool from a Norfolk flock, with two ice packs. It stays under 5°C for 48 hours, twice as long as the courier needs. The wool can go on the compost or line a hanging basket.</p>
+      <p>Cheese is wrapped in waxed paper, meat is vacuum-packed, and bread travels in a paper bag on top so it doesn't get squashed.</p>
+      <h3 class="h4">Next courier days</h3>
+      <ul class="cdays" role="list" data-courier-days></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" id="christmas" aria-labelledby="xd-h">
+  <div class="wrap xdates-wrap">
+    <div>
+      <h2 id="xd-h" class="h3">Christmas dates</h2>
+      <p class="muted">Couriers stop over Christmas so nothing chilled sits in a depot. The van and the shop keep going until Christmas Eve.</p>
+    </div>
+    <ol class="xdates" role="list" data-xmas-dates></ol>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="ex-h">
+  <div class="wrap narrow">
+    <h2 id="ex-h" class="h3">Where the courier can't go overnight</h2>
+    <p data-excluded></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-h">
+  <div class="wrap narrow">
+    <h2 id="faq-h" class="h3 rowtitle">Questions</h2>
+    <div class="acc" data-faqs></div>
+  </div>
+</section>

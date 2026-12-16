@@ -1,0 +1,269 @@
+{
+  "templateId": "FOS100",
+  "templateName": "The Food Market",
+  "category": "Specialist food retailer",
+  "layoutFamily": "food-retail",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Food Market",
+    "strapline": "Norwich · since 1998",
+    "tagline": "Sixty Norfolk makers under one roof in Norwich, delivered chilled across the UK.",
+    "description": "An independent food hall in Norwich: a cheese counter, butcher, bakery, greengrocer and larder from sixty Norfolk makers. Collect in an hour, have it brought round by our Norwich van, or delivered chilled anywhere in mainland UK.",
+    "cuisine": "Specialist food shop",
+    "logo": "assets/images/mark.svg",
+    "telephone": "01632 960582",
+    "telephoneHref": "+441632960582",
+    "email": "hello@thefoodmarket.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "facebook": "#"
+    },
+    "schemaType": "GroceryStore",
+    "menuHref": "shop.html",
+    "priceRange": "££"
+  },
+  "theme": {
+    "primaryColor": "#1E2A36",
+    "secondaryColor": "#E3A51C",
+    "accentColor": "#C8432A",
+    "backgroundColor": "#FFFFFF",
+    "headingFont": "Alfa Slab One",
+    "bodyFont": "Libre Franklin",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap",
+    "buttonRadius": "6px",
+    "cardRadius": "10px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": false,
+    "quotes": true,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 7.95,
+    "freeDeliveryOver": 75,
+    "minimumDeliveryOrder": 35,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [
+      0
+    ],
+    "prepMinutes": {
+      "collection": 60,
+      "delivery": 120
+    },
+    "slotMinutes": 60,
+    "orderAhead": true,
+    "aheadDays": 3,
+    "postcodeExample": "NR2 1AT",
+    "demoDiscountCodes": {
+      "MARKET10": {
+        "type": "percent",
+        "value": 10,
+        "label": "10% off your shop"
+      }
+    },
+    "emptyBasketText": "Start at the cheese counter, or search for something you're after.",
+    "tracking": {
+      "holdAhead": true,
+      "received": {
+        "title": "Order received",
+        "body": "It's on the picking list for the day you chose."
+      },
+      "accepted": {
+        "title": "On the picking list",
+        "body": "The counters have your order. Cheese and meat are cut the morning it leaves."
+      },
+      "preparing": {
+        "title": "Picked and packed",
+        "body": "Cut, wrapped in waxed paper and packed with wool liners and ice packs."
+      },
+      "ready": {
+        "title": "Ready to collect",
+        "body": "On the collection shelf by the Exchange Street door, under your name."
+      },
+      "dispatched": {
+        "title": "On its way",
+        "body": "On the Norwich van, or with the courier. You'll get a text with a one-hour window."
+      },
+      "delivered": {
+        "title": "Delivered",
+        "body": "Unpack chilled things straight into the fridge. The ice packs can go in the bin or the freezer."
+      },
+      "sampleOrder": {
+        "firstName": "Alex",
+        "time": "+2 day",
+        "postcode": "SW4 7AA",
+        "locationName": "The Food Market, Norwich",
+        "lines": [
+          {
+            "name": "Mature farmhouse cheddar",
+            "qty": 1,
+            "unitPrice": 11.8,
+            "modifiers": [
+              {
+                "name": "400g"
+              }
+            ]
+          },
+          {
+            "name": "Oak-smoked salmon",
+            "qty": 1,
+            "unitPrice": 13.9,
+            "modifiers": [
+              {
+                "name": "200g, sliced"
+              }
+            ]
+          },
+          {
+            "name": "Mince pies, 6",
+            "qty": 2,
+            "unitPrice": 8.5,
+            "modifiers": []
+          },
+          {
+            "name": "The Norfolk larder hamper",
+            "qty": 1,
+            "unitPrice": 65,
+            "modifiers": []
+          }
+        ],
+        "totals": {
+          "subtotal": 107.7,
+          "total": 107.7
+        }
+      }
+    },
+    "shopHref": "shop.html"
+  },
+  "homepage": {
+    "heroStyle": "search-counter",
+    "menuStyle": "aisles",
+    "headerStyle": "header-retail",
+    "footerStyle": "footer-retail",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    {
+      "id": "cheese",
+      "label": "Cheese",
+      "href": "shop.html?aisle=cheese"
+    },
+    {
+      "id": "deli",
+      "label": "Deli",
+      "href": "shop.html?aisle=deli"
+    },
+    {
+      "id": "butcher",
+      "label": "Butcher",
+      "href": "shop.html?aisle=butcher"
+    },
+    {
+      "id": "bakery",
+      "label": "Bakery",
+      "href": "shop.html?aisle=bakery"
+    },
+    {
+      "id": "veg",
+      "label": "Fruit & veg",
+      "href": "shop.html?aisle=veg"
+    },
+    {
+      "id": "larder",
+      "label": "Larder",
+      "href": "shop.html?aisle=larder"
+    },
+    {
+      "id": "drinks",
+      "label": "Drinks",
+      "href": "shop.html?aisle=drinks"
+    },
+    {
+      "id": "hampers",
+      "label": "Hampers",
+      "href": "hampers.html"
+    },
+    {
+      "id": "christmas",
+      "label": "Christmas",
+      "href": "christmas.html",
+      "group": "right"
+    },
+    {
+      "id": "makers",
+      "label": "Our makers",
+      "href": "makers.html",
+      "group": "right"
+    },
+    {
+      "id": "delivery",
+      "label": "Delivery",
+      "href": "delivery.html",
+      "group": "right"
+    }
+  ],
+  "primaryCta": {
+    "label": "Shop online",
+    "href": "shop.html"
+  },
+  "secondaryCta": {
+    "label": "Request a quote",
+    "href": "enquiry.html"
+  },
+  "mobileBar": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "index.html",
+      "icon": "home"
+    },
+    {
+      "id": "shop",
+      "label": "Shop",
+      "href": "shop.html",
+      "icon": "menu"
+    },
+    {
+      "id": "search",
+      "label": "Search",
+      "href": "shop.html#search",
+      "icon": "search"
+    },
+    {
+      "id": "basket",
+      "label": "Basket",
+      "href": "#basket",
+      "icon": "bag",
+      "primary": true,
+      "count": true
+    },
+    {
+      "id": "delivery",
+      "label": "Delivery",
+      "href": "delivery.html",
+      "icon": "van"
+    }
+  ],
+  "sharedCss": [
+    "ordering",
+    "media"
+  ],
+  "seo": {
+    "titleSuffix": "The Food Market | Specialist food shop, Norwich",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

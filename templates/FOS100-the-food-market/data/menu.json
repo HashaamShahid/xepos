@@ -1,0 +1,2454 @@
+{
+ "sample": true,
+ "note": "Sample catalogue for a fictional specialist food shop in Norwich. Prices, makers, origins, weights and allergen details are sample content. Photos are Unsplash photographs that show the kind of product, not this shop’s own stock.",
+ "allergenKeys": {
+  "celery": "Celery",
+  "gluten": "Gluten",
+  "crustaceans": "Crustaceans",
+  "eggs": "Eggs",
+  "fish": "Fish",
+  "lupin": "Lupin",
+  "milk": "Milk",
+  "molluscs": "Molluscs",
+  "mustard": "Mustard",
+  "nuts": "Tree nuts",
+  "peanuts": "Peanuts",
+  "sesame": "Sesame",
+  "soya": "Soya",
+  "sulphites": "Sulphites"
+ },
+ "dietaryKeys": {
+  "vegetarian": "Vegetarian",
+  "vegan": "Vegan"
+ },
+ "categories": [
+  {
+   "id": "cheese",
+   "name": "Cheese counter",
+   "short": "Cheese",
+   "blurb": "Cut to order from the counter the morning we pack it. Wrapped in waxed paper, never cling film.",
+   "sortOrder": 1,
+   "photo": "aisle-cheese"
+  },
+  {
+   "id": "deli",
+   "name": "Deli & charcuterie",
+   "short": "Deli",
+   "blurb": "Cured, smoked and raised by hand within a morning’s drive of the market.",
+   "sortOrder": 2,
+   "photo": "aisle-deli"
+  },
+  {
+   "id": "butcher",
+   "name": "Butcher",
+   "short": "Butcher",
+   "blurb": "Free-range Norfolk meat, hung on the bone and cut at the counter.",
+   "sortOrder": 3,
+   "photo": "aisle-butcher"
+  },
+  {
+   "id": "bakery",
+   "name": "Bakery",
+   "short": "Bakery",
+   "blurb": "Baked overnight in the ovens under the market hall. Bread is best within two days.",
+   "sortOrder": 4,
+   "photo": "aisle-bakery"
+  },
+  {
+   "id": "veg",
+   "name": "Fruit & veg",
+   "short": "Fruit & veg",
+   "blurb": "Picked by Norfolk growers this week. What’s here changes with the weather.",
+   "sortOrder": 5,
+   "photo": "aisle-veg"
+  },
+  {
+   "id": "larder",
+   "name": "Larder",
+   "short": "Larder",
+   "blurb": "Oils, honey, preserves and the things that make a cheeseboard. Post well anywhere.",
+   "sortOrder": 6,
+   "photo": "aisle-larder"
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks",
+   "short": "Drinks",
+   "blurb": "English wine, Norfolk cider and ale, and coffee roasted across the yard. Alcohol is for over-18s only.",
+   "sortOrder": 7,
+   "photo": "aisle-drinks"
+  },
+  {
+   "id": "hampers",
+   "name": "Hampers & gifts",
+   "short": "Hampers",
+   "blurb": "Packed by hand in boxes and crates you keep, with a card written by us in ink.",
+   "sortOrder": 8,
+   "photo": "aisle-hampers"
+  }
+ ],
+ "products": [
+  {
+   "id": "farmhouse-cheddar",
+   "categoryId": "cheese",
+   "name": "Mature farmhouse cheddar",
+   "description": "Fourteen months in cloth, crumbly at the edge and savoury all the way through. Made with unpasteurised milk from one herd.",
+   "price": 6.2,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "200g",
+       "name": "200g",
+       "price": 0,
+       "qty": 0.2,
+       "default": true
+      },
+      {
+       "id": "400g",
+       "name": "400g",
+       "price": 5.6,
+       "qty": 0.4
+      },
+      {
+       "id": "1kg",
+       "name": "1kg",
+       "price": 21.3,
+       "qty": 1.0
+      }
+     ]
+    }
+   ],
+   "maker": "Hethel Dairy",
+   "origin": "Hethel, Norfolk",
+   "miles": 9,
+   "storage": "chilled",
+   "keeps": "Keeps three weeks in the fridge, wrapped in its paper",
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [],
+   "labels": [
+    "Counter favourite"
+   ],
+   "featured": true,
+   "pairs": [
+    "christmas-chutney",
+    "oat-crackers",
+    "bramleys"
+   ],
+   "photo": {
+    "src": "assets/images/photos/farmhouse-cheddar",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A wedge of pale farmhouse cheese on a board",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1655662844300-e59c3d2e7587"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "walsingham-white",
+   "categoryId": "cheese",
+   "name": "Walsingham White",
+   "description": "A soft bloomy-rind cheese that turns runny at the centre by its best-before date. Made with vegetarian rennet.",
+   "price": 9.5,
+   "available": true,
+   "unit": {
+    "qty": 0.25,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Hethel Dairy",
+   "origin": "Hethel, Norfolk",
+   "miles": 9,
+   "storage": "chilled",
+   "keeps": "Best within 12 days. Take it out of the fridge an hour before",
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "pairs": [
+    "oat-crackers",
+    "honey",
+    "sourdough"
+   ],
+   "photo": {
+    "src": "assets/images/photos/walsingham-white",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A soft white-rind cheese cut open beside a wedge of blue",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1764025268373-7c7a00ec516c"
+   }
+  },
+  {
+   "id": "blue-stilton",
+   "categoryId": "cheese",
+   "name": "Blue Stilton",
+   "description": "Rich, creamy and well blued, from a Leicestershire dairy that still hand-ladles its curd. Perfect at Christmas with port.",
+   "price": 6.8,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "200g",
+       "name": "200g",
+       "price": 0,
+       "qty": 0.2,
+       "default": true
+      },
+      {
+       "id": "400g",
+       "name": "400g",
+       "price": 6.1,
+       "qty": 0.4
+      },
+      {
+       "id": "quarter",
+       "name": "Quarter round, about 2kg",
+       "price": 49.2,
+       "qty": 2.0
+      }
+     ]
+    }
+   ],
+   "maker": "A Vale of Belvoir dairy",
+   "origin": "Leicestershire",
+   "miles": 105,
+   "storage": "chilled",
+   "keeps": "Keeps three weeks in the fridge",
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "featured": true,
+   "pairs": [
+    "christmas-chutney",
+    "oat-crackers",
+    "sloe-gin"
+   ],
+   "photo": {
+    "src": "assets/images/photos/blue-stilton",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Blue cheese with dark veins beside a cut fig",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1570917333569-eb1ad88fd4c1"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "goats-cheese",
+   "categoryId": "cheese",
+   "name": "Fresh goat’s cheese",
+   "description": "Young, lemony and soft enough to spread. Lovely crumbled over beetroot or with honey on toast.",
+   "price": 5.4,
+   "available": true,
+   "unit": {
+    "qty": 0.15,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Wangford Goats",
+   "origin": "Wangford, Suffolk",
+   "miles": 31,
+   "storage": "chilled",
+   "keeps": "Best within 10 days",
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "pairs": [
+    "honey",
+    "sourdough",
+    "olives"
+   ],
+   "photo": {
+    "src": "assets/images/photos/goats-cheese",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A round of fresh white cheese with dark olives",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1748274240982-6b99b423ee93"
+   }
+  },
+  {
+   "id": "wensum-reserve",
+   "categoryId": "cheese",
+   "name": "Wensum Reserve",
+   "description": "A hard ewe’s milk cheese aged for eighteen months, sweet and nutty with little crunchy crystals.",
+   "price": 7.4,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "200g",
+       "name": "200g",
+       "price": 0,
+       "qty": 0.2,
+       "default": true
+      },
+      {
+       "id": "400g",
+       "name": "400g",
+       "price": 6.8,
+       "qty": 0.4
+      }
+     ]
+    }
+   ],
+   "maker": "Hethel Dairy",
+   "origin": "Hethel, Norfolk",
+   "miles": 9,
+   "storage": "chilled",
+   "keeps": "Keeps four weeks in the fridge",
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [],
+   "labels": [
+    "New"
+   ],
+   "pairs": [
+    "damson-jam",
+    "oat-crackers"
+   ],
+   "photo": {
+    "src": "assets/images/photos/wensum-reserve",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Aged cheeses with natural rinds on a wooden table",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1748040584633-55bb02ca6ee7"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "lancashire",
+   "categoryId": "cheese",
+   "name": "Crumbly Lancashire",
+   "description": "Fresh, buttery and lactic. Crumbles into a jacket potato or onto a plate of pickles.",
+   "price": 5.2,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "200g",
+       "name": "200g",
+       "price": 0,
+       "qty": 0.2,
+       "default": true
+      },
+      {
+       "id": "400g",
+       "name": "400g",
+       "price": 4.7,
+       "qty": 0.4
+      }
+     ]
+    }
+   ],
+   "maker": "A Fylde family dairy",
+   "origin": "Lancashire",
+   "miles": 215,
+   "storage": "chilled",
+   "keeps": "Keeps two weeks in the fridge",
+   "allergens": [
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/lancashire",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Two pale wedges of cheese with basil leaves",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1683314573424-b0da0c795a07"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "cheeseboard-box",
+   "categoryId": "cheese",
+   "name": "The cheeseboard box",
+   "description": "Four cheeses chosen at the counter that week (about 800g), oat crackers, Christmas chutney and a sprig of rosemary. Feeds eight.",
+   "price": 34.0,
+   "available": true,
+   "unit": {
+    "qty": 1,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Packed by our counter",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Eat within 10 days",
+   "allergens": [
+    "milk",
+    "gluten",
+    "mustard",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "Feeds 8"
+   ],
+   "featured": true,
+   "pairs": [
+    "sparkling",
+    "sloe-gin"
+   ],
+   "photo": {
+    "src": "assets/images/photos/cheeseboard-box",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A board of cheeses with grapes, crackers and quince",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1668094497457-29f4bd775c95"
+   }
+  },
+  {
+   "id": "air-dried-ham",
+   "categoryId": "deli",
+   "name": "Air-dried ham",
+   "description": "Salted, then hung in the sea air for a year. Hand-carved thin enough to read through.",
+   "price": 6.5,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "80g",
+       "name": "80g",
+       "price": 0,
+       "qty": 0.08,
+       "default": true
+      },
+      {
+       "id": "160g",
+       "name": "160g",
+       "price": 6.0,
+       "qty": 0.16
+      }
+     ]
+    }
+   ],
+   "maker": "Cromer Curing Co.",
+   "origin": "Cromer, Norfolk",
+   "miles": 23,
+   "storage": "chilled",
+   "keeps": "Best within 3 weeks, unopened",
+   "allergens": [],
+   "dietary": [],
+   "pairs": [
+    "sourdough",
+    "olives",
+    "walsingham-white"
+   ],
+   "photo": {
+    "src": "assets/images/photos/air-dried-ham",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Thin slices of air-dried ham on a white plate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1640703935633-ca20bef6c38f"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "venison-salami",
+   "categoryId": "deli",
+   "name": "Venison & juniper salami",
+   "description": "Wild Breckland venison with pork fat, juniper and a little red wine. Slice it thinly, at room temperature.",
+   "price": 8.95,
+   "available": true,
+   "unit": {
+    "qty": 0.18,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Cromer Curing Co.",
+   "origin": "Cromer, Norfolk",
+   "miles": 23,
+   "storage": "ambient",
+   "keeps": "Keeps 2 months unopened in a cool cupboard",
+   "allergens": [
+    "sulphites"
+   ],
+   "dietary": [],
+   "featured": true,
+   "pairs": [
+    "wholegrain-mustard",
+    "oat-crackers",
+    "bitter"
+   ],
+   "photo": {
+    "src": "assets/images/photos/venison-salami",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sliced salami on paper with cornichons and a cleaver",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1460122109654-7e46ab4fc9b9"
+   }
+  },
+  {
+   "id": "pork-pie",
+   "categoryId": "deli",
+   "name": "Hand-raised pork pie",
+   "description": "Hot-water crust, chopped Norfolk pork, a little mace and plenty of jelly. Baked here on Thursdays and Fridays.",
+   "price": 3.4,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "single",
+       "name": "Individual, 180g",
+       "price": 0,
+       "qty": 0.18,
+       "default": true
+      },
+      {
+       "id": "family",
+       "name": "Family pie, 1kg, cuts into 8",
+       "price": 11.6,
+       "qty": 1.0
+      }
+     ]
+    }
+   ],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Best within 5 days",
+   "allergens": [
+    "gluten",
+    "eggs",
+    "celery"
+   ],
+   "dietary": [],
+   "pairs": [
+    "christmas-chutney",
+    "wholegrain-mustard",
+    "cider"
+   ],
+   "photo": {
+    "src": "assets/images/photos/pork-pie",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Two raised pies on a wooden board",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1590234504126-0e3b7f2676d6"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "scotch-egg",
+   "categoryId": "deli",
+   "name": "Scotch egg",
+   "description": "A soft-boiled free-range egg in herby sausage meat and golden crumbs. The yolk should still run.",
+   "price": 3.95,
+   "available": true,
+   "unit": {
+    "qty": 1,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Our kitchen",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Best within 3 days",
+   "allergens": [
+    "eggs",
+    "gluten",
+    "mustard"
+   ],
+   "dietary": [],
+   "photo": {
+    "src": "assets/images/photos/scotch-egg",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A Scotch egg cut in half, its orange yolk still soft",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1539625330678-099669b3cee1"
+   }
+  },
+  {
+   "id": "smoked-salmon",
+   "categoryId": "deli",
+   "name": "Oak-smoked salmon",
+   "description": "Scottish salmon cured with sea salt and brown sugar, then cold-smoked over oak on the north Norfolk coast.",
+   "price": 7.5,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "100g",
+       "name": "100g, sliced",
+       "price": 0,
+       "qty": 0.1,
+       "default": true
+      },
+      {
+       "id": "200g",
+       "name": "200g, sliced",
+       "price": 6.4,
+       "qty": 0.2
+      },
+      {
+       "id": "side",
+       "name": "Whole side, sliced, about 1kg",
+       "price": 57.5,
+       "qty": 1.0
+      }
+     ]
+    }
+   ],
+   "maker": "Blakeney Smokehouse",
+   "origin": "Blakeney, Norfolk",
+   "miles": 27,
+   "storage": "chilled",
+   "keeps": "Best within 2 weeks, unopened",
+   "allergens": [
+    "fish"
+   ],
+   "dietary": [],
+   "labels": [
+    "Christmas"
+   ],
+   "featured": true,
+   "pairs": [
+    "sourdough",
+    "sparkling",
+    "eggs"
+   ],
+   "photo": {
+    "src": "assets/images/photos/smoked-salmon",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Slices of smoked salmon with dill on a white plate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1747633083434-9ad50963593c"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "olives",
+   "categoryId": "deli",
+   "name": "Green olives, lemon & thyme",
+   "description": "Big, buttery green olives in olive oil with lemon peel and thyme from the counter.",
+   "price": 4.2,
+   "available": true,
+   "unit": {
+    "qty": 0.2,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our deli counter",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Best within 2 weeks",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "pairs": [
+    "air-dried-ham",
+    "goats-cheese"
+   ],
+   "photo": {
+    "src": "assets/images/photos/olives",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Two bowls of large green olives",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1622341357129-c460d41da93d"
+   }
+  },
+  {
+   "id": "honey-roast-ham",
+   "categoryId": "deli",
+   "name": "Honey-roast ham",
+   "description": "Our own gammon, roasted with Norfolk honey and mustard, then carved off the bone as you order.",
+   "price": 4.6,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "150g",
+       "name": "150g",
+       "price": 0,
+       "qty": 0.15,
+       "default": true
+      },
+      {
+       "id": "300g",
+       "name": "300g",
+       "price": 4.4,
+       "qty": 0.3
+      }
+     ]
+    }
+   ],
+   "maker": "Our kitchen",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Best within 4 days",
+   "allergens": [
+    "mustard"
+   ],
+   "dietary": [],
+   "pairs": [
+    "wholegrain-mustard",
+    "sourdough"
+   ],
+   "photo": {
+    "src": "assets/images/photos/honey-roast-ham",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A cooked ham joint with a few slices carved on a board",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1524438418049-ab2acb7aa48f"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "bronze-turkey",
+   "categoryId": "butcher",
+   "name": "Free-range bronze turkey",
+   "description": "Slow-grown on a farm near Attleborough and dry-plucked, then hung for ten days. Comes with giblets and cooking notes.",
+   "price": 72.0,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "4-5kg",
+       "name": "4–5kg, feeds 6–8",
+       "price": 0,
+       "qty": 4.5,
+       "default": true
+      },
+      {
+       "id": "5-6kg",
+       "name": "5–6kg, feeds 8–10",
+       "price": 14.0,
+       "qty": 5.5
+      },
+      {
+       "id": "6-7kg",
+       "name": "6–7kg, feeds 10–12",
+       "price": 27.0,
+       "qty": 6.5
+      },
+      {
+       "id": "7-8kg",
+       "name": "7–8kg, feeds 12–14",
+       "price": 40.0,
+       "qty": 7.5
+      }
+     ]
+    }
+   ],
+   "maker": "Breck Farm",
+   "origin": "Attleborough, Norfolk",
+   "miles": 16,
+   "storage": "chilled",
+   "keeps": "Collect or have it delivered 21–24 December. Cook by the 26th",
+   "allergens": [],
+   "dietary": [],
+   "labels": [
+    "Christmas pre-order"
+   ],
+   "featured": true,
+   "christmas": true,
+   "pairs": [
+    "chipolatas",
+    "sprouts",
+    "parsnips"
+   ],
+   "photo": {
+    "src": "assets/images/photos/bronze-turkey",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A roast turkey on a platter with oranges and rosemary",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1763689454945-4b0f3b151969"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "smoked-gammon",
+   "categoryId": "butcher",
+   "name": "Smoked gammon joint",
+   "description": "Dry-cured and lightly smoked outdoor-reared pork, boneless and tied. Boil, then glaze and roast.",
+   "price": 16.0,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "1kg",
+       "name": "1kg, feeds 4–6",
+       "price": 0,
+       "qty": 1.0,
+       "default": true
+      },
+      {
+       "id": "2kg",
+       "name": "2kg, feeds 8–10",
+       "price": 14.0,
+       "qty": 2.0
+      },
+      {
+       "id": "3kg",
+       "name": "3kg, feeds 12–15",
+       "price": 27.0,
+       "qty": 3.0
+      }
+     ]
+    }
+   ],
+   "maker": "Breck Farm",
+   "origin": "Attleborough, Norfolk",
+   "miles": 16,
+   "storage": "chilled",
+   "keeps": "Use within 7 days, or freeze",
+   "allergens": [],
+   "dietary": [],
+   "labels": [
+    "Christmas"
+   ],
+   "pairs": [
+    "wholegrain-mustard",
+    "marmalade"
+   ],
+   "photo": {
+    "src": "assets/images/photos/smoked-gammon",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A glazed, scored ham with a dark crust",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1636301089839-967b4305d777"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "rib-of-beef",
+   "categoryId": "butcher",
+   "name": "Rib of beef, 28-day aged",
+   "description": "Native-breed beef from grass-fed cattle, hung on the bone for 28 days. French-trimmed and tied.",
+   "price": 68.0,
+   "available": true,
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "2-rib",
+       "name": "Two ribs, about 2kg, feeds 5–6",
+       "price": 0,
+       "qty": 2.0,
+       "default": true
+      },
+      {
+       "id": "3-rib",
+       "name": "Three ribs, about 3kg, feeds 8–10",
+       "price": 30.0,
+       "qty": 3.0
+      }
+     ]
+    }
+   ],
+   "maker": "Fenn Farm",
+   "origin": "Diss, Norfolk",
+   "miles": 22,
+   "storage": "chilled",
+   "keeps": "Use within 5 days, or freeze",
+   "allergens": [],
+   "dietary": [],
+   "pairs": [
+    "potatoes",
+    "parsnips",
+    "wholegrain-mustard"
+   ],
+   "photo": {
+    "src": "assets/images/photos/rib-of-beef",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A raw rib of beef on the bone, well marbled",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1753440343939-13984b0e9aa7"
+   },
+   "unit": {
+    "per": "kg"
+   }
+  },
+  {
+   "id": "pork-sausages",
+   "categoryId": "butcher",
+   "name": "Norfolk pork sausages, 6",
+   "description": "Coarse outdoor-reared pork with sage, white pepper and nutmeg. Made at the counter every morning.",
+   "price": 5.4,
+   "available": true,
+   "unit": {
+    "qty": 0.45,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our butcher",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Use within 4 days, or freeze",
+   "allergens": [
+    "gluten",
+    "sulphites"
+   ],
+   "dietary": [],
+   "featured": true,
+   "pairs": [
+    "eggs",
+    "sourdough",
+    "wholegrain-mustard"
+   ],
+   "photo": {
+    "src": "assets/images/photos/pork-sausages",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Golden fried sausages in a pan",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1695089028626-454c6abf5aa6"
+   }
+  },
+  {
+   "id": "chipolatas",
+   "categoryId": "butcher",
+   "name": "Cocktail chipolatas, 24",
+   "description": "Little sausages made for wrapping in streaky bacon (or not). Three each is about right.",
+   "price": 6.8,
+   "available": true,
+   "unit": {
+    "qty": 0.4,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our butcher",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Use within 4 days, or freeze",
+   "allergens": [
+    "gluten",
+    "sulphites"
+   ],
+   "dietary": [],
+   "labels": [
+    "Christmas"
+   ],
+   "pairs": [
+    "bronze-turkey"
+   ],
+   "photo": {
+    "src": "assets/images/photos/chipolatas",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A row of raw chipolatas on a tray",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1770222341238-15b5665fa1ce"
+   }
+  },
+  {
+   "id": "sourdough",
+   "categoryId": "bakery",
+   "name": "White sourdough",
+   "description": "A long, slow loaf with a dark crust and an open crumb. Norfolk flour, water, salt and our 12-year-old starter.",
+   "price": 4.6,
+   "available": true,
+   "unit": {
+    "qty": 0.8,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Best within 2 days. Freezes well, sliced",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "featured": true,
+   "pairs": [
+    "farmhouse-cheddar",
+    "rapeseed-oil",
+    "smoked-salmon"
+   ],
+   "photo": {
+    "src": "assets/images/photos/sourdough",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A round, flour-dusted sourdough loaf",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1549413468-cd78edb7e75c"
+   }
+  },
+  {
+   "id": "spelt-loaf",
+   "categoryId": "bakery",
+   "name": "Seeded spelt loaf",
+   "description": "Wholemeal spelt with linseed, sunflower and pumpkin seeds, baked in a tin. Good toast.",
+   "price": 4.9,
+   "available": true,
+   "unit": {
+    "qty": 0.8,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Best within 3 days",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/spelt-loaf",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A seeded wholemeal loaf",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1565181917578-a87c12e04ff7"
+   }
+  },
+  {
+   "id": "croissants",
+   "categoryId": "bakery",
+   "name": "All-butter croissants, 4",
+   "description": "Laminated over three days with Normandy butter. Warm them for five minutes in a hot oven.",
+   "price": 6.4,
+   "available": true,
+   "unit": {
+    "qty": 4,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Best the day they arrive",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/croissants",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Croissants on a baking tray",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1623334044303-241021148842"
+   }
+  },
+  {
+   "id": "mince-pies",
+   "categoryId": "bakery",
+   "name": "Mince pies, 6",
+   "description": "Sweet shortcrust with a star on top and our own mincemeat, made with Bramleys and a slug of brandy.",
+   "price": 8.5,
+   "available": true,
+   "unit": {
+    "qty": 6,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Best within 5 days. Warm before serving",
+   "allergens": [
+    "gluten",
+    "milk",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "featured": true,
+   "pairs": [
+    "sloe-gin",
+    "blue-stilton"
+   ],
+   "photo": {
+    "src": "assets/images/photos/mince-pies",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Mince pies with pastry stars, seen from above",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1734542704765-ed4ce761481d"
+   }
+  },
+  {
+   "id": "christmas-cake",
+   "categoryId": "bakery",
+   "name": "Almond-topped Christmas cake",
+   "description": "A dark fruit cake fed with brandy since October, finished with whole almonds rather than icing. 900g, cuts into 16.",
+   "price": 18.0,
+   "available": true,
+   "unit": {
+    "qty": 0.9,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Keeps six weeks in its tin",
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "nuts",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "pairs": [
+    "farmhouse-cheddar"
+   ],
+   "photo": {
+    "src": "assets/images/photos/christmas-cake",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A dark fruit cake topped with whole almonds",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1776268927270-15a8a8ec5039"
+   }
+  },
+  {
+   "id": "stollen",
+   "categoryId": "bakery",
+   "name": "Marzipan stollen",
+   "description": "Rich yeasted bread with candied peel, rum-soaked fruit and a rope of marzipan through the middle.",
+   "price": 11.0,
+   "available": true,
+   "unit": {
+    "qty": 0.75,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Keeps three weeks wrapped",
+   "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "photo": {
+    "src": "assets/images/photos/stollen",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A stollen cut open, dusted with icing sugar",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1664551654211-cc94bfb02c8b"
+   }
+  },
+  {
+   "id": "veg-box",
+   "categoryId": "veg",
+   "name": "Norfolk veg box",
+   "description": "Whatever the growers lift that week: roots, greens, squash and salad. A list comes with recipes on the back.",
+   "price": 16.0,
+   "available": true,
+   "unit": {
+    "qty": 1,
+    "per": "each"
+   },
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "small",
+       "name": "Small, feeds 2",
+       "price": 0,
+       "qty": 1,
+       "default": true
+      },
+      {
+       "id": "large",
+       "name": "Large, feeds 4",
+       "price": 8.0,
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "id": "repeat",
+     "name": "How often",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "once",
+       "name": "Just this once",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "weekly",
+       "name": "Every week (pause any time)",
+       "price": -1.0
+      },
+      {
+       "id": "fortnightly",
+       "name": "Every fortnight",
+       "price": -0.5
+      }
+     ]
+    }
+   ],
+   "maker": "Six Norfolk growers",
+   "origin": "Norfolk",
+   "miles": 15,
+   "storage": "ambient",
+   "keeps": "Store roots somewhere cool and dark",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "Repeat or one-off"
+   ],
+   "featured": true,
+   "photo": {
+    "src": "assets/images/photos/veg-box",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Wooden crates of red cabbage, celeriac and sweet potatoes",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1635450370155-d6a650322fa5"
+   }
+  },
+  {
+   "id": "sprouts",
+   "categoryId": "veg",
+   "name": "Sprouts on the stalk",
+   "description": "Picked after the first frost, which sweetens them. One stalk feeds about four.",
+   "price": 3.5,
+   "available": true,
+   "unit": {
+    "qty": 1,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Fenn Farm",
+   "origin": "Diss, Norfolk",
+   "miles": 22,
+   "storage": "ambient",
+   "keeps": "Best within a week, somewhere cool",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "photo": {
+    "src": "assets/images/photos/sprouts",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Brussels sprouts still on their stalk",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1769516909776-cc4179b2826e"
+   }
+  },
+  {
+   "id": "potatoes",
+   "categoryId": "veg",
+   "name": "Maris Piper potatoes, 2.5kg",
+   "description": "Floury, for roasting and mash. Unwashed, which keeps them longer.",
+   "price": 3.2,
+   "available": true,
+   "unit": {
+    "qty": 2.5,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Fenn Farm",
+   "origin": "Diss, Norfolk",
+   "miles": 22,
+   "storage": "ambient",
+   "keeps": "Keeps three weeks in a cool, dark place",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/potatoes",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A pile of unwashed potatoes",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1675501344642-92d35d90fe51"
+   }
+  },
+  {
+   "id": "parsnips",
+   "categoryId": "veg",
+   "name": "Parsnips, 1kg",
+   "description": "Sweet, nutty roots from sandy Breckland soil. Roast them with honey.",
+   "price": 2.4,
+   "available": true,
+   "unit": {
+    "qty": 1.0,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Fenn Farm",
+   "origin": "Diss, Norfolk",
+   "miles": 22,
+   "storage": "ambient",
+   "keeps": "Keeps two weeks in the fridge drawer",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/parsnips",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A heap of creamy-white parsnips",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1757332914451-a39a3783f843"
+   }
+  },
+  {
+   "id": "bramleys",
+   "categoryId": "veg",
+   "name": "Bramley apples, 1kg",
+   "description": "Sharp cooking apples that cook down to a fluff. For crumbles, sauces and mincemeat.",
+   "price": 2.9,
+   "available": true,
+   "unit": {
+    "qty": 1.0,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "An orchard at Banham",
+   "origin": "Banham, Norfolk",
+   "miles": 19,
+   "storage": "ambient",
+   "keeps": "Keeps a month somewhere cool",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/bramleys",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A pile of large green cooking apples",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1512578659172-63a4634c05ec"
+   }
+  },
+  {
+   "id": "clementines",
+   "categoryId": "veg",
+   "name": "Clementines with leaves, 1kg",
+   "description": "Spanish clementines picked with their leaves on, so you can tell how fresh they are.",
+   "price": 4.5,
+   "available": true,
+   "unit": {
+    "qty": 1.0,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "A grower near Valencia",
+   "origin": "Spain",
+   "miles": 1100,
+   "storage": "ambient",
+   "keeps": "Keep in the fridge for up to 2 weeks",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "photo": {
+    "src": "assets/images/photos/clementines",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Clementines with green leaves, one peeled",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1482012792084-a0c3725f289f"
+   }
+  },
+  {
+   "id": "wild-mushrooms",
+   "categoryId": "veg",
+   "name": "Wild & cultivated mushrooms, 250g",
+   "description": "A forager’s mix of chestnut, oyster and whatever wild mushrooms are about this week.",
+   "price": 6.95,
+   "available": true,
+   "unit": {
+    "qty": 0.25,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "A Thetford Forest forager",
+   "origin": "Thetford, Norfolk",
+   "miles": 28,
+   "storage": "chilled",
+   "keeps": "Use within 3 days. Keep in a paper bag",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/wild-mushrooms",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A wicker basket full of wild mushrooms",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1632126145159-f95a3c97f99a"
+   }
+  },
+  {
+   "id": "eggs",
+   "categoryId": "veg",
+   "name": "Free-range eggs, 12",
+   "description": "Mixed sizes from hens that roam an old orchard. Deep orange yolks.",
+   "price": 4.4,
+   "available": true,
+   "unit": {
+    "qty": 12,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Breck Farm",
+   "origin": "Attleborough, Norfolk",
+   "miles": 16,
+   "storage": "ambient",
+   "keeps": "Best before date on the box",
+   "allergens": [
+    "eggs"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/eggs",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Brown eggs in a basket",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1701252776710-d81bfd7a5806"
+   }
+  },
+  {
+   "id": "rapeseed-oil",
+   "categoryId": "larder",
+   "name": "Cold-pressed rapeseed oil, 500ml",
+   "description": "Pressed on the farm from Norfolk rapeseed. Grassy and golden; good for roasting and dressings.",
+   "price": 6.5,
+   "available": true,
+   "unit": {
+    "qty": 0.5,
+    "per": "l"
+   },
+   "modifierGroups": [],
+   "maker": "Fenn Farm",
+   "origin": "Diss, Norfolk",
+   "miles": 22,
+   "storage": "ambient",
+   "keeps": "Use within 3 months of opening",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "pairs": [
+    "sourdough",
+    "sea-salt"
+   ],
+   "photo": {
+    "src": "assets/images/photos/rapeseed-oil",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Golden oil pouring from a glass bottle",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1552592074-ea7a91b851b3"
+   }
+  },
+  {
+   "id": "honey",
+   "categoryId": "larder",
+   "name": "Norfolk wildflower honey, 340g",
+   "description": "Set honey from hives in hedgerows and heath, so every batch tastes a little different.",
+   "price": 7.2,
+   "available": true,
+   "unit": {
+    "qty": 0.34,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Breckland Bees",
+   "origin": "Swaffham, Norfolk",
+   "miles": 28,
+   "storage": "ambient",
+   "keeps": "Keeps for years",
+   "allergens": [],
+   "dietary": [
+    "vegetarian"
+   ],
+   "featured": true,
+   "pairs": [
+    "goats-cheese",
+    "walsingham-white"
+   ],
+   "photo": {
+    "src": "assets/images/photos/honey",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A jar of golden honey with a wooden dipper",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1587049352851-8d4e89133924"
+   }
+  },
+  {
+   "id": "marmalade",
+   "categoryId": "larder",
+   "name": "Seville orange marmalade, 340g",
+   "description": "Thick-cut and bitter, made in January when the Sevilles arrive and jarred for the year.",
+   "price": 4.8,
+   "available": true,
+   "unit": {
+    "qty": 0.34,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our kitchen",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Refrigerate once open",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/marmalade",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Jars of orange marmalade",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1645871317023-00ca188755de"
+   }
+  },
+  {
+   "id": "christmas-chutney",
+   "categoryId": "larder",
+   "name": "Christmas chutney, 300g",
+   "description": "Bramley apple, dates, cranberries and a little ginger and clove, cooked down for a whole day.",
+   "price": 4.95,
+   "available": true,
+   "unit": {
+    "qty": 0.3,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our kitchen",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Refrigerate once open",
+   "allergens": [
+    "sulphites",
+    "mustard"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "Christmas"
+   ],
+   "pairs": [
+    "farmhouse-cheddar",
+    "pork-pie"
+   ],
+   "photo": {
+    "src": "assets/images/photos/christmas-chutney",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A jar of dark chutney with a gingham lid",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1630960125584-5d4562a44390"
+   }
+  },
+  {
+   "id": "damson-jam",
+   "categoryId": "larder",
+   "name": "Damson jam, 340g",
+   "description": "From the damson trees along a Norfolk hedgerow. Sharp, deep purple and wonderful with hard cheese.",
+   "price": 4.6,
+   "available": true,
+   "unit": {
+    "qty": 0.34,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our kitchen",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Refrigerate once open",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/damson-jam",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A jar of deep purple jam with a spoon",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1633084426862-3a8c25aa7ce5"
+   }
+  },
+  {
+   "id": "wholegrain-mustard",
+   "categoryId": "larder",
+   "name": "Norwich wholegrain mustard, 200g",
+   "description": "Norwich has made mustard for two hundred years. Ours is hot, grainy and made with local cider vinegar.",
+   "price": 3.6,
+   "available": true,
+   "unit": {
+    "qty": 0.2,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our kitchen",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Refrigerate once open",
+   "allergens": [
+    "mustard",
+    "sulphites"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "featured": true,
+   "pairs": [
+    "honey-roast-ham",
+    "pork-sausages"
+   ],
+   "photo": {
+    "src": "assets/images/photos/wholegrain-mustard",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A spoonful of grainy mustard lifted from a jar",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1532641140-28932037521b"
+   }
+  },
+  {
+   "id": "sea-salt",
+   "categoryId": "larder",
+   "name": "Norfolk sea salt flakes, 250g",
+   "description": "Harvested by hand from the north Norfolk coast. Crumble over at the table.",
+   "price": 4.4,
+   "available": true,
+   "unit": {
+    "qty": 0.25,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "A salt works on the north Norfolk coast",
+   "origin": "Norfolk coast",
+   "miles": 30,
+   "storage": "ambient",
+   "keeps": "Keeps indefinitely",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/sea-salt",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Flaky sea salt in a wooden spoon",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1590346318008-ed7bfaeeb2f2"
+   }
+  },
+  {
+   "id": "oat-crackers",
+   "categoryId": "larder",
+   "name": "Charcoal & oat crackers, 150g",
+   "description": "Thin, crisp and barely sweet, made for cheese.",
+   "price": 3.8,
+   "available": true,
+   "unit": {
+    "qty": 0.15,
+    "per": "kg"
+   },
+   "modifierGroups": [],
+   "maker": "Our bakery",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Keeps 3 months sealed",
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/oat-crackers",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Square crackers with soft cheese on a dark board",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1442604699113-7d805614c476"
+   }
+  },
+  {
+   "id": "sparkling",
+   "categoryId": "drinks",
+   "name": "English sparkling wine, 75cl",
+   "description": "Traditional-method sparkling wine from chalk soils in Essex: fine bubbles, green apple and brioche. 12% ABV.",
+   "price": 32.0,
+   "available": true,
+   "unit": {
+    "qty": 0.75,
+    "per": "l"
+   },
+   "modifierGroups": [],
+   "maker": "A Crouch Valley vineyard",
+   "origin": "Essex",
+   "miles": 75,
+   "storage": "ambient",
+   "keeps": "Serve chilled",
+   "allergens": [
+    "sulphites"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "18+"
+   ],
+   "featured": true,
+   "age18": true,
+   "photo": {
+    "src": "assets/images/photos/sparkling",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sparkling wine being poured into a row of flutes",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1580657274234-7339717f4541"
+   }
+  },
+  {
+   "id": "cider",
+   "categoryId": "drinks",
+   "name": "Dry Norfolk cider, 500ml",
+   "description": "Whole-pressed cider apples, wild-fermented and left still and dry. 6% ABV.",
+   "price": 3.4,
+   "available": true,
+   "unit": {
+    "qty": 0.5,
+    "per": "l"
+   },
+   "modifierGroups": [
+    {
+     "id": "size",
+     "name": "Size",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "1",
+       "name": "One bottle",
+       "price": 0,
+       "qty": 0.5,
+       "default": true
+      },
+      {
+       "id": "12",
+       "name": "Case of 12 (save £4.80)",
+       "price": 32.0,
+       "qty": 6.0
+      }
+     ]
+    }
+   ],
+   "maker": "Banham Cider House",
+   "origin": "Banham, Norfolk",
+   "miles": 19,
+   "storage": "ambient",
+   "keeps": "Serve cool",
+   "allergens": [
+    "sulphites"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "18+"
+   ],
+   "age18": true,
+   "photo": {
+    "src": "assets/images/photos/cider",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A glass of cider held up in a barn doorway",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1601398095805-dbd9ce4052d5"
+   }
+  },
+  {
+   "id": "bitter",
+   "categoryId": "drinks",
+   "name": "Norfolk best bitter, 4 × 500ml",
+   "description": "A copper-coloured bitter brewed with Norfolk barley. Biscuit malt, a little marmalade. 4.2% ABV.",
+   "price": 11.0,
+   "available": true,
+   "unit": {
+    "qty": 2.0,
+    "per": "l"
+   },
+   "modifierGroups": [],
+   "maker": "A brewery by the Broads",
+   "origin": "Woodbastwick, Norfolk",
+   "miles": 8,
+   "storage": "ambient",
+   "keeps": "Serve at cellar temperature",
+   "allergens": [
+    "gluten"
+   ],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "18+"
+   ],
+   "age18": true,
+   "photo": {
+    "src": "assets/images/photos/bitter",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A glass of amber ale on a bar",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1613412596744-93641adbb8e6"
+   }
+  },
+  {
+   "id": "apple-juice",
+   "categoryId": "drinks",
+   "name": "Pressed apple juice, 75cl",
+   "description": "Cox and Bramley, pressed and bottled unfiltered. Sweet and sharp at once.",
+   "price": 3.95,
+   "available": true,
+   "unit": {
+    "qty": 0.75,
+    "per": "l"
+   },
+   "modifierGroups": [],
+   "maker": "Banham Cider House",
+   "origin": "Banham, Norfolk",
+   "miles": 19,
+   "storage": "ambient",
+   "keeps": "Refrigerate once open; drink within 5 days",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/apple-juice",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A glass of cloudy apple juice beside a cut apple",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1727989815707-1b9e8f376775"
+   }
+  },
+  {
+   "id": "sloe-gin",
+   "categoryId": "drinks",
+   "name": "Sloe gin, 50cl",
+   "description": "Hedgerow sloes steeped in London dry gin since last autumn. Plum, almond and a little bitterness. 26% ABV.",
+   "price": 28.0,
+   "available": true,
+   "unit": {
+    "qty": 0.5,
+    "per": "l"
+   },
+   "modifierGroups": [],
+   "maker": "A distillery in the Waveney valley",
+   "origin": "Suffolk",
+   "miles": 24,
+   "storage": "ambient",
+   "keeps": "Keeps for years",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "labels": [
+    "18+",
+    "Christmas"
+   ],
+   "age18": true,
+   "photo": {
+    "src": "assets/images/photos/sloe-gin",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Dark blue sloe berries on a blackthorn branch",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1788594076592-a262597bf7f5"
+   }
+  },
+  {
+   "id": "coffee",
+   "categoryId": "drinks",
+   "name": "Market blend coffee, 250g",
+   "description": "Brazil and Ethiopia, roasted medium across the yard every Tuesday. Chocolate, cherry and hazelnut.",
+   "price": 8.5,
+   "available": true,
+   "unit": {
+    "qty": 0.25,
+    "per": "kg"
+   },
+   "modifierGroups": [
+    {
+     "id": "grind",
+     "name": "Grind",
+     "required": true,
+     "minSelections": 1,
+     "maxSelections": 1,
+     "options": [
+      {
+       "id": "beans",
+       "name": "Whole beans",
+       "price": 0,
+       "default": true
+      },
+      {
+       "id": "cafetiere",
+       "name": "Ground for cafetière",
+       "price": 0
+      },
+      {
+       "id": "filter",
+       "name": "Ground for filter",
+       "price": 0
+      },
+      {
+       "id": "espresso",
+       "name": "Ground for espresso",
+       "price": 0
+      }
+     ]
+    }
+   ],
+   "maker": "Exchange Street Roasters",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Best within 6 weeks of roasting",
+   "allergens": [],
+   "dietary": [
+    "vegan",
+    "vegetarian"
+   ],
+   "photo": {
+    "src": "assets/images/photos/coffee",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Roasted coffee beans spilling from a hessian sack",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1524350876685-274059332603"
+   }
+  },
+  {
+   "id": "larder-hamper",
+   "categoryId": "hampers",
+   "name": "The Norfolk larder hamper",
+   "description": "Honey, marmalade, Christmas chutney, mustard, sea salt, rapeseed oil, oat crackers and venison salami, in a wooden crate.",
+   "price": 65.0,
+   "available": true,
+   "unit": {
+    "qty": 1,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Packed at the market",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Everything keeps at least 2 months, so it posts anywhere",
+   "allergens": [
+    "gluten",
+    "milk",
+    "mustard",
+    "sulphites"
+   ],
+   "dietary": [],
+   "labels": [
+    "Posts anywhere"
+   ],
+   "featured": true,
+   "gift": true,
+   "photo": {
+    "src": "assets/images/photos/larder-hamper",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A wooden crate packed with jars and a gift tag",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1497700003451-e1df943a194b"
+   }
+  },
+  {
+   "id": "christmas-hamper",
+   "categoryId": "hampers",
+   "name": "The Christmas hamper",
+   "description": "Stilton, cheddar, smoked salmon, mince pies, Christmas cake, chutney, crackers and English sparkling wine, packed with ice packs.",
+   "price": 125.0,
+   "available": true,
+   "unit": {
+    "qty": 1,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Packed at the market",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "chilled",
+   "keeps": "Chilled items are best within 10 days",
+   "allergens": [
+    "milk",
+    "gluten",
+    "fish",
+    "eggs",
+    "nuts",
+    "sulphites",
+    "mustard"
+   ],
+   "dietary": [],
+   "labels": [
+    "Christmas",
+    "18+"
+   ],
+   "age18": true,
+   "gift": true,
+   "photo": {
+    "src": "assets/images/photos/christmas-hamper",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A wicker hamper with bottles, jars and wrapped food",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1508899203029-1c9eb493c9bd"
+   }
+  },
+  {
+   "id": "gift-box",
+   "categoryId": "hampers",
+   "name": "The little gift box",
+   "description": "Wildflower honey, damson jam, sea salt flakes and charcoal crackers in a kraft box tied with ribbon.",
+   "price": 24.0,
+   "available": true,
+   "unit": {
+    "qty": 1,
+    "per": "each"
+   },
+   "modifierGroups": [],
+   "maker": "Packed at the market",
+   "origin": "Norwich",
+   "miles": 0,
+   "storage": "ambient",
+   "keeps": "Keeps 3 months",
+   "allergens": [
+    "gluten",
+    "milk"
+   ],
+   "dietary": [
+    "vegetarian"
+   ],
+   "labels": [
+    "Under £25"
+   ],
+   "gift": true,
+   "photo": {
+    "src": "assets/images/photos/gift-box",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A brown gift box tied with green ribbon and red berries",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1639562954924-975ca13f454a"
+   }
+  }
+ ]
+}

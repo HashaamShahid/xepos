@@ -214,13 +214,21 @@ export function normaliseDistrict(value) {
  *  fee, minimum and delivery time. When two kitchens cover a district, an open one beats a
  *  closed one and then the faster one wins.
  *  { partial: true } also accepts a district on its own ("B12"), for area checkers. */
+/** A zone lists postcode districts (postcodes: ['NR1']) and/or whole postcode areas (areas: ['NR'], or ['*'] for
+ *  everywhere, as a national courier would), less any excludeAreas (['BT', 'HS']) or excludeDistricts. */
+function zoneCovers(zone, outward) {
+  const area = outward.match(/^[A-Z]+/)[0];
+  if ((zone.excludeAreas || []).includes(area) || (zone.excludeDistricts || []).includes(outward)) return false;
+  return (zone.postcodes || []).includes(outward) || (zone.areas || []).some((a) => a === '*' || a === area);
+}
+
 export async function checkDeliveryPostcode(value, { partial = false } = {}) {
   const pc = partial ? normaliseDistrict(value) : normalisePostcode(value);
   if (!pc) return { ok: false, reason: 'invalid' };
   const locations = await getLocations();
   const matches = [];
   for (const l of locations.filter((x) => x.delivery)) {
-    for (const zone of l.deliveryZones || []) if (zone.postcodes.includes(pc.outward)) matches.push({ location: l, zone });
+    for (const zone of l.deliveryZones || []) if (zoneCovers(zone, pc.outward)) matches.push({ location: l, zone });
     if (l.deliveryPostcodes?.includes(pc.outward)) matches.push({ location: l, zone: null });
   }
   // A kitchen that is open now beats a closed one; then the faster zone wins.

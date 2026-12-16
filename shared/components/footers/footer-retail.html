@@ -1,0 +1,68 @@
+<footer class="ftr ftr--retail">
+  <div class="wrap ftr__news">
+    <div>
+      <p class="ftr__ask">What's good this week</p>
+      <p class="ftr__asksub">One email on Thursdays: what's just come in, what's running out, and the counter's pick.</p>
+    </div>
+    <div>
+      <form class="ftr__form" data-newsletter novalidate>
+        <div class="field">
+          <label class="sr-only" for="news-email">Email address</label>
+          <input class="input" id="news-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" data-rules="required email" data-label="your email address">
+        </div>
+        <button class="btn btn--primary" type="submit">Sign me up</button>
+      </form>
+      <p class="ftr__ok" data-success hidden tabindex="-1">Thanks. On the live site the first email would arrive on Thursday. Demo: nothing was sent.</p>
+    </div>
+  </div>
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.facebook}}">Facebook</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Shop aisles">
+      <h2>Shop</h2>
+      <ul>
+        <li><a href="shop.html?aisle=cheese">Cheese counter</a></li>
+        <li><a href="shop.html?aisle=butcher">Butcher</a></li>
+        <li><a href="shop.html?aisle=bakery">Bakery</a></li>
+        <li><a href="hampers.html">Hampers &amp; gifts</a></li>
+        <li><a href="christmas.html">Christmas</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Help">
+      <h2>Help</h2>
+      <ul>
+        <li><a href="delivery.html">Delivery &amp; collection</a></li>
+        <li><a href="enquiry.html">Corporate gifting</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="allergens.html">Allergens</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col">
+      <h2>The market</h2>
+      <address class="ftr__addr">{{flagship.address.0}}, {{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+      <dl class="ftr__hours" data-footer-hours><div><dt>Mon–Sat</dt><dd>8am–6pm</dd></div><div><dt>Sun</dt><dd>10am–4pm</dd></div></dl>
+      <p><a href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). Products, prices, makers, origins, allergen details, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="allergens.html">Allergens</a></li>
+    </ul>
+  </div>
+</footer>
+<dialog class="drawer" id="basket" aria-labelledby="drawer-h" data-drawer>
+  <div class="drawer__head">
+    <h2 class="drawer__title" id="drawer-h">Your basket</h2>
+    <button class="drawer__close" type="button" data-drawer-close aria-label="Close basket">×</button>
+  </div>
+  <div class="drawer__body" data-drawer-body></div>
+</dialog>

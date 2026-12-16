@@ -1,0 +1,31 @@
+<header class="hdr hdr--retail" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="44" height="44">
+      <span class="brand__text"><span class="brand__name">{{config.business.name}}</span><span class="brand__sub">{{config.business.strapline}}</span></span>
+    </a>
+    <form class="hdr__search" action="shop.html" role="search" data-search-form>
+      <label class="sr-only" for="hdr-q">Search the shop</label>
+      <input class="hdr__q" id="hdr-q" name="q" type="search" placeholder="Search cheese, hampers, sourdough…" autocomplete="off" enterkeyhint="search">
+      <button class="hdr__go" type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg>
+      </button>
+    </form>
+    <div class="hdr__actions">
+      <a class="hdr__promise" href="delivery.html" data-promise="header" aria-label="Delivery times">
+        <span class="hdr__promise-k">Delivery</span><span class="hdr__promise-v">Check times</span>
+      </a>
+      <a class="hdr__basket" href="#basket" data-basket-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="hdr__basket-t"><span class="sr-only">Basket, </span><span data-basket-total>£0.00</span></span>
+        <b class="hdr__count" data-basket-count hidden>0</b>
+      </a>
+    </div>
+  </div>
+  <nav class="hdr__aisles" id="site-nav" aria-label="Shop" data-nav>
+    <div class="wrap hdr__aisles-in">
+      <ul class="hdr__aisle-list">{{{navLeft}}}</ul>
+      <ul class="hdr__aisle-more">{{{navRight}}}</ul>
+    </div>
+  </nav>
+</header>

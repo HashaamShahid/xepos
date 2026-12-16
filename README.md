@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus ten master templates, ready for review:
+**Status:** Phase 1 foundation plus eleven master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -13,6 +13,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS094 Urban Kitchen**: delivery-only dark kitchen, postcode first, delivery zones with their own fee, minimum and time, and a weekly limited drop
 - **FOS097 The Occasion**: wedding and event caterer, a quote builder that sets your menu on a printed-style menu card with a live per-head estimate, a date check against three event teams, and an online shop for platters with two days' notice
 - **FOS093 The Rolling Kitchen**: taco truck, a weekly route of five stops with "where's the truck today?" on every page, order ahead for any stop on the route, events with tickets, and truck hire with a live price
+- **FOS100 The Food Market**: specialist food hall with an online shop: aisles with search and filters, weights with UK unit prices, a basket drawer, click & collect, a Norwich van and a UK chilled courier with an order-by countdown, a Christmas feast planner and corporate gifting quotes
 - **FOS035 Chicken Express**: fried chicken chain with 12 branches, a branch picker on every page, local menus and prices per branch, a deal clock with a different deal each day, a family bucket finder and a branch finder with a drawn map
 
 ## Run it
@@ -72,6 +73,11 @@ templates/
     config.json        multi-location chain, collection and delivery, chain header/footer, no reservations
     data/              menu.json (68 items, price bands, branch-only items), locations.json (12 branches with local menus,
                        late-night hours past midnight), content.json (deal week, branch-only deals, points, postcode geo)
+  FOS100-the-food-market/
+    config.json        food retail: collection and delivery (van and courier zones), retail header/footer, quotes, no reservations
+    data/              menu.json (50 products in 8 aisles, sizes with weights, makers, food miles, storage, 18+ and Christmas flags),
+                       media.json (21 photos), locations.json (one shop, a Norwich van zone and a UK courier zone with exclusions),
+                       content.json (delivery rules, Christmas dates, feast planner, makers, gifting tiers, FAQs)
 documentation/         template-guide.md, integration-guide.md
 dist/                  build output (git-ignored, what Vercel serves)
 ```
@@ -187,6 +193,19 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Menus: 52 dishes in six sections, filtered by season and by vegetarian, vegan and gluten-free, each with sample allergens.
 - Shop: grazing boards, platters, canapé boxes and afternoon teas on the shared ordering module, for collection from the kitchen or delivery around Bath. Orders need two days' notice (three after noon), there's no ASAP option, and the kitchen is closed over Christmas. Discount code CELEBRATE10. The order tracker waits at "On the prep sheet" until the day (demo: "Skip to the day").
 - Contact: topics for an event, a tasting evening (choose an evening and places), a shop order or anything else; upcoming tasting evenings with places left.
+
+## The Food Market (FOS100)
+
+15 pages: home, shop, product (`product.html?id=<id>`), Christmas and feast planner, hampers, gifting quote, our makers (about and gallery), delivery, contact, checkout, order confirmation and tracking, allergens, privacy, terms and 404. Food retail layout family: `header-retail` (brand, a big search box, a delivery chip and the basket total, with a second row of aisles that scrolls sideways on phones) and `footer-retail` (a newsletter, aisles, help, the shop's address and hours, and the basket drawer). The business is a fictional food hall in an old corn hall in Norwich, selling from sixty Norfolk makers.
+
+- Three ways to get it, all live: click & collect (ready an hour after ordering), the Norwich van (NR postcodes, a 10am–1pm or 2–6pm window, order two hours before) and a UK chilled courier (packed Monday to Friday by 2pm, delivered the next day, Tuesday to Saturday, never over Christmas, not to Northern Ireland, the Highlands and islands, Scilly or the Channel Islands). A postcode decides which one, and the whole site then shows your times.
+- The order-by ticket: a mustard ticket in the hero, on product pages, in the shop sidebar and in the basket that counts down to the next cut-off ("Order within 3h 12m for UK delivery Thursday 17 Dec").
+- Shop: eight aisles, search across names, makers, places and aisles, filters (within 30 miles, vegetarian, vegan, keeps well, Christmas) and sorting (price, food miles, A to Z). The URL keeps the aisle, search, sort and filters. Cards have a size choice, a price ticket with the UK unit price (£/kg, £/litre or each) and Add, which turns into a stepper.
+- Product pages: sizes and options, quantity, maker and food miles, storage and how long it keeps, the 14 allergens in bold, "goes well with" and more from the same counter.
+- Basket drawer: lines with steppers, progress to free delivery over £75, the delivery charge for your zone and its minimum order.
+- Christmas: pre-order products (the turkey) sell from 15 October to 20 December and are collected or delivered 21–24 December. The feast planner takes a number of guests (and "leftovers") and sizes a whole Christmas dinner, from turkey to fizz; outside the season it plans a Sunday roast. Every Christmas date is listed.
+- Checkout: the template's `slotOptions` gives courier days, van windows or Christmas collection slots; alcohol adds an "I'm 18 or over" box. Discount code MARKET10. The tracker holds an order for another day until that day.
+- Gifting quote: pick a hamper, a number (10 or more) and where they go; the estimate applies 5%, 10% or 15% off by volume and shows how many more you need for the next step.
 
 ## The Rolling Kitchen (FOS093)
 

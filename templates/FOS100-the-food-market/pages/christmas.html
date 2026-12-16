@@ -1,0 +1,60 @@
+<!--page {"id":"christmas","title":"Christmas food and feast planner","description":"Christmas at The Food Market: free-range bronze turkeys, Stilton, smoked salmon and mince pies, a feast planner that sizes dinner for your guests, and every order and delivery date.","active":"christmas"} -->
+<section class="xhero" aria-labelledby="x-h">
+  <div class="xhero__img">[[img christmas-table eager sizes="100vw"]]</div>
+  <div class="wrap xhero__in"><div class="xhero__card">
+    <p class="eyebrow">Christmas {{year}}</p>
+    <h1 id="x-h">Christmas, from the counters</h1>
+    <p class="lede">Turkeys from a farm sixteen miles away, Stilton cut to order and mince pies from the bakery downstairs. Tell us how many are coming and we'll size the lot.</p>
+    <p><a class="btn btn--primary" href="#planner">Plan dinner</a></p>
+  </div></div>
+</section>
+
+<section class="section section--tight" aria-labelledby="dates-h">
+  <div class="wrap xdates-wrap">
+    <div>
+      <h2 id="dates-h" class="h3">The dates that matter</h2>
+      <p class="muted">Pre-orders are collected or delivered 21–24 December. After that, we're closed for two days to eat it ourselves.</p>
+    </div>
+    <ol class="xdates" role="list" data-xmas-dates></ol>
+  </div>
+</section>
+
+<section class="section planner-sec" id="planner" aria-labelledby="plan-h">
+  <div class="wrap">
+    <div class="planner" data-planner>
+      <div class="planner__head">
+        <p class="eyebrow">Feast planner</p>
+        <h2 id="plan-h" data-plan-name>Christmas dinner</h2>
+        <p data-plan-intro></p>
+        <p class="planner__off" data-off-season hidden>Christmas pre-orders open on 15 October. Until then, here's a Sunday roast.</p>
+      </div>
+      <div class="planner__controls">
+        <div class="guests">
+          <span class="guests__label" id="guests-l">Guests</span>
+          <div class="guests__ctl" role="group" aria-labelledby="guests-l">
+            <button type="button" data-plan-minus aria-label="One fewer guest">−</button>
+            <output data-plan-guests aria-live="polite">8</output>
+            <button type="button" data-plan-plus aria-label="One more guest">+</button>
+          </div>
+        </div>
+        <div class="planner__toggles" data-plan-toggles></div>
+      </div>
+      <ul class="plist" role="list" data-plan-list></ul>
+      <div class="planner__foot">
+        <p class="planner__total"><span>Total</span> <strong data-plan-total>£0.00</strong> <small data-plan-head></small></p>
+        <button class="btn btn--primary" type="button" data-plan-add>Add to basket</button>
+      </div>
+      <p class="small muted">Untick anything you already have. Quantities are our counters' rule of thumb; you can change them in the basket.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="xg-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="xg-h">On the Christmas counter</h2>
+      <a class="link" href="hampers.html">Christmas hampers <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="prods" data-xmas-grid></div>
+  </div>
+</section>

@@ -1,0 +1,69 @@
+<!--page {"id":"enquiry","title":"Corporate gifting quote","description":"Request a quote for corporate hampers from The Food Market: choose a hamper and a number, see the volume discount as you go, and we'll reply within a working day.","active":"hampers"} -->
+<section class="phead phead--slim">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="hampers.html">Hampers</a><span aria-hidden="true">/</span><span>Request a quote</span></nav>
+    <h1>Request a gifting quote</h1>
+    <p class="lede">Ten hampers or more. Pick one, tell us how many, and watch the estimate. We'll reply within a working day with a firm price and a packing date.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap quote">
+    <div class="quote__form">
+      <form class="form-grid" data-quote novalidate aria-label="Gifting quote">
+        <div class="error-summary" data-error-summary tabindex="-1" hidden></div>
+
+        <fieldset class="qblock">
+          <legend class="qblock__t">Which hamper?</legend>
+          <div class="hopts" data-q-hampers></div>
+          <div class="field" data-q-budget hidden>
+            <label for="q-budget">Budget per hamper</label>
+            <select class="select" id="q-budget" name="budget"><option value="30">About £30</option><option value="50" selected>About £50</option><option value="75">About £75</option><option value="100">About £100</option><option value="150">£150 or more</option></select>
+          </div>
+        </fieldset>
+
+        <fieldset class="qblock">
+          <legend class="qblock__t">How many, and where to?</legend>
+          <div class="form-grid form-grid--2">
+            <div class="field"><label for="q-qty">Number of hampers <em aria-hidden="true">*</em></label><input class="input" id="q-qty" name="qty" type="number" inputmode="numeric" min="10" max="2000" value="25" data-rules="required range" data-label="the number of hampers"></div>
+            <div class="field"><label for="q-date">Needed by <em aria-hidden="true">*</em></label><input class="input" id="q-date" name="date" type="date" data-rules="required lead" data-label="the date you need them"><small class="field__hint" data-q-lead></small></div>
+          </div>
+          <div class="radios">
+            <label class="check"><input type="radio" name="where" value="one" checked><span>All to one UK address <small class="muted">(free)</small></span></label>
+            <label class="check"><input type="radio" name="where" value="homes"><span>Each to a different home address <small class="muted">(£6.50 each, send us a spreadsheet later)</small></span></label>
+          </div>
+          <label class="check"><input type="checkbox" name="logo"><span>Put our logo on every gift tag <small class="muted">(50p each)</small></span></label>
+        </fieldset>
+
+        <fieldset class="qblock">
+          <legend class="qblock__t">About you</legend>
+          <div class="form-grid form-grid--2">
+            <div class="field"><label for="q-company">Company <em aria-hidden="true">*</em></label><input class="input" id="q-company" name="company" autocomplete="organization" data-rules="required" data-label="your company name"></div>
+            <div class="field"><label for="q-name">Your name <em aria-hidden="true">*</em></label><input class="input" id="q-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+            <div class="field"><label for="q-email">Work email <em aria-hidden="true">*</em></label><input class="input" id="q-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+            <div class="field"><label for="q-phone">Phone <small class="muted">(optional)</small></label><input class="input" id="q-phone" name="phone" type="tel" autocomplete="tel" data-rules="phone"></div>
+            <div class="field span-2"><label for="q-msg">Anything else? <small class="muted">(optional)</small></label><textarea class="textarea" id="q-msg" name="message" rows="4" maxlength="800" placeholder="Card wording, dietary needs, alcohol-free versions, ribbon colours…"></textarea><small class="field__hint" data-count-for="message"></small></div>
+          </div>
+        </fieldset>
+        <div><button class="btn btn--primary" type="submit">Send my quote request</button></div>
+        <p class="small muted">We use these details only to reply to this request. Demo website: nothing is sent.</p>
+      </form>
+      <div class="success" data-success hidden tabindex="-1">
+        <p class="eyebrow">Request received</p>
+        <h2 class="h3">Thank you. Your reference is <span data-q-ref></span>.</h2>
+        <p>On the live site our gifting team would email <strong data-q-email></strong> within a working day with a firm price and a packing date. Demo: nothing was sent.</p>
+        <p><a class="btn btn--dark" href="hampers.html">Back to hampers</a></p>
+      </div>
+    </div>
+
+    <aside class="quote__est" aria-labelledby="est-h">
+      <div class="estcard">
+        <h2 class="estcard__t" id="est-h">Your estimate</h2>
+        <dl class="basket__totals" data-est aria-live="polite"></dl>
+        <p class="estcard__next" data-q-next></p>
+        <ul class="tiers tiers--mini" role="list" data-tiers></ul>
+        <p class="small muted">Sample prices for a demo website. Prices include VAT where it applies.</p>
+      </div>
+    </aside>
+  </div>
+</section>

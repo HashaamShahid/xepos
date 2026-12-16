@@ -1,0 +1,56 @@
+<!--page {"id":"shop","title":"Shop the market","description":"Shop The Food Market online: Norfolk cheese, charcuterie, free-range meat, sourdough, fruit and veg, larder, drinks and hampers. Search, filter and sort, with UK unit prices.","active":"shop"} -->
+<section class="shophead">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Shop</span></nav>
+    <h1 class="shophead__title" data-shop-title>The whole market</h1>
+    <p class="muted" data-shop-lede>Sixty Norfolk makers, eight counters, one basket.</p>
+  </div>
+</section>
+
+<div class="wrap shop">
+  <aside class="shop__side" aria-label="Aisles and filters">
+    <nav aria-label="Aisles"><ul class="aisles" role="list" data-aisles></ul></nav>
+    <details class="filters">
+      <summary>Filter</summary>
+      <fieldset data-filters>
+        <legend class="sr-only">Filter products</legend>
+        <label class="check"><input type="checkbox" value="local" data-filter><span>Made within 30 miles</span></label>
+        <label class="check"><input type="checkbox" value="vegetarian" data-filter><span>Vegetarian</span></label>
+        <label class="check"><input type="checkbox" value="vegan" data-filter><span>Vegan</span></label>
+        <label class="check"><input type="checkbox" value="posts" data-filter><span>Keeps well, posts anywhere</span></label>
+        <label class="check"><input type="checkbox" value="christmas" data-filter><span>Christmas</span></label>
+      </fieldset>
+    </details>
+    <div class="side-ticket">
+      <p class="side-ticket__h">Your delivery</p>
+      <div class="ticket" data-ticket></div>
+      <a class="link small" href="delivery.html">How delivery works</a>
+    </div>
+  </aside>
+
+  <div class="shop__main">
+    <div class="tools-r">
+      <form class="tools-r__search" role="search">
+        <label class="sr-only" for="search">Search this shop</label>
+        <input class="input" id="search" name="q" type="search" placeholder="Search: stilton, sourdough, Norfolk…" autocomplete="off">
+      </form>
+      <p class="tools-r__count" data-count role="status"></p>
+      <label class="tools-r__sort"><span>Sort</span>
+        <select class="select" data-sort>
+          <option value="featured">Counter picks first</option>
+          <option value="price-asc">Price, low to high</option>
+          <option value="price-desc">Price, high to low</option>
+          <option value="miles">Fewest food miles</option>
+          <option value="az">A to Z</option>
+        </select>
+      </label>
+    </div>
+    <div data-grid></div>
+    <div class="empty-r" data-empty hidden>
+      <p class="empty-r__t">Nothing on the counter matches that.</p>
+      <p class="muted">Try a different word, or clear the filters. If you're after something we don't stock, ask the counter: we can often get it in by Friday.</p>
+      <p><button class="btn btn--dark" type="button" data-clear>Clear search and filters</button></p>
+    </div>
+    <p class="small muted shop__note">Sample products and prices for a demo website. Photos show the kind of food, not this shop's own stock. Weights are cut within 10% and charged for what you get.</p>
+  </div>
+</div>

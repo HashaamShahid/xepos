@@ -1,0 +1,127 @@
+{
+ "sample": true,
+ "note": "Sample content for a fictional food hall. Makers, reviews, dates, prices and delivery rules are examples.",
+ "announcements": [
+  { "id": "xmas-collect", "when": "Order by Sun 20 Dec", "bar": "Christmas orders: collect your turkey, cheese and pies 21–24 December", "href": "christmas.html", "showUntil": "2026-12-20" },
+  { "id": "xmas-courier", "when": "Christmas", "bar": "Last UK delivery before Christmas is Wed 23 Dec. Order by 2pm Tue 22 Dec", "href": "delivery.html#christmas", "showUntil": "2026-12-22" },
+  { "id": "free", "bar": "Free UK delivery on orders over £75, packed chilled in wool", "href": "delivery.html" },
+  { "id": "van", "bar": "Norwich van: order by noon and it arrives between 2 and 6pm", "href": "delivery.html#van" },
+  { "id": "gifting", "bar": "Hampers for your team? 10 or more gets a quote and a discount", "href": "enquiry.html" }
+ ],
+ "delivery": {
+  "methods": [
+   { "id": "collect", "name": "Collect from the market", "price": "Free", "when": "Ready in an hour", "body": "Order online and pick it up from the collection shelf by the Exchange Street door, any time we're open.", "icon": "bag" },
+   { "id": "van", "name": "Norwich van", "price": "£3.95", "when": "Today if you order by noon", "body": "Our own van covers Norwich and the villages around it (NR1–NR8, NR13–15, NR18), in a 10am–1pm or 2–6pm window. Minimum order £20.", "icon": "van" },
+   { "id": "courier", "name": "UK chilled courier", "price": "£7.95", "when": "Next day if you order by 2pm", "body": "Packed in wool liners and ice packs and delivered Tuesday to Saturday anywhere in mainland UK. Minimum order £35.", "icon": "pin" }
+  ],
+  "freeOver": 75,
+  "van": { "cutoff": "12:00", "days": [1, 2, 3, 4, 5, 6], "windows": [["10:00", "13:00"], ["14:00", "18:00"]], "daysAhead": 4 },
+  "courier": { "cutoff": "14:00", "dispatchDays": [1, 2, 3, 4, 5], "deliveryDays": [2, 3, 4, 5, 6], "daysAhead": 6,
+   "blackout": ["12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01", "01-02", "01-03", "01-04"] },
+  "excluded": "We can't send chilled food overnight to Northern Ireland, the Scottish Highlands and islands, the Isles of Scilly, the Channel Islands or the Isle of Man. Ring us and we'll work something out with the larder hampers, which post anywhere."
+ },
+ "christmas": {
+  "ordersOpen": "10-15",
+  "orderBy": "12-20",
+  "collectFrom": "12-21",
+  "collectTo": "12-24",
+  "courierLast": "12-23",
+  "times": ["09:00", "11:00", "13:00", "15:00"],
+  "eveTimes": ["09:00", "11:00"],
+  "dates": [
+   { "label": "Last orders for Christmas collection", "date": "Sun 20 Dec", "note": "Turkeys, gammon, beef and Christmas cheese" },
+   { "label": "Christmas collection", "date": "Mon 21 – Thu 24 Dec", "note": "Pick a two-hour slot at checkout. Christmas Eve closes at 1pm" },
+   { "label": "Last UK courier delivery", "date": "Wed 23 Dec", "note": "Order by 2pm Tuesday 22 December" },
+   { "label": "Last Norwich van", "date": "Thu 24 Dec", "note": "Morning window only" },
+   { "label": "Closed", "date": "25 & 26 Dec", "note": "Back on Sunday 27 December, 10am–4pm" },
+   { "label": "UK courier starts again", "date": "Tue 5 Jan", "note": "Orders placed over the holidays go out first" }
+  ]
+ },
+ "planner": [
+  {
+   "id": "christmas", "name": "Christmas dinner", "from": "11-01", "to": "12-24",
+   "intro": "Tell us how many you're feeding and we'll put the whole of Christmas dinner in your basket, sized the way our butchers and bakers would.",
+   "photo": "christmas-table",
+   "guests": { "min": 2, "max": 16, "default": 8 },
+   "toggles": [{ "id": "leftovers", "label": "We want Boxing Day leftovers", "default": true }],
+   "items": [
+    { "id": "bronze-turkey", "size": [[6, "4-5kg"], [8, "5-6kg"], [11, "6-7kg"], [16, "7-8kg"]], "bumpWith": "leftovers", "why": "About 600g a head, bigger for leftovers" },
+    { "id": "chipolatas", "perHead": 3, "pack": 24, "why": "Three each, and a few for the cook" },
+    { "id": "sprouts", "per": 4, "why": "One stalk feeds four" },
+    { "id": "potatoes", "per": 6, "why": "A 2.5kg bag roasts for six" },
+    { "id": "parsnips", "per": 5, "why": "1kg for every five" },
+    { "id": "cheeseboard-box", "per": 8, "why": "One board feeds eight after pudding" },
+    { "id": "mince-pies", "per": 4, "why": "A box of six for every four people" },
+    { "id": "sparkling", "per": 5, "why": "Five glasses a bottle, one each" }
+   ]
+  },
+  {
+   "id": "roast", "name": "Sunday roast", "from": "01-01", "to": "12-31",
+   "intro": "Tell us how many are coming and we'll put a proper Sunday lunch in your basket, sized the way our butchers would.",
+   "photo": "christmas-table",
+   "guests": { "min": 2, "max": 12, "default": 6 },
+   "toggles": [{ "id": "leftovers", "label": "Leave enough for Monday sandwiches", "default": false }],
+   "items": [
+    { "id": "rib-of-beef", "size": [[6, "2-rib"], [12, "3-rib"]], "bumpWith": "leftovers", "why": "About 350g a head on the bone" },
+    { "id": "potatoes", "per": 6, "why": "A 2.5kg bag roasts for six" },
+    { "id": "parsnips", "per": 5, "why": "1kg for every five" },
+    { "id": "wholegrain-mustard", "fixed": 1, "why": "For the beef" },
+    { "id": "bramleys", "per": 6, "why": "1kg makes a crumble for six" },
+    { "id": "cider", "per": 3, "why": "A bottle for every three" }
+   ]
+  }
+ ],
+ "makers": [
+  { "id": "hethel", "name": "Hethel Dairy", "who": "Ruth and Sam Allard", "craft": "Cheesemakers", "miles": 9, "photo": "maker-cheese",
+    "story": "Ruth's family has milked the same herd of Montbéliardes for three generations. She started making cheese in 2009 with one vat in the calf shed; now she makes our cheddar, Walsingham White and the eighteen-month Wensum Reserve.",
+    "products": ["farmhouse-cheddar", "walsingham-white", "wensum-reserve"] },
+  { "id": "fenn", "name": "Fenn Farm", "who": "Tom Fenn", "craft": "Growers and beef farmers", "miles": 22, "photo": "maker-farmer",
+    "story": "Two hundred acres of sandy loam near Diss: roots, sprouts and brassicas, a herd of Red Polls on the water meadows, and a press in the barn for rapeseed oil.",
+    "products": ["rib-of-beef", "sprouts", "potatoes", "parsnips", "rapeseed-oil"] },
+  { "id": "breckland-bees", "name": "Breckland Bees", "who": "Priya Shah", "craft": "Beekeeper", "miles": 28, "photo": "maker-bees",
+    "story": "Priya keeps eighty hives on heath and hedgerow around Swaffham. Each batch of honey is jarred separately, so heather honey from August tastes nothing like May's blossom.",
+    "products": ["honey"] },
+  { "id": "bakery", "name": "Our bakery", "who": "Joe and the night shift", "craft": "Bakers", "miles": 0, "photo": "maker-baker",
+    "story": "The ovens are in the vaults under the market hall. Joe's team starts at 10pm; by the time we open the sourdough has cooled and the croissants are on the counter.",
+    "products": ["sourdough", "spelt-loaf", "croissants", "mince-pies", "pork-pie"] }
+ ],
+ "moreMakers": [
+  { "name": "Breck Farm", "craft": "Turkeys, gammon and eggs", "place": "Attleborough", "miles": 16 },
+  { "name": "Banham Cider House", "craft": "Cider and apple juice", "place": "Banham", "miles": 19 },
+  { "name": "Cromer Curing Co.", "craft": "Air-dried ham and salami", "place": "Cromer", "miles": 23 },
+  { "name": "Blakeney Smokehouse", "craft": "Oak-smoked salmon", "place": "Blakeney", "miles": 27 },
+  { "name": "A Thetford Forest forager", "craft": "Wild mushrooms", "place": "Thetford", "miles": 28 },
+  { "name": "Wangford Goats", "craft": "Fresh goat's cheese", "place": "Wangford, Suffolk", "miles": 31 },
+  { "name": "Exchange Street Roasters", "craft": "Coffee", "place": "Across the yard", "miles": 0 },
+  { "name": "A brewery by the Broads", "craft": "Best bitter", "place": "Woodbastwick", "miles": 8 }
+ ],
+ "story": [
+  { "year": "1998", "text": "Margaret Hale takes a lease on three empty stalls in the old corn hall and sells Norfolk cheese, eggs and honey." },
+  { "year": "2006", "text": "The bakery opens in the vaults underneath. The first sourdough starter is still going." },
+  { "year": "2014", "text": "The butcher's counter arrives, buying whole animals from farms within thirty miles." },
+  { "year": "2020", "text": "The Norwich van starts delivering, then the chilled courier takes the market to the rest of the country." },
+  { "year": "Today", "text": "Sixty makers, eight counters and the same rule: if it can be grown or made in Norfolk, we buy it from Norfolk." }
+ ],
+ "reviews": [
+  { "name": "Helen M.", "where": "Wymondham", "rating": 5, "text": "The cheddar arrived wrapped in proper waxed paper with a note on how long to leave it out. Felt like being at the counter." },
+  { "name": "Daniel O.", "where": "London SW4", "rating": 5, "text": "Sent a hamper to my dad in Leeds. Next day, cold as anything, and he rang me before he'd even opened the salami." },
+  { "name": "Jess T.", "where": "Norwich NR3", "rating": 5, "text": "Ordered at 11, the van turned up at half three with sourdough still slightly warm. Dangerous." },
+  { "name": "Ravi P.", "where": "Cambridge", "rating": 4, "text": "Turkey was superb and the cooking notes were spot on. Would have liked a slot after 3pm on Christmas Eve." }
+ ],
+ "gifting": {
+  "tiers": [
+   { "range": "10–24 hampers", "off": 5 },
+   { "range": "25–99 hampers", "off": 10 },
+   { "range": "100 or more", "off": 15 }
+  ],
+  "extras": ["A handwritten card in every box, in your words", "Ribbon in your colours, or your logo on the tag", "Delivered to one office or to every home address", "Swap in alcohol-free or vegan versions per person"],
+  "leadDays": 10
+ },
+ "faqs": [
+  { "q": "How do you keep chilled food cold in the post?", "a": "Chilled things go in a box lined with sheep's wool and two ice packs. It holds under 5°C for 48 hours, long after the courier needs it to. The wool can go on the compost or in the garden." },
+  { "q": "What if something isn't in stock when you pack?", "a": "We'll ring or text before we pick a swap. If you'd rather not have swaps, say so in the delivery notes and we'll refund anything missing." },
+  { "q": "Can you cut cheese or meat to a weight I choose?", "a": "Online we cut to the sizes listed, within 10% either way, and charge for what you get. For a different weight, ring the counter or add a note at checkout." },
+  { "q": "Do you deliver on Sundays and Mondays?", "a": "The courier delivers Tuesday to Saturday so nothing chilled sits in a depot. The Norwich van runs Monday to Saturday." },
+  { "q": "I have an allergy. What should I do?", "a": "Each product lists the 14 major allergens, but our counters handle milk, gluten, nuts, fish and more every day. Ring us before ordering and we'll tell you exactly how it's prepared." }
+ ]
+}

@@ -11,10 +11,14 @@ const RULES = {
   address1: (v, f) => f.dataset.mode !== 'delivery' || v.trim().length > 3 || 'Enter the first line of your address',
   city: (v, f) => f.dataset.mode !== 'delivery' || v.trim().length > 1 || 'Enter your town or city',
   postcode: (v, f) => f.dataset.mode !== 'delivery' || Boolean(Data.normalisePostcode(v)) || 'Enter a full UK postcode',
-  terms: (_, f) => f.terms.checked || 'Accept the terms to place your order'
+  terms: (_, f) => f.terms.checked || 'Accept the terms to place your order',
+  // Optional: shops selling alcohol add an "I'm 18 or over" box, shown only when the basket needs it.
+  age18: (_, f) => Boolean(f.age18.closest('[hidden]')) || f.age18.checked || 'Confirm you are 18 or over to buy alcohol'
 };
 
-export async function initCheckout(root, { config, menu }) {
+/** slotOptions (optional): a template's own time choices, ({ context, location, lines }) => [{ value, label }] or null for
+ *  the standard slots. The Food Market uses it for courier delivery days and Christmas collection dates. */
+export async function initCheckout(root, { config, menu, slotOptions = null }) {
   const form = $('form[data-checkout]', root);
   const locations = await Data.getLocations();
   const content = await Data.getContent();
@@ -86,10 +90,14 @@ export async function initCheckout(root, { config, menu }) {
     const slots = Data.getTimeSlots(loc, c.mode, { slotMinutes: config.ordering.slotMinutes, orderAhead: config.ordering.orderAhead, aheadDays: config.ordering.aheadDays, cutoff: config.ordering.cutoff, noticeDays: config.ordering.noticeDays });
     const sel = form.time;
     const eta = c.mode === 'delivery' && c.eta && c.locationId === loc.id ? `${c.eta[0]}–${c.eta[1]} min` : `about ${loc.prepMinutes[c.mode] || 30} min`;
-    sel.innerHTML = (status.open && !config.ordering.noticeDays ? `<option value="asap">As soon as possible (${eta})</option>` : '')
-      + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
+    const own = slotOptions?.({ context: ctx(), location: loc, lines: Basket.getLines() });
+    sel.innerHTML = own
+      ? own.map((o) => `<option value="${esc(o.value)}">${esc(o.label)}</option>`).join('')
+      : (status.open && !config.ordering.noticeDays ? `<option value="asap">As soon as possible (${eta})</option>` : '')
+        + slots.map((s) => `<option value="${s}">${slotLabel(s)}</option>`).join('');
     if (!sel.options.length) sel.innerHTML = '<option value="">No slots left today. Please try tomorrow.</option>';
     sel.value = [...sel.options].some((o) => o.value === c.time) ? c.time : sel.options[0].value;
+    if (sel.value && sel.value !== c.time) Basket.setContext({ time: sel.value }); // keep the order's time in step with what's shown
     $('[data-loc-status]', form).innerHTML = `<span class="status ${status.open ? 'is-open' : 'is-closed'}">${esc(loc.name)}: ${esc(status.label)}</span>`;
   };
   form.addEventListener('change', async (e) => {
@@ -144,7 +152,7 @@ export async function initCheckout(root, { config, menu }) {
         ${t.tip ? `<div><dt>Rider tip</dt><dd>${money(t.tip)}</dd></div>` : ''}
         <div class="basket__total"><dt>Total to pay</dt><dd>${money(t.total)}</dd></div>
       </dl>
-      ${t.belowMinimum ? `<p class="basket__note basket__note--warn">Delivery orders${c.zoneId ? ' to your area' : ''} start at ${money(t.minimum)}. <a href="order.html">Add more</a>${deliveryOnly ? '.' : ' or switch to collection.'}</p>` : ''}`;
+      ${t.belowMinimum ? `<p class="basket__note basket__note--warn">Delivery orders${c.zoneId ? ' to your area' : ''} start at ${money(t.minimum)}. <a href="${esc(config.ordering.shopHref || 'order.html')}">Add more</a>${deliveryOnly ? '.' : ' or switch to collection.'}</p>` : ''}`;
     $('[data-place-total]', root).textContent = money(t.total);
     return t;
   }
@@ -164,6 +172,7 @@ export async function initCheckout(root, { config, menu }) {
     const errors = [];
     for (const [name, rule] of Object.entries(RULES)) {
       const input = form[name];
+      if (!input) continue; // optional fields (age18) a template leaves out
       const res = rule(input.type === 'checkbox' ? '' : input.value, form);
       setError(input, res === true ? '' : res);
       if (res !== true) errors.push({ input, msg: res });

@@ -1,0 +1,124 @@
+<!--page {"id":"index","title":"Norfolk food hall, delivered chilled","description":"The Food Market in Norwich: a cheese counter, butcher, bakery and larder from sixty Norfolk makers. Click and collect in an hour, Norwich van delivery, or chilled UK delivery next day.","active":"home","jsonld":true} -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">The Old Corn Hall · Norwich</p>
+      <h1 id="hero-h" class="hero__title">Norfolk’s larder, <span>cut to order.</span></h1>
+      <p class="lede">Cheese from the counter, meat from the butcher and bread from the ovens downstairs. Sixty makers, most within thirty miles. Collect it in an hour or have it sent chilled anywhere in mainland UK.</p>
+      <div class="ticket ticket--hero" data-ticket aria-live="off"><span class="ticket__k">UK delivery</span><strong class="ticket__big">Next day</strong><span class="ticket__v">order by 2pm, Monday to Friday</span></div>
+      <p class="hero__ctas"><a class="btn btn--primary" href="shop.html">Shop the counters</a><a class="btn btn--ghost" href="christmas.html">Plan Christmas dinner</a></p>
+      <ul class="hero__facts" role="list">
+        <li><strong>60</strong> Norfolk makers</li>
+        <li><strong>Wool</strong>, not polystyrene</li>
+        <li><strong>Free</strong> UK delivery over £75</li>
+      </ul>
+    </div>
+    <div class="hero__media">
+      [[img hero-counter eager sizes="(max-width: 899px) 100vw, 55vw" class="hero__img"]]
+      <a class="shelf" href="product.html?id=farmhouse-cheddar">
+        <span class="shelf__name">Mature farmhouse cheddar</span>
+        <span class="shelf__maker">Hethel Dairy · 9 miles</span>
+        <span class="shelf__price">£6.20</span>
+        <span class="shelf__unit">200g · £31.00/kg</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section aisles-sec" aria-labelledby="aisles-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="aisles-h">Walk the counters</h2>
+      <p class="muted">Eight counters under one glass roof. Everything you see in the hall is on this website, cut and packed the morning it leaves.</p>
+    </div>
+    <ul class="tiles" role="list">
+      <li><a class="tile" href="shop.html?aisle=cheese">[[img aisle-cheese sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Cheese counter</span><span class="tile__n" data-aisle-count="cheese"></span></a></li>
+      <li><a class="tile" href="shop.html?aisle=deli">[[img aisle-deli sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Deli &amp; charcuterie</span><span class="tile__n" data-aisle-count="deli"></span></a></li>
+      <li><a class="tile" href="shop.html?aisle=butcher">[[img aisle-butcher sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Butcher</span><span class="tile__n" data-aisle-count="butcher"></span></a></li>
+      <li><a class="tile" href="shop.html?aisle=bakery">[[img aisle-bakery sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Bakery</span><span class="tile__n" data-aisle-count="bakery"></span></a></li>
+      <li><a class="tile" href="shop.html?aisle=veg">[[img aisle-veg sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Fruit &amp; veg</span><span class="tile__n" data-aisle-count="veg"></span></a></li>
+      <li><a class="tile" href="shop.html?aisle=larder">[[img aisle-larder sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Larder</span><span class="tile__n" data-aisle-count="larder"></span></a></li>
+      <li><a class="tile" href="shop.html?aisle=drinks">[[img aisle-drinks sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Drinks</span><span class="tile__n" data-aisle-count="drinks"></span></a></li>
+      <li><a class="tile" href="hampers.html">[[img aisle-hampers sizes="(max-width: 719px) 50vw, 25vw"]]<span class="tile__name">Hampers &amp; gifts</span><span class="tile__n" data-aisle-count="hampers"></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="season" aria-labelledby="season-h" data-season hidden>
+  <div class="season__img">[[img christmas-table sizes="(max-width: 899px) 100vw, 50vw"]]</div>
+  <div class="season__body">
+    <p class="eyebrow">Feast planner</p>
+    <h2 id="season-h" data-season-title>Christmas, sorted</h2>
+    <p class="season__lede" data-season-lede></p>
+    <ul class="season__dates" role="list" data-season-dates></ul>
+    <p><a class="btn btn--primary" href="christmas.html">Open the planner</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="feat-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="feat-h">On the counter this week</h2>
+      <a class="link" href="shop.html">Everything in the market <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="prods prods--four" data-featured></div>
+  </div>
+</section>
+
+<section class="section ways" aria-labelledby="ways-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="ways-h">Three ways to get it</h2>
+      <p class="muted">Times below are live. Put your postcode in and the whole site shows yours.</p>
+    </div>
+    <div class="methods" data-methods></div>
+    <form class="pcform" data-pc-form novalidate>
+      <label class="pcform__label" for="home-pc">Check your postcode</label>
+      <div class="coderow"><input class="input" id="home-pc" name="postcode" autocomplete="postal-code" placeholder="e.g. NR2 1AT or SW4 7AA"><button class="btn btn--dark" type="submit">Check</button></div>
+      <p class="pcres" data-pc-out role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="section makers-sec" aria-labelledby="makers-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="makers-h">Who made it</h2>
+      <a class="link" href="makers.html">All sixty makers <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="makers makers--row" data-makers></div>
+  </div>
+</section>
+
+<section class="section gifting" aria-labelledby="gift-h">
+  <div class="wrap gifting__grid">
+    <div class="gifting__img">[[img aisle-hampers sizes="(max-width: 899px) 100vw, 45vw"]]</div>
+    <div>
+      <p class="eyebrow">Hampers &amp; corporate gifts</p>
+      <h2 id="gift-h">A crate of Norfolk, posted anywhere</h2>
+      <p class="lede">Our larder hampers keep for months, so they travel well. For ten or more we write every card by hand, add your logo, and send to one office or every home address.</p>
+      <p class="gifting__ctas"><a class="btn btn--primary" href="hampers.html">Shop hampers</a><a class="btn btn--ghost" href="enquiry.html">Request a quote</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews-sec" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="rev-h">From the post bag</h2>
+      <p class="small muted">Sample reviews for a demo website.</p>
+    </div>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<section class="visit" aria-labelledby="visit-h">
+  <div class="visit__img">[[img elm-hill sizes="(max-width: 899px) 100vw, 50vw"]]</div>
+  <div class="visit__body">
+    <p class="eyebrow">Visit the market</p>
+    <h2 id="visit-h">Two minutes from the market place</h2>
+    <address>{{flagship.address.0}}, {{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+    <p>Open every day. The counters will cut you a taste of anything before you buy.</p>
+    <p><a class="btn btn--light" href="contact.html">Opening hours and directions</a></p>
+  </div>
+</section>

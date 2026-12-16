@@ -1,0 +1,101 @@
+<!--page {"id":"checkout","title":"Checkout","description":"Check your order from The Food Market and choose click and collect, the Norwich van or chilled UK delivery.","active":"shop","hideBar":true} -->
+<div class="wrap co-wrap">
+  <p><a class="link" href="shop.html">← Back to the shop</a></p>
+  <h1 class="co-title">Checkout</h1>
+
+  <div class="estcard" data-checkout-empty hidden>
+    <h2 class="h3">Your basket is empty</h2>
+    <p class="muted" style="margin:8px 0 18px">Start at the cheese counter, or plan a feast and we'll fill it for you.</p>
+    <a class="btn btn--primary" href="shop.html">Go to the shop</a>
+  </div>
+
+  <form class="checkout" data-checkout novalidate>
+    <div>
+      <div class="error-summary" data-error-summary tabindex="-1" role="alert" hidden></div>
+
+      <section class="cblock" data-access aria-labelledby="access-h">
+        <h2 class="cblock__title" id="access-h">Your details</h2>
+        <div data-access-tabs>
+          <div class="access-tabs">
+            <span class="badge badge--muted">Checking out as a guest</span>
+            <button type="button" class="link-btn" data-demo-login data-demo-toast="Demo details filled in">Fill in demo details</button>
+          </div>
+        </div>
+        <div class="signed-in" data-signed-in hidden>
+          <span>Using the demo details for <strong data-member-name>Sam</strong></span>
+          <button type="button" class="link-btn" data-demo-logout>Clear</button>
+        </div>
+        <div class="form-grid form-grid--2 checkout__fields">
+          <label class="field span-2"><span>Full name <em aria-hidden="true">*</em></span><input class="input" id="fullname" name="fullname" autocomplete="name" required><small class="field__hint">It goes on the label of every box.</small></label>
+          <label class="field"><span>Mobile number <em aria-hidden="true">*</em></span><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required><small class="field__hint">For a text with your delivery window.</small></label>
+          <label class="field"><span>Email <em aria-hidden="true">*</em></span><input class="input" id="email" name="email" type="email" autocomplete="email" required><small class="field__hint">For your receipt and tracking.</small></label>
+        </div>
+      </section>
+
+      <section class="cblock" aria-labelledby="type-h">
+        <h2 class="cblock__title" id="type-h">How you'll get it</h2>
+        <div class="seg" role="radiogroup" aria-label="Collection or delivery">
+          <label><input type="radio" name="mode" id="mode-delivery" value="delivery"><span>Delivery</span></label>
+          <label><input type="radio" name="mode" id="mode-collection" value="collection"><span>Click &amp; collect</span></label>
+        </div>
+        <div class="form-grid" style="margin-top:18px" data-collection-fields>
+          <label class="field"><span>Collect from</span><select class="select" id="location" name="location"></select></label>
+        </div>
+        <div class="form-grid form-grid--2" style="margin-top:18px" data-delivery-fields hidden>
+          <label class="field"><span>Postcode <em aria-hidden="true">*</em></span><input class="input" id="postcode" name="postcode" autocomplete="postal-code" style="text-transform:uppercase"><small class="field__hint">Norwich postcodes get our van; the rest of mainland UK gets a chilled courier.</small></label>
+          <label class="field"><span>Town or city <em aria-hidden="true">*</em></span><input class="input" id="city" name="city" autocomplete="address-level2"></label>
+          <label class="field span-2"><span>Address line 1 <em aria-hidden="true">*</em></span><input class="input" id="address1" name="address1" autocomplete="address-line1"></label>
+          <label class="field span-2"><span>Address line 2 <small class="muted">(optional)</small></span><input class="input" id="address2" name="address2" autocomplete="address-line2"></label>
+          <label class="field span-2"><span>Delivery notes or gift message <small class="muted">(optional)</small></span><textarea class="textarea" id="instructions" name="instructions" rows="2" maxlength="300" placeholder="E.g. leave in the porch, or 'Happy Christmas, love from all of us'"></textarea></label>
+        </div>
+        <div class="form-grid" style="margin-top:18px">
+          <label class="field"><span>When</span><select class="select" id="time" name="time"></select><small class="field__hint" data-time-hint></small></label>
+          <p data-loc-status></p>
+        </div>
+      </section>
+
+      <section class="cblock" aria-labelledby="promo-h">
+        <h2 class="cblock__title" id="promo-h">Discount code</h2>
+        <div class="field">
+          <label for="discount">Code</label>
+          <div class="coderow"><input class="input" id="discount" name="discount" autocomplete="off" placeholder="e.g. MARKET10"><button class="btn btn--dark" type="button" data-apply-code>Apply</button></div>
+          <p class="code-ok" data-code-ok role="status" hidden></p>
+        </div>
+      </section>
+
+      <section class="cblock" aria-labelledby="pay-h">
+        <h2 class="cblock__title" id="pay-h">Payment <small>Secure payment provider</small></h2>
+        <div class="paybox" role="radiogroup" aria-label="Payment method">
+          <label class="payopt"><input type="radio" name="payment" value="card" checked> Card</label>
+          <label class="payopt"><input type="radio" name="payment" value="apple-pay"> Apple Pay</label>
+          <label class="payopt"><input type="radio" name="payment" value="google-pay"> Google Pay</label>
+        </div>
+        <div class="payslot" data-payment-slot>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="10" width="16" height="11" rx="1"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <p>The FoodOS payment provider's secure card form loads here. Weighed items are charged for what we cut, within 10%. This demo website never asks for, sends or stores card details.</p>
+        </div>
+      </section>
+
+      <section class="cblock" aria-labelledby="consent-h">
+        <h2 class="cblock__title" id="consent-h">Nearly there</h2>
+        <div class="form-grid">
+          <div data-age18 hidden><label class="check field"><input type="checkbox" id="age18" name="age18"><span>I'm 18 or over. Your basket has alcohol in it, and whoever takes the delivery may be asked for ID. <em aria-hidden="true">*</em></span></label></div>
+          <label class="check field"><input type="checkbox" id="terms" name="terms" required><span>I accept the <a href="terms.html">terms and conditions</a> and have read the <a href="privacy.html">privacy policy</a>. <em aria-hidden="true">*</em></span></label>
+          <fieldset style="border:0;padding:0;margin:0" class="form-grid">
+            <legend class="label" style="margin-bottom:8px">Updates <small class="muted">(optional, unsubscribe any time)</small></legend>
+            <label class="check"><input type="checkbox" name="marketingEmail"><span>Email me what's good this week, on Thursdays</span></label>
+          </fieldset>
+        </div>
+      </section>
+    </div>
+
+    <aside class="sumbox">
+      <section class="cblock" aria-labelledby="sum-h">
+        <h2 class="cblock__title" id="sum-h">Your basket</h2>
+        <div data-summary></div>
+        <button class="btn btn--primary btn--block place" type="submit" data-place>Place order · <span data-place-total>£0.00</span></button>
+        <p class="small muted" style="margin-top:10px">Demo website: no payment is taken and nothing is sent to the shop.</p>
+      </section>
+    </aside>
+  </form>
+</div>

@@ -1,0 +1,46 @@
+<!--page {"id":"contact","title":"Contact and opening hours","description":"Find The Food Market on Exchange Street, Norwich: opening hours, parking, phone and email, and a form for questions about orders, wholesale or anything else.","active":"contact"} -->
+<section class="phead phead--slim">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>
+    <h1>Come in, or get in touch</h1>
+    <p class="lede">The counters answer the phone. If you want a weight we don't list, a cheese we don't stock or a word about an order, ring us.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="find-h">
+  <div class="wrap contact-r">
+    <div class="contact-r__info">
+      <div class="contact-r__img">[[img elm-hill sizes="(max-width: 899px) 100vw, 40vw"]]</div>
+      <h2 id="find-h" class="h3">The market</h2>
+      <address>{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}} {{flagship.address.3}}</address>
+      <p><a class="link" href="tel:{{config.business.telephoneHref}}">{{config.business.telephone}}</a><br><a class="link" href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <p data-open-status></p>
+      <dl class="hours" data-hours></dl>
+      <p class="small muted">{{flagship.parking}}</p>
+    </div>
+
+    <div class="contact-r__form">
+      <h2 class="h3" id="msg-h">Send a message</h2>
+      <form class="form-grid" data-contact-form novalidate aria-labelledby="msg-h">
+        <div class="error-summary" data-error-summary tabindex="-1" hidden></div>
+        <fieldset class="field">
+          <legend class="label">What's it about?</legend>
+          <div class="chipset">
+            <label class="chipr"><input type="radio" name="topic" value="order" checked><span>An order</span></label>
+            <label class="chipr"><input type="radio" name="topic" value="product"><span>A product</span></label>
+            <label class="chipr"><input type="radio" name="topic" value="wholesale"><span>Wholesale</span></label>
+            <label class="chipr"><input type="radio" name="topic" value="other"><span>Something else</span></label>
+          </div>
+        </fieldset>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="c-name">Name <em aria-hidden="true">*</em></label><input class="input" id="c-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+          <div class="field"><label for="c-email">Email <em aria-hidden="true">*</em></label><input class="input" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+          <div class="field span-2" data-topic-field="order"><label for="c-ref">Order number <small class="muted">(if you have it)</small></label><input class="input" id="c-ref" name="ref" inputmode="numeric" placeholder="e.g. 1042" data-rules="orderRef"></div>
+          <div class="field span-2"><label for="c-msg">Message <em aria-hidden="true">*</em></label><textarea class="textarea" id="c-msg" name="message" rows="5" maxlength="1000" data-rules="required" data-label="a message"></textarea><small class="field__hint" data-count-for="message"></small></div>
+        </div>
+        <div><button class="btn btn--primary" type="submit">Send message</button></div>
+      </form>
+      <div class="success" data-success hidden tabindex="-1"><h3 class="h4">Message received</h3><p>On the live site the counter would reply within a working day. Demo: nothing was sent.</p></div>
+    </div>
+  </div>
+</section>
