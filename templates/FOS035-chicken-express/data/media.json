@@ -1,0 +1,11 @@
+{
+  "note": "Photographs: Unsplash licence (free for commercial use), cropped 4:3 and self-hosted as WebP in assets/images/photos/<id>-<width>.webp. Menu photos sit on each product in menu.json; these are the page photos. Photos show the kind of dish, not this restaurant's actual food.",
+  "media": [
+    {"id": "fryer", "src": "assets/images/photos/fryer", "widths": [480, 800, 1200], "width": 1200, "height": 900, "alt": "Fries being lifted out of the fryer in a basket", "credit": "Unsplash", "unsplashId": "photo-1575047496698-fe888afdad1e"},
+    {"id": "family-table", "src": "assets/images/photos/family-table", "widths": [480, 800, 1200], "width": 1200, "height": 900, "alt": "Two children sharing food from a tray", "credit": "Unsplash", "unsplashId": "photo-1696238641987-da264bbaca0b"},
+    {"id": "sauce-pour", "src": "assets/images/photos/sauce-pour", "widths": [480, 800, 1200], "width": 1200, "height": 900, "alt": "Sauce being poured over fried chicken", "credit": "Unsplash", "unsplashId": "photo-1766589221562-e16eeacca795"},
+    {"id": "shake-sky", "src": "assets/images/photos/shake-sky", "widths": [480, 800, 1200], "width": 1200, "height": 900, "alt": "A thick shake held up against a blue sky", "credit": "Unsplash", "unsplashId": "photo-1763649157120-0235d2209fb6"},
+    {"id": "leeds-night", "src": "assets/images/photos/leeds-night", "widths": [480, 800, 1200], "width": 1200, "height": 900, "alt": "A Leeds city-centre street at night", "credit": "Unsplash", "unsplashId": "photo-1638803702682-4b2c833e543f"},
+    {"id": "counter", "src": "assets/images/photos/counter", "widths": [480, 800, 1200], "width": 1200, "height": 900, "alt": "A takeaway counter with menu boards above it", "credit": "Unsplash", "unsplashId": "photo-1758578484459-677bfbbd00f7"}
+  ]
+}

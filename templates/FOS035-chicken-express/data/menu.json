@@ -1494,11 +1494,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "bucket",
-    "pieces": 8,
-    "layers": []
-   },
    "modifierGroups": [
     "pieces-8",
     "sides-2",
@@ -1520,6 +1515,18 @@
     "pieces": 8,
     "sides": 2,
     "drinks": 1
+   },
+   "photo": {
+    "src": "assets/images/photos/bucket-8",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Golden fried chicken pieces piled in a white tub",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1588923930957-81c81fd6262b"
    }
   },
   {
@@ -1537,11 +1544,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "bucket",
-    "pieces": 12,
-    "layers": []
-   },
    "modifierGroups": [
     "pieces-12",
     "sides-3",
@@ -1559,6 +1561,18 @@
     "pieces": 12,
     "sides": 3,
     "drinks": 2
+   },
+   "photo": {
+    "src": "assets/images/photos/bucket-12",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Fried chicken pieces in a white tub, lifted out with tongs",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1588923930978-3f8c78001ec5"
    }
   },
   {
@@ -1576,11 +1590,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "bucket",
-    "pieces": 16,
-    "layers": []
-   },
    "modifierGroups": [
     "pieces-16",
     "sides-4",
@@ -1598,6 +1607,18 @@
     "pieces": 16,
     "sides": 4,
     "drinks": 2
+   },
+   "photo": {
+    "src": "assets/images/photos/bucket-16",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A big basket of fried chicken pieces and wings",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1426869981800-95ebf51ce900"
    }
   },
   {
@@ -1615,11 +1636,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "bucket",
-    "strips": 16,
-    "layers": []
-   },
    "modifierGroups": [
     "strips-16",
     "sides-2",
@@ -1639,7 +1655,19 @@
    },
    "labels": [
     "Dips included"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/photos/bucket-strips",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Breaded chicken strips and bites on a tray with dips",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1623653387945-2fd25214f8fc"
+   }
   },
   {
    "id": "bucket-wings",
@@ -1656,11 +1684,6 @@
     "celery",
     "milk"
    ],
-   "art": {
-    "type": "bucket",
-    "wings": 30,
-    "layers": []
-   },
    "modifierGroups": [
     "wing-sauces-3",
     "sides-2",
@@ -1678,6 +1701,18 @@
     "wings": 30,
     "sides": 2,
     "drinks": 1
+   },
+   "photo": {
+    "src": "assets/images/photos/bucket-wings",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A paper-lined basket piled high with saucy chicken wings",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1608039755401-742074f0548d"
    }
   },
   {
@@ -1695,13 +1730,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "bucket",
-    "pieces": 6,
-    "wings": 8,
-    "strips": 6,
-    "layers": []
-   },
    "modifierGroups": [
     "pieces-6",
     "wing-sauce",
@@ -1725,7 +1753,19 @@
    },
    "labels": [
     "Sunday deal"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/photos/family-feast",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A table of fried chicken, fries and drinks, seen from above",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1546616284-65f9e7825cea"
+   }
   },
   {
    "id": "box-2pc",
@@ -1742,12 +1782,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "box",
-    "main": "pieces",
-    "n": 2,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "box-side",
@@ -1755,7 +1789,19 @@
     "dips"
    ],
    "calories": 980,
-   "featured": true
+   "featured": true,
+   "photo": {
+    "src": "assets/images/photos/box-2pc",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Fried chicken and fries on a patterned plate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1652957392622-17e7c96f1369"
+   }
   },
   {
    "id": "box-3pc",
@@ -1772,19 +1818,25 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "box",
-    "main": "pieces",
-    "n": 3,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "box-side",
     "box-drink",
     "dips"
    ],
-   "calories": 1240
+   "calories": 1240,
+   "photo": {
+    "src": "assets/images/photos/box-3pc",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Fried chicken and fries in a white dish with dips",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1644882725268-30f1cd6c36ca"
+   }
   },
   {
    "id": "box-strips",
@@ -1801,19 +1853,25 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "box",
-    "main": "strips",
-    "n": 4,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "box-side",
     "box-drink",
     "dips"
    ],
-   "calories": 910
+   "calories": 910,
+   "photo": {
+    "src": "assets/images/photos/box-strips",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Chicken strips, popcorn chicken and fries in a wire basket with dips",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1768204039907-77a974159ef0"
+   }
   },
   {
    "id": "box-wings",
@@ -1830,19 +1888,25 @@
     "celery",
     "milk"
    ],
-   "art": {
-    "type": "box",
-    "main": "wings",
-    "n": 6,
-    "layers": []
-   },
    "modifierGroups": [
     "wing-sauce",
     "box-side",
     "box-drink",
     "dips"
    ],
-   "calories": 940
+   "calories": 940,
+   "photo": {
+    "src": "assets/images/photos/box-wings",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Glazed chicken wings with fries and dips on a wooden board",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1709164632728-8a943456dd0a"
+   }
   },
   {
    "id": "box-fillet",
@@ -1863,19 +1927,25 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "box",
-    "main": "burger",
-    "n": 1,
-    "layers": []
-   },
    "modifierGroups": [
     "burger-extras",
     "box-side",
     "box-drink",
     "dips"
    ],
-   "calories": 1060
+   "calories": 1060,
+   "photo": {
+    "src": "assets/images/photos/box-fillet",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A chicken burger in a takeaway box beside a cold drink",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1783068988440-f6ecb5414b15"
+   }
   },
   {
    "id": "box-lunch",
@@ -1892,12 +1962,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "box",
-    "main": "mix",
-    "n": 3,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "box-drink"
@@ -1905,7 +1969,19 @@
    "calories": 870,
    "labels": [
     "Till 4pm"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/photos/box-lunch",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Two trays of fried chicken with fries, a bread roll and gravy",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1694853651800-3e9b4aa96a42"
+   }
   },
   {
    "id": "box-kids",
@@ -1922,17 +1998,23 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "box",
-    "main": "kids",
-    "n": 2,
-    "layers": []
-   },
    "modifierGroups": [
     "kids-main",
     "kids-drink"
    ],
-   "calories": 520
+   "calories": 520,
+   "photo": {
+    "src": "assets/images/photos/box-kids",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A plate of chicken nuggets with fries on the side",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1627662168223-7df99068099a"
+   }
   },
   {
    "id": "box-brunch",
@@ -1949,12 +2031,6 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "box",
-    "main": "brunch",
-    "n": 2,
-    "layers": []
-   },
    "modifierGroups": [
     "box-drink"
    ],
@@ -1962,7 +2038,19 @@
    "onlyAt": [
     "leeds-city"
    ],
-   "onlyAtLabel": "Vicar Lane only"
+   "onlyAtLabel": "Vicar Lane only",
+   "photo": {
+    "src": "assets/images/photos/box-brunch",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Fried chicken on a waffle with butter",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1775597230933-fe82f826f82a"
+   }
   },
   {
    "id": "pieces-2",
@@ -1979,17 +2067,24 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "pieces",
-    "n": 2,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "dips"
    ],
    "calories": 520,
-   "featured": false
+   "featured": false,
+   "photo": {
+    "src": "assets/images/photos/pieces-2",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Two pieces of fried chicken with a pot of dip",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1788090485859-03db521663c4"
+   }
   },
   {
    "id": "pieces-3",
@@ -2006,17 +2101,24 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "pieces",
-    "n": 3,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "dips"
    ],
    "calories": 780,
-   "featured": true
+   "featured": true,
+   "photo": {
+    "src": "assets/images/photos/pieces-3",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Fried chicken pieces on a plate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1742936401708-dd1b132f06db"
+   }
   },
   {
    "id": "pieces-5",
@@ -2033,17 +2135,24 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "pieces",
-    "n": 5,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "dips"
    ],
    "calories": 1300,
-   "featured": false
+   "featured": false,
+   "photo": {
+    "src": "assets/images/photos/pieces-5",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Close-up of crispy fried chicken pieces",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1594254916028-742dedb72062"
+   }
   },
   {
    "id": "wings-6",
@@ -2060,16 +2169,23 @@
     "celery",
     "milk"
    ],
-   "art": {
-    "type": "wings",
-    "n": 6,
-    "layers": []
-   },
    "modifierGroups": [
     "wing-sauce",
     "dips"
    ],
-   "calories": 560
+   "calories": 560,
+   "photo": {
+    "src": "assets/images/photos/wings-6",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sticky glazed wings with a pot of ranch dip",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1567620832903-9fc6debc209f"
+   }
   },
   {
    "id": "wings-10",
@@ -2086,11 +2202,6 @@
     "celery",
     "milk"
    ],
-   "art": {
-    "type": "wings",
-    "n": 10,
-    "layers": []
-   },
    "modifierGroups": [
     "wing-sauce",
     "dips"
@@ -2099,7 +2210,19 @@
    "featured": true,
    "labels": [
     "Wing Wednesday"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/photos/wings-10",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sticky glazed wings with spring onion on a slate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1734987942068-a1a459d65d3d"
+   }
   },
   {
    "id": "wings-20",
@@ -2116,16 +2239,23 @@
     "celery",
     "milk"
    ],
-   "art": {
-    "type": "wings",
-    "n": 20,
-    "layers": []
-   },
    "modifierGroups": [
     "wing-sauces-2",
     "dips"
    ],
-   "calories": 1860
+   "calories": 1860,
+   "photo": {
+    "src": "assets/images/photos/wings-20",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Glazed wings with ranch dip, celery and carrot",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1780037384670-63862da64775"
+   }
   },
   {
    "id": "wings-masala",
@@ -2142,14 +2272,6 @@
     "celery",
     "milk"
    ],
-   "art": {
-    "type": "wings",
-    "n": 8,
-    "sauce": "#C2541C",
-    "layers": [
-     "s-masala"
-    ]
-   },
    "modifierGroups": [
     "dips"
    ],
@@ -2157,7 +2279,19 @@
    "onlyAt": [
     "manchester-rusholme"
    ],
-   "onlyAtLabel": "Rusholme only"
+   "onlyAtLabel": "Rusholme only",
+   "photo": {
+    "src": "assets/images/photos/wings-masala",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Spiced wings with green chutney on a black board",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1727280376746-b89107a5b0df"
+   }
   },
   {
    "id": "strips-3",
@@ -2174,16 +2308,23 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "strips",
-    "n": 3,
-    "layers": []
-   },
    "modifierGroups": [
     "flavour",
     "dips"
    ],
-   "calories": 420
+   "calories": 420,
+   "photo": {
+    "src": "assets/images/photos/strips-3",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Crispy chicken strips with a pot of dip",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1647724394693-2c93af726785"
+   }
   },
   {
    "id": "strips-6",
@@ -2200,16 +2341,23 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "strips",
-    "n": 6,
-    "layers": []
-   },
    "modifierGroups": [
     "strips-6",
     "dips"
    ],
-   "calories": 840
+   "calories": 840,
+   "photo": {
+    "src": "assets/images/photos/strips-6",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Spicy chicken strips with a creamy dip",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1569691899455-88464f6d3ab1"
+   }
   },
   {
    "id": "popcorn",
@@ -2226,16 +2374,24 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "popcorn",
-    "layers": []
-   },
    "modifierGroups": [
     "popcorn-size",
     "flavour",
     "dips"
    ],
-   "calories": 390
+   "calories": 390,
+   "photo": {
+    "src": "assets/images/photos/popcorn",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Popcorn chicken in a small white takeaway box",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1767469576675-0c02a8d66f4c"
+   }
   },
   {
    "id": "popcorn-honey",
@@ -2252,20 +2408,25 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "popcorn",
-    "honey": true,
-    "layers": [
-     "s-honey"
-    ]
-   },
    "modifierGroups": [
     "popcorn-size"
    ],
    "calories": 450,
    "labels": [
     "New"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/photos/popcorn-honey",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sauce being poured over crispy chicken bites",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1766589221224-636d6113b5f8"
+   }
   },
   {
    "id": "burger-fillet",
@@ -2286,23 +2447,25 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "burger",
-    "layers": [
-     "bun-top",
-     "mayo",
-     "lettuce",
-     "fillet",
-     "bun-bottom"
-    ]
-   },
    "modifierGroups": [
     "make-box",
     "burger-extras",
     "hold"
    ],
    "calories": 560,
-   "featured": true
+   "featured": true,
+   "photo": {
+    "src": "assets/images/photos/burger-fillet",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A crispy chicken fillet burger with lettuce and mayo",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1692737349870-e3bfc704ebf9"
+   }
   },
   {
    "id": "burger-hot",
@@ -2323,23 +2486,24 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "burger",
-    "layers": [
-     "bun-top",
-     "mayo",
-     "jalapeno",
-     "lettuce",
-     "fillet-hot",
-     "bun-bottom"
-    ]
-   },
    "modifierGroups": [
     "make-box",
     "burger-extras",
     "hold"
    ],
-   "calories": 590
+   "calories": 590,
+   "photo": {
+    "src": "assets/images/photos/burger-hot",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A crispy chicken burger with sauce and red onion",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1637710847214-f91d99669e18"
+   }
   },
   {
    "id": "burger-tower",
@@ -2360,18 +2524,6 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "burger",
-    "layers": [
-     "bun-top",
-     "hot",
-     "lettuce",
-     "cheese",
-     "hash",
-     "fillet",
-     "bun-bottom"
-    ]
-   },
    "modifierGroups": [
     "make-box",
     "burger-extras",
@@ -2380,7 +2532,19 @@
    "calories": 720,
    "labels": [
     "Bestseller"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/photos/burger-tower",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A tall crispy chicken burger with pickles and sauce",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1703219342329-fce8488cf443"
+   }
   },
   {
    "id": "burger-double",
@@ -2401,25 +2565,24 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "burger",
-    "layers": [
-     "bun-top",
-     "sauce",
-     "pickles",
-     "cheese",
-     "fillet",
-     "cheese",
-     "fillet",
-     "bun-bottom"
-    ]
-   },
    "modifierGroups": [
     "make-box",
     "burger-extras",
     "hold"
    ],
-   "calories": 890
+   "calories": 890,
+   "photo": {
+    "src": "assets/images/photos/burger-double",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A double crispy chicken burger with pickles and mayo",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1700768400970-428c50bffc11"
+   }
   },
   {
    "id": "wrap-strip",
@@ -2440,15 +2603,23 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "wrap",
-    "layers": []
-   },
    "modifierGroups": [
     "make-box",
     "hold"
    ],
-   "calories": 530
+   "calories": 530,
+   "photo": {
+    "src": "assets/images/photos/wrap-strip",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Chicken wraps cut in half, topped with herbs",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1626700051175-6818013e1d4f"
+   }
   },
   {
    "id": "wrap-hot",
@@ -2469,16 +2640,23 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "wrap",
-    "hot": true,
-    "layers": []
-   },
    "modifierGroups": [
     "make-box",
     "hold"
    ],
-   "calories": 560
+   "calories": 560,
+   "photo": {
+    "src": "assets/images/photos/wrap-hot",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Three stacked wraps with spicy chicken and lettuce",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1778168199427-4e839943d20f"
+   }
   },
   {
    "id": "burger-bean",
@@ -2498,21 +2676,23 @@
     "sesame",
     "soya"
    ],
-   "art": {
-    "type": "burger",
-    "layers": [
-     "bun-top",
-     "mayo",
-     "lettuce",
-     "bean",
-     "bun-bottom"
-    ]
-   },
    "modifierGroups": [
     "make-box",
     "hold"
    ],
-   "calories": 510
+   "calories": 510,
+   "photo": {
+    "src": "assets/images/photos/burger-bean",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A crumbed vegetable burger with lettuce and tomato in a sesame bun",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1645024679624-e8351ac98f01"
+   }
   },
   {
    "id": "peri-quarter",
@@ -2528,11 +2708,6 @@
     "mustard",
     "celery"
    ],
-   "art": {
-    "type": "peri",
-    "cut": "quarter",
-    "layers": []
-   },
    "modifierGroups": [
     "peri-heat",
     "grill-sides-1"
@@ -2543,7 +2718,19 @@
     "manchester-rusholme",
     "sheffield-london-road"
    ],
-   "onlyAtLabel": "Grill branches only"
+   "onlyAtLabel": "Grill branches only",
+   "photo": {
+    "src": "assets/images/photos/peri-quarter",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Grilled chicken leg pieces on flatbread",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1777891258069-454e66f8bedc"
+   }
   },
   {
    "id": "peri-half",
@@ -2559,11 +2746,6 @@
     "mustard",
     "celery"
    ],
-   "art": {
-    "type": "peri",
-    "cut": "half",
-    "layers": []
-   },
    "modifierGroups": [
     "peri-heat",
     "grill-sides-2"
@@ -2575,7 +2757,19 @@
     "manchester-rusholme",
     "sheffield-london-road"
    ],
-   "onlyAtLabel": "Grill branches only"
+   "onlyAtLabel": "Grill branches only",
+   "photo": {
+    "src": "assets/images/photos/peri-half",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Half a grilled chicken with fries and a drink",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1601785263284-65bc432520d7"
+   }
   },
   {
    "id": "peri-whole",
@@ -2591,11 +2785,6 @@
     "mustard",
     "celery"
    ],
-   "art": {
-    "type": "peri",
-    "cut": "whole",
-    "layers": []
-   },
    "modifierGroups": [
     "peri-heat"
    ],
@@ -2605,7 +2794,19 @@
     "manchester-rusholme",
     "sheffield-london-road"
    ],
-   "onlyAtLabel": "Grill branches only"
+   "onlyAtLabel": "Grill branches only",
+   "photo": {
+    "src": "assets/images/photos/peri-whole",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A whole grilled chicken on a rack",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1643886027883-1a23fe41ee2a"
+   }
   },
   {
    "id": "peri-burger",
@@ -2626,16 +2827,6 @@
     "soya",
     "celery"
    ],
-   "art": {
-    "type": "burger",
-    "layers": [
-     "bun-top",
-     "mayo",
-     "rocket",
-     "thigh",
-     "bun-bottom"
-    ]
-   },
    "modifierGroups": [
     "peri-heat",
     "make-box"
@@ -2646,7 +2837,19 @@
     "manchester-rusholme",
     "sheffield-london-road"
    ],
-   "onlyAtLabel": "Grill branches only"
+   "onlyAtLabel": "Grill branches only",
+   "photo": {
+    "src": "assets/images/photos/peri-burger",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A chicken burger with red slaw and fries",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1760533536289-9e4106eaf62e"
+   }
   },
   {
    "id": "ricebox-peri",
@@ -2663,15 +2866,22 @@
     "mustard",
     "celery"
    ],
-   "art": {
-    "type": "ricebox",
-    "top": "thigh",
-    "layers": []
-   },
    "modifierGroups": [
     "peri-heat"
    ],
-   "calories": 780
+   "calories": 780,
+   "photo": {
+    "src": "assets/images/photos/ricebox-peri",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Grilled chicken leg with spiced rice and peppers",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1772693471187-6e7d364f99ee"
+   }
   },
   {
    "id": "ricebox-strips",
@@ -2690,13 +2900,20 @@
     "celery",
     "milk"
    ],
-   "art": {
-    "type": "ricebox",
-    "top": "strips",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 820
+   "calories": 820,
+   "photo": {
+    "src": "assets/images/photos/ricebox-strips",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Rice topped with chicken bites and a mayo drizzle",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1788090485545-26c4d90f9c9f"
+   }
   },
   {
    "id": "fries",
@@ -2710,15 +2927,22 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "fries",
-    "kind": "plain",
-    "layers": []
-   },
    "modifierGroups": [
     "fries-size"
    ],
-   "calories": 320
+   "calories": 320,
+   "photo": {
+    "src": "assets/images/photos/fries",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Fries in a wire basket",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1630384060421-cb20d0e0649d"
+   }
   },
   {
    "id": "spicy-fries",
@@ -2734,15 +2958,22 @@
    "allergens": [
     "celery"
    ],
-   "art": {
-    "type": "fries",
-    "kind": "spicy",
-    "layers": []
-   },
    "modifierGroups": [
     "fries-size"
    ],
-   "calories": 330
+   "calories": 330,
+   "photo": {
+    "src": "assets/images/photos/spicy-fries",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Seasoned fries on a dark plate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1541592106381-b31e9677c0e5"
+   }
   },
   {
    "id": "masala-fries",
@@ -2758,18 +2989,25 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "fries",
-    "kind": "masala",
-    "layers": []
-   },
    "modifierGroups": [],
    "calories": 520,
    "onlyAt": [
     "bradford-leeds-road",
     "bradford-manningham"
    ],
-   "onlyAtLabel": "Bradford only"
+   "onlyAtLabel": "Bradford only",
+   "photo": {
+    "src": "assets/images/photos/masala-fries",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Seasoned fries with a pot of creamy dip",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1598679253544-2c97992403ea"
+   }
   },
   {
    "id": "loaded-fries",
@@ -2786,13 +3024,20 @@
     "milk",
     "celery"
    ],
-   "art": {
-    "type": "fries",
-    "kind": "loaded",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 780
+   "calories": 780,
+   "photo": {
+    "src": "assets/images/photos/loaded-fries",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Loaded fries with cheese and toppings in a paper tray",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1639744210631-209fce3e256c"
+   }
   },
   {
    "id": "slaw",
@@ -2808,13 +3053,20 @@
     "eggs",
     "mustard"
    ],
-   "art": {
-    "type": "pot",
-    "fill": "slaw",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 210
+   "calories": 210,
+   "photo": {
+    "src": "assets/images/photos/slaw",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A small pot of coleslaw beside shredded cabbage",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1781019450243-ba76b4a1b789"
+   }
   },
   {
    "id": "beans",
@@ -2828,13 +3080,20 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "pot",
-    "fill": "beans",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 140
+   "calories": 140,
+   "photo": {
+    "src": "assets/images/photos/beans",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Baked beans in a black pot",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1602873520153-ec56ca3c205b"
+   }
   },
   {
    "id": "mac",
@@ -2851,13 +3110,20 @@
     "milk",
     "mustard"
    ],
-   "art": {
-    "type": "pot",
-    "fill": "mac",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 390
+   "calories": 390,
+   "photo": {
+    "src": "assets/images/photos/mac",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Macaroni cheese in a blue dish",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1667499989723-c4ab9549d63c"
+   }
   },
   {
    "id": "rice",
@@ -2873,13 +3139,20 @@
    "allergens": [
     "celery"
    ],
-   "art": {
-    "type": "pot",
-    "fill": "rice",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 260
+   "calories": 260,
+   "photo": {
+    "src": "assets/images/photos/rice",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Spiced orange rice with herbs",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1789990653700-231660c2fb62"
+   }
   },
   {
    "id": "gravy",
@@ -2895,13 +3168,20 @@
     "gluten",
     "celery"
    ],
-   "art": {
-    "type": "pot",
-    "fill": "gravy",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 60
+   "calories": 60,
+   "photo": {
+    "src": "assets/images/photos/gravy",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Gravy in a white gravy boat",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1771161409359-d39dc768c2e9"
+   }
   },
   {
    "id": "corn",
@@ -2916,12 +3196,20 @@
    "allergens": [
     "milk"
    ],
-   "art": {
-    "type": "corn",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 150
+   "calories": 150,
+   "photo": {
+    "src": "assets/images/photos/corn",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Corn on the cob",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1634467524884-897d0af5e104"
+   }
   },
   {
    "id": "hashbrowns",
@@ -2935,12 +3223,20 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "hash",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 380
+   "calories": 380,
+   "photo": {
+    "src": "assets/images/photos/hashbrowns",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Golden crispy bites in a takeaway box",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1619881590738-a111d176d906"
+   }
   },
   {
    "id": "dip-garlic",
@@ -2956,14 +3252,21 @@
     "eggs",
     "mustard"
    ],
-   "art": {
-    "type": "dip",
-    "colour": "#F3EBD2",
-    "layers": []
-   },
    "modifierGroups": [],
    "calories": 90,
-   "fixedPrice": true
+   "fixedPrice": true,
+   "photo": {
+    "src": "assets/images/photos/dip-garlic",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Small pots of sauces and dips arranged in a ring",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1563599175592-c58dc214deff"
+   }
   },
   {
    "id": "dip-hot",
@@ -2976,14 +3279,21 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "dip",
-    "colour": "#D4351C",
-    "layers": []
-   },
    "modifierGroups": [],
    "calories": 90,
-   "fixedPrice": true
+   "fixedPrice": true,
+   "photo": {
+    "src": "assets/images/photos/dip-hot",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A pot of chunky hot sauce",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1779939855596-8506096e2ebe"
+   }
   },
   {
    "id": "dip-bbq",
@@ -2998,14 +3308,21 @@
    "allergens": [
     "mustard"
    ],
-   "art": {
-    "type": "dip",
-    "colour": "#6B2A10",
-    "layers": []
-   },
    "modifierGroups": [],
    "calories": 90,
-   "fixedPrice": true
+   "fixedPrice": true,
+   "photo": {
+    "src": "assets/images/photos/dip-bbq",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Bowls of red sauce and a herby dip",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1734989435134-7e4885259231"
+   }
   },
   {
    "id": "dip-burger",
@@ -3021,14 +3338,21 @@
     "eggs",
     "mustard"
    ],
-   "art": {
-    "type": "dip",
-    "colour": "#F0A55B",
-    "layers": []
-   },
    "modifierGroups": [],
    "calories": 90,
-   "fixedPrice": true
+   "fixedPrice": true,
+   "photo": {
+    "src": "assets/images/photos/dip-garlic",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Small pots of sauces and dips arranged in a ring",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1563599175592-c58dc214deff"
+   }
   },
   {
    "id": "dip-chilli",
@@ -3041,14 +3365,21 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "dip",
-    "colour": "#E8452A",
-    "layers": []
-   },
    "modifierGroups": [],
    "calories": 90,
-   "fixedPrice": true
+   "fixedPrice": true,
+   "photo": {
+    "src": "assets/images/photos/dip-chilli",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Chilli sauce with flakes and herbs",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1791409700336-6ca5d8ffd5cb"
+   }
   },
   {
    "id": "dip-honey",
@@ -3061,14 +3392,21 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "dip",
-    "colour": "#F2A319",
-    "layers": []
-   },
    "modifierGroups": [],
    "calories": 90,
-   "fixedPrice": true
+   "fixedPrice": true,
+   "photo": {
+    "src": "assets/images/photos/popcorn-honey",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Sauce being poured over crispy chicken bites",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1766589221224-636d6113b5f8"
+   }
   },
   {
    "id": "can-cola",
@@ -3082,13 +3420,20 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "can",
-    "colour": "#5B1A16",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 139
+   "calories": 139,
+   "photo": {
+    "src": "assets/images/photos/can-cola",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Cola over ice",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1581636625402-29b2a704ef13"
+   }
   },
   {
    "id": "can-diet",
@@ -3102,13 +3447,20 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "can",
-    "colour": "#BFC3C7",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 1
+   "calories": 1,
+   "photo": {
+    "src": "assets/images/photos/can-diet",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Ice cubes in a dark fizzy drink",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1763019693582-2d934d8befbf"
+   }
   },
   {
    "id": "can-orange",
@@ -3122,13 +3474,20 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "can",
-    "colour": "#F07A18",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 139
+   "calories": 139,
+   "photo": {
+    "src": "assets/images/photos/can-orange",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Orange slices in sparkling water",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1716339140080-be256d3270ce"
+   }
   },
   {
    "id": "can-lemonade",
@@ -3142,13 +3501,20 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "can",
-    "colour": "#D7E4A8",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 139
+   "calories": 139,
+   "photo": {
+    "src": "assets/images/photos/can-lemonade",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Lemon slices in fizzy lemonade",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1717439062391-1c2932e1c051"
+   }
   },
   {
    "id": "bottle",
@@ -3162,13 +3528,21 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "bottle",
-    "layers": []
-   },
    "modifierGroups": [
     "bottle"
-   ]
+   ],
+   "photo": {
+    "src": "assets/images/photos/bottle",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Glasses of iced lemonade with rosemary",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1690983319841-ef2559d164b5"
+   }
   },
   {
    "id": "water",
@@ -3182,12 +3556,19 @@
     "vegetarian"
    ],
    "allergens": [],
-   "art": {
-    "type": "bottle",
-    "water": true,
-    "layers": []
-   },
-   "modifierGroups": []
+   "modifierGroups": [],
+   "photo": {
+    "src": "assets/images/photos/water",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A bottle of still water",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1616118132534-381148898bb4"
+   }
   },
   {
    "id": "shake-choc",
@@ -3203,13 +3584,20 @@
     "milk",
     "soya"
    ],
-   "art": {
-    "type": "shake",
-    "colour": "#6A3A22",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 540
+   "calories": 540,
+   "photo": {
+    "src": "assets/images/photos/shake-choc",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A chocolate thick shake with cream and chocolate sauce",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1553787499-6f9133860278"
+   }
   },
   {
    "id": "shake-straw",
@@ -3225,13 +3613,20 @@
     "milk",
     "soya"
    ],
-   "art": {
-    "type": "shake",
-    "colour": "#F2A0B6",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 540
+   "calories": 540,
+   "photo": {
+    "src": "assets/images/photos/shake-straw",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A strawberry thick shake with fresh strawberries",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1579954115545-a95591f28bfc"
+   }
   },
   {
    "id": "shake-biscoff",
@@ -3248,13 +3643,20 @@
     "soya",
     "gluten"
    ],
-   "art": {
-    "type": "shake",
-    "colour": "#C98A4B",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 540
+   "calories": 540,
+   "photo": {
+    "src": "assets/images/photos/shake-biscoff",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A cookies and cream thick shake with chocolate sauce",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1572490122747-3968b75cc699"
+   }
   },
   {
    "id": "cookie",
@@ -3272,12 +3674,20 @@
     "eggs",
     "soya"
    ],
-   "art": {
-    "type": "cookie",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 310
+   "calories": 310,
+   "photo": {
+    "src": "assets/images/photos/cookie",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Chocolate chip cookies, one broken open",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1782852230919-3471990d385d"
+   }
   },
   {
    "id": "cake",
@@ -3295,12 +3705,20 @@
     "eggs",
     "soya"
    ],
-   "art": {
-    "type": "cake",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 480
+   "calories": 480,
+   "photo": {
+    "src": "assets/images/photos/cake",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "A slice of layered chocolate cake",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1517427294546-5aa121f68e8a"
+   }
   },
   {
    "id": "sundae",
@@ -3317,12 +3735,20 @@
     "milk",
     "soya"
    ],
-   "art": {
-    "type": "sundae",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 360
+   "calories": 360,
+   "photo": {
+    "src": "assets/images/photos/sundae",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "An ice cream sundae with wafers and chocolate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1773620492666-86b9ab584ea4"
+   }
   },
   {
    "id": "churros",
@@ -3339,12 +3765,20 @@
     "milk",
     "soya"
    ],
-   "art": {
-    "type": "churros",
-    "layers": []
-   },
    "modifierGroups": [],
-   "calories": 420
+   "calories": 420,
+   "photo": {
+    "src": "assets/images/photos/churros",
+    "widths": [
+     480,
+     800
+    ],
+    "width": 800,
+    "height": 600,
+    "alt": "Churros with a cup of hot chocolate",
+    "credit": "Unsplash",
+    "unsplashId": "photo-1702896287488-0a83b9baaab9"
+   }
   }
  ]
 }

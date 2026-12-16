@@ -333,7 +333,7 @@ const PAGES = {
       $('[data-deal-title]').textContent = o.title;
       $('[data-deal-body]').textContent = o.body;
       if (p) {
-        $('[data-deal-art]').innerHTML = renderMedia(p);
+        $('[data-deal-art]').innerHTML = renderMedia(p, null, { eager: true, sizes: '(min-width: 820px) 40vw, 80vw' });
         $('[data-deal-sticker]').innerHTML = priceSticker(money(o.promo.price).replace('.00', ''), { was: money(p.price), note: t.starts ? `FROM ${o.schedule.from.replace(':00', '')}` : 'TODAY ONLY' });
         const cta = $('[data-deal-cta]');
         cta.hidden = false; cta.dataset.orderProduct = p.id; cta.textContent = o.cta;
