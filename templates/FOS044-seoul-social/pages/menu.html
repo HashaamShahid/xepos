@@ -1,0 +1,94 @@
+<!--page {"id":"menu","title":"Menu","description":"The Seoul Social menu: barbecue sets and plates for the charcoal grill, lunch sets, the kitchen menu, soju, makgeolli and beer, and the allergen chart.","active":"menu"} -->
+<section class="phead">
+  <div class="wrap phead__in">
+    <p class="eyebrow"><span lang="ko" aria-hidden="true">메뉴</span> Menu</p>
+    <h1 class="phead__h">The grill, the kitchen and the bar</h1>
+    <p class="phead__lede">At a grill table, order a set or a few plates and cook them yourself: the side dishes, lettuce, dips and barley tea come with it. Everything in the kitchen section is also on the <a class="link" href="order.html">takeaway menu</a>.</p>
+  </div>
+  <nav class="subnav" aria-label="Menu sections">
+    <div class="wrap"><ul role="list">
+      <li><a href="#grill">Grill</a></li>
+      <li><a href="#lunch">Lunch</a></li>
+      <li><a href="#kitchen">Kitchen</a></li>
+      <li><a href="#drinks">Drinks</a></li>
+      <li><a href="#allergens">Allergens</a></li>
+    </ul></div>
+  </nav>
+</section>
+
+<section class="sec" id="grill" aria-labelledby="grill-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow"><span lang="ko" aria-hidden="true">구이</span> At the grill tables and booths</p>
+      <h2 class="sechead__h" id="grill-h">Barbecue sets</h2>
+    </header>
+    <ul class="setgrid" role="list" data-sets></ul>
+    <div class="withgrill card">
+      <h3 class="h4">With every grill, refilled free</h3>
+      <div class="withgrill__cols">
+        <div><p class="withgrill__k">Eight banchan</p><p data-banchan></p></div>
+        <div><p class="withgrill__k">Three dips</p><p data-dips></p></div>
+        <div><p class="withgrill__k">And</p><p>Lettuce and perilla leaves, sliced garlic and green chilli, and barley tea.</p></div>
+      </div>
+      <ul class="withgrill__rules" role="list" data-grill-rules></ul>
+    </div>
+
+    <header class="sechead sechead--sub">
+      <h2 class="sechead__h" id="plates-h">Plates</h2>
+      <p class="sechead__lede">Add plates to a set, or build your own: one plate per guest is the minimum at the grill. Weights are raw.</p>
+    </header>
+    <div class="cutsheet" role="table" aria-labelledby="plates-h" data-plates></div>
+  </div>
+</section>
+
+<section class="sec sec--panel" id="lunch" aria-labelledby="lunch-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow"><span lang="ko" aria-hidden="true">점심</span> Friday to Sunday, 12 to 3pm</p>
+      <h2 class="sechead__h" id="lunch-h">Lunch sets</h2>
+      <p class="sechead__lede">At the counter or a grill table, with barley tea.</p>
+    </header>
+    <ul class="lunchgrid" role="list" data-lunch></ul>
+  </div>
+</section>
+
+<section class="sec" id="kitchen" aria-labelledby="kitchen-h">
+  <div class="wrap">
+    <header class="sechead sechead--row">
+      <div>
+        <p class="eyebrow"><span lang="ko" aria-hidden="true">주방</span> Eat in or take away</p>
+        <h2 class="sechead__h" id="kitchen-h">The kitchen</h2>
+      </div>
+      <div class="chips" role="group" aria-label="Show dishes" data-kitchen-filter>
+        <button type="button" class="chip" data-kf="all" aria-pressed="true">Everything</button>
+        <button type="button" class="chip" data-kf="vegan" aria-pressed="false">Vegan or can be</button>
+        <button type="button" class="chip" data-kf="mild" aria-pressed="false">Not spicy</button>
+      </div>
+    </header>
+    <div data-kitchen></div>
+    <p class="small muted kitchen__key"><span class="heat heat--1" aria-hidden="true"></span> A little spicy <span class="heat heat--2" aria-hidden="true"></span> Spicy. <span class="diet diet--vegan">VG</span> vegan, <span class="diet diet--vegetarian">V</span> vegetarian.</p>
+  </div>
+</section>
+
+<section class="sec sec--panel" id="drinks" aria-labelledby="drinks-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow"><span lang="ko" aria-hidden="true">술</span> At the table</p>
+      <h2 class="sechead__h" id="drinks-h">Soju, makgeolli and beer</h2>
+      <p class="sechead__lede">Pour for the people next to you, never for yourself, and hold the glass with two hands for anyone older. Somaek is half the fun.</p>
+    </header>
+    <div class="drinkgrid" data-drinks></div>
+    <p class="small muted" data-drinks-note></p>
+  </div>
+</section>
+
+<section class="sec" id="allergens" aria-labelledby="allergens-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow">Allergens</p>
+      <h2 class="sechead__h" id="allergens-h">Allergen chart</h2>
+      <p class="sechead__lede">Korean cooking uses a lot of soya, sesame and wheat: they're in most sauces and marinades, including the gochujang and ssamjang. Kimchi contains fish sauce and salted shrimp. If you have an allergy, tell us when you book and talk to your server before you order.</p>
+    </header>
+    <div class="tablewrap" data-allergen-table></div>
+  </div>
+</section>

@@ -1,0 +1,1128 @@
+{
+  "sample": "Menu, prices, calories and allergens on this demo website are sample content.",
+  "currency": "GBP",
+  "allergenKeys": {
+    "gluten": "Cereals containing gluten",
+    "crustaceans": "Crustaceans",
+    "molluscs": "Molluscs",
+    "fish": "Fish",
+    "eggs": "Eggs",
+    "milk": "Milk",
+    "soya": "Soya",
+    "sesame": "Sesame",
+    "nuts": "Tree nuts",
+    "peanuts": "Peanuts",
+    "mustard": "Mustard",
+    "celery": "Celery",
+    "sulphites": "Sulphites",
+    "lupin": "Lupin"
+  },
+  "dietaryKeys": {
+    "vegetarian": "Vegetarian",
+    "vegan": "Vegan"
+  },
+  "modifierLibrary": {
+    "kit-size": {
+      "id": "kit-size",
+      "name": "How many?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "two",
+          "name": "Serves two",
+          "price": 0,
+          "default": true,
+          "short": "For two"
+        },
+        {
+          "id": "four",
+          "name": "Serves four (everything doubled)",
+          "price": 0,
+          "short": "For four"
+        }
+      ]
+    },
+    "heat": {
+      "id": "heat",
+      "name": "How hot?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "mild",
+          "name": "Mild",
+          "price": 0,
+          "short": "Mild"
+        },
+        {
+          "id": "medium",
+          "name": "Medium, the way we make it",
+          "price": 0,
+          "default": true,
+          "short": "Medium"
+        },
+        {
+          "id": "hot",
+          "name": "Hot: extra gochugaru",
+          "price": 0,
+          "short": "Hot"
+        }
+      ]
+    },
+    "egg": {
+      "id": "egg",
+      "name": "Egg on top?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "fried",
+          "name": "Fried egg",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "none",
+          "name": "No egg",
+          "price": 0,
+          "short": "No egg"
+        }
+      ]
+    },
+    "rice": {
+      "id": "rice",
+      "name": "Rice",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "white",
+          "name": "Steamed white rice",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "multigrain",
+          "name": "Multigrain rice (japgokbap)",
+          "price": 0.5,
+          "short": "Multigrain rice"
+        }
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "kits",
+      "name": "BBQ at home",
+      "short": "BBQ kits",
+      "sortOrder": 1,
+      "blurb": "Everything from the grill table but the grill. Marinated meat, lettuce, side dishes and sauces. Cook it in a hot frying pan, on a griddle or on your barbecue."
+    },
+    {
+      "id": "chicken",
+      "name": "Korean fried chicken",
+      "short": "Chicken",
+      "sortOrder": 2,
+      "blurb": "Fried twice, so it stays crisp in the box. Comes with pickled radish."
+    },
+    {
+      "id": "rice",
+      "name": "Rice bowls and noodles",
+      "short": "Rice and noodles",
+      "sortOrder": 3,
+      "blurb": "One bowl, one person. Every rice bowl can be made with tofu."
+    },
+    {
+      "id": "stews",
+      "name": "Stews",
+      "short": "Stews",
+      "sortOrder": 4,
+      "blurb": "Bubbling when they leave the kitchen. Each comes with a bowl of rice."
+    },
+    {
+      "id": "small",
+      "name": "Small plates",
+      "short": "Small plates",
+      "sortOrder": 5,
+      "blurb": "Dumplings, rice cakes and pancakes, made to share."
+    },
+    {
+      "id": "sides",
+      "name": "Side dishes and extras",
+      "short": "Sides",
+      "sortOrder": 6,
+      "blurb": "Our kimchi is made here every Tuesday and Friday."
+    },
+    {
+      "id": "drinks",
+      "name": "Soft drinks",
+      "short": "Drinks",
+      "sortOrder": 7,
+      "blurb": "Soju, makgeolli and beer are served at the table only."
+    }
+  ],
+  "products": [
+    {
+      "id": "kit-pork",
+      "categoryId": "kits",
+      "name": "Pork kit",
+      "description": "300g pork belly, 200g gochujang pork, lettuce and perilla leaves, ssamjang, sesame oil with salt, kimchi, three side dishes and two rice.",
+      "price": 32.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [
+        {
+          "id": "kit-size",
+          "name": "How many?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "two",
+              "name": "Serves two",
+              "price": 0,
+              "default": true,
+              "short": "For two"
+            },
+            {
+              "id": "four",
+              "name": "Serves four (everything doubled)",
+              "price": 28.0,
+              "short": "For four"
+            }
+          ]
+        }
+      ],
+      "photo": "kit",
+      "calories": 1150,
+      "heat": 1,
+      "labels": [
+        "Most ordered"
+      ],
+      "serves": "2 or 4"
+    },
+    {
+      "id": "kit-beef",
+      "categoryId": "kits",
+      "name": "Beef kit",
+      "description": "300g marinated short rib (galbi), 200g bulgogi, lettuce and perilla leaves, ssamjang, sesame oil with salt, kimchi, three side dishes and two rice.",
+      "price": 42.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [
+        {
+          "id": "kit-size",
+          "name": "How many?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "two",
+              "name": "Serves two",
+              "price": 0,
+              "default": true,
+              "short": "For two"
+            },
+            {
+              "id": "four",
+              "name": "Serves four (everything doubled)",
+              "price": 38.0,
+              "short": "For four"
+            }
+          ]
+        }
+      ],
+      "photo": "short-rib",
+      "calories": 1240,
+      "serves": "2 or 4"
+    },
+    {
+      "id": "kit-mixed",
+      "categoryId": "kits",
+      "name": "The big kit",
+      "description": "For four: 300g pork belly, 300g galbi, 200g gochujang pork, 200g soy garlic chicken thigh, everything to wrap it in, five side dishes and four rice.",
+      "price": 72.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [],
+      "photo": "beef-slices",
+      "calories": 2600,
+      "heat": 1,
+      "labels": [
+        "Feeds 4"
+      ],
+      "serves": "4"
+    },
+    {
+      "id": "kit-veg",
+      "categoryId": "kits",
+      "name": "Garden kit",
+      "description": "King oyster mushroom, firm tofu in soy and garlic, courgette and sweet potato, with lettuce, ssamjang, kimchi-free side dishes and two rice. Vegan.",
+      "price": 26.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [
+        {
+          "id": "kit-size",
+          "name": "How many?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "two",
+              "name": "Serves two",
+              "price": 0,
+              "default": true,
+              "short": "For two"
+            },
+            {
+              "id": "four",
+              "name": "Serves four (everything doubled)",
+              "price": 22.0,
+              "short": "For four"
+            }
+          ]
+        }
+      ],
+      "calories": 980,
+      "serves": "2 or 4"
+    },
+    {
+      "id": "kfc",
+      "categoryId": "chicken",
+      "name": "Fried chicken",
+      "description": "Bone-in thigh and drumstick, marinated overnight, fried twice. Half is 8 pieces, whole is 16.",
+      "price": 11.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "soya",
+        "sesame"
+      ],
+      "modifierGroups": [
+        {
+          "id": "size",
+          "name": "Size",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "half",
+              "name": "Half (8 pieces)",
+              "price": 0,
+              "default": true,
+              "short": "Half"
+            },
+            {
+              "id": "whole",
+              "name": "Whole (16 pieces)",
+              "price": 9.0,
+              "short": "Whole"
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Sauce",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "yangnyeom",
+              "name": "Yangnyeom: sweet, sticky and a little spicy",
+              "price": 0,
+              "default": true,
+              "short": "Yangnyeom"
+            },
+            {
+              "id": "soy-garlic",
+              "name": "Soy garlic",
+              "price": 0,
+              "short": "Soy garlic"
+            },
+            {
+              "id": "gochu",
+              "name": "Gochu hot: properly spicy",
+              "price": 0,
+              "short": "Gochu hot"
+            },
+            {
+              "id": "half",
+              "name": "Half yangnyeom, half soy garlic",
+              "price": 0,
+              "short": "Half and half"
+            },
+            {
+              "id": "plain",
+              "name": "Plain, with salt and pepper on the side",
+              "price": 0,
+              "short": "Plain"
+            }
+          ],
+          "alwaysSay": true
+        }
+      ],
+      "photo": "wings-2",
+      "calories": 1180,
+      "heat": 1,
+      "labels": [
+        "Most ordered"
+      ]
+    },
+    {
+      "id": "wings",
+      "categoryId": "chicken",
+      "name": "Yangnyeom wings",
+      "description": "Wings in our sticky gochujang glaze with sesame and spring onion.",
+      "price": 8.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "soya",
+        "sesame"
+      ],
+      "modifierGroups": [
+        {
+          "id": "count",
+          "name": "How many?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "six",
+              "name": "6 wings",
+              "price": 0,
+              "default": true,
+              "short": "6"
+            },
+            {
+              "id": "twelve",
+              "name": "12 wings",
+              "price": 7.0,
+              "short": "12"
+            }
+          ]
+        }
+      ],
+      "photo": "wings",
+      "calories": 720,
+      "heat": 1
+    },
+    {
+      "id": "boneless",
+      "categoryId": "chicken",
+      "name": "Boneless chicken",
+      "description": "Chunks of thigh, fried twice, in the sauce you choose.",
+      "price": 10.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "soya",
+        "sesame"
+      ],
+      "modifierGroups": [
+        {
+          "id": "sauce",
+          "name": "Sauce",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "yangnyeom",
+              "name": "Yangnyeom: sweet, sticky and a little spicy",
+              "price": 0,
+              "default": true,
+              "short": "Yangnyeom"
+            },
+            {
+              "id": "soy-garlic",
+              "name": "Soy garlic",
+              "price": 0,
+              "short": "Soy garlic"
+            },
+            {
+              "id": "gochu",
+              "name": "Gochu hot: properly spicy",
+              "price": 0,
+              "short": "Gochu hot"
+            },
+            {
+              "id": "half",
+              "name": "Half yangnyeom, half soy garlic",
+              "price": 0,
+              "short": "Half and half"
+            },
+            {
+              "id": "plain",
+              "name": "Plain, with salt and pepper on the side",
+              "price": 0,
+              "short": "Plain"
+            }
+          ],
+          "alwaysSay": true
+        }
+      ],
+      "calories": 890
+    },
+    {
+      "id": "bibimbap",
+      "categoryId": "rice",
+      "name": "Bibimbap",
+      "description": "Rice under spinach, bean sprouts, carrot, courgette, mushroom and your choice on top, with gochujang to stir through.",
+      "price": 13.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten",
+        "eggs"
+      ],
+      "modifierGroups": [
+        {
+          "id": "protein",
+          "name": "With",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "bulgogi",
+              "name": "Bulgogi beef",
+              "price": 0,
+              "default": true,
+              "short": "Bulgogi beef"
+            },
+            {
+              "id": "pork",
+              "name": "Gochujang pork",
+              "price": 0,
+              "short": "Gochujang pork"
+            },
+            {
+              "id": "chicken",
+              "name": "Soy garlic chicken",
+              "price": 0,
+              "short": "Chicken"
+            },
+            {
+              "id": "tofu",
+              "name": "Tofu (vegan without the egg)",
+              "price": -1.5,
+              "short": "Tofu"
+            }
+          ],
+          "alwaysSay": true
+        },
+        "egg"
+      ],
+      "photo": "bibimbap-top",
+      "calories": 760
+    },
+    {
+      "id": "jeyuk",
+      "categoryId": "rice",
+      "name": "Spicy pork and rice",
+      "description": "Jeyuk bokkeum: pork shoulder stir-fried hot with gochujang, onion and spring onion.",
+      "price": 13.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [
+        "rice"
+      ],
+      "photo": "jeyuk",
+      "calories": 820,
+      "heat": 2
+    },
+    {
+      "id": "bulgogi-rice",
+      "categoryId": "rice",
+      "name": "Bulgogi and rice",
+      "description": "Thin beef in soy, pear and garlic, cooked with onion, over rice.",
+      "price": 14.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [
+        "rice"
+      ],
+      "photo": "bibimbap",
+      "calories": 780
+    },
+    {
+      "id": "japchae",
+      "categoryId": "rice",
+      "name": "Japchae",
+      "description": "Sweet potato glass noodles with spinach, carrot, mushroom and onion in sesame and soy. Vegan as it comes.",
+      "price": 11.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [
+        {
+          "id": "add",
+          "name": "Add beef?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "none",
+              "name": "No, keep it vegan",
+              "price": 0,
+              "default": true,
+              "short": "Vegan"
+            },
+            {
+              "id": "beef",
+              "name": "Add bulgogi beef",
+              "price": 2.5,
+              "short": "With beef"
+            }
+          ]
+        }
+      ],
+      "calories": 540
+    },
+    {
+      "id": "kimchi-rice",
+      "categoryId": "rice",
+      "name": "Kimchi fried rice",
+      "description": "Rice fried with our kimchi and pork belly, finished with a fried egg and nori.",
+      "price": 11.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "eggs",
+        "fish"
+      ],
+      "modifierGroups": [
+        "egg"
+      ],
+      "calories": 740,
+      "heat": 1
+    },
+    {
+      "id": "kimchi-jjigae",
+      "categoryId": "stews",
+      "name": "Kimchi stew",
+      "description": "Kimchi jjigae: old kimchi, pork belly and tofu, simmered until it's sour, rich and hot.",
+      "price": 12.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "fish"
+      ],
+      "modifierGroups": [
+        {
+          "id": "with",
+          "name": "Made with",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "pork",
+              "name": "Pork belly",
+              "price": 0,
+              "default": true,
+              "short": "Pork"
+            },
+            {
+              "id": "tofu",
+              "name": "Extra tofu, no pork",
+              "price": 0,
+              "short": "Tofu only"
+            }
+          ]
+        }
+      ],
+      "photo": "jjigae",
+      "calories": 560,
+      "heat": 2
+    },
+    {
+      "id": "budae",
+      "categoryId": "stews",
+      "name": "Army stew",
+      "description": "Budae jjigae: sausage, spam, kimchi, tofu, rice cakes and ramyeon noodles in a spicy broth, with melted cheese.",
+      "price": 14.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "soya",
+        "milk",
+        "fish"
+      ],
+      "modifierGroups": [
+        {
+          "id": "size",
+          "name": "Size",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "one",
+              "name": "For one",
+              "price": 0,
+              "default": true,
+              "short": "For one"
+            },
+            {
+              "id": "two",
+              "name": "For two, in a bigger pot",
+              "price": 11.0,
+              "short": "For two"
+            }
+          ]
+        }
+      ],
+      "photo": "ramyeon",
+      "calories": 1020,
+      "heat": 2
+    },
+    {
+      "id": "sundubu",
+      "categoryId": "stews",
+      "name": "Soft tofu stew",
+      "description": "Sundubu jjigae: silken tofu in a spicy broth, with an egg cracked in at the pass.",
+      "price": 12.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "eggs",
+        "crustaceans",
+        "molluscs"
+      ],
+      "modifierGroups": [
+        {
+          "id": "with",
+          "name": "Made with",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "seafood",
+              "name": "Prawns and mussels",
+              "price": 0,
+              "default": true,
+              "short": "Seafood"
+            },
+            {
+              "id": "veg",
+              "name": "Mushrooms (vegetarian)",
+              "price": 0,
+              "short": "Mushroom"
+            }
+          ]
+        },
+        "heat"
+      ],
+      "calories": 420,
+      "heat": 2
+    },
+    {
+      "id": "mandu",
+      "categoryId": "small",
+      "name": "Mandu",
+      "description": "Six dumplings, made here, with a soy and vinegar dip.",
+      "price": 7.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "soya",
+        "sesame"
+      ],
+      "modifierGroups": [
+        {
+          "id": "filling",
+          "name": "Filling",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "pork",
+              "name": "Pork and kimchi",
+              "price": 0,
+              "default": true,
+              "short": "Pork and kimchi"
+            },
+            {
+              "id": "veg",
+              "name": "Tofu and vegetable (vegan)",
+              "price": 0,
+              "short": "Vegetable"
+            }
+          ]
+        },
+        {
+          "id": "cook",
+          "name": "Cooked",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "fried",
+              "name": "Pan-fried",
+              "price": 0,
+              "default": true,
+              "short": "Pan-fried"
+            },
+            {
+              "id": "steamed",
+              "name": "Steamed",
+              "price": 0,
+              "short": "Steamed"
+            }
+          ]
+        }
+      ],
+      "photo": "mandu",
+      "calories": 420
+    },
+    {
+      "id": "tteokbokki",
+      "categoryId": "small",
+      "name": "Tteokbokki",
+      "description": "Chewy rice cakes and fish cake in a sweet, spicy gochujang sauce.",
+      "price": 8.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "soya",
+        "fish"
+      ],
+      "modifierGroups": [
+        {
+          "id": "cheese",
+          "name": "Cheese on top?",
+          "required": false,
+          "minSelections": 0,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "none",
+              "name": "No cheese",
+              "price": 0,
+              "default": true,
+              "short": "No cheese"
+            },
+            {
+              "id": "cheese",
+              "name": "Melted mozzarella",
+              "price": 1.5,
+              "short": "With cheese"
+            }
+          ]
+        }
+      ],
+      "photo": "tteokbokki",
+      "calories": 560,
+      "heat": 2
+    },
+    {
+      "id": "pajeon",
+      "categoryId": "small",
+      "name": "Spring onion pancake",
+      "description": "Pajeon: crisp at the edges, with a soy dipping sauce. Cut into eight.",
+      "price": 10.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "soya"
+      ],
+      "modifierGroups": [
+        {
+          "id": "with",
+          "name": "Made with",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "seafood",
+              "name": "Squid and prawn",
+              "price": 0,
+              "default": true,
+              "short": "Seafood"
+            },
+            {
+              "id": "veg",
+              "name": "Just spring onion and chilli (vegetarian)",
+              "price": -1.5,
+              "short": "Vegetarian"
+            }
+          ]
+        }
+      ],
+      "calories": 640
+    },
+    {
+      "id": "chicken-skewers",
+      "categoryId": "small",
+      "name": "Chicken skewers",
+      "description": "Two skewers of thigh in a soy and honey glaze, charred over charcoal.",
+      "price": 7.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [],
+      "photo": "chicken-grill",
+      "calories": 380
+    },
+    {
+      "id": "rice-side",
+      "categoryId": "sides",
+      "name": "Steamed rice",
+      "description": "A bowl of short-grain white rice.",
+      "price": 2.5,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "calories": 310
+    },
+    {
+      "id": "kimchi",
+      "categoryId": "sides",
+      "name": "Kimchi",
+      "description": "250g of our cabbage kimchi, made here twice a week. Keeps in the fridge for a fortnight and gets better.",
+      "price": 4.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "fish",
+        "crustaceans"
+      ],
+      "modifierGroups": [],
+      "photo": "kimchi",
+      "calories": 60,
+      "heat": 1
+    },
+    {
+      "id": "banchan-box",
+      "categoryId": "sides",
+      "name": "Banchan box",
+      "description": "Four side dishes from the grill table: bean sprouts, spinach, pickled radish and potato in soy.",
+      "price": 6.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "soya",
+        "sesame"
+      ],
+      "modifierGroups": [],
+      "photo": "banchan",
+      "calories": 220
+    },
+    {
+      "id": "lettuce",
+      "categoryId": "sides",
+      "name": "Lettuce and perilla",
+      "description": "A bag of lettuce and perilla leaves for wrapping, with ssamjang.",
+      "price": 3.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [],
+      "calories": 70
+    },
+    {
+      "id": "ssamjang",
+      "categoryId": "sides",
+      "name": "Ssamjang",
+      "description": "A pot of the thick, savoury dip that goes in every wrap.",
+      "price": 1.5,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "soya",
+        "sesame",
+        "gluten"
+      ],
+      "modifierGroups": [],
+      "calories": 90
+    },
+    {
+      "id": "pear-juice",
+      "categoryId": "drinks",
+      "name": "Korean pear juice",
+      "description": "Sweet and cold, in a 238ml can.",
+      "price": 2.8,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "calories": 110
+    },
+    {
+      "id": "banana-milk",
+      "categoryId": "drinks",
+      "name": "Banana milk",
+      "description": "The Korean corner-shop classic, 200ml.",
+      "price": 2.8,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [],
+      "calories": 190
+    },
+    {
+      "id": "barley-tea",
+      "categoryId": "drinks",
+      "name": "Barley tea",
+      "description": "Roasted barley tea, unsweetened, 500ml. It's what we pour at every table.",
+      "price": 2.5,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "modifierGroups": []
+    },
+    {
+      "id": "can",
+      "categoryId": "drinks",
+      "name": "Can of juice",
+      "description": "330ml from the fridge.",
+      "price": 1.8,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [
+        {
+          "id": "flavour",
+          "name": "Which one?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "cola",
+              "name": "Cola",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "diet-cola",
+              "name": "Diet cola",
+              "price": 0
+            },
+            {
+              "id": "lemonade",
+              "name": "Lemonade",
+              "price": 0
+            },
+            {
+              "id": "orange",
+              "name": "Sparkling orange",
+              "price": 0
+            }
+          ],
+          "alwaysSay": true
+        }
+      ],
+      "calories": 140
+    }
+  ]
+}

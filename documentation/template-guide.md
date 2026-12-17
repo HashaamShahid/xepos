@@ -162,6 +162,16 @@ The Chippy uses `header-chippy` (`a.qpill[data-queue-pill]` with `[data-queue-do
 - The letterboard: `.lboard` with `.lrow` rows and `.lbtn` price buttons (`data-order-product` and `data-preset`, a JSON map of group id to option id, opens the product at that size). A product with no photo shows a small letterboard tile (`.ptile`) instead.
 - `content.catch` lists each fish (`boat`, `from`, `ground`, `landed`, `portions`, `note`); `content.week` has a title and line for each weekday; `content.fryers` describes the two fryers.
 
+## Korean barbecue family
+
+Seoul Social uses `header-kbbq` (`a.tpill[data-tonight-pill]` with `[data-tonight-dot]` (`data-level`: `ok`, `few` or `off`), `[data-tonight-k]` and `[data-tonight-v]`; the template sets the link to the free time) and `footer-kbbq` (`[data-footer-hours]` and `[data-footer-status]`, plus the location's `transport` line).
+
+- The next free table: the template asks `getAvailability(rules, date, 2, 'grill')` for today and the following days and shows the first time that isn't full. It uses the real date and time, like the booking page.
+- The table guide: `content.table` has a `photo` and `steps`, each with `n`, `x` and `y` (percent across and down the photo), `title`, `ko` (a short Korean label) and `body`. The spots are buttons; arrow keys move between them.
+- The planner: `content.grill.sets` (each with `price`, `serves`, `grams`) and `content.grill.plates` (`price`, `grams`), and `content.planner` with the appetites (grams a head) and styles (which plates to suggest, in order).
+- Seating areas: `config.reservations.areas` drives the booking choices. The template listens for the `areachange` event on the booking section to show a photo of the area; add it before calling `initReservations`, because the first event fires during set-up.
+- Spice: products can have `heat: 1` or `heat: 2`, shown as chilli marks on the menu.
+
 ## Meal prep family
 
 Fuel Kitchen uses `header-prep` (`[data-drop-chip]` with `[data-drop-k]` and `[data-drop-v]`, and `[data-week-link]` with `[data-week-count]`) and `footer-prep` (static drop cards, plus two `<dialog class="sheet">` elements: `[data-meal-dialog]` for a meal and `[data-pick-dialog]` for the planner's picker).

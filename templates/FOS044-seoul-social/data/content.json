@@ -1,0 +1,759 @@
+{
+  "sample": "Business details, menus, prices, availability, reviews and offers on this demo website are sample content.",
+  "offers": [
+    {
+      "id": "tuesday-set",
+      "kicker": "Tuesdays",
+      "title": "Set for two, £49",
+      "body": "Our set for two is £49 instead of £58 every Tuesday at the grill tables. Book a table and it's applied when you order.",
+      "href": "reservations.html",
+      "cta": "Book a Tuesday table",
+      "days": [
+        2
+      ],
+      "schedule": {
+        "days": [
+          2
+        ],
+        "from": "17:00",
+        "to": "22:30"
+      },
+      "bar": "Tuesday: the set for two is £49 at the grill tables",
+      "when": "Tuesdays"
+    },
+    {
+      "id": "lunch",
+      "kicker": "Friday to Sunday, 12 to 3pm",
+      "title": "Lunch sets from £15",
+      "body": "A bibimbap, stew or small grill set with rice, banchan and barley tea. At the counter or a grill table.",
+      "href": "menu.html#lunch",
+      "cta": "See the lunch sets",
+      "days": [
+        5,
+        6,
+        0
+      ],
+      "schedule": {
+        "days": [
+          5,
+          6,
+          0
+        ],
+        "from": "12:00",
+        "to": "15:00"
+      },
+      "bar": "Lunch sets from £15, Friday to Sunday 12 to 3pm",
+      "when": "Fri–Sun lunch"
+    },
+    {
+      "id": "banchan",
+      "kicker": "Takeaway",
+      "title": "Free banchan box over £40",
+      "body": "Spend £40 on collection or delivery and we add a box of four side dishes.",
+      "href": "order.html",
+      "cta": "Start an order",
+      "bar": "Free banchan box on takeaway orders over £40",
+      "when": "Every day"
+    },
+    {
+      "id": "first",
+      "kicker": "First online order",
+      "title": "10% off with SEOUL10",
+      "body": "Enter SEOUL10 at checkout. One use per customer.",
+      "href": "order.html",
+      "cta": "Order now",
+      "code": "SEOUL10",
+      "bar": "10% off your first online order with SEOUL10",
+      "when": "Online"
+    },
+    {
+      "id": "hanok",
+      "kicker": "Groups of 8 to 14",
+      "title": "The Hanok Room",
+      "body": "Our private room upstairs, two grills on one long table, with a set menu from £39 a head.",
+      "href": "contact.html#enquire",
+      "cta": "Ask about the room",
+      "bar": "The Hanok Room: a private grill room for 8 to 14",
+      "when": "Groups"
+    },
+    {
+      "id": "christmas",
+      "kicker": "Christmas",
+      "title": "Closed 25 and 26 December and 1 January",
+      "body": "Open as normal on Christmas Eve and Hogmanay, until 10pm.",
+      "bar": "Closed 25 and 26 December and 1 January. Open Christmas Eve and Hogmanay until 10pm",
+      "when": "Christmas",
+      "showUntil": "2027-01-02",
+      "href": "contact.html#hours"
+    }
+  ],
+  "table": {
+    "photo": "table",
+    "intro": "Never been to a Korean barbecue? This is your table. Tap the numbers in order.",
+    "steps": [
+      {
+        "n": 1,
+        "x": 67,
+        "y": 63,
+        "title": "The grill",
+        "ko": "숯불",
+        "body": "We light real charcoal and set it into the table before you sit down. The grate goes on top; we change it when it gets sticky, so just ask."
+      },
+      {
+        "n": 2,
+        "x": 51,
+        "y": 41,
+        "title": "The meat",
+        "ko": "고기",
+        "body": "Lay it flat and leave it. Turn it once, when the edges brown. We'll come and cut it with scissors, or do it yourself: the scissors are in the drawer under the table."
+      },
+      {
+        "n": 3,
+        "x": 75,
+        "y": 42,
+        "title": "The dips",
+        "ko": "기름장",
+        "body": "Sesame oil with salt and pepper for pork belly and plain beef. Ssamjang, the thick paste, for everything else."
+      },
+      {
+        "n": 4,
+        "x": 36,
+        "y": 8,
+        "title": "The wrap",
+        "ko": "쌈",
+        "body": "Take a lettuce leaf, add meat, a dab of ssamjang, a slice of garlic and kimchi if you like. Fold it and eat it in one go."
+      },
+      {
+        "n": 5,
+        "x": 35,
+        "y": 26,
+        "title": "The side dishes",
+        "ko": "반찬",
+        "body": "Banchan. Eight small dishes come with every grill, and they're refilled for free. Kimchi on the grill for the last few minutes is a good idea."
+      },
+      {
+        "n": 6,
+        "x": 18,
+        "y": 21,
+        "title": "The steamed egg",
+        "ko": "계란찜",
+        "body": "Gyeran-jjim comes with every set, puffed up and still bubbling. Eat it early, while it's soft."
+      },
+      {
+        "n": 7,
+        "x": 9,
+        "y": 48,
+        "title": "The stew",
+        "ko": "된장찌개",
+        "body": "Soybean stew and a bowl of rice, brought when the meat's nearly finished. It's how a Korean barbecue ends."
+      },
+      {
+        "n": 8,
+        "x": 89,
+        "y": 39,
+        "title": "The drinks",
+        "ko": "보리차",
+        "body": "Barley tea is on the house and refilled all night. Soju is poured for each other, never for yourself."
+      }
+    ]
+  },
+  "grill": {
+    "rules": [
+      "Grill tables order at least one set or two plates for every two guests.",
+      "Every grill comes with eight banchan, lettuce and perilla, dips and barley tea. All refilled for free.",
+      "We bring fresh charcoal for every table and change the grate whenever you ask."
+    ],
+    "sets": [
+      {
+        "id": "two",
+        "name": "Set for two",
+        "ko": "2인 세트",
+        "price": 58,
+        "serves": 2,
+        "photo": "egg-ring",
+        "grams": 450,
+        "items": [
+          "Pork belly 150g",
+          "Galbi (marinated short rib) 150g",
+          "Gochujang pork 150g",
+          "Steamed egg",
+          "Soybean stew",
+          "Two rice"
+        ],
+        "note": "£49 on Tuesdays"
+      },
+      {
+        "id": "beef",
+        "name": "Beef set for two",
+        "ko": "소고기 세트",
+        "price": 74,
+        "serves": 2,
+        "photo": "ribeye",
+        "grams": 450,
+        "items": [
+          "Scotch ribeye 150g",
+          "Brisket, sliced thin (chadol) 150g",
+          "Galbi 150g",
+          "Steamed egg",
+          "Soybean stew",
+          "Two rice"
+        ]
+      },
+      {
+        "id": "four",
+        "name": "The big grill for four",
+        "ko": "4인 세트",
+        "price": 118,
+        "serves": 4,
+        "photo": "friends",
+        "grams": 900,
+        "items": [
+          "Pork belly 300g",
+          "Galbi 300g",
+          "Gochujang pork 150g",
+          "Soy garlic chicken 150g",
+          "Two steamed eggs",
+          "Two soybean stews",
+          "Four rice"
+        ]
+      },
+      {
+        "id": "garden",
+        "name": "Garden grill for two",
+        "ko": "채식 세트",
+        "price": 44,
+        "serves": 2,
+        "photo": "table-tall",
+        "grams": 500,
+        "vegan": true,
+        "items": [
+          "King oyster mushroom",
+          "Tofu in soy and garlic",
+          "Courgette and sweet potato",
+          "Aubergine bulgogi",
+          "Vegan soybean stew",
+          "Two rice"
+        ],
+        "note": "Vegan, cooked on its own grate"
+      }
+    ],
+    "plates": [
+      {
+        "id": "belly",
+        "name": "Pork belly",
+        "ko": "삼겹살",
+        "price": 14.0,
+        "grams": 150,
+        "photo": "belly-raw",
+        "from": "Ayrshire, outdoor-bred",
+        "cook": "Thick slices. Cook until golden on both sides, then cut."
+      },
+      {
+        "id": "neck",
+        "name": "Pork shoulder",
+        "ko": "목살",
+        "price": 14.5,
+        "grams": 150,
+        "photo": "belly-tongs",
+        "from": "Ayrshire, outdoor-bred",
+        "cook": "Leaner than belly, with a good chew."
+      },
+      {
+        "id": "spicy-pork",
+        "name": "Gochujang pork",
+        "ko": "고추장 불고기",
+        "price": 14.0,
+        "grams": 150,
+        "photo": "spicy-pork",
+        "heat": 2,
+        "from": "Ayrshire pork shoulder",
+        "cook": "Marinated in gochujang. It catches, so keep it moving."
+      },
+      {
+        "id": "galbi",
+        "name": "Galbi",
+        "ko": "갈비",
+        "price": 21.0,
+        "grams": 150,
+        "photo": "short-rib",
+        "from": "Scotch beef short rib",
+        "cook": "Our best seller. Soy, pear and garlic marinade, cut along the bone."
+      },
+      {
+        "id": "chadol",
+        "name": "Brisket, sliced thin",
+        "ko": "차돌박이",
+        "price": 16.0,
+        "grams": 150,
+        "photo": "beef-slices",
+        "from": "Scotch beef",
+        "cook": "Paper-thin. Ten seconds a side, then straight into the sesame oil."
+      },
+      {
+        "id": "ribeye",
+        "name": "Ribeye",
+        "ko": "꽃등심",
+        "price": 24.0,
+        "grams": 150,
+        "photo": "ribeye",
+        "from": "Scotch beef, aged 28 days",
+        "cook": "Sear it whole, then we cut it into pieces for you."
+      },
+      {
+        "id": "bulgogi",
+        "name": "Bulgogi",
+        "ko": "불고기",
+        "price": 16.0,
+        "grams": 150,
+        "photo": "wagyu",
+        "from": "Scotch beef",
+        "cook": "Thin beef in a sweet soy marinade, cooked on the edge with onion."
+      },
+      {
+        "id": "chicken",
+        "name": "Soy garlic chicken",
+        "ko": "닭갈비",
+        "price": 13.0,
+        "grams": 150,
+        "photo": "chicken-grill",
+        "from": "Scottish free-range thigh",
+        "cook": "Boneless thigh. Cook it right through: we'll check."
+      },
+      {
+        "id": "prawns",
+        "name": "King prawns",
+        "ko": "새우",
+        "price": 15.0,
+        "grams": 150,
+        "photo": null,
+        "from": "Shell on, six to a plate",
+        "cook": "Two minutes a side, until they turn pink."
+      },
+      {
+        "id": "mushroom",
+        "name": "King oyster mushroom and tofu",
+        "ko": "버섯 두부",
+        "price": 11.0,
+        "grams": 200,
+        "photo": null,
+        "vegan": true,
+        "from": "Vegan, cooked on its own grate",
+        "cook": "Score the mushroom so it soaks up the oil."
+      }
+    ],
+    "banchan": [
+      "Cabbage kimchi",
+      "Radish kimchi",
+      "Bean sprouts",
+      "Spinach in sesame",
+      "Pickled radish",
+      "Potato in soy",
+      "Cucumber with chilli",
+      "Fish cake"
+    ],
+    "dips": [
+      "Sesame oil with salt and pepper",
+      "Ssamjang",
+      "Soy and onion"
+    ],
+    "lunch": [
+      {
+        "name": "Bibimbap lunch",
+        "price": 15,
+        "body": "Bibimbap in a hot stone bowl, two banchan and soup."
+      },
+      {
+        "name": "Stew lunch",
+        "price": 15,
+        "body": "Kimchi stew or soft tofu stew, rice and three banchan."
+      },
+      {
+        "name": "Small grill lunch",
+        "price": 19,
+        "body": "150g of pork belly or gochujang pork on the grill, with steamed egg, rice and banchan. One person."
+      }
+    ],
+    "drinks": [
+      {
+        "group": "Soju",
+        "ko": "소주",
+        "items": [
+          [
+            "Soju, 360ml bottle",
+            "£13"
+          ],
+          [
+            "Fruit soju: peach, grapefruit or green grape",
+            "£14"
+          ],
+          [
+            "Soju by the shot",
+            "£4"
+          ]
+        ]
+      },
+      {
+        "group": "Makgeolli",
+        "ko": "막걸리",
+        "items": [
+          [
+            "Rice wine, milky and lightly sparkling, 750ml",
+            "£16"
+          ],
+          [
+            "By the bowl",
+            "£5"
+          ]
+        ]
+      },
+      {
+        "group": "Beer",
+        "ko": "맥주",
+        "items": [
+          [
+            "Korean lager, 330ml",
+            "£5.50"
+          ],
+          [
+            "Glasgow pale ale on draught, pint",
+            "£6.20"
+          ],
+          [
+            "Somaek: lager with a shot of soju",
+            "£8"
+          ]
+        ]
+      },
+      {
+        "group": "No alcohol",
+        "ko": "음료",
+        "items": [
+          [
+            "Barley tea, refilled all night",
+            "Free"
+          ],
+          [
+            "Korean pear juice",
+            "£2.80"
+          ],
+          [
+            "Yuja (citron) tea, hot or iced",
+            "£3.50"
+          ],
+          [
+            "Alcohol-free lager",
+            "£4.50"
+          ]
+        ]
+      }
+    ],
+    "drinksNote": "Prices on this demo are sample content. In Scotland we can't run drinks deals by the hour, so drink prices are the same every day."
+  },
+  "planner": {
+    "appetites": [
+      {
+        "id": "light",
+        "name": "Light",
+        "grams": 150,
+        "note": "A wrap or two and the stew"
+      },
+      {
+        "id": "normal",
+        "name": "Normal",
+        "grams": 220,
+        "note": "What most tables order"
+      },
+      {
+        "id": "hungry",
+        "name": "Hungry",
+        "grams": 300,
+        "note": "Rugby-club appetite"
+      }
+    ],
+    "styles": [
+      {
+        "id": "mix",
+        "name": "Beef and pork",
+        "plates": [
+          "galbi",
+          "belly",
+          "spicy-pork",
+          "chadol"
+        ]
+      },
+      {
+        "id": "pork",
+        "name": "Mostly pork",
+        "plates": [
+          "belly",
+          "spicy-pork",
+          "neck",
+          "galbi"
+        ]
+      },
+      {
+        "id": "beef",
+        "name": "Mostly beef",
+        "plates": [
+          "galbi",
+          "chadol",
+          "ribeye",
+          "bulgogi"
+        ]
+      },
+      {
+        "id": "veg",
+        "name": "Vegan",
+        "plates": [
+          "mushroom"
+        ]
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "grill",
+      "photo": "grilling",
+      "body": "A charcoal grill set into every table and an extraction hood above it, so you go home smelling of dinner a little less."
+    },
+    {
+      "id": "booth",
+      "photo": "room",
+      "body": "Four high-backed booths along the wall, with gas grills. A little quieter, and good for a first date."
+    },
+    {
+      "id": "hanok",
+      "photo": "hanok",
+      "body": "Upstairs, behind paper screens: one long table with two grills. Book it online for up to eight, or ask us for up to fourteen."
+    },
+    {
+      "id": "counter",
+      "photo": "lanterns",
+      "body": "Six stools at the kitchen pass. No grill: bibimbap, stews and chicken, and the best view of the kitchen."
+    }
+  ],
+  "gallery": [
+    {
+      "photo": "table",
+      "tag": "grill",
+      "caption": "A grill table before the first plate goes on"
+    },
+    {
+      "photo": "coals",
+      "tag": "grill",
+      "caption": "Charcoal goes into the table before you sit down"
+    },
+    {
+      "photo": "flames",
+      "tag": "grill",
+      "caption": "Galbi on the grate"
+    },
+    {
+      "photo": "belly-grill",
+      "tag": "grill",
+      "caption": "Pork belly, ready for the scissors"
+    },
+    {
+      "photo": "grill-beef",
+      "tag": "grill",
+      "caption": "Ribeye, cut into pieces at the table"
+    },
+    {
+      "photo": "egg-ring",
+      "tag": "grill",
+      "caption": "Pork belly with an egg ring"
+    },
+    {
+      "photo": "spicy-pork",
+      "tag": "grill",
+      "caption": "Gochujang pork catching on the edges"
+    },
+    {
+      "photo": "ribeye",
+      "tag": "grill",
+      "caption": "Scotch ribeye, aged 28 days"
+    },
+    {
+      "photo": "bibimbap",
+      "tag": "kitchen",
+      "caption": "Bibimbap in a hot stone bowl"
+    },
+    {
+      "photo": "wings",
+      "tag": "kitchen",
+      "caption": "Yangnyeom wings"
+    },
+    {
+      "photo": "tteokbokki",
+      "tag": "kitchen",
+      "caption": "Tteokbokki, bubbling"
+    },
+    {
+      "photo": "mandu",
+      "tag": "kitchen",
+      "caption": "Pan-fried mandu, made here"
+    },
+    {
+      "photo": "jjigae",
+      "tag": "kitchen",
+      "caption": "Kimchi stew"
+    },
+    {
+      "photo": "spread",
+      "tag": "kitchen",
+      "caption": "The kitchen menu, all at once"
+    },
+    {
+      "photo": "kimchi",
+      "tag": "kitchen",
+      "caption": "Kimchi, made every Tuesday and Friday"
+    },
+    {
+      "photo": "room",
+      "tag": "room",
+      "caption": "The booths along the wall"
+    },
+    {
+      "photo": "hanok",
+      "tag": "room",
+      "caption": "The Hanok Room upstairs"
+    },
+    {
+      "photo": "lanterns",
+      "tag": "room",
+      "caption": "Wilson Street at night"
+    },
+    {
+      "photo": "neon-pig",
+      "tag": "room",
+      "caption": "The pig above the pass"
+    },
+    {
+      "photo": "friends",
+      "tag": "room",
+      "caption": "A Saturday table"
+    },
+    {
+      "photo": "grilling",
+      "tag": "room",
+      "caption": "Pork shoulder going on"
+    }
+  ],
+  "story": {
+    "lede": "Min-ji and Daniel Park grew up above their parents' restaurant in Busan, and moved to Glasgow for university. In 2019 they opened the Korean barbecue they kept wishing the city had.",
+    "chapters": [
+      {
+        "year": "2019",
+        "title": "Wilson Street",
+        "body": "We took over a closed-down wine bar with a good extraction system and fitted twelve grill tables. The first month, we taught every table how to wrap."
+      },
+      {
+        "year": "2021",
+        "title": "Takeaway",
+        "body": "Lockdown made us a takeaway. The BBQ at home kits started then, and people kept ordering them after we reopened."
+      },
+      {
+        "year": "2023",
+        "title": "The Hanok Room",
+        "body": "We opened the room upstairs, with paper screens our dad helped us build, for birthdays, team nights and families."
+      },
+      {
+        "year": "Now",
+        "title": "Forty-eight covers",
+        "body": "Twelve grill tables, four booths, the kitchen counter and the Hanok Room. Still Min-ji in the kitchen and Daniel on the floor."
+      }
+    ],
+    "sourcing": [
+      {
+        "name": "Scotch beef",
+        "body": "Short rib, ribeye and brisket from a family butcher in Lanarkshire, who cuts galbi the Korean way for us."
+      },
+      {
+        "name": "Ayrshire pork",
+        "body": "Outdoor-bred pork belly and shoulder, delivered three times a week."
+      },
+      {
+        "name": "Charcoal",
+        "body": "Lumpwood charcoal from Scottish woodland, not briquettes, so there's no chemical taste."
+      },
+      {
+        "name": "Kimchi",
+        "body": "Napa cabbage, salted overnight and made here every Tuesday and Friday from our mum's recipe."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "n": "12",
+      "label": "grill tables"
+    },
+    {
+      "n": "8",
+      "label": "banchan with every grill, refilled free"
+    },
+    {
+      "n": "40kg",
+      "label": "of kimchi made every week"
+    },
+    {
+      "n": "2019",
+      "label": "the year we opened"
+    }
+  ],
+  "reviews": [
+    {
+      "stars": 5,
+      "text": "First time at a Korean barbecue and the staff walked us through the whole thing. The galbi was ridiculous and the banchan kept coming.",
+      "name": "Ross",
+      "area": "Partick",
+      "when": "Booked a grill table"
+    },
+    {
+      "stars": 5,
+      "text": "Took my team of eleven to the Hanok Room. Two grills, one long table, zero arguments about the bill because it was a set menu.",
+      "name": "Priya",
+      "area": "Merchant City",
+      "when": "Hanok Room"
+    },
+    {
+      "stars": 4,
+      "text": "The pork kit for two fed us both and there was enough for lunch. Cooked it in a cast iron pan and the flat still smelled amazing the next day.",
+      "name": "Callum",
+      "area": "Dennistoun",
+      "when": "BBQ at home kit"
+    },
+    {
+      "stars": 5,
+      "text": "Sat at the counter on my own with a bibimbap and watched the kitchen. Quick, friendly and the stone bowl was still crackling.",
+      "name": "Hye-jin",
+      "area": "Finnieston",
+      "when": "Kitchen counter"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "I've never been to a Korean barbecue. What happens?",
+      "a": "You cook the meat yourself on a charcoal grill in your table, and we help. Order a set or a few plates, and the side dishes, lettuce and dips arrive with it. Our home page walks you through the table step by step."
+    },
+    {
+      "q": "Do I have to grill?",
+      "a": "No. Book the kitchen counter, or a grill table and order from the kitchen menu: bibimbap, stews and fried chicken. Our staff will happily cook the meat for you too."
+    },
+    {
+      "q": "What if we don't eat meat?",
+      "a": "The garden grill is vegan and cooked on its own grate, and most of the kitchen menu can be made with tofu. Tell us when you book so we can set the table up."
+    },
+    {
+      "q": "How long do we get the table?",
+      "a": "An hour and three quarters at dinner and an hour and a half at lunch. Groups in the Hanok Room have it for two and a half hours."
+    },
+    {
+      "q": "Will I smell of barbecue?",
+      "a": "Less than you'd think: every grill table has its own extraction hood. There are coat bags on the hooks by each table."
+    },
+    {
+      "q": "Do you take walk-ins?",
+      "a": "Yes, for the counter and any grill tables that aren't booked. Friday and Saturday nights are usually full, so book if you can."
+    }
+  ]
+}

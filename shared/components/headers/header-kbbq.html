@@ -1,0 +1,29 @@
+<header class="hdr hdr--kbbq" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="44" height="44">
+      <span class="brand__text"><span class="brand__name">{{config.business.name}}</span><small class="brand__strap">{{config.business.strapline}}</small></span>
+    </a>
+    <nav class="hdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul>{{{nav}}}</ul>
+      <a class="btn btn--primary hdr__navcta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </nav>
+    <div class="hdr__actions">
+      <!-- Korean barbecue: the next free grill table tonight. The template fills [data-tonight-k] and
+           [data-tonight-v] from the booking rules (config.json → reservations) and links to that time. -->
+      <a class="tpill" href="reservations.html" data-tonight-pill>
+        <span class="tpill__dot" data-tonight-dot aria-hidden="true"></span>
+        <span class="tpill__k" data-tonight-k>Grill tables</span>
+        <span class="tpill__v" data-tonight-v>Book a table</span>
+      </a>
+      <a class="hdr__basket" href="order.html#basket" aria-label="Basket" data-basket-link>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <b class="hdr__count" data-basket-count hidden>0</b>
+      </a>
+      <a class="btn btn--primary hdr__cta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,134 @@
+<!--page {"id":"home","title":"Korean barbecue in Glasgow's Merchant City","description":"Seoul Social: Korean barbecue on charcoal grills set into the table, in Glasgow's Merchant City. Book a grill table, or order fried chicken, bibimbap and BBQ-at-home kits for collection or delivery.","active":"home"} -->
+<section class="thero" id="table" aria-labelledby="hero-h">
+  <div class="wrap thero__grid">
+    <div class="thero__panel">
+      <p class="eyebrow"><span lang="ko" aria-hidden="true">숯불 구이</span> Korean barbecue · Merchant City, Glasgow</p>
+      <h1 class="thero__h" id="hero-h">Cook it at the table.</h1>
+      <p class="thero__lede">Real charcoal set into every table, Scotch beef and Ayrshire pork, and eight side dishes refilled for free. First time? Tap the numbers on the table.</p>
+      <p class="thero__ctas"><a class="btn btn--primary" href="menu.html">Explore the menu</a><a class="btn btn--ghost" href="order.html">Order takeaway</a></p>
+      <p class="thero__status" data-home-status></p>
+    </div>
+    <div class="thero__table">
+      <figure class="tablepic" data-tablepic>
+        [[img table sizes="(min-width: 1000px) 60vw, 100vw" eager class="cover"]]
+        <div class="tablepic__spots" data-spots role="group" aria-label="Parts of the table, in the order you use them"></div>
+      </figure>
+      <section class="guide" aria-live="polite" aria-labelledby="guide-h">
+        <h2 class="sr-only" id="guide-h">How Korean barbecue works</h2>
+        <div data-guide></div>
+        <div class="guide__nav">
+          <button type="button" class="guide__btn" data-guide-step="-1" aria-label="Previous part of the table">‹</button>
+          <ol class="guide__dots" data-guide-dots aria-hidden="true"></ol>
+          <button type="button" class="guide__btn" data-guide-step="1" aria-label="Next part of the table">›</button>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="bookstrip" aria-label="Find a table">
+  <div class="wrap bookstrip__in">
+    <form class="bbar" data-booking-bar aria-label="Find a table">
+      <span>A table for</span>
+      <span class="bbar__sel"><label class="sr-only" for="bb-party">Number of guests</label><select id="bb-party" name="party"></select></span>
+      <span>on</span>
+      <span class="bbar__sel"><label class="sr-only" for="bb-date">Date</label><select id="bb-date" name="date"></select></span>
+      <span>for</span>
+      <span class="bbar__sel"><label class="sr-only" for="bb-sitting">Lunch or dinner</label><select id="bb-sitting" name="sitting"></select></span>
+      <span class="bbar__sel"><label class="sr-only" for="bb-area">Where to sit</label><select id="bb-area" name="area"></select></span>
+      <button class="btn btn--primary" type="submit">Find a table</button>
+    </form>
+    <p class="bookstrip__meta"><span data-tonight-line>Walk-ins welcome at the counter.</span> <a class="link" href="booking.html">Manage a booking</a></p>
+  </div>
+</section>
+
+<section class="sec plan" id="plan" aria-labelledby="plan-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow"><span lang="ko" aria-hidden="true">얼마나</span> Before you book</p>
+      <h2 class="sechead__h" id="plan-h">How much meat do we order?</h2>
+      <p class="sechead__lede">Everyone asks. Tell us who's coming and how hungry they are, and we'll suggest an order the way the staff would at the table.</p>
+    </header>
+    <div class="planner" data-planner>
+      <form class="planner__controls" data-planner-form aria-label="Your table">
+        <fieldset class="pfield">
+          <legend>Guests</legend>
+          <div class="gstep">
+            <button type="button" data-guests="-1" aria-label="One fewer guest">−</button>
+            <output name="guests" data-guests-out aria-live="polite">4</output>
+            <button type="button" data-guests="1" aria-label="One more guest">+</button>
+          </div>
+        </fieldset>
+        <fieldset class="pfield">
+          <legend>Appetite</legend>
+          <div class="pseg" data-appetites></div>
+        </fieldset>
+        <fieldset class="pfield">
+          <legend>What you like</legend>
+          <div class="pseg" data-styles></div>
+        </fieldset>
+      </form>
+      <div class="planner__result" data-planner-result aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec cuts" aria-labelledby="cuts-h">
+  <div class="wrap">
+    <header class="sechead sechead--row">
+      <div>
+        <p class="eyebrow"><span lang="ko" aria-hidden="true">고기</span> The grill</p>
+        <h2 class="sechead__h" id="cuts-h">Cut by our butcher, cooked by you</h2>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="menu.html#grill">The whole grill menu</a>
+    </header>
+    <ul class="cutrow" role="list" data-cuts></ul>
+  </div>
+</section>
+
+<section class="sec rooms" aria-labelledby="rooms-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow"><span lang="ko" aria-hidden="true">자리</span> Where to sit</p>
+      <h2 class="sechead__h" id="rooms-h">Four ways to eat here</h2>
+    </header>
+    <ul class="roomgrid" role="list" data-rooms></ul>
+  </div>
+</section>
+
+<section class="sec home-take" aria-labelledby="take-h">
+  <div class="wrap">
+    <div class="takeband">
+      <div class="takeband__copy">
+        <p class="eyebrow"><span lang="ko" aria-hidden="true">포장</span> Takeaway and delivery</p>
+        <h2 class="sechead__h" id="take-h">The kitchen, to take home</h2>
+        <p>Fried chicken, bibimbap, stews and dumplings, collected from Wilson Street or delivered across the city centre and the West End. Or take the grill home with a BBQ kit.</p>
+        <p class="takeband__ctas"><a class="btn btn--primary" href="order.html">Order online</a><a class="btn btn--ghost" href="order.html#cat-kits">BBQ at home kits</a></p>
+      </div>
+      <ul class="dishgrid" role="list" data-takeaway></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" aria-labelledby="visit-h">
+  <div class="wrap visit__grid">
+    <div>
+      <header class="sechead">
+        <p class="eyebrow"><span lang="ko" aria-hidden="true">후기</span> What people say</p>
+        <h2 class="sechead__h" id="visit-h">After the grill goes cold</h2>
+      </header>
+      <div class="reviews" data-reviews></div>
+      <p class="small muted">Sample reviews for this demo website.</p>
+    </div>
+    <aside class="card visit__card" aria-labelledby="first-h">
+      <p class="eyebrow"><span lang="ko" aria-hidden="true">처음</span> First time?</p>
+      <h2 class="h3" id="first-h">Three things to know</h2>
+      <ol class="firstlist" role="list">
+        <li><b>Order for the table, not for you.</b> A set for every two of you, then plates if you're still hungry. The side dishes keep coming.</li>
+        <li><b>Leave it alone.</b> Meat goes down flat and turns once. Ask and we'll cook the first round for you.</li>
+        <li><b>Wrap it.</b> Lettuce, meat, a dab of ssamjang, garlic. One bite.</li>
+      </ol>
+      <p class="visit__ctas"><a class="btn btn--primary btn--sm" href="reservations.html">Book a table</a><a class="btn btn--ghost btn--sm" href="#table">Tap the table</a></p>
+    </aside>
+  </div>
+</section>

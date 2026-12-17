@@ -1,0 +1,123 @@
+{
+  "locations": [
+    {
+      "id": "merchant-city",
+      "name": "Seoul Social",
+      "short": "Merchant City",
+      "area": "Merchant City",
+      "city": "Glasgow",
+      "flagship": true,
+      "address": [
+        "27 Wilson Street",
+        "Merchant City, Glasgow",
+        "G1 1SS"
+      ],
+      "telephone": "0141 496 0418",
+      "telephoneHref": "+441414960418",
+      "collection": true,
+      "delivery": true,
+      "opened": 2019,
+      "photo": "lanterns",
+      "pickup": "Collection is from the takeaway shelf just inside the door, on the left. Give your name to whoever's on the pass.",
+      "transport": "Five minutes' walk from Argyle Street station and seven from Glasgow Queen Street. The nearest car park is NCP Candleriggs, three minutes away.",
+      "access": "Step-free entrance and an accessible toilet on the ground floor. The Hanok Room is upstairs, with no lift.",
+      "geo": {
+        "lat": 55.859,
+        "lng": -4.247
+      },
+      "deliveryZones": [
+        {
+          "id": "centre",
+          "label": "City centre and the Merchant City",
+          "fee": 2.5,
+          "minOrder": 15,
+          "etaMin": 25,
+          "etaMax": 40,
+          "postcodes": [
+            "G1",
+            "G2"
+          ],
+          "miles": 1.5
+        },
+        {
+          "id": "ring",
+          "label": "Finnieston, the West End, the Gorbals and the East End",
+          "fee": 3.5,
+          "minOrder": 20,
+          "etaMin": 35,
+          "etaMax": 55,
+          "postcodes": [
+            "G3",
+            "G4",
+            "G5",
+            "G40",
+            "G12"
+          ],
+          "miles": 3.5
+        }
+      ],
+      "prepMinutes": {
+        "collection": 20,
+        "delivery": 35
+      },
+      "hours": [
+        {
+          "days": "Tuesday to Thursday",
+          "dayIndexes": [
+            2,
+            3,
+            4
+          ],
+          "open": "17:00",
+          "close": "22:30",
+          "session": "Dinner"
+        },
+        {
+          "days": "Friday",
+          "dayIndexes": [
+            5
+          ],
+          "open": "12:00",
+          "close": "15:00",
+          "session": "Lunch"
+        },
+        {
+          "days": "Friday",
+          "dayIndexes": [
+            5
+          ],
+          "open": "17:00",
+          "close": "23:00",
+          "session": "Dinner"
+        },
+        {
+          "days": "Saturday",
+          "dayIndexes": [
+            6
+          ],
+          "open": "12:00",
+          "close": "23:00",
+          "session": "All day"
+        },
+        {
+          "days": "Sunday",
+          "dayIndexes": [
+            0
+          ],
+          "open": "12:00",
+          "close": "21:30",
+          "session": "All day"
+        }
+      ],
+      "closedDays": [
+        1
+      ],
+      "closedDates": [
+        "12-25",
+        "12-26",
+        "01-01"
+      ],
+      "note": "Forty-eight covers on Wilson Street: twelve grill tables, four booths, the kitchen counter and the Hanok Room upstairs."
+    }
+  ]
+}

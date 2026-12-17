@@ -1,0 +1,347 @@
+{
+  "templateId": "FOS044",
+  "templateName": "Seoul Social",
+  "category": "Korean BBQ restaurant",
+  "layoutFamily": "kbbq",
+  "version": "1.0.0",
+  "business": {
+    "name": "Seoul Social",
+    "strapline": "Korean barbecue · Merchant City",
+    "tagline": "Charcoal set into every table, Scotch beef and Ayrshire pork, and eight side dishes refilled for free. Book a grill table, or take the kitchen home.",
+    "description": "A Korean barbecue restaurant in Glasgow's Merchant City. Real charcoal grills in the tables, Scotch beef and Ayrshire pork, kimchi made in-house, a private Hanok Room for groups, and takeaway and delivery from the kitchen menu with BBQ-at-home kits.",
+    "cuisine": "Korean",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0141 496 0418",
+    "telephoneHref": "+441414960418",
+    "email": "hello@seoulsocial.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "tiktok": "#",
+      "facebook": "#"
+    },
+    "schemaType": "Restaurant",
+    "menuHref": "menu.html",
+    "priceRange": "££",
+    "acceptsReservations": true
+  },
+  "theme": {
+    "primaryColor": "#FF6B2C",
+    "secondaryColor": "#1E1C1A",
+    "accentColor": "#C9A15A",
+    "backgroundColor": "#141312",
+    "headingFont": "Black Han Sans",
+    "bodyFont": "IBM Plex Sans KR",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap",
+    "buttonRadius": "999px",
+    "cardRadius": "14px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": true,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 2.5,
+    "freeDeliveryOver": 45,
+    "minimumDeliveryOrder": 15,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "prepMinutes": {
+      "collection": 20,
+      "delivery": 35
+    },
+    "slotMinutes": 15,
+    "orderAhead": true,
+    "acceptDistrict": false,
+    "postcodeExample": "G1 1SS",
+    "freeGift": {
+      "over": 40,
+      "label": "Free banchan box"
+    },
+    "demoDiscountCodes": {
+      "SEOUL10": {
+        "type": "percent",
+        "value": 10,
+        "label": "10% off your first online order"
+      }
+    },
+    "emptyBasketText": "Nothing in the bag yet. Start with fried chicken, or a BBQ kit for the weekend.",
+    "tracking": {
+      "accepted": {
+        "title": "Order accepted",
+        "body": "Your ticket is on the pass. The kitchen starts with anything fried, so it's crisp when it's packed."
+      },
+      "preparing": {
+        "title": "In the kitchen",
+        "body": "Chicken in its second fry, stews coming to the boil, and kits packed from the fridge with the sauces on top."
+      },
+      "ready": {
+        "title": "Packed and on the shelf",
+        "body": "On the takeaway shelf just inside the door, on the left. Give your name to whoever's on the pass."
+      },
+      "sampleOrder": {
+        "firstName": "Sam",
+        "locationName": "Seoul Social, Merchant City",
+        "locationId": "merchant-city",
+        "time": "asap",
+        "lines": [
+          {
+            "name": "Fried chicken",
+            "qty": 1,
+            "unitPrice": 11.5,
+            "modifiers": [
+              {
+                "name": "Half and half",
+                "price": 0
+              }
+            ],
+            "productId": "kfc"
+          },
+          {
+            "name": "Bibimbap",
+            "qty": 2,
+            "unitPrice": 13.5,
+            "modifiers": [
+              {
+                "name": "Bulgogi beef",
+                "price": 0
+              }
+            ],
+            "productId": "bibimbap"
+          },
+          {
+            "name": "Mandu",
+            "qty": 1,
+            "unitPrice": 7.0,
+            "modifiers": [
+              {
+                "name": "Pork and kimchi",
+                "price": 0
+              }
+            ],
+            "productId": "mandu"
+          }
+        ],
+        "totals": {
+          "subtotal": 45.5,
+          "total": 45.5
+        }
+      }
+    }
+  },
+  "reservations": {
+    "refPrefix": "SSL",
+    "bookingWindowDays": 45,
+    "minNoticeMinutes": 60,
+    "maxPartyOnline": 8,
+    "largePartyHref": "contact.html",
+    "guaranteeFromParty": 6,
+    "noShowFeePerGuest": 10,
+    "cancellationHours": 24,
+    "sittings": [
+      {
+        "id": "lunch",
+        "label": "Lunch",
+        "days": [
+          5,
+          6,
+          0
+        ],
+        "start": "12:00",
+        "end": "14:30",
+        "interval": 15,
+        "durationMinutes": 90
+      },
+      {
+        "id": "dinner",
+        "label": "Dinner",
+        "days": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": "17:00",
+        "end": "21:00",
+        "interval": 15,
+        "durationMinutes": 105
+      }
+    ],
+    "demand": {
+      "0": 0.4,
+      "1": 0,
+      "2": 0.3,
+      "3": 0.26,
+      "4": 0.36,
+      "5": 0.6,
+      "6": 0.66
+    },
+    "peakTimes": [
+      "13:00",
+      "19:00",
+      "19:15",
+      "19:30",
+      "19:45",
+      "20:00"
+    ],
+    "closedDates": [
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01"
+    ],
+    "occasions": [
+      "Birthday",
+      "First date",
+      "Anniversary",
+      "Team night out",
+      "Leaving do",
+      "First time at a Korean barbecue"
+    ],
+    "areas": [
+      {
+        "id": "grill",
+        "name": "Grill tables",
+        "phrase": "at a grill table",
+        "short": "Charcoal set into the table, with an extraction hood above.",
+        "maxParty": 6,
+        "tables": 12,
+        "demand": 0,
+        "photo": "grilling"
+      },
+      {
+        "id": "booth",
+        "name": "Booths",
+        "phrase": "in a booth",
+        "short": "High-backed booths along the wall, with gas grills. A little quieter.",
+        "maxParty": 4,
+        "tables": 4,
+        "demand": 0.08,
+        "photo": "room"
+      },
+      {
+        "id": "hanok",
+        "name": "The Hanok Room",
+        "phrase": "in the Hanok Room",
+        "short": "Private, upstairs: one long table, two grills. £300 minimum spend.",
+        "maxParty": 8,
+        "tables": 1,
+        "demand": 0.12,
+        "photo": "hanok"
+      },
+      {
+        "id": "counter",
+        "name": "Kitchen counter",
+        "phrase": "at the kitchen counter",
+        "short": "Six stools at the pass. No grill: the kitchen menu only.",
+        "maxParty": 2,
+        "tables": 3,
+        "demand": -0.12,
+        "photo": "lanterns"
+      }
+    ]
+  },
+  "homepage": {
+    "heroStyle": "table-guide",
+    "menuStyle": "cut-sheet",
+    "headerStyle": "header-kbbq",
+    "footerStyle": "footer-kbbq",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    {
+      "id": "menu",
+      "label": "Menu",
+      "href": "menu.html"
+    },
+    {
+      "id": "order",
+      "label": "Takeaway",
+      "href": "order.html"
+    },
+    {
+      "id": "reservations",
+      "label": "Book a table",
+      "href": "reservations.html"
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery",
+      "href": "gallery.html"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "href": "contact.html"
+    }
+  ],
+  "primaryCta": {
+    "label": "Order online",
+    "href": "order.html"
+  },
+  "secondaryCta": {
+    "label": "Explore the menu",
+    "href": "menu.html"
+  },
+  "mobileBar": [
+    {
+      "id": "menu",
+      "label": "Menu",
+      "href": "menu.html",
+      "icon": "menu"
+    },
+    {
+      "id": "order",
+      "label": "Order",
+      "href": "order.html",
+      "icon": "bag",
+      "primary": true,
+      "count": true
+    },
+    {
+      "id": "reservations",
+      "label": "Book",
+      "href": "reservations.html",
+      "icon": "calendar"
+    },
+    {
+      "id": "call",
+      "label": "Call",
+      "href": "tel:+441414960418",
+      "icon": "phone"
+    }
+  ],
+  "sharedCss": [
+    "ordering",
+    "reservations",
+    "media"
+  ],
+  "seo": {
+    "titleSuffix": "Seoul Social | Korean barbecue in Glasgow",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

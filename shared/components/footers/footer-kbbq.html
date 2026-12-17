@@ -1,0 +1,75 @@
+<footer class="ftr ftr--kbbq">
+  <div class="wrap ftr__band">
+    <div class="ftr__panel">
+      <h2 class="ftr__h"><span lang="ko" aria-hidden="true">영업시간</span> Opening hours</h2>
+      <!-- Filled from locations.json → hours (lunch and dinner sessions) and closedDates. -->
+      <dl class="hrs" data-footer-hours>
+        <div><dt>Tue–Thu</dt><dd>5pm–10:30pm</dd></div>
+        <div><dt>Fri</dt><dd>Noon–3pm, 5pm–11pm</dd></div>
+        <div><dt>Sat</dt><dd>Noon–11pm</dd></div>
+        <div><dt>Sun</dt><dd>Noon–9:30pm</dd></div>
+        <div><dt>Mon</dt><dd>Closed</dd></div>
+      </dl>
+      <p class="ftr__note" data-footer-status></p>
+    </div>
+    <div class="ftr__panel">
+      <h2 class="ftr__h"><span lang="ko" aria-hidden="true">오시는 길</span> Find us</h2>
+      <p class="ftr__addr">{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}}</p>
+      <p><a class="ftr__tel" href="tel:{{flagship.telephoneHref}}">{{flagship.telephone}}</a></p>
+      <p class="ftr__note">{{flagship.transport}}</p>
+    </div>
+    <div class="ftr__panel ftr__panel--book">
+      <h2 class="ftr__h"><span lang="ko" aria-hidden="true">예약</span> Book a grill</h2>
+      <p>Tables for up to eight online, and the Hanok Room for groups up to fourteen.</p>
+      <p class="ftr__btns"><a class="btn btn--primary btn--sm" href="reservations.html">Book a table</a><a class="btn btn--ghost btn--sm" href="booking.html">Manage a booking</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.tiktok}}">TikTok</a></li>
+        <li><a href="{{config.business.social.facebook}}">Facebook</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Eat with us">
+      <h2>Eat with us</h2>
+      <ul>
+        <li><a href="menu.html">The grill and kitchen menu</a></li>
+        <li><a href="menu.html#lunch">Lunch sets</a></li>
+        <li><a href="menu.html#drinks">Soju, makgeolli and beer</a></li>
+        <li><a href="index.html#table">How Korean barbecue works</a></li>
+        <li><a href="menu.html#allergens">Allergens</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Takeaway">
+      <h2>Takeaway</h2>
+      <ul>
+        <li><a href="order.html">Order online</a></li>
+        <li><a href="order.html#cat-kits">BBQ at home kits</a></li>
+        <li><a href="order.html?mode=collection">Collect from Wilson Street</a></li>
+        <li><a href="order.html?mode=delivery">Delivery in Glasgow</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="The restaurant">
+      <h2>The restaurant</h2>
+      <ul>
+        <li><a href="about.html">Our story</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html#enquire">Groups and the Hanok Room</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). The restaurant, menu, prices, calories, allergens, availability, offers, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="menu.html#allergens">Allergens</a></li>
+    </ul>
+  </div>
+</footer>

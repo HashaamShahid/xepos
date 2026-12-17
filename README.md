@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus fourteen master templates, ready for review:
+**Status:** Phase 1 foundation plus fifteen master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -18,6 +18,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS035 Chicken Express**: fried chicken chain with 12 branches, a branch picker on every page, local menus and prices per branch, a deal clock with a different deal each day, a family bucket finder and a branch finder with a drawn map
 - **FOS021 The Pizzeria**: pizza takeaway with three Bristol shops, a size dial that draws every pizza to scale against a 16" box with the price per square inch, a pizza builder (sizes, crusts, toppings priced by size, half and half), meal deals that show what you save, and delivery or collection from the nearest shop
 - **FOS079 The Chippy**: traditional fish and chip shop in Tynemouth with split opening sessions, a live queue estimate on every page, ten-minute side-hatch slots that show how full they are, today's fish on a backlit letterboard (what landed, from which boat, portions left), a menu board you order from by tapping a price, two fryers kept apart (beef dripping and veggie) and delivery round the bay
+- **FOS044 Seoul Social**: Korean barbecue in Glasgow's Merchant City: an overhead grill table on the home page with numbered spots that explain each part of the table in order, a planner that suggests how much meat to order for your group, the next free grill table in the header, booking by seating area (grill tables, booths, a private room, the kitchen counter), a butcher's cut sheet, and takeaway with BBQ-at-home kits
 
 ## Run it
 
@@ -87,6 +88,13 @@ templates/
                        kids' boxes, peas, sauces, pickles, drinks), media.json (43 photos), locations.json (one shop, split
                        lunch and teatime sessions, two delivery zones, Christmas closures), content.json (offers by weekday, the
                        week, today's catch, queue figures, fryers, story, delivery steps, reviews, FAQs)
+  FOS044-seoul-social/
+    config.json        Korean barbecue: table bookings by area (lunch and dinner sittings), collection and delivery, a free
+                       banchan box over £40, kbbq header/footer
+    data/              menu.json (28 takeaway items: BBQ kits, fried chicken, rice bowls, stews, small plates, sides, soft drinks),
+                       media.json (38 photos), locations.json (one restaurant, lunch and dinner sessions, closed Mondays, two
+                       delivery zones), content.json (offers, the table guide with spot positions, grill sets and plates, the
+                       planner, seating areas, gallery, story, reviews, FAQs)
   FOS090-fuel-kitchen/
     config.json        meal prep: collection and delivery on two drops a week, plan discount (multibuy), prep header/footer
     data/              menu.json (22 mains, 6 breakfasts, 6 snacks and a build-your-own meal; full nutrition, regular and large),
@@ -249,6 +257,16 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Two fryers: beef dripping for fish and chips, a separate vegetable-oil fryer for onion rings, halloumi, vegan sausages, gluten-free fish and veggie chips on request. Gluten-free batter is £1, free on Mondays.
 - Offers: kids' boxes £3 on Thursday teatime (the price changes on the order page while it's on), a pensioners' lunch Tuesday to Thursday 11:30–2pm only, free mushy peas over £25, and a set-meal table that adds up what each set meal saves. Discount code TYNE10.
 - Delivery: two zones (NE30, then NE29 and NE26) with their own fee, minimum and time, a postcode check, a timeline from the fryer to your door for each zone, and the side hatch as the alternative.
+
+## Seoul Social (FOS044)
+
+13 pages: home, menu, order, book a table, manage a booking, gallery, about, contact, checkout, order confirmation and tracking, privacy, terms and 404. Korean barbecue layout family: `header-kbbq` (a pill with the next free grill table for two, which drops into a strip under the header on phones) and `footer-kbbq` (opening hours, how to find us and a booking panel, each headed in Korean and English). The business is a fictional Korean barbecue restaurant on Wilson Street in Glasgow's Merchant City, opened in 2019. The look is the grill table at night: charcoal panels, ember orange for what you press, the brass of the side-dish bowls for numbers and Korean labels, and soju green for "available". Text always sits on a solid panel.
+
+- The table guide: the home page hero is an overhead photo of a grill table with eight numbered spots, in the order you use them (the grill, the meat, the dips, the wrap, the side dishes, the steamed egg, the stew, the drinks). Tapping a spot, or the arrows, explains that part of the table. Spot positions are percentages in `content.json`, so another photo only needs new numbers.
+- The grill planner: choose guests, appetite and what you like (beef and pork, mostly pork, mostly beef or vegan). It suggests sets and plates the way staff would (a set for every two guests, plates for the rest, at least one plate per guest), with the grams a head, the total and the cost each, and links to booking for that party size. Over eight guests, it links to a Hanok Room enquiry.
+- Booking: the shared booking journey with four seating areas (grill tables up to 6, booths up to 4, the private Hanok Room up to 8 online, the kitchen counter up to 2) and a photo of the chosen area. Lunch Friday to Sunday, dinner Tuesday to Sunday, closed Mondays and over Christmas. Tables of six or more are secured with a card (no card details on the demo). A sentence-style booking bar sits under the hero.
+- The menu: barbecue sets with what's in them and the weight of meat, a cut sheet of plates (Korean name, cut, where it's from, how to cook it, raw weight, price), lunch sets, the kitchen menu with filters (vegan or can be, not spicy) and chilli marks, soju, makgeolli and beer, and the allergen chart.
+- Takeaway: kits to grill at home (for two or four), fried chicken with a choice of sauce, rice bowls, stews and dumplings. Collection from Wilson Street or delivery in two zones; a free banchan box over £40. Discount code SEOUL10.
 
 ## Fuel Kitchen (FOS090)
 
