@@ -1,0 +1,60 @@
+<footer class="ftr ftr--saffron">
+  <div class="wrap ftr__crest">
+    <img src="{{config.business.logo}}" alt="" width="56" height="56">
+    <p class="ftr__name">{{config.business.name}}</p>
+    <p class="ftr__tag">{{config.business.tagline}}</p>
+  </div>
+  <div class="wrap ftr__grid">
+    <section class="ftr__col ftr__visit" aria-label="Visit us">
+      <h2>Visit</h2>
+      <p class="ftr__addr">{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}}</p>
+      <p><a class="ftr__tel" href="tel:{{flagship.telephoneHref}}">{{flagship.telephone}}</a><br><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <p class="ftr__note">{{flagship.transport}}</p>
+    </section>
+    <section class="ftr__col" aria-label="Opening hours">
+      <h2>Hours</h2>
+      <!-- Filled from locations.json → hours (lunch and dinner sessions) and closedDates. -->
+      <dl class="hrs" data-footer-hours>
+        <div><dt>Tue–Thu</dt><dd>5:30pm–10:30pm</dd></div>
+        <div><dt>Fri–Sat</dt><dd>Noon–2:30pm, 5:30pm–11pm</dd></div>
+        <div><dt>Sun</dt><dd>Noon–9:30pm</dd></div>
+        <div><dt>Mon</dt><dd>Closed</dd></div>
+      </dl>
+      <p class="ftr__note" data-footer-status></p>
+    </section>
+    <nav class="ftr__col" aria-label="Eat with us">
+      <h2>Eat with us</h2>
+      <ul>
+        <li><a href="reservations.html">Book a table</a></li>
+        <li><a href="menu.html">À la carte</a></li>
+        <li><a href="menu.html#tasting">The Seven tasting menu</a></li>
+        <li><a href="drinks.html">Wine and cocktails</a></li>
+        <li><a href="order.html">Order for collection or delivery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="Celebrate with us">
+      <h2>Celebrate</h2>
+      <ul>
+        <li><a href="catering.html">Weddings and event catering</a></li>
+        <li><a href="reservations.html?area=jewel">The Jewel Room</a></li>
+        <li><a href="about.html">Our story</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html">Manage a booking</a></li>
+      </ul>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.facebook}}">Facebook</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). The restaurant, menu, prices, calories, allergens, availability, offers, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="menu.html#allergens">Allergens</a></li>
+    </ul>
+  </div>
+</footer>

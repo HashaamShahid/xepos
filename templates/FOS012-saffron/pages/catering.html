@@ -1,0 +1,99 @@
+<!--page {"id":"catering","title":"Wedding and event catering","description":"Indian wedding and event catering from Saffron, Birmingham: mehndi, sangeet, receptions and company events for 30 to 600 guests. Silver, Gold and Emerald menus, a live chaat counter and a tandoor on site. Price your menu online.","active":"catering"} -->
+<section class="phead cathead">
+  <div class="wrap cathead__grid">
+    <div class="phead__in">
+      <p class="eyebrow"><span lang="hi" aria-hidden="true">उत्सव</span> Catering</p>
+      <h1 class="phead__h">Weddings and celebrations, cooked by Saffron</h1>
+      <p class="phead__lede">For 30 to 600 guests, anywhere within 60 miles of Birmingham. Choose a menu, how it's served and any extras below, and see the price as you go. Then send it to us as an enquiry.</p>
+    </div>
+    <figure class="cathead__photo">[[img wedding sizes="(min-width: 960px) 40vw, 100vw" eager class="cover"]]</figure>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="tiers-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow">Three menus</p>
+      <h2 class="sechead__h" id="tiers-h">Silver, Gold or Emerald</h2>
+      <p class="sechead__lede">Prices are per guest for a buffet. Every menu has vegetarian dishes in every course, and all meat is halal.</p>
+    </header>
+    <ul class="tiers" role="list" data-tiers></ul>
+  </div>
+</section>
+
+<section class="sec sec--panel" id="price" aria-labelledby="price-h">
+  <div class="wrap qbuild">
+    <form class="qbuild__form" data-quote aria-labelledby="price-h">
+      <h2 class="sechead__h" id="price-h">Price your event</h2>
+      <div class="field">
+        <label for="q-event">The occasion</label>
+        <select class="select" id="q-event" name="event" data-q-events></select>
+      </div>
+      <div class="field">
+        <label for="q-guests">Guests: <output data-q-guests-out>150</output></label>
+        <input class="range" id="q-guests" name="guests" type="range" min="30" max="600" step="10" value="150" data-q-guests>
+        <span class="field__hint">From 30 to 600. Numbers can change until two weeks before.</span>
+      </div>
+      <fieldset class="field qbuild__set">
+        <legend>Menu</legend>
+        <div class="qopts" data-q-tiers></div>
+      </fieldset>
+      <fieldset class="field qbuild__set">
+        <legend>How it's served</legend>
+        <div class="qopts" data-q-styles></div>
+      </fieldset>
+      <fieldset class="field qbuild__set">
+        <legend>Extras</legend>
+        <div class="qopts qopts--extras" data-q-extras></div>
+      </fieldset>
+    </form>
+    <aside class="quote" aria-labelledby="quote-h">
+      <div class="quote__card" data-quote-card>
+        <p class="eyebrow">Your estimate</p>
+        <h3 class="quote__h" id="quote-h" data-quote-title>Gold menu for 150</h3>
+        <dl class="quote__lines" data-quote-lines aria-live="polite"></dl>
+        <p class="quote__total"><span>Estimated total</span><b data-quote-total>£0</b></p>
+        <p class="quote__deposit" data-quote-deposit></p>
+        <a class="btn btn--primary" href="#enquire" data-quote-send>Send this as an enquiry</a>
+        <p class="small muted">A sample estimate, including VAT. Staff, travel over 20 miles and venue hire are quoted separately.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="steps-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow">How it works</p>
+      <h2 class="sechead__h" id="steps-h">From the first message to the last plate</h2>
+    </header>
+    <ol class="steps" role="list" data-steps></ol>
+    <p class="small muted" data-venues></p>
+  </div>
+</section>
+
+<section class="sec sec--panel" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enq">
+    <div class="enq__photos">
+      <figure>[[img canapes sizes="(min-width: 960px) 20vw, 50vw" class="cover"]]</figure>
+      <figure>[[img feast-table sizes="(min-width: 960px) 20vw, 50vw" class="cover"]]</figure>
+    </div>
+    <div class="card enq__form">
+      <h2 class="h3" id="enq-h">Send an enquiry</h2>
+      <p class="enq__summary" data-enq-summary></p>
+      <form class="form-grid" data-catering-form novalidate>
+        <div class="error-summary" data-error-summary hidden></div>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="e-name">Name <em aria-hidden="true">*</em></label><input class="input" id="e-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+          <div class="field"><label for="e-phone">Phone <em aria-hidden="true">*</em></label><input class="input" id="e-phone" name="phone" type="tel" autocomplete="tel" data-rules="required phone" data-label="your phone number"></div>
+          <div class="field span-2"><label for="e-email">Email <em aria-hidden="true">*</em></label><input class="input" id="e-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+          <div class="field"><label for="e-date">Date of the event <em aria-hidden="true">*</em></label><input class="input" id="e-date" name="date" type="date" data-rules="required future" data-label="the date of the event"></div>
+          <div class="field"><label for="e-venue">Venue or postcode</label><input class="input" id="e-venue" name="venue" autocomplete="off" placeholder="e.g. a hotel in Solihull, or B91"></div>
+          <div class="field span-2"><label for="e-msg">Anything else?</label><textarea class="textarea" id="e-msg" name="message" rows="4" maxlength="1000" placeholder="Other events on the same weekend, dietary needs, timings…"></textarea><small class="field__hint" data-count-for="message"></small></div>
+        </div>
+        <div><button class="btn btn--primary" type="submit">Send enquiry</button></div>
+      </form>
+      <div class="success" data-success hidden tabindex="-1"><h3 class="h4">Enquiry sent</h3><p data-success-text>We'd reply within two working days on the live site. Demo: nothing was sent.</p></div>
+    </div>
+  </div>
+</section>

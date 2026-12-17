@@ -358,7 +358,7 @@ export async function initManageBooking(root, { config }) {
       ${cancelled ? `<p>We've released your table. Nothing has been charged.</p><a class="btn btn--primary" href="reservations.html?party=${booking.party}${booking.area && booking.area !== 'any' ? `&area=${esc(booking.area)}` : ''}">Book another table</a>`
         : `<p class="ticket__note">${booking.guarantee ? `Your table is secured with a card. If you cancel within ${rules.cancellationHours} hours we charge £${rules.noShowFeePerGuest} per guest.` : `Free to cancel up to ${rules.cancellationHours} hours before.`} A confirmation email would be sent to you on the live site.</p>
         <div class="ticket__actions">
-          <a class="btn btn--primary" href="${icsFile(booking, config, loc)}" download="${esc(config.business.name.replace(/\s+/g, '-'))}-${esc(booking.ref)}.ics">Add to calendar</a>
+          ${booking.time && booking.date ? `<a class="btn btn--primary" href="${icsFile(booking, config, loc)}" download="${esc(config.business.name.replace(/\s+/g, '-'))}-${esc(booking.ref)}.ics">Add to calendar</a>` : ''}
           ${past ? '' : `<a class="btn btn--ghost" href="reservations.html?amend=${esc(booking.ref)}">Change booking</a>
           <button type="button" class="btn btn--ghost" data-cancel>Cancel booking</button>`}
         </div>`}

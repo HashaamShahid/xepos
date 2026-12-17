@@ -1,0 +1,847 @@
+{
+  "sample": "Business details, menus, prices, availability, reviews and offers on this demo website are sample content.",
+  "spices": [
+    {
+      "id": "saffron",
+      "name": "Saffron",
+      "hi": "केसर",
+      "say": "kesar",
+      "photo": "saffron",
+      "course": 6,
+      "from": "Pampore, Kashmir",
+      "note": "The stigma of a crocus, picked by hand: about 150 flowers for a gram. We steep it in warm milk for the biryani and the kulfi, and it gives them their colour and a smell like hay and honey."
+    },
+    {
+      "id": "cardamom",
+      "name": "Green cardamom",
+      "hi": "इलायची",
+      "say": "elaichi",
+      "photo": "cardamom",
+      "course": 7,
+      "from": "The Western Ghats, Kerala",
+      "note": "We crack the pods just before they go in. Cool and a little sweet: in the chai, the malai tikka, the kulfi and the syrup on the gulab jamun."
+    },
+    {
+      "id": "cumin",
+      "name": "Cumin",
+      "hi": "जीरा",
+      "say": "jeera",
+      "photo": "cumin",
+      "course": 1,
+      "from": "Unjha, Gujarat",
+      "note": "Toasted in a dry pan until it crackles, then ground. Earthy and warm: the base of the tadka on our dal, and the roasted cumin in the raita."
+    },
+    {
+      "id": "chilli",
+      "name": "Kashmiri chilli",
+      "hi": "लाल मिर्च",
+      "say": "lal mirch",
+      "photo": "chilli",
+      "course": 3,
+      "from": "Kashmir and Karnataka",
+      "note": "Deep red and only gently hot. It colours the tandoori marinade and the rogan josh. When we want real heat, it's Guntur chillies and black pepper."
+    },
+    {
+      "id": "turmeric",
+      "name": "Turmeric",
+      "hi": "हल्दी",
+      "say": "haldi",
+      "photo": "turmeric",
+      "course": 2,
+      "from": "Erode, Tamil Nadu",
+      "note": "We use the fresh root as well as the powder: grated into the moilee, it's brighter and more like ginger. Bitter on its own, it's what makes a curry taste finished."
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "hi": "दालचीनी",
+      "say": "dalchini",
+      "photo": "cinnamon",
+      "course": 5,
+      "from": "Sri Lanka",
+      "note": "True cinnamon, the thin papery bark. A stick goes into the rice for every biryani, and it's in the garam masala we grind every Monday."
+    },
+    {
+      "id": "cloves",
+      "name": "Cloves",
+      "hi": "लौंग",
+      "say": "laung",
+      "photo": "cloves",
+      "course": 4,
+      "from": "Zanzibar",
+      "note": "Strong, so we use few. For Dal Saffron we drop a hot coal into the pot with a clove and a spoon of ghee, and put the lid on: the dal takes the smoke."
+    }
+  ],
+  "tasting": {
+    "name": "The Seven",
+    "price": 78,
+    "vegPrice": 72,
+    "minGuests": 2,
+    "lastSeating": "20:30",
+    "minutes": 150,
+    "pairings": [
+      {
+        "id": "none",
+        "name": "No pairing",
+        "price": 0
+      },
+      {
+        "id": "wine",
+        "name": "Wine pairing",
+        "price": 55,
+        "note": "Seven glasses of 75ml, chosen by our sommelier."
+      },
+      {
+        "id": "zero",
+        "name": "Zero-proof pairing",
+        "price": 32,
+        "note": "Shrubs, sodas, teas and a lassi, all made here."
+      }
+    ],
+    "intro": "Seven courses, one for each spice in our spice tin. Two and a half hours, for the whole table, Tuesday to Saturday from 5:30pm, last seating 8:30pm.",
+    "courses": [
+      {
+        "n": 1,
+        "spice": "cumin",
+        "name": "Pani puri",
+        "body": "Puri shells with spiced potato and chickpeas. We pour the roasted cumin water at the table.",
+        "veg": null,
+        "photo": "puri-cups",
+        "wine": "Crémant de Loire, Saumur",
+        "zero": "Cumin and lime soda"
+      },
+      {
+        "n": 2,
+        "spice": "turmeric",
+        "name": "Scallop moilee",
+        "body": "A hand-dived Scottish scallop in coconut and fresh turmeric, with curry leaf oil.",
+        "veg": "Kerala vegetable moilee",
+        "photo": "scallop",
+        "wine": "Albariño, Rías Baixas",
+        "zero": "Turmeric and ginger kombucha"
+      },
+      {
+        "n": 3,
+        "spice": "chilli",
+        "name": "Kashmiri lamb chop",
+        "body": "One Welsh lamb chop from the tandoor, with smoked aubergine and pomegranate.",
+        "veg": "Tandoori broccoli with almond",
+        "photo": "lamb-chops",
+        "wine": "Douro red, Portugal",
+        "zero": "Smoked tomato shrub"
+      },
+      {
+        "n": 4,
+        "spice": "cloves",
+        "name": "Dal Saffron",
+        "body": "Our black dal, smoked with clove and a hot coal, with a small butter naan.",
+        "veg": null,
+        "photo": "dal",
+        "wine": "Côtes du Rhône",
+        "zero": "Black cherry and clove soda"
+      },
+      {
+        "n": 5,
+        "spice": "cinnamon",
+        "name": "Dum biryani",
+        "body": "Lamb and aged basmati sealed under pastry. We open it at the table.",
+        "veg": "Jackfruit dum biryani",
+        "photo": "biryani-spoon",
+        "wine": "Rioja Crianza",
+        "zero": "Cinnamon and pomegranate"
+      },
+      {
+        "n": 6,
+        "spice": "saffron",
+        "name": "Rose and saffron kulfi",
+        "body": "Milk reduced for six hours, with saffron, rose and pistachio.",
+        "veg": null,
+        "photo": "kulfi",
+        "wine": "Late-harvest Riesling",
+        "zero": "Saffron lassi"
+      },
+      {
+        "n": 7,
+        "spice": "cardamom",
+        "name": "Chai and mithai",
+        "body": "Masala chai poured at the table, with barfi and a small gulab jamun.",
+        "veg": null,
+        "photo": "chai",
+        "wine": "10-year-old tawny port",
+        "zero": "Cardamom chai"
+      }
+    ]
+  },
+  "lunch": [
+    {
+      "name": "Saffron thali",
+      "price": 22,
+      "body": "A curry of the day, dal, a vegetable, rice, a naan, raita, pickle and a small dessert, on one brass tray.",
+      "photo": "thali"
+    },
+    {
+      "name": "Vegetarian thali",
+      "price": 19,
+      "body": "Paneer or a vegetable curry, dal, jeera aloo, rice, a naan, raita, pickle and dessert.",
+      "photo": "thali-2"
+    },
+    {
+      "name": "Biryani lunch",
+      "price": 18,
+      "body": "A chicken or jackfruit biryani for one, with raita, salad and a masala chai.",
+      "photo": "biryani"
+    }
+  ],
+  "drinks": [
+    {
+      "group": "Cocktails",
+      "hi": "पेय",
+      "items": [
+        [
+          "Saffron sour: bourbon, saffron syrup, lemon, egg white",
+          "£12"
+        ],
+        [
+          "Curry leaf gimlet: gin, curry leaf cordial, lime",
+          "£11.5"
+        ],
+        [
+          "Pomegranate mule: vodka, pomegranate, ginger beer",
+          "£11"
+        ],
+        [
+          "Old Delhi fashioned: Indian whisky, jaggery, cardamom bitters",
+          "£13"
+        ],
+        [
+          "Rose spritz: rose cordial, prosecco, soda",
+          "£10.5"
+        ]
+      ]
+    },
+    {
+      "group": "By the glass",
+      "hi": "वाइन",
+      "items": [
+        [
+          "Crémant de Loire, Saumur",
+          "£10"
+        ],
+        [
+          "Albariño, Rías Baixas",
+          "£9.5"
+        ],
+        [
+          "Grüner Veltliner, Kamptal",
+          "£9"
+        ],
+        [
+          "Rosé, Côtes de Provence",
+          "£9"
+        ],
+        [
+          "Côtes du Rhône",
+          "£8.5"
+        ],
+        [
+          "Rioja Crianza",
+          "£9.5"
+        ],
+        [
+          "Douro red",
+          "£10"
+        ]
+      ]
+    },
+    {
+      "group": "Beer",
+      "hi": "बियर",
+      "items": [
+        [
+          "Indian lager, 330ml",
+          "£5.5"
+        ],
+        [
+          "West Midlands pale ale, pint",
+          "£6.5"
+        ],
+        [
+          "Alcohol-free lager, 330ml",
+          "£4.5"
+        ]
+      ]
+    },
+    {
+      "group": "Without alcohol",
+      "hi": "शरबत",
+      "items": [
+        [
+          "Mango lassi, salted lassi or rose lassi",
+          "£5"
+        ],
+        [
+          "Masala chai, for two cups",
+          "£4.5"
+        ],
+        [
+          "Cumin and lime soda",
+          "£4.5"
+        ],
+        [
+          "Smoked tomato shrub",
+          "£6"
+        ],
+        [
+          "Turmeric and ginger kombucha",
+          "£5.5"
+        ]
+      ]
+    }
+  ],
+  "wines": [
+    {
+      "name": "Crémant de Loire, Saumur",
+      "kind": "Sparkling",
+      "glass": 10,
+      "bottle": 48,
+      "note": "With pani puri and anything fried."
+    },
+    {
+      "name": "Champagne, brut",
+      "kind": "Sparkling",
+      "glass": 15,
+      "bottle": 78,
+      "note": "For the Jewel Room, and birthdays."
+    },
+    {
+      "name": "Albariño, Rías Baixas",
+      "kind": "White",
+      "glass": 9.5,
+      "bottle": 44,
+      "note": "Salty and bright: the sea bass and the scallop."
+    },
+    {
+      "name": "Grüner Veltliner, Kamptal",
+      "kind": "White",
+      "glass": 9,
+      "bottle": 42,
+      "note": "White pepper, for the tandoor and green chilli."
+    },
+    {
+      "name": "Gewürztraminer, Alsace",
+      "kind": "White",
+      "glass": null,
+      "bottle": 52,
+      "note": "Rose and lychee: the old pairing for a curry, and still good."
+    },
+    {
+      "name": "Rosé, Côtes de Provence",
+      "kind": "Rosé",
+      "glass": 9,
+      "bottle": 41,
+      "note": "Pale and dry, for the whole table."
+    },
+    {
+      "name": "Côtes du Rhône",
+      "kind": "Red",
+      "glass": 8.5,
+      "bottle": 38,
+      "note": "Soft enough for the dal and the rogan josh."
+    },
+    {
+      "name": "Rioja Crianza",
+      "kind": "Red",
+      "glass": 9.5,
+      "bottle": 44,
+      "note": "Cinnamon and vanilla from the oak: the biryani."
+    },
+    {
+      "name": "Douro red",
+      "kind": "Red",
+      "glass": 10,
+      "bottle": 46,
+      "note": "Dark and spicy, for the lamb chops."
+    },
+    {
+      "name": "Late-harvest Riesling",
+      "kind": "Sweet",
+      "glass": 9,
+      "bottle": null,
+      "note": "With kulfi or gulab jamun. 75ml."
+    },
+    {
+      "name": "10-year-old tawny port",
+      "kind": "Sweet",
+      "glass": 8,
+      "bottle": null,
+      "note": "With chai and mithai. 75ml."
+    }
+  ],
+  "offers": [
+    {
+      "id": "pre-theatre",
+      "kicker": "Tuesday to Friday, 5:30 to 6:45pm",
+      "title": "Pre-theatre, three courses £34",
+      "body": "A small plate, a curry with rice or bread, and a kulfi or chai. Out by 7:15pm, in time for a show in town.",
+      "href": "reservations.html?sitting=dinner",
+      "cta": "Book a pre-theatre table",
+      "schedule": {
+        "days": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "17:30",
+        "to": "18:45"
+      },
+      "bar": "Pre-theatre: three courses for £34, Tuesday to Friday from 5:30pm",
+      "tag": "Dine in"
+    },
+    {
+      "id": "thali",
+      "kicker": "Friday to Sunday lunch",
+      "title": "The Saffron thali, £22",
+      "body": "A curry, dal, a vegetable, rice, naan, raita, pickle and a small dessert on one brass tray. Vegetarian thali £19.",
+      "href": "menu.html#lunch",
+      "cta": "See the lunch menu",
+      "schedule": {
+        "days": [
+          5,
+          6,
+          0
+        ],
+        "from": "12:00",
+        "to": "14:30"
+      },
+      "bar": "Lunch on Friday, Saturday and Sunday: the Saffron thali for £22",
+      "tag": "Dine in"
+    },
+    {
+      "id": "seven-midweek",
+      "kicker": "Tuesdays and Wednesdays",
+      "title": "The Seven with wine, £110",
+      "body": "The tasting menu and the full wine pairing for £110 a head instead of £133, on Tuesday and Wednesday evenings.",
+      "href": "menu.html#tasting",
+      "cta": "See The Seven",
+      "schedule": {
+        "days": [
+          2,
+          3
+        ],
+        "from": "17:30",
+        "to": "20:30"
+      },
+      "bar": "Tuesday and Wednesday: The Seven with the wine pairing for £110",
+      "tag": "Dine in"
+    },
+    {
+      "id": "sunday-feast",
+      "kicker": "Sundays",
+      "title": "Sunday feast for four, £96",
+      "body": "Samosas and paneer tikka, then butter chicken, rogan josh, Dal Saffron, a biryani for two, breads, rice and kulfi. In the restaurant or to take home.",
+      "href": "reservations.html",
+      "cta": "Book a Sunday table",
+      "schedule": {
+        "days": [
+          0
+        ],
+        "from": "12:00",
+        "to": "21:30"
+      },
+      "bar": "Sundays: a feast for four for £96",
+      "tag": "Dine in or takeaway"
+    },
+    {
+      "id": "first",
+      "kicker": "Online orders",
+      "title": "10% off your first order",
+      "body": "Use the code SAFFRON10 at checkout on your first collection or delivery order.",
+      "href": "order.html",
+      "cta": "Order online",
+      "code": "SAFFRON10",
+      "tag": "Takeaway"
+    },
+    {
+      "id": "birthday",
+      "kicker": "Birthdays",
+      "title": "Kulfi and a candle, on us",
+      "body": "Tell us it's a birthday when you book and the birthday guest's kulfi comes with a candle and a song, if they want one.",
+      "href": "reservations.html",
+      "cta": "Book a birthday table",
+      "tag": "Dine in"
+    },
+    {
+      "id": "nye",
+      "kicker": "New Year's Eve",
+      "title": "The Seven and champagne, £120",
+      "body": "The tasting menu with a glass of champagne at midnight. Two sittings: 6pm and 9pm. Booking by phone.",
+      "href": "contact.html#hours",
+      "cta": "Ring us to book",
+      "showUntil": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "tag": "One night only",
+      "bar": "New Year's Eve: The Seven with champagne at midnight, £120"
+    }
+  ],
+  "areas": [
+    {
+      "id": "dining",
+      "body": "Banquettes in green velvet, brass lamps and the open kitchen at the far end. Tables of two to eight."
+    },
+    {
+      "id": "counter",
+      "body": "Four pairs of seats at the tandoor, where the naan and kebabs are made. The best seats for The Seven."
+    },
+    {
+      "id": "jewel",
+      "body": "Our private room upstairs: one table for up to twelve, emerald walls and its own sommelier. £600 minimum spend."
+    }
+  ],
+  "catering": {
+    "minGuests": 30,
+    "maxGuests": 600,
+    "depositPercent": 25,
+    "events": [
+      "Mehndi",
+      "Sangeet",
+      "Wedding reception",
+      "Engagement",
+      "Eid or Diwali party",
+      "Birthday or anniversary",
+      "Company event"
+    ],
+    "tiers": [
+      {
+        "id": "silver",
+        "name": "Silver",
+        "price": 38,
+        "lede": "A feast that covers everything.",
+        "items": [
+          "Two small plates, served to the tables",
+          "Two curries, one meat and one vegetarian",
+          "Dal Saffron, pilau rice and naan",
+          "Raita, pickles and salad",
+          "Gulab jamun"
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "price": 52,
+        "lede": "Our most booked menu.",
+        "popular": true,
+        "items": [
+          "Three small plates, one from the tandoor",
+          "Three curries and a biryani",
+          "Dal Saffron, saffron pilau and two breads",
+          "Raita, pickles, chaat salad",
+          "Kulfi and gulab jamun"
+        ]
+      },
+      {
+        "id": "emerald",
+        "name": "Emerald",
+        "price": 68,
+        "lede": "The restaurant, brought to you.",
+        "items": [
+          "Canapés with the welcome drink",
+          "Kashmiri lamb chops and tandoori prawns",
+          "Four curries and a dum biryani opened at the table",
+          "Dal Saffron, saffron pilau and three breads",
+          "A dessert table with kulfi, barfi and jalebi"
+        ]
+      }
+    ],
+    "styles": [
+      {
+        "id": "buffet",
+        "name": "Buffet",
+        "perHead": 0,
+        "note": "Brass dishes on a long table. Our team serves and keeps it full."
+      },
+      {
+        "id": "family",
+        "name": "Sharing dishes",
+        "perHead": 6,
+        "note": "Dishes brought to every table, the way we serve in the restaurant."
+      },
+      {
+        "id": "plated",
+        "name": "Plated",
+        "perHead": 12,
+        "note": "Every course served to each guest. Best for receptions up to 250."
+      }
+    ],
+    "extras": [
+      {
+        "id": "chaat",
+        "name": "Live chaat counter",
+        "price": 450,
+        "per": "event",
+        "note": "Pani puri and dahi puri made in front of your guests."
+      },
+      {
+        "id": "tandoor",
+        "name": "A tandoor on site",
+        "price": 650,
+        "per": "event",
+        "note": "Naan and kebabs straight from the clay oven. Outdoors or in a marquee."
+      },
+      {
+        "id": "chai",
+        "name": "Chai and mithai station",
+        "price": 4,
+        "per": "guest",
+        "note": "Masala chai in clay cups, with barfi and jalebi."
+      },
+      {
+        "id": "bar",
+        "name": "Cocktail bar and two bartenders",
+        "price": 900,
+        "per": "event",
+        "note": "Saffron sours and lassis. You supply or we supply the spirits."
+      }
+    ],
+    "steps": [
+      {
+        "t": "Tell us about the day",
+        "b": "Send the form below. We reply within two working days with a menu and a quote."
+      },
+      {
+        "t": "Come and taste it",
+        "b": "A tasting for up to four of you in the Jewel Room, free once you book."
+      },
+      {
+        "t": "Hold the date",
+        "b": "A 25% deposit holds the date. Numbers can change until two weeks before."
+      },
+      {
+        "t": "On the day",
+        "b": "Our chefs cook on site or bring it hot from Frederick Street, with an events manager throughout."
+      }
+    ],
+    "venues": "We cater anywhere within 60 miles of Birmingham, at your venue, a marquee or your home. Halal meat throughout, and a separate vegetarian kitchen line on request."
+  },
+  "gallery": [
+    {
+      "photo": "dining-room",
+      "tag": "room",
+      "caption": "The dining room"
+    },
+    {
+      "photo": "butter-chicken",
+      "tag": "food",
+      "caption": "Butter chicken"
+    },
+    {
+      "photo": "saffron",
+      "tag": "spice",
+      "caption": "Saffron from Pampore"
+    },
+    {
+      "photo": "chef-pass",
+      "tag": "kitchen",
+      "caption": "Plating The Seven"
+    },
+    {
+      "photo": "lamb-chops",
+      "tag": "food",
+      "caption": "Kashmiri lamb chops"
+    },
+    {
+      "photo": "tandoor",
+      "tag": "kitchen",
+      "caption": "The tandoor"
+    },
+    {
+      "photo": "jewel-room",
+      "tag": "room",
+      "caption": "The Jewel Room"
+    },
+    {
+      "photo": "biryani",
+      "tag": "food",
+      "caption": "Lamb dum biryani"
+    },
+    {
+      "photo": "dabba",
+      "tag": "spice",
+      "caption": "The spice tin"
+    },
+    {
+      "photo": "cocktail",
+      "tag": "room",
+      "caption": "A saffron sour"
+    },
+    {
+      "photo": "scallop",
+      "tag": "food",
+      "caption": "Scallop moilee, from The Seven"
+    },
+    {
+      "photo": "chef",
+      "tag": "kitchen",
+      "caption": "At the pass"
+    },
+    {
+      "photo": "dal",
+      "tag": "food",
+      "caption": "Dal Saffron"
+    },
+    {
+      "photo": "cardamom",
+      "tag": "spice",
+      "caption": "Green cardamom"
+    },
+    {
+      "photo": "kulfi",
+      "tag": "food",
+      "caption": "Rose and saffron kulfi"
+    },
+    {
+      "photo": "buffet",
+      "tag": "kitchen",
+      "caption": "A wedding we catered"
+    },
+    {
+      "photo": "chai",
+      "tag": "food",
+      "caption": "Masala chai"
+    },
+    {
+      "photo": "tasting",
+      "tag": "room",
+      "caption": "The Seven, with the wine pairing"
+    },
+    {
+      "photo": "paneer-tikka",
+      "tag": "food",
+      "caption": "Paneer tikka"
+    },
+    {
+      "photo": "star-anise",
+      "tag": "spice",
+      "caption": "Star anise, for the chettinad"
+    }
+  ],
+  "story": {
+    "lede": "Anjali Rao grew up above her parents' sweet shop in Hyderabad and cooked in London for ten years. In 2016 she and Dev Mehta opened Saffron in an old silversmith's workshop on Frederick Street.",
+    "chapters": [
+      {
+        "year": "2016",
+        "title": "Frederick Street",
+        "body": "Thirty-two covers in a silversmith's workshop. The menu was twelve dishes, and Dal Saffron was one of them."
+      },
+      {
+        "year": "2019",
+        "title": "The tandoor counter",
+        "body": "We knocked through to the workshop next door, built a clay tandoor and put eight seats in front of it."
+      },
+      {
+        "year": "2022",
+        "title": "The Seven",
+        "body": "A tasting menu of seven courses, one for each spice in the tin Anjali's mother gave her."
+      },
+      {
+        "year": "2025",
+        "title": "The Jewel Room",
+        "body": "A private room upstairs for twelve, and a catering team for weddings and celebrations."
+      }
+    ],
+    "sourcing": [
+      {
+        "name": "Spices",
+        "body": "Bought whole from growers' co-operatives and ground here every Monday. Saffron from Pampore, cardamom from Kerala."
+      },
+      {
+        "name": "Meat",
+        "body": "Halal Welsh lamb and free-range chicken from a farm in Shropshire. Herefordshire lamb for the seekh kebabs."
+      },
+      {
+        "name": "Fish",
+        "body": "Cornish sea bass and hand-dived Scottish scallops, delivered three times a week."
+      },
+      {
+        "name": "Dairy",
+        "body": "Paneer and yoghurt from a family dairy in Leicestershire. We reduce our own milk for kulfi."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "n": "7",
+      "label": "spices in the tin, one for each course of The Seven"
+    },
+    {
+      "n": "24h",
+      "label": "to cook a pot of Dal Saffron"
+    },
+    {
+      "n": "450°C",
+      "label": "inside the tandoor"
+    },
+    {
+      "n": "2016",
+      "label": "the year we opened"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Priya",
+      "area": "Edgbaston",
+      "stars": 5,
+      "when": "Dinner, November",
+      "text": "We had The Seven for our anniversary. The scallop in turmeric and the biryani opened at the table were the best things I've eaten this year."
+    },
+    {
+      "name": "Tom",
+      "area": "Harborne",
+      "stars": 5,
+      "when": "Takeaway, October",
+      "text": "Ordered the lamb biryani for two. It arrives sealed under pastry, and breaking the lid at home is half the fun. Huge portion."
+    },
+    {
+      "name": "Aisha",
+      "area": "Solihull",
+      "stars": 5,
+      "when": "Wedding catering, September",
+      "text": "Saffron cooked for 300 at our reception. The chaat counter was mobbed all night and people are still talking about the lamb chops."
+    },
+    {
+      "name": "Mark",
+      "area": "Jewellery Quarter",
+      "stars": 4,
+      "when": "Pre-theatre, October",
+      "text": "Three good courses and out in time for the show. The Dal Saffron is worth the visit on its own."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the meat halal?",
+      "a": "Yes. All our lamb and chicken is halal. Pork isn't served."
+    },
+    {
+      "q": "Can you cook for allergies?",
+      "a": "Tell us when you book and talk to your server. Many dishes contain milk or nuts, and the kitchen handles all fourteen allergens, so we can't promise anything is free from them."
+    },
+    {
+      "q": "How hot is the food?",
+      "a": "Most dishes are medium. Every curry can be made milder or hotter, and the menu marks the hot ones. The chettinad is properly hot."
+    },
+    {
+      "q": "Do you have a dress code?",
+      "a": "No. Come as you are."
+    },
+    {
+      "q": "Can children come?",
+      "a": "Yes, until 8pm. We have high chairs and can make any curry mild."
+    },
+    {
+      "q": "How does The Seven work?",
+      "a": "The whole table has it, from two guests. It takes about two and a half hours. Book any dinner table and tell us in the notes, or ring us."
+    }
+  ]
+}

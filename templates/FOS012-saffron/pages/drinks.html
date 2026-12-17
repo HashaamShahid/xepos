@@ -1,0 +1,33 @@
+<!--page {"id":"drinks","title":"Drinks","description":"Saffron's drinks: cocktails made with our own spice syrups, a wine list chosen for Indian cooking with a note on what each wine goes with, Indian lager, lassi and masala chai.","active":"drinks"} -->
+<section class="phead">
+  <div class="wrap phead__in">
+    <p class="eyebrow"><span lang="hi" aria-hidden="true">पेय</span> Drinks</p>
+    <h1 class="phead__h">Wine for spice, and cocktails from the tin</h1>
+    <p class="phead__lede">Our syrups and cordials are made with the same saffron, cardamom and curry leaves as the food. Every wine has a note on what to eat with it.</p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="wine-h">
+  <div class="wrap drinks-grid">
+    <div>
+      <header class="sechead">
+        <p class="eyebrow">The wine list</p>
+        <h2 class="sechead__h" id="wine-h">What to drink with what</h2>
+      </header>
+      <div class="chips" role="group" aria-label="Show wines" data-wine-filter></div>
+      <div class="tablewrap"><table class="dtable winelist" data-wines>
+        <caption class="sr-only">Wines by the glass and bottle, with what each goes with (sample prices)</caption>
+      </table></div>
+      <p class="small muted">Glasses are 175ml, sweet wines 75ml. Sample prices.</p>
+    </div>
+    <figure class="drinks-photo">[[img cocktail sizes="(min-width: 960px) 34vw, 100vw" class="cover"]]<figcaption>The saffron sour: bourbon, saffron syrup, lemon and egg white.</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec sec--panel" aria-labelledby="bar-h">
+  <div class="wrap">
+    <h2 class="sechead__h" id="bar-h">From the bar</h2>
+    <div class="drinkgrid" data-drinks></div>
+    <p class="small muted">We follow Challenge 25. Alcohol is served in the restaurant only. Lassi, chai and soft drinks are on the <a class="link" href="order.html#cat-drinks">takeaway menu</a>.</p>
+  </div>
+</section>

@@ -1,0 +1,339 @@
+{
+  "templateId": "FOS012",
+  "templateName": "Saffron",
+  "category": "Premium Indian restaurant",
+  "layoutFamily": "saffron",
+  "version": "1.0.0",
+  "business": {
+    "name": "Saffron",
+    "strapline": "Indian dining · Jewellery Quarter",
+    "tagline": "Indian cooking from Hyderabad to Kerala, seven spices ground every Monday, and a clay tandoor at the back. Book a table, or take it home.",
+    "description": "A premium Indian restaurant in Birmingham's Jewellery Quarter: a dining room, a tandoor counter and the private Jewel Room, The Seven tasting menu, collection and delivery, and catering for weddings and celebrations.",
+    "cuisine": "Indian",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0121 496 0712",
+    "telephoneHref": "+441214960712",
+    "email": "hello@saffron.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "tiktok": "#",
+      "facebook": "#"
+    },
+    "schemaType": "Restaurant",
+    "menuHref": "menu.html",
+    "priceRange": "£££",
+    "acceptsReservations": true
+  },
+  "theme": {
+    "primaryColor": "#D9B36A",
+    "secondaryColor": "#0F3D30",
+    "accentColor": "#E0892E",
+    "backgroundColor": "#0A2E24",
+    "headingFont": "Bodoni Moda",
+    "bodyFont": "Hanken Grotesk",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap",
+    "buttonRadius": "2px",
+    "cardRadius": "4px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": true,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 2.95,
+    "freeDeliveryOver": 60,
+    "minimumDeliveryOrder": 20,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "prepMinutes": {
+      "collection": 25,
+      "delivery": 40
+    },
+    "slotMinutes": 15,
+    "orderAhead": true,
+    "acceptDistrict": false,
+    "postcodeExample": "B1 3HN",
+    "freeGift": {
+      "over": 50,
+      "label": "Free pickle tray"
+    },
+    "demoDiscountCodes": {
+      "SAFFRON10": {
+        "type": "percent",
+        "value": 10,
+        "label": "10% off your first online order"
+      }
+    },
+    "emptyBasketText": "Nothing in your order yet. Start with a biryani for two, or the butter chicken.",
+    "tracking": {
+      "accepted": {
+        "title": "Order accepted",
+        "body": "Your order is on the pass. Biryanis go into the oven first, because they take longest."
+      },
+      "preparing": {
+        "title": "In the kitchen",
+        "body": "Naan going into the tandoor, curries finished with butter and cream, and the biryani lids sealed."
+      },
+      "ready": {
+        "title": "Packed in green boxes",
+        "body": "At the front desk, just inside the door, with your name on the lid."
+      },
+      "sampleOrder": {
+        "firstName": "Sam",
+        "locationName": "Saffron, Jewellery Quarter",
+        "locationId": "jewellery-quarter",
+        "time": "asap",
+        "lines": [
+          {
+            "name": "Lamb dum biryani",
+            "qty": 1,
+            "unitPrice": 43.0,
+            "modifiers": [
+              {
+                "name": "For two",
+                "price": 19.0
+              }
+            ],
+            "productId": "lamb-biryani"
+          },
+          {
+            "name": "Butter chicken",
+            "qty": 1,
+            "unitPrice": 18.0,
+            "modifiers": [
+              {
+                "name": "As made",
+                "price": 0
+              }
+            ],
+            "productId": "butter-chicken"
+          },
+          {
+            "name": "Garlic and coriander naan",
+            "qty": 2,
+            "unitPrice": 4.5,
+            "modifiers": [],
+            "productId": "garlic-naan"
+          }
+        ],
+        "totals": {
+          "subtotal": 70.0,
+          "total": 70.0
+        }
+      }
+    }
+  },
+  "reservations": {
+    "refPrefix": "SAF",
+    "bookingWindowDays": 60,
+    "minNoticeMinutes": 60,
+    "maxPartyOnline": 10,
+    "largePartyHref": "catering.html",
+    "guaranteeFromParty": 6,
+    "noShowFeePerGuest": 20,
+    "cancellationHours": 48,
+    "sittings": [
+      {
+        "id": "lunch",
+        "label": "Lunch",
+        "days": [
+          5,
+          6,
+          0
+        ],
+        "start": "12:00",
+        "end": "14:00",
+        "interval": 15,
+        "durationMinutes": 90
+      },
+      {
+        "id": "dinner",
+        "label": "Dinner",
+        "days": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": "17:30",
+        "end": "21:30",
+        "interval": 15,
+        "durationMinutes": 120
+      }
+    ],
+    "demand": {
+      "0": 0.38,
+      "1": 0,
+      "2": 0.24,
+      "3": 0.28,
+      "4": 0.4,
+      "5": 0.62,
+      "6": 0.7
+    },
+    "peakTimes": [
+      "12:30",
+      "13:00",
+      "19:00",
+      "19:15",
+      "19:30",
+      "19:45",
+      "20:00"
+    ],
+    "closedDates": [
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01"
+    ],
+    "occasions": [
+      "Birthday",
+      "Anniversary",
+      "The Seven tasting menu",
+      "Pre-theatre",
+      "Engagement",
+      "Business dinner",
+      "Celebrating with family"
+    ],
+    "areas": [
+      {
+        "id": "dining",
+        "name": "Dining room",
+        "phrase": "in the dining room",
+        "short": "Green velvet banquettes and the open kitchen.",
+        "maxParty": 8,
+        "tables": 14,
+        "demand": 0,
+        "photo": "dining-room"
+      },
+      {
+        "id": "counter",
+        "name": "Tandoor counter",
+        "phrase": "at the tandoor counter",
+        "short": "Seats for two in front of the clay oven.",
+        "maxParty": 2,
+        "tables": 4,
+        "demand": 0.1,
+        "photo": "chef-pass"
+      },
+      {
+        "id": "jewel",
+        "name": "The Jewel Room",
+        "phrase": "in the Jewel Room",
+        "short": "Private, upstairs. £600 minimum spend.",
+        "maxParty": 10,
+        "tables": 1,
+        "demand": 0.15,
+        "photo": "jewel-room"
+      }
+    ]
+  },
+  "homepage": {
+    "heroStyle": "spice-tin",
+    "menuStyle": "tasting-and-carte",
+    "headerStyle": "header-saffron",
+    "footerStyle": "footer-saffron",
+    "topBarStyle": "announcements",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    {
+      "id": "menu",
+      "label": "Menu",
+      "href": "menu.html"
+    },
+    {
+      "id": "drinks",
+      "label": "Drinks",
+      "href": "drinks.html"
+    },
+    {
+      "id": "offers",
+      "label": "Offers",
+      "href": "offers.html"
+    },
+    {
+      "id": "catering",
+      "label": "Catering",
+      "href": "catering.html"
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery",
+      "href": "gallery.html"
+    },
+    {
+      "id": "about",
+      "label": "Our story",
+      "href": "about.html"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "href": "contact.html"
+    }
+  ],
+  "primaryCta": {
+    "label": "Book a table",
+    "href": "reservations.html"
+  },
+  "secondaryCta": {
+    "label": "Order online",
+    "href": "order.html"
+  },
+  "mobileBar": [
+    {
+      "id": "menu",
+      "label": "Menu",
+      "href": "menu.html",
+      "icon": "menu"
+    },
+    {
+      "id": "reservations",
+      "label": "Book",
+      "href": "reservations.html",
+      "icon": "calendar",
+      "primary": true
+    },
+    {
+      "id": "order",
+      "label": "Order",
+      "href": "order.html",
+      "icon": "bag",
+      "count": true
+    },
+    {
+      "id": "call",
+      "label": "Call",
+      "href": "tel:+441214960712",
+      "icon": "phone"
+    }
+  ],
+  "sharedCss": [
+    "ordering",
+    "reservations",
+    "media"
+  ],
+  "seo": {
+    "titleSuffix": "Saffron | Indian restaurant in Birmingham's Jewellery Quarter",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

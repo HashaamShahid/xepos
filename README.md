@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus fifteen master templates, ready for review:
+**Status:** Phase 1 foundation plus sixteen master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -19,6 +19,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS021 The Pizzeria**: pizza takeaway with three Bristol shops, a size dial that draws every pizza to scale against a 16" box with the price per square inch, a pizza builder (sizes, crusts, toppings priced by size, half and half), meal deals that show what you save, and delivery or collection from the nearest shop
 - **FOS079 The Chippy**: traditional fish and chip shop in Tynemouth with split opening sessions, a live queue estimate on every page, ten-minute side-hatch slots that show how full they are, today's fish on a backlit letterboard (what landed, from which boat, portions left), a menu board you order from by tapping a price, two fryers kept apart (beef dripping and veggie) and delivery round the bay
 - **FOS044 Seoul Social**: Korean barbecue in Glasgow's Merchant City: an overhead grill table on the home page with numbered spots that explain each part of the table in order, a planner that suggests how much meat to order for your group, the next free grill table in the header, booking by seating area (grill tables, booths, a private room, the kitchen counter), a butcher's cut sheet, and takeaway with BBQ-at-home kits
+- **FOS012 Saffron**: premium Indian restaurant in Birmingham's Jewellery Quarter: a spice tin (masala dabba) on the home page whose seven spices each lead to a course of the tasting menu and to the dishes that use them, The Seven tasting menu with a wine or zero-proof pairing and a price for your table, an à la carte you can filter by spice, offers that say when they're on, a catering estimate for weddings and events up to 600 guests, booking by room, and collection and delivery
 
 ## Run it
 
@@ -88,6 +89,13 @@ templates/
                        kids' boxes, peas, sauces, pickles, drinks), media.json (43 photos), locations.json (one shop, split
                        lunch and teatime sessions, two delivery zones, Christmas closures), content.json (offers by weekday, the
                        week, today's catch, queue figures, fryers, story, delivery steps, reviews, FAQs)
+  FOS012-saffron/
+    config.json        premium Indian restaurant: table bookings by room (lunch and dinner sittings), collection and delivery, a free
+                       pickle tray over £50, saffron header/footer
+    data/              menu.json (34 dishes, each with the spices it uses and a heat of 1 to 3, a heat choice on curries, a bread
+                       or rice add-on, biryani for one or two), media.json (63 photos), locations.json (one restaurant, two
+                       delivery zones, Christmas closures), content.json (the seven spices, The Seven and its pairings, lunch,
+                       drinks and wines, offers with schedules, rooms, catering menus and extras, gallery, story, reviews, FAQs)
   FOS044-seoul-social/
     config.json        Korean barbecue: table bookings by area (lunch and dinner sittings), collection and delivery, a free
                        banchan box over £40, kbbq header/footer
@@ -257,6 +265,18 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Two fryers: beef dripping for fish and chips, a separate vegetable-oil fryer for onion rings, halloumi, vegan sausages, gluten-free fish and veggie chips on request. Gluten-free batter is £1, free on Mondays.
 - Offers: kids' boxes £3 on Thursday teatime (the price changes on the order page while it's on), a pensioners' lunch Tuesday to Thursday 11:30–2pm only, free mushy peas over £25, and a set-meal table that adds up what each set meal saves. Discount code TYNE10.
 - Delivery: two zones (NE30, then NE29 and NE26) with their own fee, minimum and time, a postcode check, a timeline from the fryer to your door for each zone, and the side hatch as the alternative.
+
+## Saffron (FOS012)
+
+16 pages: home, menu (à la carte, The Seven, lunch, allergens), drinks, offers, catering, order, book a table, manage a booking, gallery, about, contact, checkout, order confirmation and tracking, privacy, terms and 404. Premium Indian layout family: `header-saffron` (two rows on desktop: whether it's open now and the phone number, the wordmark in the middle, order and book on the right, then the navigation on its own row) and `footer-saffron` (a crest, then visit, hours, eat with us and celebrate). The business is a fictional Indian restaurant on Frederick Street in Birmingham's Jewellery Quarter, opened in 2016. The look is emerald and gold: deep green panels, gold for what you press, Bodoni Moda headings with italic gold for emphasis, and Hindi labels set in Tiro Devanagari. Text always sits on a solid panel.
+
+- The spice tin: the home page hero is a brass masala dabba with seven real spice photos as bowls around a green centre. Choosing a spice (click, tap or arrow keys) shows its Hindi name, where it comes from, what it does, which course of The Seven it leads, and up to three à la carte dishes that use it, each with an Order button. "See all on the menu" opens the à la carte filtered to that spice.
+- The Seven: seven courses, one for each spice, at £78 a head (£72 vegetarian). Switch between food only, the wine pairing (+£55) and the zero-proof pairing (+£32) to see the price and the drink for each course. On the menu page, a calculator prices your table (guests, how many vegetarian, pairing per person) and links to booking for that party size; over ten guests it links to the Jewel Room enquiry.
+- The à la carte: printed on an ivory card, two columns on desktop. Filter by vegetarian, vegan or mild, and by spice; every dish lists its spices and heat (one to three saffron threads). Every dish can be added to the basket from the card.
+- Offers: each offer has days and hours, and says whether it's on now, later today, which day it's next on, or the one date it runs. Filter for the restaurant or takeaway. The offers bar at the top rotates the same offers.
+- Catering: three menus (Silver, Gold, Emerald), how it's served (buffet, sharing dishes, plated) and extras (a live chaat counter, a tandoor on site, a chai station, a cocktail bar). Choose the occasion and guests (30 to 600) to see the estimate, the price a guest and the 25% deposit, then send it as an enquiry.
+- Booking: the shared booking journey with three rooms (the dining room up to 8, the tandoor counter up to 2, the private Jewel Room up to 10 online) and a photo of the chosen room. Lunch Friday to Sunday, dinner Tuesday to Sunday, closed Mondays and over Christmas. Tables of six or more are secured with a card (no card details on the demo).
+- Takeaway: collection from Frederick Street or delivery in two zones (B1, B3, B18 at £2.95; B5, B15, B16, B17, B19, B21 at £3.95). A free pickle tray over £50. Discount code SAFFRON10.
 
 ## Seoul Social (FOS044)
 

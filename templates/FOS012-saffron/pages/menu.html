@@ -1,0 +1,103 @@
+<!--page {"id":"menu","title":"Menu","description":"Saffron's menus: à la carte from the tandoor, curries and dum biryani, The Seven tasting menu with wine or zero-proof pairing, the Friday to Sunday thali lunch, and the allergen chart.","active":"menu"} -->
+<section class="phead">
+  <div class="wrap phead__in">
+    <p class="eyebrow"><span lang="hi" aria-hidden="true">भोजन</span> Menu</p>
+    <h1 class="phead__h">À la carte, The Seven and lunch</h1>
+    <p class="phead__lede">Everything on the à la carte can be ordered for collection or delivery too. Choose a spice to see the dishes it's in, and every curry can be made milder or hotter.</p>
+  </div>
+  <nav class="subnav" aria-label="Menu sections">
+    <div class="wrap"><ul role="list">
+      <li><a href="#carte">À la carte</a></li>
+      <li><a href="#tasting">The Seven</a></li>
+      <li><a href="#lunch">Lunch</a></li>
+      <li><a href="drinks.html">Drinks</a></li>
+      <li><a href="#allergens">Allergens</a></li>
+    </ul></div>
+  </nav>
+</section>
+
+<section class="sec" id="carte" aria-labelledby="carte-h">
+  <div class="wrap">
+    <header class="sechead sechead--row">
+      <div>
+        <p class="eyebrow">Served every lunch and dinner</p>
+        <h2 class="sechead__h" id="carte-h">À la carte</h2>
+      </div>
+      <div class="carte__filters">
+        <div class="chips" role="group" aria-label="Show" data-diet-filter>
+          <button type="button" class="chip" data-df="all" aria-pressed="true">Everything</button>
+          <button type="button" class="chip" data-df="veg" aria-pressed="false">Vegetarian</button>
+          <button type="button" class="chip" data-df="vegan" aria-pressed="false">Vegan</button>
+          <button type="button" class="chip" data-df="mild" aria-pressed="false">Not hot</button>
+        </div>
+      </div>
+    </header>
+    <div class="spicefilter" role="group" aria-label="Dishes made with" data-spice-filter></div>
+    <div class="carte" data-carte></div>
+    <p class="carte__key small muted"><span class="heat heat--1"></span> warm <span class="heat heat--2"></span> hot <span class="heat heat--3"></span> very hot · <span class="diet diet--vegetarian">V</span> vegetarian · <span class="diet diet--vegan">VG</span> vegan · Prices include VAT. A discretionary 12.5% service charge is added to bills in the restaurant.</p>
+  </div>
+</section>
+
+<section class="sec sec--panel" id="tasting" aria-labelledby="tasting-h">
+  <div class="wrap tasting">
+    <div class="tasting__head">
+      <p class="eyebrow">Tasting menu</p>
+      <h2 class="sechead__h" id="tasting-h">The Seven</h2>
+      <p class="sechead__lede" data-tasting-intro></p>
+      <form class="tcalc card" data-tcalc aria-label="Price The Seven for your table">
+        <div class="tcalc__row">
+          <span class="tcalc__label" id="tc-guests">Guests</span>
+          <div class="qty" role="group" aria-labelledby="tc-guests">
+            <button type="button" class="qty__btn" data-tc-step="-1" aria-label="One guest fewer">−</button>
+            <output class="qty__n" data-tc-guests>2</output>
+            <button type="button" class="qty__btn" data-tc-step="1" aria-label="One guest more">+</button>
+          </div>
+        </div>
+        <div class="tcalc__row">
+          <span class="tcalc__label" id="tc-veg">Vegetarian</span>
+          <div class="qty" role="group" aria-labelledby="tc-veg">
+            <button type="button" class="qty__btn" data-tc-veg="-1" aria-label="One vegetarian fewer">−</button>
+            <output class="qty__n" data-tc-vegn>0</output>
+            <button type="button" class="qty__btn" data-tc-veg="1" aria-label="One vegetarian more">+</button>
+          </div>
+        </div>
+        <fieldset class="tcalc__pair">
+          <legend class="tcalc__label">Drinks</legend>
+          <div class="tcalc__opts" data-tc-pairings></div>
+        </fieldset>
+        <dl class="tcalc__sum" data-tc-sum aria-live="polite"></dl>
+        <a class="btn btn--primary" href="reservations.html?sitting=dinner&amp;party=2" data-tc-book>Book The Seven</a>
+        <p class="small muted">Sample prices. The pairing is per person; each guest can choose their own on the night.</p>
+      </form>
+    </div>
+    <div class="tasting__list">
+      <div class="seg" role="group" aria-label="Show the courses" data-tasting-view>
+        <button type="button" aria-pressed="true" data-tv="wine">With the wine pairing</button>
+        <button type="button" aria-pressed="false" data-tv="zero">With the zero-proof pairing</button>
+      </div>
+      <ol class="tcourses" role="list" data-tcourses></ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="lunch" aria-labelledby="lunch-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow">Friday, Saturday and Sunday, 12 to 2:30pm</p>
+      <h2 class="sechead__h" id="lunch-h">Lunch on a brass tray</h2>
+      <p class="sechead__lede">The à la carte is served at lunch too. These three are lunch only.</p>
+    </header>
+    <ul class="lunchgrid" role="list" data-lunch></ul>
+  </div>
+</section>
+
+<section class="sec sec--panel" id="allergens" aria-labelledby="all-h">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="eyebrow">Allergens</p>
+      <h2 class="sechead__h" id="all-h">Allergen chart</h2>
+      <p class="sechead__lede">Allergens in each dish as we make it (sample data). Our kitchen handles all fourteen, so we can't promise anything is free from them. Tell us when you book or order.</p>
+    </header>
+    <div class="tablewrap" data-allergen-table></div>
+  </div>
+</section>

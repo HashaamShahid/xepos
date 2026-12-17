@@ -1,0 +1,950 @@
+{
+  "sample": "Menu, prices, calories and allergens on this demo website are sample content.",
+  "currency": "GBP",
+  "allergenKeys": {
+    "gluten": "Cereals containing gluten",
+    "crustaceans": "Crustaceans",
+    "molluscs": "Molluscs",
+    "fish": "Fish",
+    "eggs": "Eggs",
+    "milk": "Milk",
+    "soya": "Soya",
+    "sesame": "Sesame",
+    "nuts": "Tree nuts",
+    "peanuts": "Peanuts",
+    "mustard": "Mustard",
+    "celery": "Celery",
+    "sulphites": "Sulphites",
+    "lupin": "Lupin"
+  },
+  "dietaryKeys": {
+    "vegetarian": "Vegetarian",
+    "vegan": "Vegan"
+  },
+  "modifierLibrary": {
+    "heat": {
+      "id": "heat",
+      "name": "How hot?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "mild",
+          "name": "Milder than we make it",
+          "price": 0,
+          "short": "Milder"
+        },
+        {
+          "id": "chef",
+          "name": "As the chef makes it",
+          "price": 0,
+          "default": true,
+          "short": "As made"
+        },
+        {
+          "id": "hot",
+          "name": "Hotter: more Kashmiri and green chilli",
+          "price": 0,
+          "short": "Hotter"
+        }
+      ]
+    },
+    "bread": {
+      "id": "bread",
+      "name": "With bread or rice?",
+      "required": false,
+      "minSelections": 0,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "none",
+          "name": "Nothing extra",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "naan",
+          "name": "Butter naan",
+          "price": 3.5,
+          "short": "With butter naan"
+        },
+        {
+          "id": "pilau",
+          "name": "Saffron pilau",
+          "price": 4.5,
+          "short": "With saffron pilau"
+        }
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "small",
+      "name": "Small plates",
+      "short": "Small plates",
+      "sortOrder": 1,
+      "blurb": "To start, or to share between the table. Everything is made to order."
+    },
+    {
+      "id": "tandoor",
+      "name": "From the tandoor",
+      "short": "Tandoor",
+      "sortOrder": 2,
+      "blurb": "Our clay oven runs at about 450°C. Marinated overnight, cooked in minutes."
+    },
+    {
+      "id": "curries",
+      "name": "Curries",
+      "short": "Curries",
+      "sortOrder": 3,
+      "blurb": "Every curry can be made milder or hotter. Ask for bread or rice with it."
+    },
+    {
+      "id": "biryani",
+      "name": "Biryani",
+      "short": "Biryani",
+      "sortOrder": 4,
+      "blurb": "Sealed under a pastry lid and cooked slowly, the Hyderabadi way. Break the lid at home."
+    },
+    {
+      "id": "breads",
+      "name": "Breads and rice",
+      "short": "Breads and rice",
+      "sortOrder": 5,
+      "blurb": "Naan from the tandoor, and basmati aged for two years."
+    },
+    {
+      "id": "sides",
+      "name": "Sides",
+      "short": "Sides",
+      "sortOrder": 6,
+      "blurb": "Pickles and chutneys made here every week."
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "short": "Desserts",
+      "sortOrder": 7,
+      "blurb": "Made with milk reduced for hours, saffron and green cardamom."
+    },
+    {
+      "id": "drinks",
+      "name": "Soft drinks",
+      "short": "Drinks",
+      "sortOrder": 8,
+      "blurb": "Wine, cocktails and beer are served in the restaurant only."
+    }
+  ],
+  "products": [
+    {
+      "id": "samosa",
+      "categoryId": "small",
+      "name": "Punjabi samosas",
+      "description": "Two samosas of potato, peas and cumin, with chickpea chole, tamarind and mint chutney.",
+      "price": 8.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cumin",
+        "chilli"
+      ],
+      "photo": "samosa",
+      "calories": 520,
+      "heat": 1
+    },
+    {
+      "id": "dahi-puri",
+      "categoryId": "small",
+      "name": "Dahi puri",
+      "description": "Six crisp puri filled with potato and chickpeas, cold yoghurt, tamarind, mint and pomegranate.",
+      "price": 8.5,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cumin",
+        "chilli"
+      ],
+      "photo": "dahi-puri",
+      "calories": 410
+    },
+    {
+      "id": "paneer-tikka",
+      "categoryId": "small",
+      "name": "Paneer tikka",
+      "description": "Paneer from a dairy in Leicestershire, marinated in yoghurt, Kashmiri chilli and mustard oil, charred in the tandoor with peppers.",
+      "price": 11.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk",
+        "mustard"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "chilli",
+        "turmeric",
+        "cumin"
+      ],
+      "photo": "paneer-tikka",
+      "calories": 480,
+      "heat": 1
+    },
+    {
+      "id": "bhaji",
+      "categoryId": "small",
+      "name": "Onion bhaji",
+      "description": "Red onion in a spiced gram-flour batter, fried crisp, with tamarind chutney. Gluten-free and vegan.",
+      "price": 7.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "spices": [
+        "turmeric",
+        "cumin"
+      ],
+      "calories": 390
+    },
+    {
+      "id": "seekh",
+      "categoryId": "small",
+      "name": "Lamb seekh kebab",
+      "description": "Minced Herefordshire lamb with ginger, green chilli and garam masala, cooked on a skewer in the tandoor.",
+      "price": 10.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cumin",
+        "cinnamon",
+        "cloves",
+        "chilli"
+      ],
+      "calories": 430,
+      "heat": 1
+    },
+    {
+      "id": "tandoor-prawns",
+      "categoryId": "tandoor",
+      "name": "Tandoori king prawns",
+      "description": "Four king prawns in carom seed, Kashmiri chilli and lime, with a green chutney.",
+      "price": 15.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "crustaceans",
+        "milk",
+        "mustard"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "chilli",
+        "cloves"
+      ],
+      "calories": 360,
+      "heat": 1
+    },
+    {
+      "id": "tandoori-chicken",
+      "categoryId": "tandoor",
+      "name": "Tandoori chicken",
+      "description": "Half a free-range chicken on the bone, marinated for a day in yoghurt and Kashmiri chilli.",
+      "price": 16.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk",
+        "mustard"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "chilli",
+        "cumin",
+        "cloves"
+      ],
+      "photo": "tandoori",
+      "calories": 640,
+      "heat": 1
+    },
+    {
+      "id": "malai-tikka",
+      "categoryId": "tandoor",
+      "name": "Malai chicken tikka",
+      "description": "Thigh in cream cheese, cashew and green cardamom. Mild, and smoky from the coals.",
+      "price": 15.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk",
+        "nuts"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cardamom",
+        "cumin"
+      ],
+      "photo": "tikka",
+      "calories": 560
+    },
+    {
+      "id": "lamb-chops",
+      "categoryId": "tandoor",
+      "name": "Kashmiri lamb chops",
+      "description": "Three Welsh lamb chops, marinated with Kashmiri chilli, cinnamon and clove, cooked pink in the tandoor.",
+      "price": 26.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk",
+        "mustard"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "chilli",
+        "cinnamon",
+        "cloves"
+      ],
+      "photo": "lamb-chops",
+      "calories": 720,
+      "heat": 2,
+      "labels": [
+        "Signature"
+      ]
+    },
+    {
+      "id": "butter-chicken",
+      "categoryId": "curries",
+      "name": "Butter chicken",
+      "description": "Tandoor-roasted chicken in a tomato, butter and fenugreek sauce, finished with cream.",
+      "price": 18.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk",
+        "nuts"
+      ],
+      "modifierGroups": [
+        "heat",
+        "bread"
+      ],
+      "spices": [
+        "cardamom",
+        "chilli",
+        "cinnamon"
+      ],
+      "photo": "butter-chicken",
+      "calories": 780,
+      "heat": 1,
+      "labels": [
+        "Most ordered"
+      ]
+    },
+    {
+      "id": "rogan-josh",
+      "categoryId": "curries",
+      "name": "Lamb rogan josh",
+      "description": "Lamb shoulder cooked slowly with Kashmiri chilli, cloves, cardamom and fennel, the Kashmiri way.",
+      "price": 21.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [
+        "heat",
+        "bread"
+      ],
+      "spices": [
+        "chilli",
+        "cloves",
+        "cinnamon",
+        "cardamom"
+      ],
+      "photo": "rogan",
+      "calories": 760,
+      "heat": 2
+    },
+    {
+      "id": "chettinad",
+      "categoryId": "curries",
+      "name": "Chicken chettinad",
+      "description": "From Tamil Nadu: thigh in roasted coconut, black pepper, star anise and dried red chilli. Properly hot.",
+      "price": 19.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "mustard"
+      ],
+      "modifierGroups": [
+        "heat",
+        "bread"
+      ],
+      "spices": [
+        "chilli",
+        "cumin",
+        "cinnamon",
+        "cloves"
+      ],
+      "photo": "chettinad",
+      "calories": 690,
+      "heat": 3
+    },
+    {
+      "id": "moilee",
+      "categoryId": "curries",
+      "name": "Sea bass moilee",
+      "description": "Cornish sea bass in a Kerala coconut sauce with fresh turmeric, curry leaves and green chilli.",
+      "price": 23.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "fish",
+        "mustard"
+      ],
+      "modifierGroups": [
+        "heat",
+        "bread"
+      ],
+      "spices": [
+        "turmeric",
+        "chilli"
+      ],
+      "photo": "curry-leaf",
+      "calories": 590,
+      "heat": 1
+    },
+    {
+      "id": "palak-paneer",
+      "categoryId": "curries",
+      "name": "Palak paneer",
+      "description": "Spinach and fenugreek leaves with cubes of paneer, garlic and cumin.",
+      "price": 15.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [
+        "heat",
+        "bread"
+      ],
+      "spices": [
+        "cumin",
+        "turmeric"
+      ],
+      "photo": "palak",
+      "calories": 520
+    },
+    {
+      "id": "dal-saffron",
+      "categoryId": "curries",
+      "name": "Dal Saffron",
+      "description": "Our black dal: whole black lentils cooked for a day with clove smoke, tomato and butter.",
+      "price": 12.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [
+        "bread"
+      ],
+      "spices": [
+        "cloves",
+        "cinnamon",
+        "cumin"
+      ],
+      "photo": "dal",
+      "calories": 480,
+      "labels": [
+        "Since 2016"
+      ]
+    },
+    {
+      "id": "tadka-dal",
+      "categoryId": "curries",
+      "name": "Tadka dal",
+      "description": "Yellow lentils with a tempering of cumin, garlic, mustard seed and dried chilli. Vegan.",
+      "price": 10.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "mustard"
+      ],
+      "modifierGroups": [
+        "heat",
+        "bread"
+      ],
+      "spices": [
+        "cumin",
+        "turmeric",
+        "chilli"
+      ],
+      "photo": "dal-tadka",
+      "calories": 390,
+      "heat": 1
+    },
+    {
+      "id": "lamb-biryani",
+      "categoryId": "biryani",
+      "name": "Lamb dum biryani",
+      "description": "Lamb on the bone and aged basmati, layered with saffron milk, fried onion and mint, sealed under pastry. With raita.",
+      "price": 24.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [
+        {
+          "id": "size",
+          "name": "Size",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "one",
+              "name": "For one",
+              "price": 0,
+              "default": true,
+              "short": "For one"
+            },
+            {
+              "id": "two",
+              "name": "For two, in a bigger pot",
+              "price": 19.0,
+              "short": "For two"
+            }
+          ]
+        }
+      ],
+      "spices": [
+        "saffron",
+        "cardamom",
+        "cinnamon",
+        "cloves"
+      ],
+      "photo": "biryani",
+      "calories": 980,
+      "heat": 1,
+      "labels": [
+        "Signature"
+      ]
+    },
+    {
+      "id": "chicken-biryani",
+      "categoryId": "biryani",
+      "name": "Chicken dum biryani",
+      "description": "Chicken thigh, aged basmati and saffron, sealed under pastry and cooked slowly. With raita.",
+      "price": 20.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [
+        {
+          "id": "size",
+          "name": "Size",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "one",
+              "name": "For one",
+              "price": 0,
+              "default": true,
+              "short": "For one"
+            },
+            {
+              "id": "two",
+              "name": "For two, in a bigger pot",
+              "price": 19.0,
+              "short": "For two"
+            }
+          ]
+        }
+      ],
+      "spices": [
+        "saffron",
+        "cardamom",
+        "chilli"
+      ],
+      "photo": "biryani-spoon",
+      "calories": 900,
+      "heat": 1
+    },
+    {
+      "id": "jackfruit-biryani",
+      "categoryId": "biryani",
+      "name": "Jackfruit biryani",
+      "description": "Young jackfruit cooked like meat, with saffron rice, under a pastry lid. Vegan, with a coconut raita.",
+      "price": 17.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "modifierGroups": [
+        {
+          "id": "size",
+          "name": "Size",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "one",
+              "name": "For one",
+              "price": 0,
+              "default": true,
+              "short": "For one"
+            },
+            {
+              "id": "two",
+              "name": "For two, in a bigger pot",
+              "price": 19.0,
+              "short": "For two"
+            }
+          ]
+        }
+      ],
+      "spices": [
+        "saffron",
+        "cardamom",
+        "cumin"
+      ],
+      "calories": 760
+    },
+    {
+      "id": "naan",
+      "categoryId": "breads",
+      "name": "Butter naan",
+      "description": "From the tandoor, brushed with butter.",
+      "price": 4.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [],
+      "spices": [],
+      "photo": "naan",
+      "calories": 320
+    },
+    {
+      "id": "garlic-naan",
+      "categoryId": "breads",
+      "name": "Garlic and coriander naan",
+      "description": "With roasted garlic, coriander and nigella seeds.",
+      "price": 4.5,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [],
+      "spices": [],
+      "photo": "garlic-naan",
+      "calories": 350
+    },
+    {
+      "id": "peshwari",
+      "categoryId": "breads",
+      "name": "Peshwari naan",
+      "description": "Filled with coconut, almond and sultanas. Sweet.",
+      "price": 5.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk",
+        "nuts"
+      ],
+      "modifierGroups": [],
+      "spices": [],
+      "calories": 420
+    },
+    {
+      "id": "saffron-pilau",
+      "categoryId": "breads",
+      "name": "Saffron pilau",
+      "description": "Aged basmati cooked with saffron, cardamom and bay.",
+      "price": 5.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "spices": [
+        "saffron",
+        "cardamom"
+      ],
+      "calories": 360
+    },
+    {
+      "id": "basmati",
+      "categoryId": "breads",
+      "name": "Steamed basmati",
+      "description": "Plain, aged basmati.",
+      "price": 4.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "spices": [],
+      "calories": 300
+    },
+    {
+      "id": "jeera-aloo",
+      "categoryId": "sides",
+      "name": "Jeera aloo",
+      "description": "New potatoes with cumin, turmeric and fresh coriander.",
+      "price": 7.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "spices": [
+        "cumin",
+        "turmeric"
+      ],
+      "calories": 310
+    },
+    {
+      "id": "raita",
+      "categoryId": "sides",
+      "name": "Cucumber raita",
+      "description": "Yoghurt, cucumber, mint and roasted cumin.",
+      "price": 4.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cumin"
+      ],
+      "calories": 120
+    },
+    {
+      "id": "pickles",
+      "categoryId": "sides",
+      "name": "Pickle tray",
+      "description": "Lime pickle, mango chutney and a carrot and chilli pickle, made here.",
+      "price": 5.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "mustard"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "chilli"
+      ],
+      "calories": 180,
+      "heat": 1
+    },
+    {
+      "id": "gulab",
+      "categoryId": "desserts",
+      "name": "Gulab jamun",
+      "description": "Three warm milk dumplings in cardamom and saffron syrup, with pistachio.",
+      "price": 8.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk",
+        "gluten",
+        "nuts"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cardamom",
+        "saffron"
+      ],
+      "photo": "gulab",
+      "calories": 520
+    },
+    {
+      "id": "kulfi",
+      "categoryId": "desserts",
+      "name": "Rose and saffron kulfi",
+      "description": "Milk reduced for six hours, set with saffron, rose and pistachio.",
+      "price": 8.5,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk",
+        "nuts"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "saffron",
+        "cardamom"
+      ],
+      "photo": "kulfi",
+      "calories": 380
+    },
+    {
+      "id": "barfi-box",
+      "categoryId": "desserts",
+      "name": "Saffron barfi box",
+      "description": "Six pieces of saffron and pistachio barfi in a gold box. Keeps for a week.",
+      "price": 12.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk",
+        "nuts"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "saffron",
+        "cardamom"
+      ],
+      "photo": "barfi",
+      "calories": 760,
+      "labels": [
+        "To take home"
+      ]
+    },
+    {
+      "id": "lassi",
+      "categoryId": "drinks",
+      "name": "Mango lassi",
+      "description": "Alphonso mango, yoghurt and a little cardamom. 300ml.",
+      "price": 5.0,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cardamom"
+      ],
+      "photo": "lassi",
+      "calories": 260
+    },
+    {
+      "id": "chai",
+      "categoryId": "drinks",
+      "name": "Masala chai",
+      "description": "Assam tea brewed with milk, ginger, cardamom, cinnamon and clove. In a flask, for two cups.",
+      "price": 4.5,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [],
+      "spices": [
+        "cardamom",
+        "cinnamon",
+        "cloves"
+      ],
+      "photo": "chai-top",
+      "calories": 140
+    },
+    {
+      "id": "rose-soda",
+      "categoryId": "drinks",
+      "name": "Rose and lime soda",
+      "description": "Rose syrup, fresh lime and sparkling water. 330ml.",
+      "price": 4.5,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "spices": [],
+      "calories": 90
+    },
+    {
+      "id": "water",
+      "categoryId": "drinks",
+      "name": "Sparkling water",
+      "description": "750ml.",
+      "price": 4.0,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [],
+      "spices": []
+    }
+  ]
+}

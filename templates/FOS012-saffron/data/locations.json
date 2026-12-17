@@ -1,0 +1,118 @@
+{
+  "locations": [
+    {
+      "id": "jewellery-quarter",
+      "name": "Saffron",
+      "short": "Jewellery Quarter",
+      "area": "Jewellery Quarter",
+      "city": "Birmingham",
+      "flagship": true,
+      "address": [
+        "41 Frederick Street",
+        "Jewellery Quarter, Birmingham",
+        "B1 3HN"
+      ],
+      "telephone": "0121 496 0712",
+      "telephoneHref": "+441214960712",
+      "collection": true,
+      "delivery": true,
+      "opened": 2016,
+      "photo": "dining-room",
+      "pickup": "Collection is from the front desk, just inside the door. Your order is packed in our green boxes with your name on the lid.",
+      "transport": "Four minutes' walk from Jewellery Quarter station, for trains and the tram. Pay-and-display parking on the streets around us, free after 6:30pm.",
+      "access": "Step-free entrance, an accessible toilet and the dining room on the ground floor. The Jewel Room is on the first floor, with a lift.",
+      "geo": {
+        "lat": 52.487,
+        "lng": -1.909
+      },
+      "deliveryZones": [
+        {
+          "id": "inner",
+          "label": "The Jewellery Quarter, the city centre and Hockley",
+          "fee": 2.95,
+          "minOrder": 20,
+          "etaMin": 30,
+          "etaMax": 45,
+          "postcodes": [
+            "B1",
+            "B3",
+            "B18"
+          ],
+          "miles": 1.5
+        },
+        {
+          "id": "outer",
+          "label": "Edgbaston, Harborne, Digbeth, Aston and Handsworth",
+          "fee": 3.95,
+          "minOrder": 25,
+          "etaMin": 40,
+          "etaMax": 60,
+          "postcodes": [
+            "B5",
+            "B15",
+            "B16",
+            "B17",
+            "B19",
+            "B21"
+          ],
+          "miles": 4
+        }
+      ],
+      "prepMinutes": {
+        "collection": 25,
+        "delivery": 40
+      },
+      "hours": [
+        {
+          "days": "Tuesday to Thursday",
+          "dayIndexes": [
+            2,
+            3,
+            4
+          ],
+          "open": "17:30",
+          "close": "22:30",
+          "session": "Dinner"
+        },
+        {
+          "days": "Friday and Saturday",
+          "dayIndexes": [
+            5,
+            6
+          ],
+          "open": "12:00",
+          "close": "14:30",
+          "session": "Lunch"
+        },
+        {
+          "days": "Friday and Saturday",
+          "dayIndexes": [
+            5,
+            6
+          ],
+          "open": "17:30",
+          "close": "23:00",
+          "session": "Dinner"
+        },
+        {
+          "days": "Sunday",
+          "dayIndexes": [
+            0
+          ],
+          "open": "12:00",
+          "close": "21:30",
+          "session": "All day"
+        }
+      ],
+      "closedDays": [
+        1
+      ],
+      "closedDates": [
+        "12-25",
+        "12-26",
+        "01-01"
+      ],
+      "note": "Sixty covers on Frederick Street: the dining room, the tandoor counter and the Jewel Room upstairs."
+    }
+  ]
+}

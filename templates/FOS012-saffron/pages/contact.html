@@ -1,0 +1,62 @@
+<!--page {"id":"contact","title":"Contact and directions","description":"Contact Saffron on Frederick Street in Birmingham's Jewellery Quarter: opening hours, directions, accessibility, private dining in the Jewel Room and takeaway questions.","active":"contact"} -->
+<section class="phead phead--slim">
+  <div class="wrap phead__in">
+    <p class="eyebrow"><span lang="hi" aria-hidden="true">संपर्क</span> Contact</p>
+    <h1 class="phead__h">Find us on Frederick Street</h1>
+    <p class="phead__lede">Four minutes from Jewellery Quarter station. For tonight, ring us. For private dining, a takeaway order or anything else, send a message. Weddings and events have their own <a class="link" href="catering.html">catering page</a>.</p>
+  </div>
+</section>
+
+<div class="wrap contact-grid">
+  <section class="card contact-info" id="hours" aria-labelledby="where-h">
+    <h2 class="h3" id="where-h">Saffron</h2>
+    <p class="callbig"><a href="tel:{{flagship.telephoneHref}}">{{flagship.telephone}}</a></p>
+    <p data-contact-status></p>
+    <p>{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}}</p>
+    <h3 class="h4">Opening hours</h3>
+    <dl class="hrs" data-contact-hours></dl>
+    <p class="small muted" data-closed-dates></p>
+    <h3 class="h4">Getting here</h3>
+    <p class="small">{{flagship.transport}}</p>
+    <h3 class="h4">Access</h3>
+    <p class="small">{{flagship.access}}</p>
+  </section>
+
+  <div class="contact-main">
+    <figure class="contact-photo">[[img dining-room sizes="(min-width: 960px) 55vw, 100vw" class="cover"]]<figcaption>The dining room, with the open kitchen at the far end.</figcaption></figure>
+
+    <section class="card cform" id="enquire" aria-labelledby="msg-h">
+      <h2 class="h3" id="msg-h">Send a message</h2>
+      <form class="form-grid" data-contact-form novalidate>
+        <div class="error-summary" data-error-summary hidden></div>
+        <fieldset class="field topic">
+          <legend>What's it about? <em aria-hidden="true">*</em></legend>
+          <div class="topic__opts">
+            <label class="chipopt"><input type="radio" name="topic" value="group" checked><span>The Jewel Room, for 11 or 12</span></label>
+            <label class="chipopt"><input type="radio" name="topic" value="order"><span>A takeaway order</span></label>
+            <label class="chipopt"><input type="radio" name="topic" value="feedback"><span>Feedback</span></label>
+            <label class="chipopt"><input type="radio" name="topic" value="jobs"><span>Jobs</span></label>
+          </div>
+        </fieldset>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="c-name">Name <em aria-hidden="true">*</em></label><input class="input" id="c-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+          <div class="field"><label for="c-email">Email <em aria-hidden="true">*</em></label><input class="input" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+          <div class="field" data-topic-field="group"><label for="c-date">Date <em aria-hidden="true">*</em></label><input class="input" id="c-date" name="date" type="date" data-rules="required future" data-label="the date"></div>
+          <div class="field" data-topic-field="group"><label for="c-n">How many guests? <em aria-hidden="true">*</em></label><input class="input" id="c-n" name="people" type="number" inputmode="numeric" min="11" max="12" data-rules="required range" data-label="how many guests"><small class="field__hint">For 10 or fewer, <a class="link" href="reservations.html?area=jewel">book the Jewel Room online</a>. For more than 12, see <a class="link" href="catering.html">events</a>.</small></div>
+          <div class="field span-2" data-topic-field="group"><label for="c-menu">Menu</label><select class="select" id="c-menu" name="menu"><option>The Seven, £78 a head</option><option>The Jewel Room feast, £62 a head</option><option>We'll order from the à la carte</option></select></div>
+          <div class="field" data-topic-field="order" hidden><label for="c-ref">Order number <small class="muted">(if you have it)</small></label><input class="input" id="c-ref" name="ref" inputmode="numeric" placeholder="e.g. 1042" data-rules="orderRef"></div>
+          <div class="field span-2"><label for="c-msg">Message <em aria-hidden="true">*</em></label><textarea class="textarea" id="c-msg" name="message" rows="5" maxlength="1000" data-rules="required" data-label="a message"></textarea><small class="field__hint" data-count-for="message"></small></div>
+        </div>
+        <div><button class="btn btn--primary" type="submit">Send message</button></div>
+      </form>
+      <div class="success" data-success hidden tabindex="-1"><h3 class="h4">Message sent</h3><p data-success-text>We'd reply within a day on the live site. Demo: nothing was sent.</p></div>
+    </section>
+  </div>
+</div>
+
+<section class="sec" aria-labelledby="faq-h">
+  <div class="wrap narrow">
+    <h2 class="sechead__h" id="faq-h">Questions we're asked</h2>
+    <div class="faqs" data-faqs></div>
+  </div>
+</section>

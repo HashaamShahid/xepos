@@ -1,0 +1,35 @@
+<!--page {"id":"booking","title":"Your booking","description":"View, change or cancel your Saffron table booking, or add it to your calendar.","active":"reservations"} -->
+<section class="sec" data-manage>
+  <div class="wrap narrow">
+    <div data-booking-view></div>
+
+    <form class="lookup" data-booking-lookup hidden>
+      <h1 class="h2">Manage a booking</h1>
+      <p class="lede">Enter the reference from your confirmation, for example SSL-7KQ2MD.</p>
+      <p class="lookup__msg" data-lookup-msg hidden>We couldn't find that booking on this device. Check the reference, or call us on {{config.business.telephone}}.</p>
+      <div class="lookup__row">
+        <div class="field"><label for="ref">Booking reference</label><input class="input" id="ref" name="ref" autocomplete="off" autocapitalize="characters"></div>
+        <button class="btn btn--primary" type="submit">Find booking</button>
+      </div>
+      <div data-recent></div>
+      <p class="small muted">Demo: bookings are saved only in this browser.</p>
+    </form>
+    <aside class="card firsttime" data-firsttime hidden>
+      <h2 class="h4">Before you come</h2>
+      <ul role="list">
+        <li>We take coats at the door. The dining room is on the ground floor; the Jewel Room is upstairs, with a lift.</li>
+        <li>Having The Seven? It takes about two and a half hours, and the whole table has it. Tell us about allergies before the first course.</li>
+        <li>Every curry can be made milder or hotter. Ask, and the kitchen will.</li>
+      </ul>
+    </aside>
+  </div>
+
+  <dialog class="dialog" data-cancel-dialog aria-labelledby="cancel-title">
+    <h2 id="cancel-title" class="h3">Cancel this booking?</h2>
+    <p>We'll release your table straight away. You can't undo this, but you're welcome to book again.</p>
+    <div class="dialog__actions">
+      <button type="button" class="btn btn--primary" data-cancel-confirm>Cancel booking</button>
+      <button type="button" class="btn btn--ghost" data-cancel-keep>Keep my booking</button>
+    </div>
+  </dialog>
+</section>

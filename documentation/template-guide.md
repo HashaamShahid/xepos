@@ -172,6 +172,16 @@ Seoul Social uses `header-kbbq` (`a.tpill[data-tonight-pill]` with `[data-tonigh
 - Seating areas: `config.reservations.areas` drives the booking choices. The template listens for the `areachange` event on the booking section to show a photo of the area; add it before calling `initReservations`, because the first event fires during set-up.
 - Spice: products can have `heat: 1` or `heat: 2`, shown as chilli marks on the menu.
 
+## Premium Indian family
+
+Saffron uses `header-saffron` (`p.hdr__status[data-hdr-status]` with `.hdr__dot` and `[data-hdr-status-text]`; the template adds `.is-open` while it's open, and the line hides below 860px) and `footer-saffron` (`[data-footer-hours]` and `[data-footer-status]`, plus the location's `transport` line).
+
+- The spice tin: `content.spices` (each with `id`, `name`, `hi` (Hindi), `say` (how to say it), `photo`, `course` (its course of The Seven), `from` and `note`). Bowls sit on a circle, so seven or eight spices both work; arrow keys move between them.
+- Spices on dishes: products can have a `spices` array of spice ids, used by the tin, the spice filter (`menu.html?spice=cumin#carte`) and the lines under each dish. `heat` can be 1, 2 or 3.
+- The tasting menu: `content.tasting` (`price`, `vegPrice`, `minGuests`, `pairings` with `id`, `name`, `price`, and `courses` with `n`, `spice`, `name`, `body`, `veg`, `photo`, `wine` and `zero`).
+- Offers: each offer has a `schedule` (`days` as 0 to 6 for Sunday to Saturday, `from`, `to`) or `dates`, plus `tag`. The template works out "on now", "later today", "next" or the date from the London time (`?preview-time=` works here too).
+- Catering: `content.catering` with `minGuests`, `maxGuests`, `depositPercent`, `events`, `tiers` (`price` a guest), `styles` (`perHead` added a guest) and `extras` (`per`: `event` or `guest`).
+
 ## Meal prep family
 
 Fuel Kitchen uses `header-prep` (`[data-drop-chip]` with `[data-drop-k]` and `[data-drop-v]`, and `[data-week-link]` with `[data-week-count]`) and `footer-prep` (static drop cards, plus two `<dialog class="sheet">` elements: `[data-meal-dialog]` for a meal and `[data-pick-dialog]` for the planner's picker).
