@@ -1,0 +1,30 @@
+<header class="hdr hdr--chippy" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="48" height="48">
+      <span class="brand__text"><span class="brand__name">{{config.business.name}}</span><small class="brand__strap">{{config.business.strapline}}</small></span>
+    </a>
+    <nav class="hdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul>{{{nav}}}</ul>
+      <a class="btn btn--primary hdr__navcta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </nav>
+    <div class="hdr__actions">
+      <!-- Fish and chip shop: the queue at the counter right now, and when the next hatch slot is.
+           The template fills [data-queue-k] (the queue) and [data-queue-v] (the hatch) from content.json → queue. -->
+      <a class="qpill" href="order.html?mode=collection" data-queue-pill>
+        <span class="qpill__dot" data-queue-dot aria-hidden="true"></span>
+        <span class="qpill__k" data-queue-k>The queue</span>
+        <span class="qpill__v" data-queue-v>Skip it at the hatch</span>
+      </a>
+      <a class="hdr__basket" href="order.html#basket" aria-label="Basket" data-basket-link>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 8h16l-1.6 12.5H5.6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <b class="hdr__count" data-basket-count hidden>0</b>
+        <span class="hdr__total" data-basket-total hidden></span>
+      </a>
+      <a class="btn btn--primary hdr__cta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

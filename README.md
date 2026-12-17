@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus thirteen master templates, ready for review:
+**Status:** Phase 1 foundation plus fourteen master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -17,6 +17,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS090 Fuel Kitchen**: meal prep with two drops a week and a cut-off for each, a five-day week planner measured against your own calorie and protein targets, the UK traffic-light label on every meal, a build-your-own meal with a live label, four meal plans with a plan discount, and a target calculator
 - **FOS035 Chicken Express**: fried chicken chain with 12 branches, a branch picker on every page, local menus and prices per branch, a deal clock with a different deal each day, a family bucket finder and a branch finder with a drawn map
 - **FOS021 The Pizzeria**: pizza takeaway with three Bristol shops, a size dial that draws every pizza to scale against a 16" box with the price per square inch, a pizza builder (sizes, crusts, toppings priced by size, half and half), meal deals that show what you save, and delivery or collection from the nearest shop
+- **FOS079 The Chippy**: traditional fish and chip shop in Tynemouth with split opening sessions, a live queue estimate on every page, ten-minute side-hatch slots that show how full they are, today's fish on a backlit letterboard (what landed, from which boat, portions left), a menu board you order from by tapping a price, two fryers kept apart (beef dripping and veggie) and delivery round the bay
 
 ## Run it
 
@@ -80,6 +81,12 @@ templates/
     data/              menu.json (15 pizzas in three price tiers, half and half, five meal deals, sides, dips, desserts, drinks; four sizes),
                        media.json (11 photos and 15 pizzas cut to circles), locations.json (three shops with their own postcode zones),
                        content.json (offers by weekday, reviews, FAQs, how the dough is made)
+  FOS079-the-chippy/
+    config.json        fish and chip shop: side-hatch collection and delivery, order ahead, chippy header/footer, free peas over £25
+    data/              menu.json (37 items: specials with day and time windows, fish by landing day, chips in sizes, two fryers,
+                       kids' boxes, peas, sauces, pickles, drinks), media.json (43 photos), locations.json (one shop, split
+                       lunch and teatime sessions, two delivery zones, Christmas closures), content.json (offers by weekday, the
+                       week, today's catch, queue figures, fryers, story, delivery steps, reviews, FAQs)
   FOS090-fuel-kitchen/
     config.json        meal prep: collection and delivery on two drops a week, plan discount (multibuy), prep header/footer
     data/              menu.json (22 mains, 6 breakfasts, 6 snacks and a build-your-own meal; full nutrition, regular and large),
@@ -229,6 +236,19 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Delivery or collection: one postcode check (header chip, home page, shops page) finds the shop that delivers there, with its fee, minimum and time. Collection is 15% off over £15, deals included, and there's a free garlic bread over £30.
 - Offers: the next seven days with what's on each day, every offer, and a value table by size. Discount code BRISTOL10.
 - Our shops: a card per shop (photo, hours, delivery areas, collect from here) and a table of every postcode area.
+
+## The Chippy (FOS079)
+
+12 pages: home, menu and prices, order, offers, delivery information, about, contact, checkout, order confirmation and tracking, privacy, terms and 404. Fish and chip shop layout family: `header-chippy` (a queue pill on every page with the wait at the counter or when the fryers are back on, which drops into a strip under the header on phones) and `footer-chippy` (the frying times on a letterboard, the address and whether the shop is open). The business is a fictional chip shop on Haven Row in Tynemouth, open since 1962. The look is the shop itself: white and sea-green wall tiles, a navy signwritten fascia, batter gold for what you press and the peg letterboard behind the counter.
+
+- Split opening hours: Monday to Saturday lunch (11:30–2pm) and teatime (4:30pm on), and Sunday noon to 8pm. Open status says "Opens again at 16:30" between sessions, and order times skip the gap.
+- The queue: the header estimates the wait at the counter now (sample figures by day and hour) and links to collection. The home page shows the next hatch slot.
+- Side-hatch slots: ten-minute slots, each taking eight orders, with a bar for how full it is (quiet, busy or full). Picking one on the home page saves it for checkout; full slots are left out at checkout, and the hint under the time says how many places are left.
+- Today's fish: a letterboard of haddock, cod, hake and plaice with the boat, landing time and portions left. Fish that isn't landed that day (hake Thursday to Saturday, plaice Monday, Wednesday, Friday and Saturday) shows as off the board, and can't be ordered, with the day it's back.
+- The menu board: every section is a letterboard with prices to tap. Fish shows regular and large prices, and chips small and regular; tapping a price opens the item at that size. Filters for the veggie fryer and gluten-free options. Full allergen chart.
+- Two fryers: beef dripping for fish and chips, a separate vegetable-oil fryer for onion rings, halloumi, vegan sausages, gluten-free fish and veggie chips on request. Gluten-free batter is £1, free on Mondays.
+- Offers: kids' boxes £3 on Thursday teatime (the price changes on the order page while it's on), a pensioners' lunch Tuesday to Thursday 11:30–2pm only, free mushy peas over £25, and a set-meal table that adds up what each set meal saves. Discount code TYNE10.
+- Delivery: two zones (NE30, then NE29 and NE26) with their own fee, minimum and time, a postcode check, a timeline from the fryer to your door for each zone, and the side hatch as the alternative.
 
 ## Fuel Kitchen (FOS090)
 

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Chippy">
+  <circle cx="32" cy="32" r="31" fill="#F2B233"/>
+  <circle cx="32" cy="32" r="27" fill="#10344A"/>
+  <path d="M12 32c5-8 13-12 21-12 7 0 12 3 16 7l5-5c1-1 2.5 0 2 1.5L53 32l3 8.5c.5 1.5-1 2.5-2 1.5l-5-5c-4 4-9 7-16 7-8 0-16-4-21-12z" fill="#F3F2EA"/>
+  <circle cx="21" cy="30" r="2.2" fill="#10344A"/>
+  <path d="M28 24c2 2.6 2 13.4 0 16M34 23.5c2 2.8 2 14.2 0 17M40 25c1.6 2.4 1.6 11.6 0 14" fill="none" stroke="#10344A" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+</svg>

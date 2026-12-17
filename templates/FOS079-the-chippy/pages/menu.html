@@ -1,0 +1,38 @@
+<!--page {"id":"menu","title":"Menu and prices","description":"The Chippy's menu board: haddock, cod, hake and plaice, chips from two fryers, sausages, pies, kids' boxes, mushy peas and sauces, with prices and a full allergen chart.","active":"menu"} -->
+<section class="pagehead">
+  <div class="wrap pagehead__inner">
+    <div>
+      <p class="eyebrow">The board behind the counter</p>
+      <h1>Menu and prices</h1>
+      <p class="lede">Tap any price to add it to your order. Fish comes on its own unless you make it fish and chips; that's how the board has always worked.</p>
+    </div>
+    <div class="pagehead__tools">
+      <div class="seg" role="group" aria-label="Show" data-board-filter>
+        <button type="button" data-filter="all" aria-pressed="true">Everything</button>
+        <button type="button" data-filter="veggie" aria-pressed="false">Veggie fryer</button>
+        <button type="button" data-filter="gf" aria-pressed="false">Gluten-free options</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap menupage">
+  <p class="board-note" data-board-note hidden></p>
+  <div class="boards" data-boards></div>
+
+  <section class="fryers fryers--menu" id="fryers" aria-labelledby="fryers-h">
+    <div class="fryers__head">
+      <p class="eyebrow">Two fryers, kept apart</p>
+      <h2 class="h2" id="fryers-h">What's fried where</h2>
+      <p class="lede">If you're vegetarian, vegan or avoiding gluten, this is the bit to read.</p>
+    </div>
+    <div class="fryers__grid" data-fryers></div>
+  </section>
+
+  <section class="sec" id="allergens" aria-labelledby="allergens-h">
+    <h2 class="h2" id="allergens-h">Allergens</h2>
+    <p class="lede">The 14 major allergens in each item, as it comes as standard. Our kitchen handles wheat, fish, eggs and milk, and the batter flour gets everywhere, so we can't promise anything is free of traces. If you have an allergy, ring the shop before you order.</p>
+    <div class="tablewrap" data-allergen-table></div>
+  </section>
+  <p class="small muted" style="margin:24px 0 64px">Menu, prices, calories and allergens are sample content for this demo website. Photos show the kind of dish, not this shop's own.</p>
+</div>

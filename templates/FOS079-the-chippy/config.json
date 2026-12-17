@@ -1,0 +1,117 @@
+{
+  "templateId": "FOS079",
+  "templateName": "The Chippy",
+  "category": "Fish and chip shop",
+  "layoutFamily": "chippy",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Chippy",
+    "strapline": "Tynemouth · since 1962",
+    "tagline": "Haddock off the North Shields boats, fried to order in beef dripping and wrapped in paper. Order online and skip the queue at the side hatch.",
+    "description": "A traditional fish and chip shop in Tynemouth. Haddock landed at North Shields, potatoes from County Durham, two fryers (beef dripping, and a separate veggie fryer), collection from the side hatch or delivery around Tynemouth, Cullercoats, North Shields and Whitley Bay.",
+    "cuisine": "Fish and chips",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0191 498 0362",
+    "telephoneHref": "+441914980362",
+    "email": "hello@thechippy.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "tiktok": "#",
+      "facebook": "#"
+    },
+    "schemaType": "Restaurant",
+    "menuHref": "menu.html",
+    "priceRange": "£"
+  },
+  "theme": {
+    "primaryColor": "#F2B233",
+    "secondaryColor": "#10344A",
+    "accentColor": "#5F9424",
+    "backgroundColor": "#EDF3F1",
+    "headingFont": "Antonio",
+    "bodyFont": "Commissioner",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Commissioner:wght@400;500;600;700&family=Yellowtail&display=swap",
+    "buttonRadius": "4px",
+    "cardRadius": "6px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": false,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": false
+  },
+  "ordering": {
+    "deliveryFee": 1.5,
+    "freeDeliveryOver": 30,
+    "minimumDeliveryOrder": 12,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0, 1, 2, 3],
+    "prepMinutes": { "collection": 10, "delivery": 25 },
+    "slotMinutes": 10,
+    "orderAhead": true,
+    "acceptDistrict": false,
+    "postcodeExample": "NE30 4QZ",
+    "freeGift": { "over": 25, "label": "Free pot of mushy peas" },
+    "demoDiscountCodes": {
+      "TYNE10": { "type": "percent", "value": 10, "label": "10% off your first online order" }
+    },
+    "emptyBasketText": "Nothing in the paper yet. Start with a fish, or a bag of chips.",
+    "tracking": {
+      "accepted": { "title": "Order accepted", "body": "Your ticket is on the rail above the range. Fish goes in the batter when your slot comes up." },
+      "preparing": { "title": "In the fryer", "body": "About seven minutes for the fish in beef dripping, while the chips get their second fry." },
+      "ready": { "title": "Wrapped and waiting", "body": "Salted, wrapped in paper and on the shelf at the side hatch. Give your name at the window." },
+      "sampleOrder": {
+        "firstName": "Sam",
+        "locationName": "The Chippy, Tynemouth",
+        "locationId": "tynemouth",
+        "time": "asap",
+        "lines": [
+          { "name": "Haddock", "qty": 2, "unitPrice": 12.0, "modifiers": [{ "name": "With regular chips", "price": 3.1 }], "productId": "haddock" },
+          { "name": "Mushy peas", "qty": 1, "unitPrice": 2.2, "modifiers": [{ "name": "Large pot", "price": 0.7 }], "productId": "mushy-peas" },
+          { "name": "Kids' fish box", "qty": 1, "unitPrice": 5.5, "modifiers": [], "productId": "kids-fish" }
+        ],
+        "totals": { "subtotal": 31.7, "total": 31.7 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "counter-board",
+    "menuStyle": "letterboard",
+    "headerStyle": "header-chippy",
+    "footerStyle": "footer-chippy",
+    "topBarStyle": "offers",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Menu", "href": "menu.html" },
+    { "id": "offers", "label": "Offers", "href": "offers.html" },
+    { "id": "delivery", "label": "Delivery", "href": "delivery.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order online", "href": "order.html" },
+  "secondaryCta": { "label": "See the menu", "href": "menu.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "offers", "label": "Offers", "href": "offers.html", "icon": "bolt" },
+    { "id": "delivery", "label": "Delivery", "href": "delivery.html", "icon": "pin" }
+  ],
+  "sharedCss": ["ordering", "media"],
+  "seo": {
+    "titleSuffix": "The Chippy | Fish and chips in Tynemouth",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

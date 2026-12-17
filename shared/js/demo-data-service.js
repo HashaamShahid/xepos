@@ -127,6 +127,11 @@ export const closeMinutes = (h) => { const c = toMinutes(h.close); return c <= t
 export function hoursFor(location, day) {
   return location.hours.find((h) => h.dayIndexes.includes(day) && !h.closed); // an entry with closed: true is shown in hour lists but never opens
 }
+/** Every session a location trades on a weekday, earliest first. A shop with split hours (a chippy open
+ *  11:30–14:00 and again 16:30–21:30) lists two entries for the same days; most locations have one. */
+export const sessionsFor = (location, day) => location.hours
+  .filter((h) => h.dayIndexes.includes(day) && !h.closed)
+  .sort((a, b) => toMinutes(a.open) - toMinutes(b.open));
 
 /** True when a location doesn't trade on that date (ISO), whatever its weekly hours say:
  *  outside its season (openFrom / openUntil, ISO dates, for residencies and pop-ups) or on one of
@@ -145,13 +150,14 @@ export function getOpenStatus(location, now = londonNow()) {
   if (last && closeMinutes(last) > 1440 && now.minutes < closeMinutes(last) - 1440) {
     return { open: true, label: `Open until ${last.close}`, closesAt: closeMinutes(last) - 1440 };
   }
-  const today = closedOn(location, isoIn(0)) ? null : hoursFor(location, now.day);
-  if (today) {
+  const sessions = closedOn(location, isoIn(0)) ? [] : sessionsFor(location, now.day);
+  for (const today of sessions) {
     const open = toMinutes(today.open); const close = closeMinutes(today);
     if (now.minutes >= open && now.minutes < close) {
       return { open: true, label: `Open until ${today.close === '00:00' ? 'midnight' : today.close}`, closesAt: close };
     }
-    if (now.minutes < open) return { open: false, label: `Opens today at ${today.open}`, opensAt: open };
+    // before the first session "Opens today at", between split sessions "Opens again at"
+    if (now.minutes < open) return { open: false, label: `${now.minutes >= toMinutes(sessions[0].open) ? 'Opens again' : 'Opens today'} at ${today.open}`, opensAt: open };
   }
   for (let n = 1; n <= 21; n++) {
     const next = closedOn(location, isoIn(n)) ? null : hoursFor(location, (now.day + n) % 7);
@@ -170,23 +176,24 @@ export function getOpenStatus(location, now = londonNow()) {
  *  Dates a location is closed (closedDates, or outside openFrom / openUntil: see closedOn) are skipped. */
 export function getTimeSlots(location, mode, { slotMinutes = 15, now = londonNow(), orderAhead = false, aheadDays = 0, cutoff = null, noticeDays = 0 } = {}) {
   const prep = location.prepMinutes?.[mode] || 20;
-  const day = (hours, from, prefix = '') => {
-    if (!hours) return [];
+  const session = (hours, from, prefix) => {
     const first = Math.ceil(Math.max(toMinutes(hours.open) + prep, from) / slotMinutes) * slotMinutes;
     const out = [];
     // Late-night hours stop scheduled slots at midnight; ASAP still works while open.
     for (let m = first; m <= Math.min(closeMinutes(hours), 1440) - 10; m += slotMinutes) out.push(prefix + fromMinutes(m));
     return out;
   };
+  // every session that day, so split hours (lunch and teatime) both offer slots
+  const day = (sessions, from, prefix = '') => sessions.flatMap((h) => session(h, from, prefix));
   const closed = (n) => closedOn(location, isoIn(n));
-  const slots = noticeDays || closed(0) ? [] : day(hoursFor(location, now.day), now.minutes + prep);
+  const slots = noticeDays || closed(0) ? [] : day(sessionsFor(location, now.day), now.minutes + prep);
   if (!aheadDays && !noticeDays && (slots.length || !orderAhead)) return slots;
   const pastCutoff = cutoff && now.minutes >= toMinutes(cutoff);
   const want = Math.max(aheadDays, 1);
   const out = aheadDays ? [...slots] : [];
   let found = 0;
   for (let n = Math.max(1, noticeDays) + (pastCutoff ? 1 : 0); n <= 14 && found < want; n++) {
-    const s = closed(n) ? [] : day(hoursFor(location, (now.day + n) % 7), 0, `+${n} `);
+    const s = closed(n) ? [] : day(sessionsFor(location, (now.day + n) % 7), 0, `+${n} `);
     if (s.length) { out.push(...s); found++; }
   }
   return out;

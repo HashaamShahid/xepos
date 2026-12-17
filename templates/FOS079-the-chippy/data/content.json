@@ -1,0 +1,384 @@
+{
+  "sample": "The shop, its people, boats, catch, offers, reviews and business details on this demo website are sample content.",
+  "offers": [
+    {
+      "id": "kids-thursday",
+      "kicker": "Thursdays from 4:30pm",
+      "title": "Kids' boxes £3",
+      "body": "Every kids' box is £3 on Thursday teatime, with an adult main. Fish, sausage or goujons.",
+      "href": "order.html#cat-kids",
+      "cta": "Order kids' boxes",
+      "days": [
+        4
+      ],
+      "schedule": {
+        "days": [
+          4
+        ],
+        "from": "16:30",
+        "to": "21:00"
+      },
+      "promo": {
+        "productIds": [
+          "kids-fish",
+          "kids-sausage",
+          "kids-goujons"
+        ],
+        "price": 3.0,
+        "label": "Kids' Thursday"
+      },
+      "bar": "Kids' Thursday: every kids' box £3 from 4:30pm",
+      "when": "Thursdays"
+    },
+    {
+      "id": "pensioners",
+      "kicker": "Tuesday to Thursday lunch",
+      "title": "Pensioners' lunch £7.50",
+      "body": "A small haddock, small chips, bread and butter and a mug of tea, 11:30am to 2pm for over-65s.",
+      "href": "order.html#cat-specials",
+      "cta": "Order the pensioners' lunch",
+      "days": [
+        2,
+        3,
+        4
+      ],
+      "schedule": {
+        "days": [
+          2,
+          3,
+          4
+        ],
+        "from": "11:30",
+        "to": "14:00"
+      },
+      "bar": "Pensioners' lunch £7.50, Tuesday to Thursday 11:30am to 2pm",
+      "when": "Tue–Thu"
+    },
+    {
+      "id": "gf-monday",
+      "kicker": "Every Monday",
+      "title": "Gluten-free Monday",
+      "body": "Every fish can be done in gluten-free batter at no extra cost. The other days it's £1. It always comes from the separate fryer.",
+      "href": "menu.html#fryers",
+      "cta": "How the two fryers work",
+      "days": [
+        1
+      ],
+      "schedule": {
+        "days": [
+          1
+        ]
+      },
+      "bar": "Gluten-free Monday: gluten-free batter at no extra cost",
+      "when": "Mondays"
+    },
+    {
+      "id": "hatch",
+      "kicker": "Every day",
+      "title": "Skip the queue",
+      "body": "Order online, choose a ten-minute slot and collect from the side hatch. Friday teatime the queue is out of the door; the hatch isn't.",
+      "href": "order.html?mode=collection",
+      "cta": "Order for collection",
+      "bar": "Order online and collect from the side hatch: no queue",
+      "when": "Every day"
+    },
+    {
+      "id": "peas",
+      "kicker": "Every day",
+      "title": "Free mushy peas over £25",
+      "body": "Spend £25 or more and we add a pot of mushy peas.",
+      "href": "order.html",
+      "cta": "Start your order",
+      "bar": "Free pot of mushy peas on orders over £25",
+      "when": "Every day"
+    },
+    {
+      "id": "first",
+      "kicker": "First online order",
+      "title": "10% off with TYNE10",
+      "body": "Enter TYNE10 at checkout. One use per customer.",
+      "href": "order.html",
+      "cta": "Order now",
+      "code": "TYNE10",
+      "bar": "First online order? 10% off with TYNE10",
+      "when": "Any day"
+    },
+    {
+      "id": "christmas",
+      "kicker": "Christmas",
+      "title": "Closed 25 and 26 December",
+      "body": "We close for Christmas Day and Boxing Day, and on New Year's Day. Open as normal on Christmas Eve and New Year's Eve.",
+      "href": "contact.html#hours",
+      "bar": "Closed 25 and 26 December and 1 January. Open as normal on Christmas Eve.",
+      "when": "Christmas",
+      "showUntil": "2027-01-01"
+    }
+  ],
+  "week": {
+    "0": {
+      "title": "Sunday all day",
+      "body": "One session, noon to 8pm. The quietest teatime of the week."
+    },
+    "1": {
+      "title": "Gluten-free Monday",
+      "body": "Gluten-free batter at no extra cost. Plaice is back from the boats."
+    },
+    "2": {
+      "title": "Pensioners' lunch",
+      "body": "£7.50 from 11:30 to 2pm."
+    },
+    "3": {
+      "title": "Pensioners' lunch",
+      "body": "£7.50 from 11:30 to 2pm. Plaice from the boats."
+    },
+    "4": {
+      "title": "Kids' Thursday",
+      "body": "Kids' boxes £3 from 4:30pm. Pensioners' lunch at dinnertime. Hake is in."
+    },
+    "5": {
+      "title": "Fish Friday",
+      "body": "Our busiest night. Order online for the hatch and skip the queue."
+    },
+    "6": {
+      "title": "Saturday teatime",
+      "body": "Open till 10pm. Plaice and hake both on."
+    }
+  },
+  "catch": [
+    {
+      "id": "haddock",
+      "fish": "Haddock",
+      "from": "North Shields Fish Quay",
+      "boat": "Silver Harvest",
+      "ground": "Farne Deeps",
+      "landed": "05:40",
+      "portions": 140,
+      "note": "Landed this morning"
+    },
+    {
+      "id": "cod",
+      "fish": "Cod",
+      "from": "Barents Sea",
+      "boat": "Frozen at sea",
+      "ground": "Barents Sea",
+      "landed": null,
+      "portions": 110,
+      "note": "MSC certified"
+    },
+    {
+      "id": "hake",
+      "fish": "Hake",
+      "from": "North Shields Fish Quay",
+      "boat": "Morning Star",
+      "ground": "North Sea",
+      "landed": "06:15",
+      "portions": 40,
+      "note": "Thursday to Saturday"
+    },
+    {
+      "id": "plaice",
+      "fish": "Plaice",
+      "from": "North Shields Fish Quay",
+      "boat": "Ellie May",
+      "ground": "Dogger Bank",
+      "landed": "06:05",
+      "portions": 30,
+      "note": "Mon, Wed, Fri and Sat"
+    }
+  ],
+  "queue": {
+    "note": "Sample figures. A live site would read the wait from the till.",
+    "byDay": [
+      6,
+      4,
+      5,
+      6,
+      7,
+      14,
+      10
+    ],
+    "byHour": {
+      "11": 0.5,
+      "12": 1.0,
+      "13": 0.7,
+      "16": 0.6,
+      "17": 1.3,
+      "18": 1.4,
+      "19": 0.9,
+      "20": 0.5,
+      "21": 0.3
+    },
+    "hatchCapacity": 8,
+    "busy": {
+      "quiet": 0.45,
+      "busy": 0.8
+    }
+  },
+  "fryers": [
+    {
+      "id": "dripping",
+      "name": "The range: beef dripping",
+      "photo": "frying",
+      "body": "Fish, chips and sausages are fried in beef dripping, the way the shop has done it since 1962. It gives the batter its colour and the chips their taste, but it means they aren't vegetarian.",
+      "items": "Fish, chips, sausages, scampi, fishcakes"
+    },
+    {
+      "id": "veggie",
+      "name": "The veggie fryer: vegetable oil",
+      "photo": "basket-lift",
+      "body": "A separate fryer of rapeseed oil, with its own baskets and scoops. Onion rings, halloumi and vegan sausages always come from here, and so do your chips if you ask. Gluten-free fish is fried here too, in a basket kept for it.",
+      "items": "Onion rings, halloumi, vegan sausages, gluten-free fish and chips on request"
+    }
+  ],
+  "story": {
+    "steps": [
+      {
+        "time": "5:40am",
+        "title": "On the quay",
+        "body": "Stephen is at North Shields Fish Quay when the boats land, buying haddock and whatever flatfish is good.",
+        "photo": "boat"
+      },
+      {
+        "time": "7:30am",
+        "title": "Filleting",
+        "body": "Back at the shop the fish is skinned, boned and cut into portions by hand. Nothing is frozen.",
+        "photo": "filleting"
+      },
+      {
+        "time": "9:00am",
+        "title": "Chipping",
+        "body": "Two sacks of Maris Pipers from a farm near Sedgefield are peeled, chipped and blanched for the day.",
+        "photo": "sacks"
+      },
+      {
+        "time": "11:30am",
+        "title": "The fryers on",
+        "body": "Batter mixed in small batches, the dripping at 175°C, and the first fish in when the first customer is.",
+        "photo": "chef-fish"
+      }
+    ],
+    "history": [
+      {
+        "year": "1962",
+        "text": "Ray and Margaret Dodds open on the corner of Haven Row with one coal-fired range."
+      },
+      {
+        "year": "1988",
+        "text": "Their son Keith takes over and puts in the stools in the window."
+      },
+      {
+        "year": "2009",
+        "text": "The veggie fryer goes in, with its own oil, baskets and scoops."
+      },
+      {
+        "year": "2021",
+        "text": "Keith's daughter Leanne opens the side hatch for phone orders, and later online ones."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "n": "1962",
+      "u": "",
+      "l": "frying on Haven Row"
+    },
+    {
+      "n": "2,400",
+      "u": "",
+      "l": "fish a week, more in summer"
+    },
+    {
+      "n": "4",
+      "u": "tonnes",
+      "l": "of potatoes a month"
+    },
+    {
+      "n": "175",
+      "u": "°C",
+      "l": "for the dripping, checked hourly"
+    }
+  ],
+  "delivery": {
+    "promise": "We stop at about three miles. Past that, chips arrive soft and the batter goes limp, so we'd rather you collected.",
+    "steps": [
+      {
+        "min": 0,
+        "title": "Out of the fryer",
+        "body": "Fish rests for a minute on the rack so the batter stays crisp."
+      },
+      {
+        "min": 2,
+        "title": "Salted and wrapped",
+        "body": "Greaseproof paper, then a vented box so the steam gets out."
+      },
+      {
+        "min": 4,
+        "title": "Into the bag",
+        "body": "Insulated bag, hot food on the bottom, peas and sauces on top."
+      },
+      {
+        "min": 6,
+        "title": "On the road",
+        "body": "Our own drivers, two on weeknights and four on Fridays."
+      }
+    ],
+    "notes": [
+      "Delivery runs during every session, from opening until 30 minutes before closing.",
+      "Free delivery on orders over £30.",
+      "Drivers carry card readers for tips only; orders are paid online.",
+      "If your order is more than 15 minutes late, call the shop and we'll refund the delivery fee."
+    ]
+  },
+  "reviews": [
+    {
+      "stars": 5,
+      "text": "Proper haddock, batter like glass, and you can taste the dripping. Ordered for the hatch on a Friday and walked past a queue of thirty.",
+      "name": "Gail",
+      "area": "Cullercoats"
+    },
+    {
+      "stars": 5,
+      "text": "The veggie fryer is a big deal for us. Chips and onion rings for my daughter, haddock for the rest of us, all on one order.",
+      "name": "Imran",
+      "area": "North Shields"
+    },
+    {
+      "stars": 4,
+      "text": "Jumbo haddock really does hang out of the box. Delivery to Whitley Bay took 35 minutes and the chips were still hot.",
+      "name": "Paul",
+      "area": "Whitley Bay"
+    },
+    {
+      "stars": 5,
+      "text": "Pensioners' lunch on a Wednesday with a mug of tea, sat in the window. Same as my dad used to take me for.",
+      "name": "Brian",
+      "area": "Tynemouth"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are your chips vegetarian?",
+      "a": "Not as standard: the range fries in beef dripping. Ask for chips from the veggie fryer (vegetable oil) when you order online or at the counter, and they're vegetarian and vegan."
+    },
+    {
+      "q": "Do you do gluten-free fish?",
+      "a": "Yes, every day, in gluten-free batter from a separate fryer with its own basket. It's £1 extra, and free on Mondays. Our kitchen handles wheat, so we can't promise there's no trace."
+    },
+    {
+      "q": "Where do I collect an online order?",
+      "a": "At the side hatch on Haven Row, to the left of the front door. Give your name at the window; you don't need to queue."
+    },
+    {
+      "q": "How late can I order?",
+      "a": "Online orders close 15 minutes before the shop does. On the phone, ring until closing."
+    },
+    {
+      "q": "Do you take big orders?",
+      "a": "Yes, for parties, wakes and work dos. Give us a day's notice for more than 20 fish using the form on the contact page."
+    },
+    {
+      "q": "Can I eat in?",
+      "a": "There are twelve stools in the window, first come first served, and the seafront is two minutes' walk."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "locations": [
+    {
+      "id": "tynemouth",
+      "name": "The Chippy",
+      "short": "Tynemouth",
+      "area": "Tynemouth",
+      "city": "North Shields",
+      "flagship": true,
+      "address": [
+        "8 Haven Row",
+        "Tynemouth, North Shields",
+        "NE30 4QZ"
+      ],
+      "telephone": "0191 498 0362",
+      "telephoneHref": "+441914980362",
+      "collection": true,
+      "delivery": true,
+      "opened": 1962,
+      "photo": "sign",
+      "hatch": "Side hatch on Haven Row, to the left of the front door",
+      "parking": "Free 30-minute bays on Haven Row after 6pm; the pay and display by the priory before then.",
+      "geo": {
+        "lat": 55.017,
+        "lng": -1.423
+      },
+      "deliveryZones": [
+        {
+          "id": "near",
+          "label": "Tynemouth, Cullercoats and the Fish Quay",
+          "fee": 1.5,
+          "minOrder": 12,
+          "etaMin": 20,
+          "etaMax": 30,
+          "postcodes": [
+            "NE30"
+          ],
+          "miles": 1.5
+        },
+        {
+          "id": "far",
+          "label": "North Shields, Preston and Whitley Bay",
+          "fee": 2.5,
+          "minOrder": 15,
+          "etaMin": 25,
+          "etaMax": 40,
+          "postcodes": [
+            "NE29",
+            "NE26"
+          ],
+          "miles": 3
+        }
+      ],
+      "prepMinutes": {
+        "collection": 10,
+        "delivery": 25
+      },
+      "hours": [
+        {
+          "days": "Monday to Saturday",
+          "dayIndexes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "11:30",
+          "close": "14:00",
+          "session": "Dinner"
+        },
+        {
+          "days": "Monday to Thursday",
+          "dayIndexes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "16:30",
+          "close": "21:00",
+          "session": "Tea"
+        },
+        {
+          "days": "Friday and Saturday",
+          "dayIndexes": [
+            5,
+            6
+          ],
+          "open": "16:30",
+          "close": "22:00",
+          "session": "Tea"
+        },
+        {
+          "days": "Sunday",
+          "dayIndexes": [
+            0
+          ],
+          "open": "12:00",
+          "close": "20:00",
+          "session": "All day"
+        }
+      ],
+      "closedDates": [
+        "12-25",
+        "12-26",
+        "01-01"
+      ],
+      "note": "On the corner of Haven Row since 1962. Twelve stools in the window, the counter at the front and the side hatch for online orders."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!--page {"id":"delivery","title":"Delivery information","description":"Where The Chippy delivers around Tynemouth, Cullercoats, North Shields and Whitley Bay, what it costs, how long it takes and how the chips stay crisp. Collection from the side hatch.","active":"delivery"} -->
+<section class="pagehead pagehead--photo">
+  <div class="wrap pagehead__inner">
+    <div>
+      <p class="eyebrow">Delivery information</p>
+      <h1>Round the bay, while it's hot</h1>
+      <p class="lede" data-promise>We stop at about three miles. Past that, chips arrive soft and the batter goes limp, so we'd rather you collected.</p>
+    </div>
+    <figure class="pagehead__photo">[[img aerial sizes="(min-width: 900px) 40vw, 100vw" eager]]</figure>
+  </div>
+</section>
+
+<div class="wrap deliverypage">
+  <section class="pccheck" aria-labelledby="pcc-h">
+    <h2 class="h3" id="pcc-h">Do we deliver to you?</h2>
+    <form class="pcform" data-loc-form novalidate>
+      <label class="label" for="d-pc">Your postcode</label>
+      <div class="pcrow"><input class="input" id="d-pc" name="postcode" autocomplete="postal-code" placeholder="e.g. NE30 4QZ" aria-describedby="d-pc-res"><button class="btn btn--primary" type="submit">Check</button></div>
+      <p class="pcform__res" id="d-pc-res" data-loc-result aria-live="polite">Demo areas: NE30, NE29 and NE26.</p>
+    </form>
+  </section>
+
+  <section class="sec" aria-labelledby="zones-h">
+    <h2 class="h2" id="zones-h">Areas, prices and times</h2>
+    <div class="zones" data-zones></div>
+    <ul class="dnotes" role="list" data-delivery-notes></ul>
+  </section>
+
+  <section class="sec journey" aria-labelledby="journey-h">
+    <h2 class="h2" id="journey-h">From the fryer to your door</h2>
+    <p class="lede">Choose your area to see the timeline for your order.</p>
+    <div class="seg" role="group" aria-label="Your area" data-journey-zones></div>
+    <ol class="journey__line" role="list" data-journey></ol>
+  </section>
+
+  <section class="sec hatchinfo" aria-labelledby="hi-h">
+    <div class="hatchinfo__grid">
+      <figure class="hatchinfo__photo">[[img sign sizes="(min-width: 900px) 40vw, 100vw"]]</figure>
+      <div>
+        <h2 class="h2" id="hi-h">Or collect from the side hatch</h2>
+        <p>{{flagship.hatch}}. Choose a ten-minute slot when you order and give your name at the window. On a Friday teatime that's a queue of thirty you don't stand in.</p>
+        <dl class="factlist">
+          <div><dt>Ready in</dt><dd>About 10 minutes, or the slot you choose</dd></div>
+          <div><dt>Parking</dt><dd>{{flagship.parking}}</dd></div>
+          <div><dt>Hours</dt><dd data-hatch-hours>During every session</dd></div>
+        </dl>
+        <p style="margin-top:18px"><a class="btn btn--primary" href="order.html?mode=collection">Order for the hatch</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="dfaq-h">
+    <h2 class="h2" id="dfaq-h">Delivery questions</h2>
+    <div class="faqs" data-delivery-faqs>
+      <details class="faq"><summary>Can I order for later?</summary><p>Yes. Choose any time in today's sessions when you order. We start frying so it leaves us about 20 minutes before your time.</p></details>
+      <details class="faq"><summary>What if I'm just outside the area?</summary><p>Collect from the side hatch instead, or ring the shop: on a quiet night we'll sometimes go a little further.</p></details>
+      <details class="faq"><summary>Do you use delivery apps?</summary><p>No, our own drivers only. It keeps the price down and we know how long the food has been in the bag.</p></details>
+    </div>
+  </section>
+  <p class="small muted" style="margin:24px 0 64px">Delivery areas, fees and times are sample content for this demo website.</p>
+</div>

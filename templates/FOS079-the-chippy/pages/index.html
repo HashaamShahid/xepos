@@ -1,0 +1,118 @@
+<!--page {"id":"home","title":"Fish and chips, fried to order","description":"A traditional fish and chip shop in Tynemouth. Haddock off the North Shields boats, fried to order in beef dripping, with a separate veggie fryer. Order online for the side hatch or delivery.","active":"home","jsonld":true} -->
+<section class="counter" aria-labelledby="counter-h">
+  <div class="wrap counter__grid">
+    <div class="counter__copy">
+      <p class="eyebrow">Haven Row, Tynemouth · since 1962</p>
+      <h1 class="counter__h" id="counter-h">Fried to order. <span>Wrapped in paper.</span></h1>
+      <p class="counter__lede">Haddock off the North Shields boats this morning, chips cut from County Durham potatoes, and the beef dripping at 175°C. Order online and pick it up at the side hatch, or have it delivered round the bay.</p>
+      <p class="counter__cta">
+        <a class="btn btn--primary btn--lg" href="order.html?mode=collection">Order for the hatch</a>
+        <a class="btn btn--ghost btn--lg" href="delivery.html">Check delivery</a>
+      </p>
+      <div class="qcard" aria-live="polite">
+        <div class="qcard__now">
+          <p class="qcard__k">At the counter now</p>
+          <p class="qcard__v" data-q-now>About 6 min queue</p>
+        </div>
+        <div class="qcard__hatch">
+          <p class="qcard__k">Next hatch slot</p>
+          <p class="qcard__v" data-q-next>18:40</p>
+        </div>
+        <p class="qcard__note" data-q-note>Sample figures: a live site reads the queue from the till.</p>
+      </div>
+    </div>
+
+    <div class="counter__side">
+      <figure class="counter__photo">[[img box-open sizes="(min-width: 900px) 46vw, 100vw" eager]]</figure>
+      <!-- The signature: the backlit peg letterboard behind every chip shop counter, here showing today's catch. -->
+      <section class="lboard lboard--catch" aria-labelledby="catch-h">
+        <h2 class="lboard__h" id="catch-h"><span>Today's fish</span><span class="lboard__date" data-catch-date>Thursday</span></h2>
+        <ul class="lboard__rows" role="list" data-catch></ul>
+        <p class="lboard__foot" data-catch-foot>Portions left are sample figures.</p>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="hatch" id="hatch" aria-labelledby="hatch-h">
+  <div class="wrap">
+    <div class="hatch__head">
+      <div>
+        <p class="eyebrow">The side hatch</p>
+        <h2 class="h2" id="hatch-h">Skip the queue: pick a ten-minute slot</h2>
+      </div>
+      <p class="hatch__lede">Every slot takes eight orders, so the fish goes in the batter when your slot comes up, not before. Choose one and it's saved for checkout.</p>
+    </div>
+    <p class="hatch__day" data-hatch-day>Tonight</p>
+    <ol class="slots" role="list" data-hatch-slots></ol>
+    <p class="hatch__legend"><span class="key key--quiet">Quiet</span><span class="key key--busy">Busy</span><span class="key key--full">Full</span> <span class="muted" data-hatch-note>How full each slot is: sample figures.</span></p>
+  </div>
+</section>
+
+<section class="section favs" aria-labelledby="favs-h">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 class="h2" id="favs-h">What people order</h2>
+      <a class="link" href="menu.html">The whole board and prices</a>
+    </div>
+    <div class="favs__grid" data-favs></div>
+  </div>
+</section>
+
+<section class="fryers" aria-labelledby="fryers-h">
+  <div class="wrap">
+    <div class="fryers__head">
+      <p class="eyebrow">Two fryers, kept apart</p>
+      <h2 class="h2" id="fryers-h">Beef dripping for the fish. A veggie fryer for everyone else.</h2>
+    </div>
+    <div class="fryers__grid" data-fryers></div>
+  </div>
+</section>
+
+<section class="section week" aria-labelledby="week-h">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 class="h2" id="week-h">This week at the counter</h2>
+      <a class="link" href="offers.html">All the offers</a>
+    </div>
+    <ol class="weekrow" role="list" data-week></ol>
+  </div>
+</section>
+
+<section class="deliv" aria-labelledby="deliv-h">
+  <div class="wrap"><div class="deliv__grid">
+    <div class="deliv__photo">[[img aerial sizes="(min-width: 900px) 40vw, 100vw"]]</div>
+    <div class="deliv__copy">
+      <p class="eyebrow">Delivery round the bay</p>
+      <h2 class="h2" id="deliv-h">Hot to your door within three miles</h2>
+      <p>Tynemouth, Cullercoats, North Shields and Whitley Bay. Further than that and the chips go soft, so we stop there.</p>
+      <form class="pcform" data-where-form novalidate>
+        <label class="label" for="home-pc">Your postcode</label>
+        <div class="pcrow"><input class="input" id="home-pc" name="postcode" autocomplete="postal-code" placeholder="e.g. NE30 4QZ" aria-describedby="home-pc-res"><button class="btn btn--dark" type="submit">Check</button></div>
+        <p class="pcform__res" id="home-pc-res" data-where-result aria-live="polite">Demo areas: NE30, NE29 and NE26.</p>
+      </form>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sechead"><h2 class="h2" id="rev-h">From the window stools</h2><span class="small muted">Sample reviews</span></div>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<section class="findus" aria-labelledby="find-h">
+  <div class="wrap"><div class="findus__grid">
+    <div class="findus__copy">
+      <h2 class="h2" id="find-h">On the corner of Haven Row</h2>
+      <p class="findus__addr">{{flagship.address.0}}, {{flagship.address.1}} {{flagship.address.2}}<br><a class="link" href="tel:{{flagship.telephoneHref}}">{{flagship.telephone}}</a></p>
+      <p class="findus__status" data-home-status></p>
+      <dl class="hours" data-home-hours></dl>
+      <p class="small muted">{{flagship.parking}}</p>
+    </div>
+    <div class="findus__photo">[[img priory sizes="(min-width: 900px) 50vw, 100vw"]]</div>
+  </div>
+</div>
+</section>

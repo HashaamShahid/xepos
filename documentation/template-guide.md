@@ -152,6 +152,16 @@ The Pizzeria uses `header-pizza` (`[data-order-chip]` with `[data-chip-mode]` an
 - Pizza data: `menu.sizes` lists each size (`id`, `name`, `inches`, `price` added to the base, `slices`, `feeds`); `menu.tiers` lists the price tiers. A pizza has `kind: 'pizza'`, `tier` and a `photo` that is a square crop tight to the crust. Half and half is `kind: 'half'` with `half-1` and `half-2` groups whose options cost half of each pizza's upgrade.
 - Deals: `kind: 'deal'`, `dealSize`, `pizzas` (how many), and groups with `slot` (`pizza`, `side`, `dip` or `drink`), `size` for pizza slots and `drink` for the drink's product. `days: [2]` with `daysLabel` limits a deal to some weekdays; the template marks it unavailable on the others.
 
+## Fish and chip shop family
+
+The Chippy uses `header-chippy` (`a.qpill[data-queue-pill]` with `[data-queue-dot]` (`data-level`: `low`, `mid`, `high` or `off`), `[data-queue-k]` and `[data-queue-v]`; the basket link also has `[data-basket-total]`) and `footer-chippy` (`[data-footer-hours]`, a `<dl>` of the frying times grouped by days with the same sessions, and `[data-footer-status]`).
+
+- Split sessions: a location's `hours` can have more than one entry for a day (lunch and teatime). `sessionsFor(location, day)` returns that day's open sessions in order. `getOpenStatus` checks each session and says "Opens again at 16:30" between them; `getTimeSlots` builds slots for each session and skips the gap. Templates with one entry per day work as before.
+- Products by day: `days: [4, 5, 6]` (weekday numbers, Sunday 0) marks a product unavailable on the other days, with "Not landed today · back tomorrow". `window: { days, from, to }` with `windowLabel` limits a product to a time of day (the pensioners' lunch).
+- Hatch slots: `content.queue` holds the sample figures (`byDay`, `byHour`, `hatchCapacity`, `busy`). The template works out each slot's fill from them and passes collection times to checkout through `slotOptions`, leaving full slots out. The option text stays a plain time, so the ticket reads "Today at 18:40".
+- The letterboard: `.lboard` with `.lrow` rows and `.lbtn` price buttons (`data-order-product` and `data-preset`, a JSON map of group id to option id, opens the product at that size). A product with no photo shows a small letterboard tile (`.ptile`) instead.
+- `content.catch` lists each fish (`boat`, `from`, `ground`, `landed`, `portions`, `note`); `content.week` has a title and line for each weekday; `content.fryers` describes the two fryers.
+
 ## Meal prep family
 
 Fuel Kitchen uses `header-prep` (`[data-drop-chip]` with `[data-drop-k]` and `[data-drop-v]`, and `[data-week-link]` with `[data-week-count]`) and `footer-prep` (static drop cards, plus two `<dialog class="sheet">` elements: `[data-meal-dialog]` for a meal and `[data-pick-dialog]` for the planner's picker).

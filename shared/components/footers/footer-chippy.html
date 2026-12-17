@@ -1,0 +1,63 @@
+<footer class="ftr ftr--chippy">
+  <div class="ftr__board">
+    <div class="wrap ftr__boardin">
+      <div class="ftr__hours">
+        <h2 class="ftr__h">Frying times</h2>
+        <!-- Filled from locations.json → hours (split sessions: dinner and tea) and closedDates. -->
+        <dl class="lboard lboard--hours" data-footer-hours>
+          <div><dt>Mon–Sat</dt><dd>11:30–2pm</dd></div>
+          <div><dt>Mon–Sat</dt><dd>4:30pm–close</dd></div>
+          <div><dt>Sunday</dt><dd>Noon–8pm</dd></div>
+        </dl>
+      </div>
+      <div class="ftr__find">
+        <h2 class="ftr__h">Find us</h2>
+        <p class="ftr__addr">{{flagship.address.0}}<br>{{flagship.address.1}}<br>{{flagship.address.2}}</p>
+        <p><a class="ftr__tel" href="tel:{{flagship.telephoneHref}}">{{flagship.telephone}}</a></p>
+        <p class="ftr__note" data-footer-status></p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <p class="ftr__name">{{config.business.name}}</p>
+      <p class="ftr__tag">{{config.business.tagline}}</p>
+      <ul class="ftr__social" aria-label="Social media">
+        <li><a href="{{config.business.social.instagram}}">Instagram</a></li>
+        <li><a href="{{config.business.social.tiktok}}">TikTok</a></li>
+        <li><a href="{{config.business.social.facebook}}">Facebook</a></li>
+      </ul>
+    </div>
+    <nav class="ftr__col" aria-label="Order">
+      <h2>Order</h2>
+      <ul>
+        <li><a href="order.html">Order online</a></li>
+        <li><a href="menu.html">Menu and prices</a></li>
+        <li><a href="offers.html">Offers this week</a></li>
+        <li><a href="delivery.html">Delivery areas and times</a></li>
+        <li><a href="menu.html#allergens">Allergens</a></li>
+      </ul>
+    </nav>
+    <nav class="ftr__col" aria-label="The shop">
+      <h2>The shop</h2>
+      <ul>
+        <li><a href="about.html">Our story and the quay</a></li>
+        <li><a href="menu.html#fryers">The two fryers</a></li>
+        <li><a href="contact.html">Contact and big orders</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col">
+      <h2>Talk to us</h2>
+      <p><a href="mailto:{{config.business.email}}">{{config.business.email}}</a></p>
+      <p class="ftr__note">About an order tonight? Ring the shop on {{flagship.telephone}}: it's quicker than email.</p>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p>© {{year}} {{config.business.name}}. Demo website built on FoodOS ({{config.templateId}}). The shop, menu, prices, calories, allergens, catch, offers, reviews and business details are sample content.</p>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="menu.html#allergens">Allergens</a></li>
+    </ul>
+  </div>
+</footer>

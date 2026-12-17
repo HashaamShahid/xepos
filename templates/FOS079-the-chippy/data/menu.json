@@ -1,0 +1,1352 @@
+{
+  "sample": "Menu, prices, calories and allergens on this demo website are sample content.",
+  "currency": "GBP",
+  "allergenKeys": {
+    "gluten": "Cereals containing gluten",
+    "fish": "Fish",
+    "crustaceans": "Crustaceans",
+    "molluscs": "Molluscs",
+    "eggs": "Eggs",
+    "milk": "Milk",
+    "mustard": "Mustard",
+    "celery": "Celery",
+    "sulphites": "Sulphites",
+    "soya": "Soya",
+    "sesame": "Sesame",
+    "nuts": "Tree nuts",
+    "peanuts": "Peanuts",
+    "lupin": "Lupin"
+  },
+  "dietaryKeys": {
+    "vegetarian": "Vegetarian",
+    "vegan": "Vegan"
+  },
+  "modifierLibrary": {
+    "batter": {
+      "id": "batter",
+      "name": "Batter",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "traditional",
+          "name": "Traditional batter, fried in beef dripping",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "gluten-free",
+          "name": "Gluten-free batter, from the separate fryer",
+          "price": 1.0,
+          "short": "Gluten-free batter"
+        }
+      ]
+    },
+    "with-chips": {
+      "id": "with-chips",
+      "name": "Make it fish and chips?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "none",
+          "name": "Just the fish",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "small",
+          "name": "With small chips",
+          "price": 2.3
+        },
+        {
+          "id": "regular",
+          "name": "With regular chips",
+          "price": 3.1
+        },
+        {
+          "id": "large",
+          "name": "With large chips",
+          "price": 3.9
+        }
+      ]
+    },
+    "add-chips": {
+      "id": "add-chips",
+      "name": "Add chips?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "none",
+          "name": "No chips",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "small",
+          "name": "With small chips",
+          "price": 2.3
+        },
+        {
+          "id": "regular",
+          "name": "With regular chips",
+          "price": 3.1
+        }
+      ]
+    },
+    "seasoning": {
+      "id": "seasoning",
+      "name": "Salt and vinegar?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "both",
+          "name": "Salt and vinegar",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "salt",
+          "name": "Salt only",
+          "price": 0
+        },
+        {
+          "id": "vinegar",
+          "name": "Vinegar only",
+          "price": 0
+        },
+        {
+          "id": "neither",
+          "name": "No salt, no vinegar",
+          "price": 0
+        }
+      ]
+    },
+    "wrap": {
+      "id": "wrap",
+      "name": "Open or wrapped?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "wrapped",
+          "name": "Wrapped, to take home",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "open",
+          "name": "Open, to eat now",
+          "price": 0
+        }
+      ]
+    },
+    "chip-size": {
+      "id": "chip-size",
+      "name": "Size",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 0.8
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 1.6
+        }
+      ]
+    },
+    "fryer": {
+      "id": "fryer",
+      "name": "Which fryer?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "dripping",
+          "name": "Beef dripping (the traditional way)",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "veggie",
+          "name": "Veggie fryer: vegetable oil, so vegetarian and vegan",
+          "price": 0,
+          "short": "From the veggie fryer"
+        }
+      ]
+    },
+    "kids-side": {
+      "id": "kids-side",
+      "name": "Peas or beans?",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "peas",
+          "name": "Garden peas",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "beans",
+          "name": "Beans",
+          "price": 0
+        },
+        {
+          "id": "none",
+          "name": "Neither",
+          "price": 0
+        }
+      ]
+    },
+    "kids-drink": {
+      "id": "kids-drink",
+      "name": "Drink",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "apple",
+          "name": "Apple juice carton",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "orange",
+          "name": "Orange juice carton",
+          "price": 0
+        },
+        {
+          "id": "water",
+          "name": "Small water",
+          "price": 0
+        }
+      ]
+    },
+    "pot-size": {
+      "id": "pot-size",
+      "name": "Pot",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "small",
+          "name": "Small pot",
+          "price": 0,
+          "default": true
+        },
+        {
+          "id": "large",
+          "name": "Large pot",
+          "price": 0.7
+        }
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "specials",
+      "name": "Specials and family teas",
+      "short": "Specials",
+      "sortOrder": 1,
+      "blurb": "Set meals for one, two or the whole family. Some run on certain days only."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "short": "Fish",
+      "sortOrder": 2,
+      "blurb": "Fried to order in beef dripping. Gluten-free batter from the separate fryer for £1, free on Mondays."
+    },
+    {
+      "id": "chips",
+      "name": "Chips",
+      "short": "Chips",
+      "sortOrder": 3,
+      "blurb": "County Durham potatoes, cut every morning and fried twice. Ask for the veggie fryer if you're vegetarian or vegan."
+    },
+    {
+      "id": "more",
+      "name": "Sausages, pies and more",
+      "short": "More",
+      "sortOrder": 4,
+      "blurb": "Everything else from the range, and the North East's own saveloy dip."
+    },
+    {
+      "id": "kids",
+      "name": "Kids' boxes",
+      "short": "Kids",
+      "sortOrder": 5,
+      "blurb": "A small main, small chips, peas or beans and a juice carton. For under-12s."
+    },
+    {
+      "id": "sides",
+      "name": "Peas, sauces and pickles",
+      "short": "Sides",
+      "sortOrder": 6,
+      "blurb": "Mushy peas made here every morning. Curry sauce and gravy by the pot."
+    },
+    {
+      "id": "drinks",
+      "name": "Puddings and drinks",
+      "short": "Drinks",
+      "sortOrder": 7,
+      "blurb": "Tea in a proper mug, cans from the fridge and one pudding."
+    }
+  ],
+  "products": [
+    {
+      "id": "oap-lunch",
+      "categoryId": "specials",
+      "name": "Pensioners' lunch",
+      "description": "A small haddock, small chips, two slices of bread and butter and a mug of tea. Tuesday to Thursday, 11:30am to 2pm, for over-65s.",
+      "price": 7.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish",
+        "milk"
+      ],
+      "modifierGroups": [
+        "batter",
+        "seasoning"
+      ],
+      "photo": "fish-tea",
+      "calories": 980,
+      "window": {
+        "days": [
+          2,
+          3,
+          4
+        ],
+        "from": "11:30",
+        "to": "14:00"
+      },
+      "windowLabel": "Tue–Thu, 11:30–2pm",
+      "labels": [
+        "Tue–Thu lunch"
+      ]
+    },
+    {
+      "id": "for-two",
+      "categoryId": "specials",
+      "name": "Fish and chips for two",
+      "description": "Two fish of your choice, a large chips to share and two pots from the counter. Saves about £4 on buying them separately.",
+      "price": 20.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish"
+      ],
+      "modifierGroups": [
+        {
+          "id": "two-fish",
+          "name": "Two fish",
+          "required": true,
+          "selectionType": "quantity",
+          "minSelections": 2,
+          "maxSelections": 2,
+          "options": [
+            {
+              "id": "haddock",
+              "name": "Haddock",
+              "price": 0
+            },
+            {
+              "id": "cod",
+              "name": "Cod",
+              "price": 0.3
+            },
+            {
+              "id": "fishcake",
+              "name": "Fishcake",
+              "price": -2.0
+            }
+          ]
+        },
+        {
+          "id": "two-pots",
+          "name": "Two pots",
+          "required": true,
+          "selectionType": "quantity",
+          "minSelections": 2,
+          "maxSelections": 2,
+          "options": [
+            {
+              "id": "mushy-peas",
+              "name": "Mushy peas",
+              "price": 0
+            },
+            {
+              "id": "curry",
+              "name": "Curry sauce",
+              "price": 0
+            },
+            {
+              "id": "gravy",
+              "name": "Gravy",
+              "price": 0
+            },
+            {
+              "id": "beans",
+              "name": "Beans",
+              "price": 0
+            }
+          ]
+        },
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "fish-box",
+      "calories": 2300,
+      "labels": [
+        "Feeds 2"
+      ]
+    },
+    {
+      "id": "family-tea",
+      "categoryId": "specials",
+      "name": "Family tea for four",
+      "description": "Four fish, two large chips, three pots from the counter and four slices of bread and butter. Saves about £8.",
+      "price": 42.0,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish",
+        "milk"
+      ],
+      "modifierGroups": [
+        {
+          "id": "four-fish",
+          "name": "Four fish",
+          "required": true,
+          "selectionType": "quantity",
+          "minSelections": 4,
+          "maxSelections": 4,
+          "options": [
+            {
+              "id": "haddock",
+              "name": "Haddock",
+              "price": 0
+            },
+            {
+              "id": "cod",
+              "name": "Cod",
+              "price": 0.3
+            },
+            {
+              "id": "fishcake",
+              "name": "Fishcake",
+              "price": -2.0
+            },
+            {
+              "id": "sausage",
+              "name": "Battered sausage",
+              "price": -2.5
+            }
+          ]
+        },
+        {
+          "id": "three-pots",
+          "name": "Three pots",
+          "required": true,
+          "selectionType": "quantity",
+          "minSelections": 3,
+          "maxSelections": 3,
+          "options": [
+            {
+              "id": "mushy-peas",
+              "name": "Mushy peas",
+              "price": 0
+            },
+            {
+              "id": "curry",
+              "name": "Curry sauce",
+              "price": 0
+            },
+            {
+              "id": "gravy",
+              "name": "Gravy",
+              "price": 0
+            },
+            {
+              "id": "beans",
+              "name": "Beans",
+              "price": 0
+            },
+            {
+              "id": "pease",
+              "name": "Pease pudding",
+              "price": 0
+            }
+          ]
+        },
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "fish-peas",
+      "calories": 4600,
+      "labels": [
+        "Feeds 4"
+      ]
+    },
+    {
+      "id": "haddock",
+      "categoryId": "fish",
+      "name": "Haddock",
+      "description": "Landed at North Shields this morning. Sweeter and flakier than cod, and the North East's fish.",
+      "price": 8.9,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish"
+      ],
+      "modifierGroups": [
+        {
+          "id": "size",
+          "name": "Size",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "regular",
+              "name": "Regular",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "large",
+              "name": "Large",
+              "price": 3.1
+            },
+            {
+              "id": "jumbo",
+              "name": "Jumbo: hangs out of the box",
+              "price": 6.2,
+              "short": "Jumbo"
+            }
+          ]
+        },
+        "batter",
+        "with-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "haddock",
+      "calories": 520,
+      "labels": [
+        "Most ordered"
+      ],
+      "catchId": "haddock"
+    },
+    {
+      "id": "cod",
+      "categoryId": "fish",
+      "name": "Cod",
+      "description": "Frozen at sea in the Barents Sea within hours of the catch. Big white flakes, mild and meaty.",
+      "price": 9.2,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish"
+      ],
+      "modifierGroups": [
+        {
+          "id": "size",
+          "name": "Size",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "regular",
+              "name": "Regular",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "large",
+              "name": "Large",
+              "price": 3.1
+            }
+          ]
+        },
+        "batter",
+        "with-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "cod",
+      "calories": 540,
+      "catchId": "cod"
+    },
+    {
+      "id": "hake",
+      "categoryId": "fish",
+      "name": "Hake",
+      "description": "Soft, sweet and a little cheaper than cod. Landed at North Shields, so only Thursday to Saturday.",
+      "price": 8.6,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish"
+      ],
+      "modifierGroups": [
+        "batter",
+        "with-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "hake",
+      "calories": 480,
+      "days": [
+        4,
+        5,
+        6
+      ],
+      "daysLabel": "Thursday to Saturday",
+      "catchId": "hake"
+    },
+    {
+      "id": "plaice",
+      "categoryId": "fish",
+      "name": "Whole plaice fillet",
+      "description": "A whole flat fillet, thin and crisp, from the boats on Monday, Wednesday, Friday and Saturday.",
+      "price": 10.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish"
+      ],
+      "modifierGroups": [
+        "batter",
+        "with-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "plaice",
+      "calories": 560,
+      "days": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "daysLabel": "Mon, Wed, Fri and Sat",
+      "catchId": "plaice"
+    },
+    {
+      "id": "scampi",
+      "categoryId": "fish",
+      "name": "Wholetail scampi",
+      "description": "Ten pieces of breaded Whitby scampi with a pot of tartare.",
+      "price": 7.9,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "eggs",
+        "mustard"
+      ],
+      "modifierGroups": [
+        "add-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "scampi",
+      "calories": 610
+    },
+    {
+      "id": "fishcake",
+      "categoryId": "fish",
+      "name": "Fishcake",
+      "description": "Haddock, mashed potato and parsley in golden breadcrumbs. Made here, two batches a day.",
+      "price": 3.4,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "fish",
+        "gluten",
+        "milk",
+        "eggs"
+      ],
+      "modifierGroups": [
+        "add-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "fishcake",
+      "calories": 380
+    },
+    {
+      "id": "chips",
+      "categoryId": "chips",
+      "name": "Chips",
+      "description": "Maris Piper potatoes from County Durham, cut every morning, blanched, then fried to order.",
+      "price": 2.3,
+      "available": true,
+      "dietary": [],
+      "allergens": [],
+      "modifierGroups": [
+        "chip-size",
+        "fryer",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "chips",
+      "calories": 600,
+      "dietNote": "Vegan from the veggie fryer"
+    },
+    {
+      "id": "chips-cheese",
+      "categoryId": "chips",
+      "name": "Chips and cheese",
+      "description": "Chips under a handful of grated mature cheddar, melted on the hot plate.",
+      "price": 3.9,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [
+        "chip-size",
+        "fryer",
+        "wrap"
+      ],
+      "photo": "chips-batter",
+      "calories": 880,
+      "dietNote": "Vegetarian from the veggie fryer"
+    },
+    {
+      "id": "chips-curry",
+      "categoryId": "chips",
+      "name": "Chips and curry sauce",
+      "description": "Regular chips with a pot of our mild, sweet chip-shop curry sauce poured over or on the side.",
+      "price": 4.2,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "celery",
+        "mustard"
+      ],
+      "modifierGroups": [
+        "chip-size",
+        "fryer",
+        {
+          "id": "sauce-on",
+          "name": "Sauce",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "over",
+              "name": "Poured over",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "side",
+              "name": "On the side",
+              "price": 0
+            }
+          ]
+        },
+        "wrap"
+      ],
+      "photo": "fish-curry",
+      "calories": 760
+    },
+    {
+      "id": "chips-gravy",
+      "categoryId": "chips",
+      "name": "Chips and gravy",
+      "description": "Chips with beef gravy poured over. The cold-night order.",
+      "price": 4.2,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "celery"
+      ],
+      "modifierGroups": [
+        "chip-size",
+        {
+          "id": "sauce-on",
+          "name": "Gravy",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "over",
+              "name": "Poured over",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "side",
+              "name": "On the side",
+              "price": 0
+            }
+          ]
+        },
+        "wrap"
+      ],
+      "photo": "chips-paper",
+      "calories": 740
+    },
+    {
+      "id": "chip-butty",
+      "categoryId": "chips",
+      "name": "Chip butty",
+      "description": "A soft white bun, plenty of butter and a small chips stuffed in.",
+      "price": 3.7,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [
+        "fryer",
+        "seasoning"
+      ],
+      "calories": 720
+    },
+    {
+      "id": "battered-sausage",
+      "categoryId": "more",
+      "name": "Battered sausage",
+      "description": "A pork sausage dipped in our batter and fried until it splits.",
+      "price": 2.3,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "sulphites"
+      ],
+      "modifierGroups": [
+        "add-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "photo": "sausage",
+      "calories": 420
+    },
+    {
+      "id": "saveloy-dip",
+      "categoryId": "more",
+      "name": "Saveloy dip",
+      "description": "The North East way: a saveloy in a bun with pease pudding, stuffing and mustard, the whole thing dipped in gravy.",
+      "price": 4.4,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "mustard",
+        "sulphites",
+        "celery"
+      ],
+      "modifierGroups": [
+        {
+          "id": "dip",
+          "name": "Dipped?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "dipped",
+              "name": "Dipped in gravy",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "dry",
+              "name": "Not dipped",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "calories": 640,
+      "labels": [
+        "North East"
+      ]
+    },
+    {
+      "id": "goujons",
+      "categoryId": "more",
+      "name": "Chicken goujons",
+      "description": "Five strips of breaded chicken breast with a garlic mayo dip.",
+      "price": 5.4,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "mustard"
+      ],
+      "modifierGroups": [
+        "add-chips",
+        "wrap"
+      ],
+      "photo": "goujons",
+      "calories": 560
+    },
+    {
+      "id": "steak-pie",
+      "categoryId": "more",
+      "name": "Steak and kidney pie",
+      "description": "A shortcrust pie from Robson's bakery in North Shields, heated through in the hot cabinet.",
+      "price": 4.2,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "milk",
+        "eggs",
+        "celery"
+      ],
+      "modifierGroups": [
+        "add-chips",
+        "wrap"
+      ],
+      "calories": 590
+    },
+    {
+      "id": "onion-rings",
+      "categoryId": "more",
+      "name": "Onion rings",
+      "description": "Eight rings of Spanish onion in our batter, from the veggie fryer.",
+      "price": 2.9,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "modifierGroups": [
+        "seasoning"
+      ],
+      "photo": "onion-rings",
+      "calories": 410
+    },
+    {
+      "id": "halloumi",
+      "categoryId": "more",
+      "name": "Halloumi fritters",
+      "description": "Four fingers of halloumi in batter, from the veggie fryer, with sweet chilli dip.",
+      "price": 5.2,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [
+        "add-chips",
+        "wrap"
+      ],
+      "calories": 620
+    },
+    {
+      "id": "vegan-sausage",
+      "categoryId": "more",
+      "name": "Battered vegan sausage",
+      "description": "A plant-based sausage in vegan batter, from the veggie fryer.",
+      "price": 2.6,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "gluten",
+        "soya"
+      ],
+      "modifierGroups": [
+        "add-chips",
+        "seasoning",
+        "wrap"
+      ],
+      "calories": 360
+    },
+    {
+      "id": "kids-fish",
+      "categoryId": "kids",
+      "name": "Kids' fish box",
+      "description": "Fish bites cut from the same haddock, small chips, peas or beans and a juice carton.",
+      "price": 5.5,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "fish"
+      ],
+      "modifierGroups": [
+        "kids-side",
+        "kids-drink"
+      ],
+      "photo": "fish-cone",
+      "calories": 640
+    },
+    {
+      "id": "kids-sausage",
+      "categoryId": "kids",
+      "name": "Kids' sausage box",
+      "description": "A small battered sausage, small chips, peas or beans and a juice carton.",
+      "price": 4.95,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "sulphites"
+      ],
+      "modifierGroups": [
+        "kids-side",
+        "kids-drink"
+      ],
+      "photo": "chips-ketchup",
+      "calories": 610
+    },
+    {
+      "id": "kids-goujons",
+      "categoryId": "kids",
+      "name": "Kids' goujons box",
+      "description": "Three chicken goujons, small chips, peas or beans and a juice carton.",
+      "price": 5.25,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "eggs"
+      ],
+      "modifierGroups": [
+        "kids-side",
+        "kids-drink"
+      ],
+      "calories": 590
+    },
+    {
+      "id": "mushy-peas",
+      "categoryId": "sides",
+      "name": "Mushy peas",
+      "description": "Marrowfat peas soaked overnight and simmered every morning.",
+      "price": 1.5,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [
+        "pot-size"
+      ],
+      "photo": "peas",
+      "calories": 150
+    },
+    {
+      "id": "curry-sauce",
+      "categoryId": "sides",
+      "name": "Curry sauce",
+      "description": "Mild and sweet, the chip-shop kind.",
+      "price": 1.8,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "celery",
+        "mustard"
+      ],
+      "modifierGroups": [
+        "pot-size"
+      ],
+      "calories": 120
+    },
+    {
+      "id": "gravy",
+      "categoryId": "sides",
+      "name": "Gravy",
+      "description": "Beef gravy, made with stock from the butcher next door.",
+      "price": 1.8,
+      "available": true,
+      "dietary": [],
+      "allergens": [
+        "gluten",
+        "celery"
+      ],
+      "modifierGroups": [
+        "pot-size"
+      ],
+      "calories": 90
+    },
+    {
+      "id": "pease-pudding",
+      "categoryId": "sides",
+      "name": "Pease pudding",
+      "description": "Yellow split peas cooked soft with a ham hock: a North East classic.",
+      "price": 1.8,
+      "available": true,
+      "dietary": [],
+      "allergens": [],
+      "modifierGroups": [
+        "pot-size"
+      ],
+      "calories": 170
+    },
+    {
+      "id": "beans",
+      "categoryId": "sides",
+      "name": "Beans",
+      "description": "Baked beans in tomato sauce.",
+      "price": 1.4,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [
+        "pot-size"
+      ],
+      "calories": 120
+    },
+    {
+      "id": "tartare",
+      "categoryId": "sides",
+      "name": "Tartare sauce",
+      "description": "A pot of tartare with capers and gherkins.",
+      "price": 0.7,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "eggs",
+        "mustard"
+      ],
+      "modifierGroups": [],
+      "calories": 140
+    },
+    {
+      "id": "pickled-onion",
+      "categoryId": "sides",
+      "name": "Pickled onion",
+      "description": "One big onion from the jar on the counter.",
+      "price": 0.6,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [
+        "sulphites"
+      ],
+      "modifierGroups": [],
+      "photo": "pickles",
+      "calories": 15
+    },
+    {
+      "id": "pickled-egg",
+      "categoryId": "sides",
+      "name": "Pickled egg",
+      "description": "A free-range egg pickled in malt vinegar.",
+      "price": 0.9,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "sulphites"
+      ],
+      "modifierGroups": [],
+      "calories": 80
+    },
+    {
+      "id": "bread-butter",
+      "categoryId": "sides",
+      "name": "Bread and butter",
+      "description": "Two slices of white bloomer, buttered.",
+      "price": 0.9,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "modifierGroups": [],
+      "calories": 220
+    },
+    {
+      "id": "sticky-toffee",
+      "categoryId": "drinks",
+      "name": "Sticky toffee pudding",
+      "description": "A warm date sponge with toffee sauce from the pot.",
+      "price": 3.8,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "milk",
+        "eggs"
+      ],
+      "modifierGroups": [],
+      "photo": "pudding",
+      "calories": 480
+    },
+    {
+      "id": "tea",
+      "categoryId": "drinks",
+      "name": "Mug of tea",
+      "description": "Proper builder's tea in a takeaway mug. Milk and sugar on the counter.",
+      "price": 1.6,
+      "available": true,
+      "dietary": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "modifierGroups": [
+        {
+          "id": "milk",
+          "name": "Milk?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "milk",
+              "name": "With milk",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "black",
+              "name": "Black",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "photo": "tea",
+      "calories": 30
+    },
+    {
+      "id": "can",
+      "categoryId": "drinks",
+      "name": "Can of pop",
+      "description": "330ml can from the fridge.",
+      "price": 1.3,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": [
+        {
+          "id": "flavour",
+          "name": "Which one?",
+          "required": true,
+          "minSelections": 1,
+          "maxSelections": 1,
+          "options": [
+            {
+              "id": "cola",
+              "name": "Cola",
+              "price": 0,
+              "default": true
+            },
+            {
+              "id": "diet-cola",
+              "name": "Diet cola",
+              "price": 0
+            },
+            {
+              "id": "lemonade",
+              "name": "Lemonade",
+              "price": 0
+            },
+            {
+              "id": "orange",
+              "name": "Orange",
+              "price": 0
+            },
+            {
+              "id": "dandelion",
+              "name": "Dandelion and burdock",
+              "price": 0
+            }
+          ],
+          "alwaysSay": true
+        }
+      ],
+      "photo": "cans",
+      "calories": 140
+    },
+    {
+      "id": "water",
+      "categoryId": "drinks",
+      "name": "Bottle of water",
+      "description": "500ml still water.",
+      "price": 1.1,
+      "available": true,
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
+      "allergens": [],
+      "modifierGroups": []
+    }
+  ]
+}
