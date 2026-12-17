@@ -107,7 +107,7 @@ function paintHeader() {
   $('[data-hdr-status-text]', el).textContent = s.text;
   const line = $('[data-tonight-line]');
   const n = nextTable();
-  if (line && n) line.textContent = n.today ? `Next free table for two tonight: ${n.time}${n.few ? ', and only a few left' : ''}.` : `We're full or closed today. Next free table for two: ${n.when} at ${n.time}.`;
+  if (line && n) line.textContent = n.today ? `Next free table for two tonight: ${ampm(n.time)}${n.few ? ', and only a few left' : ''}.` : `We're full or closed today. Next free table for two: ${n.when} at ${ampm(n.time)}.`;
 }
 /** The first dining-room table for two still free today or on the next open day, from the booking rules. */
 function nextTable() {
