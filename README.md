@@ -2,7 +2,7 @@
 
 Front-end templates for FoodOS restaurant websites. One shared ordering architecture, many configurable templates. Output is plain HTML, CSS and JavaScript.
 
-**Status:** Phase 1 foundation plus twelve master templates, ready for review:
+**Status:** Phase 1 foundation plus thirteen master templates, ready for review:
 
 - **FOS026 Smash District**: quick service, ordering, collection and delivery
 - **FOS001 The Signature**: fine dining, reservations, private dining and gift cards
@@ -16,6 +16,7 @@ Front-end templates for FoodOS restaurant websites. One shared ordering architec
 - **FOS100 The Food Market**: specialist food hall with an online shop: aisles with search and filters, weights with UK unit prices, a basket drawer, click & collect, a Norwich van and a UK chilled courier with an order-by countdown, a Christmas feast planner and corporate gifting quotes
 - **FOS090 Fuel Kitchen**: meal prep with two drops a week and a cut-off for each, a five-day week planner measured against your own calorie and protein targets, the UK traffic-light label on every meal, a build-your-own meal with a live label, four meal plans with a plan discount, and a target calculator
 - **FOS035 Chicken Express**: fried chicken chain with 12 branches, a branch picker on every page, local menus and prices per branch, a deal clock with a different deal each day, a family bucket finder and a branch finder with a drawn map
+- **FOS021 The Pizzeria**: pizza takeaway with three Bristol shops, a size dial that draws every pizza to scale against a 16" box with the price per square inch, a pizza builder (sizes, crusts, toppings priced by size, half and half), meal deals that show what you save, and delivery or collection from the nearest shop
 
 ## Run it
 
@@ -74,6 +75,11 @@ templates/
     config.json        multi-location chain, collection and delivery, chain header/footer, no reservations
     data/              menu.json (68 items, price bands, branch-only items), locations.json (12 branches with local menus,
                        late-night hours past midnight), content.json (deal week, branch-only deals, points, postcode geo)
+  FOS021-the-pizzeria/
+    config.json        pizza takeaway: collection (15% off) and delivery from three shops, free garlic bread over £30, pizza header/footer
+    data/              menu.json (15 pizzas in three price tiers, half and half, five meal deals, sides, dips, desserts, drinks; four sizes),
+                       media.json (11 photos and 15 pizzas cut to circles), locations.json (three shops with their own postcode zones),
+                       content.json (offers by weekday, reviews, FAQs, how the dough is made)
   FOS090-fuel-kitchen/
     config.json        meal prep: collection and delivery on two drops a week, plan discount (multibuy), prep header/footer
     data/              menu.json (22 mains, 6 breakfasts, 6 snacks and a build-your-own meal; full nutrition, regular and large),
@@ -212,6 +218,17 @@ Only the guest's first name and booking details are kept in localStorage, never 
 - Christmas: pre-order products (the turkey) sell from 15 October to 20 December and are collected or delivered 21–24 December. The feast planner takes a number of guests (and "leftovers") and sizes a whole Christmas dinner, from turkey to fizz; outside the season it plans a Sunday roast. Every Christmas date is listed.
 - Checkout: the template's `slotOptions` gives courier days, van windows or Christmas collection slots; alcohol adds an "I'm 18 or over" box. Discount code MARKET10. The tracker holds an order for another day until that day.
 - Gifting quote: pick a hamper, a number (10 or more) and where they go; the estimate applies 5%, 10% or 15% off by volume and shows how many more you need for the next step.
+
+## The Pizzeria (FOS021)
+
+13 pages: home, menu and prices, order, meal deals, offers, our shops, about, contact, checkout, order confirmation and tracking, privacy, terms and 404. Pizza takeaway layout family: `header-pizza` (a delivery-or-collection chip on every page that shows your postcode and delivery time, or the shop you collect from, plus the basket total) and `footer-pizza` (the three shops, open or not, with their numbers). The business is a fictional pizza takeaway with shops on Gloucester Road, North Street and Fishponds Road in Bristol. The look is the pizza box: kraft board, white lids for everything you read, one red ink and a yellow sticker for savings.
+
+- The size dial: the home page draws the chosen pizza, a real photo cut to a circle, to scale inside a 16" box with rings for 10, 12, 14 and 16 inches. It shows the price, area, slices, how many it feeds, and the price per square inch for every size, so you can see that bigger is better value.
+- Pizza builder: sizes with their own price, crusts (stuffed costs more on a bigger pizza; gluten-free comes in 10" and 12" only, and changing to a bigger size switches back to classic and says so), base, up to eight toppings priced by size, leave off, notes and quantity. "Make it half and half" picks a pizza for each half; you pay the classic price plus half of each half's upgrade. Every price on the menu board opens the builder at that size.
+- Meal deals: five deals, each with a builder that fills a pizza box as you choose. Pizza slots open a picker (premium pizzas cost a little extra in a deal), sides, dips and drinks are chips. The deal adds up what the same food costs on its own and shows the saving. Two for Tuesday can only be added on Tuesdays and says when it's back.
+- Delivery or collection: one postcode check (header chip, home page, shops page) finds the shop that delivers there, with its fee, minimum and time. Collection is 15% off over £15, deals included, and there's a free garlic bread over £30.
+- Offers: the next seven days with what's on each day, every offer, and a value table by size. Discount code BRISTOL10.
+- Our shops: a card per shop (photo, hours, delivery areas, collect from here) and a table of every postcode area.
 
 ## Fuel Kitchen (FOS090)
 

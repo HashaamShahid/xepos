@@ -1,0 +1,49 @@
+<!--page {"id":"deals","title":"Meal deals","description":"Build a meal deal at The Pizzeria in Bristol: pick your pizzas, sides, dips and drinks and see exactly what you save against ordering them separately.","active":"deals"} -->
+<section class="pagehead">
+  <div class="wrap pagehead__inner">
+    <div>
+      <p class="stamp">Meal deals</p>
+      <h1>Pick a deal, fill the box</h1>
+      <p class="lede">Choose any pizzas for each deal. We add up what they'd cost on their own, so you can see the saving before you order.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap deals-page">
+  <div class="dealtabs" role="tablist" aria-label="Meal deals" data-deal-tabs></div>
+
+  <section class="builder" aria-live="polite" data-deal-builder>
+    <div class="builder__box" aria-hidden="true">
+      <div class="box" data-deal-box></div>
+    </div>
+    <div class="builder__form lid">
+      <header class="builder__head">
+        <p class="stamp" data-deal-when></p>
+        <h2 class="h2" data-deal-name></h2>
+        <p class="muted" data-deal-desc></p>
+      </header>
+      <p class="builder__closed" data-deal-closed hidden></p>
+      <ol class="slots" data-deal-slots></ol>
+      <div class="saving" data-deal-saving></div>
+      <div class="builder__foot">
+        <div class="stepper" role="group" aria-label="Quantity"><button type="button" data-deal-qty="-1" aria-label="Fewer">−</button><output data-deal-qty-out aria-live="polite">1</output><button type="button" data-deal-qty="1" aria-label="More">+</button></div>
+        <button class="btn btn--primary btn--lg" type="button" data-deal-add>Add to basket</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="dealrules" aria-labelledby="rules-h">
+    <h2 class="h3" id="rules-h">The small print, in big letters</h2>
+    <ul role="list">
+      <li>Premium pizzas cost a little extra in a deal. The extra shows next to each pizza before you choose it.</li>
+      <li>Deals work for delivery and collection, and the 15% collection discount comes off deals too.</li>
+      <li>Two for Tuesday runs every Tuesday, all day, at all three shops.</li>
+      <li>Deals and prices are sample content on this demo website.</li>
+    </ul>
+  </section>
+</div>
+
+<dialog class="sheet" data-slot-dialog aria-labelledby="slot-h">
+  <div class="sheet__head"><h2 class="h3" id="slot-h" data-slot-title>Choose a pizza</h2><button class="modal__close" type="button" data-close aria-label="Close">×</button></div>
+  <div class="sheet__body" data-slot-body></div>
+</dialog>

@@ -1,0 +1,116 @@
+{
+  "templateId": "FOS021",
+  "templateName": "The Pizzeria",
+  "category": "Pizza takeaway",
+  "layoutFamily": "pizza-takeaway",
+  "version": "1.0.0",
+  "business": {
+    "name": "The Pizzeria",
+    "strapline": "Pizza · Bristol",
+    "tagline": "Hand-stretched pizza from three Bristol shops. Delivered hot by our own drivers, or 15% off when you collect.",
+    "description": "A pizza takeaway with three shops in Bristol: Gloucester Road, North Street and Fishponds Road. Order online for delivery or collection, build half and half pizzas and see what every meal deal saves you.",
+    "cuisine": "Pizza",
+    "logo": "assets/images/mark.svg",
+    "telephone": "0117 496 0214",
+    "telephoneHref": "+441174960214",
+    "email": "hello@thepizzeria.example",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "social": {
+      "instagram": "#",
+      "tiktok": "#",
+      "facebook": "#"
+    },
+    "schemaType": "Restaurant",
+    "menuHref": "menu.html",
+    "priceRange": "££"
+  },
+  "theme": {
+    "primaryColor": "#D42A1C",
+    "secondaryColor": "#24170F",
+    "accentColor": "#FFC83D",
+    "backgroundColor": "#D8B78B",
+    "headingFont": "Alfa Slab One",
+    "bodyFont": "Rethink Sans",
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Courier+Prime:wght@700&family=Rethink+Sans:wght@400;500;600;700;800&display=swap",
+    "buttonRadius": "6px",
+    "cardRadius": "10px"
+  },
+  "features": {
+    "onlineOrdering": true,
+    "collection": true,
+    "delivery": true,
+    "reservations": false,
+    "loyalty": false,
+    "giftCards": false,
+    "customerAccounts": false,
+    "appDownload": false,
+    "multiLocation": true
+  },
+  "ordering": {
+    "deliveryFee": 2.49,
+    "freeDeliveryOver": 25,
+    "minimumDeliveryOrder": 15,
+    "serviceFee": 0,
+    "serviceFeeAppliesTo": [],
+    "tips": [0, 1, 2, 3],
+    "prepMinutes": { "collection": 15, "delivery": 30 },
+    "slotMinutes": 15,
+    "acceptDistrict": false,
+    "postcodeExample": "BS7 8NU",
+    "collectionDiscount": { "percent": 15, "minSubtotal": 15, "label": "15% off collection" },
+    "freeGift": { "over": 30, "label": "Free garlic bread" },
+    "demoDiscountCodes": {
+      "BRISTOL10": { "type": "percent", "value": 10, "label": "10% off your first online order" }
+    },
+    "emptyBasketText": "Start with a pizza, or let a meal deal do the maths.",
+    "tracking": {
+      "accepted": { "title": "Order accepted", "body": "The shop has your order. Your dough ball is coming out of the fridge." },
+      "preparing": { "title": "In the oven", "body": "Six minutes on the stone at 300°C, turned once halfway." },
+      "sampleOrder": {
+        "firstName": "Sam",
+        "locationName": "Gloucester Road",
+        "locationId": "gloucester-road",
+        "time": "asap",
+        "lines": [
+          { "name": "Night in for two", "qty": 1, "unitPrice": 25.99, "modifiers": [{ "name": "Pizza 1: Pepperoni" }, { "name": "Pizza 2: Veggie supreme", "price": 1 }, { "name": "Garlic bread" }, { "name": "Garlic and herb dip" }, { "name": "Cola, 1.25 litres" }], "productId": "deal-two" },
+          { "name": "Chocolate brownie", "qty": 1, "unitPrice": 3.99, "modifiers": [], "productId": "brownie" }
+        ],
+        "totals": { "subtotal": 30.98, "total": 30.98 }
+      }
+    }
+  },
+  "homepage": {
+    "heroStyle": "size-dial",
+    "menuStyle": "menu-board",
+    "headerStyle": "header-pizza",
+    "footerStyle": "footer-pizza",
+    "topBarStyle": "offers",
+    "mobileBarStyle": "bar-order"
+  },
+  "navigation": [
+    { "id": "menu", "label": "Menu", "href": "menu.html" },
+    { "id": "deals", "label": "Meal deals", "href": "deals.html" },
+    { "id": "offers", "label": "Offers", "href": "offers.html" },
+    { "id": "locations", "label": "Our shops", "href": "locations.html" },
+    { "id": "about", "label": "About", "href": "about.html" },
+    { "id": "contact", "label": "Contact", "href": "contact.html" }
+  ],
+  "primaryCta": { "label": "Order your pizza", "href": "order.html" },
+  "secondaryCta": { "label": "See the meal deals", "href": "deals.html" },
+  "mobileBar": [
+    { "id": "home", "label": "Home", "href": "index.html", "icon": "home" },
+    { "id": "menu", "label": "Menu", "href": "menu.html", "icon": "menu" },
+    { "id": "order", "label": "Order", "href": "order.html", "icon": "bag", "primary": true, "count": true },
+    { "id": "deals", "label": "Deals", "href": "deals.html", "icon": "bolt" },
+    { "id": "locations", "label": "Shops", "href": "locations.html", "icon": "pin" }
+  ],
+  "sharedCss": ["ordering", "media"],
+  "seo": {
+    "titleSuffix": "The Pizzeria | Pizza delivery and collection in Bristol",
+    "canonicalBase": "",
+    "ogImage": "assets/images/og.png",
+    "noindex": true
+  }
+}

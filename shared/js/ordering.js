@@ -124,6 +124,9 @@ function ensureDialog() {
 
 export function openProductModal(product, { line = null, preset = null } = {}) {
   if (!product) return;
+  // A template can take over for some products with its own builder (a pizza with half and half,
+  // a meal deal with slots): customModal returns true when it has handled the product.
+  if (opts.customModal?.(product, { line, preset })) return;
   const d = ensureDialog();
   const menu = opts.menu;
   // initial selections: existing line, else defaults
@@ -145,7 +148,8 @@ export function openProductModal(product, { line = null, preset = null } = {}) {
   const groupHtml = (g) => {
     const name = `g-${g.id}`;
     const body = g.options.map((o) => {
-      const priceTxt = o.price ? `<span class="opt__price">${signedMoney(o.price)}</span>` : (g.maxSelections === 1 && g.required ? '<span class="opt__price">Included</span>' : '');
+      const op = Basket.optionPrice(g, o, sel);
+      const priceTxt = op ? `<span class="opt__price">${signedMoney(op)}</span>` : (g.maxSelections === 1 && g.required ? '<span class="opt__price">Included</span>' : '');
       if (g.selectionType === 'quantity') {
         return `<div class="opt opt--qty" data-opt="${esc(o.id)}"><span class="opt__name">${esc(o.name)}</span>${priceTxt}
           <div class="stepper stepper--sm" role="group" aria-label="${esc(o.name)} quantity"><button type="button" data-q="-1" aria-label="Fewer ${esc(o.name)}">−</button><output>0</output><button type="button" data-q="1" aria-label="More ${esc(o.name)}">+</button></div></div>`;
@@ -196,6 +200,10 @@ export function openProductModal(product, { line = null, preset = null } = {}) {
           row.classList.toggle('is-on', q > 0);
         });
       } else {
+        if (g.priceBy) $$('input', fs).forEach((inp) => { // prices that follow another choice (toppings by size)
+          const el = $('.opt__price', inp.closest('.opt'));
+          if (el) el.textContent = signedMoney(Basket.optionPrice(g, g.options.find((o) => o.id === inp.value), sel));
+        });
         $$('input', fs).forEach((inp) => {
           inp.checked = Boolean(chosen[inp.value]);
           if (inp.type === 'checkbox') inp.disabled = !inp.checked && n >= g.maxSelections;

@@ -1,0 +1,256 @@
+{
+  "locations": [
+    {
+      "id": "gloucester-road",
+      "name": "Gloucester Road",
+      "short": "Gloucester Rd",
+      "area": "Bishopston",
+      "city": "Bristol",
+      "flagship": true,
+      "address": [
+        "214 Gloucester Road",
+        "Bishopston, Bristol",
+        "BS7 8NU"
+      ],
+      "telephone": "0117 496 0214",
+      "telephoneHref": "+441174960214",
+      "collection": true,
+      "delivery": true,
+      "opened": 2014,
+      "photo": "shopfront",
+      "seats": 12,
+      "note": "The first shop, in a former launderette. Twelve stools at the window and the longest hours: open from noon every day.",
+      "deliveryZones": [
+        {
+          "id": "gr-near",
+          "label": "Bishopston, Redland and Horfield",
+          "fee": 1.49,
+          "minOrder": 15,
+          "etaMin": 25,
+          "etaMax": 35,
+          "postcodes": [
+            "BS6",
+            "BS7"
+          ]
+        },
+        {
+          "id": "gr-far",
+          "label": "St Pauls, Easton, Henleaze and Southmead",
+          "fee": 2.49,
+          "minOrder": 18,
+          "etaMin": 35,
+          "etaMax": 50,
+          "postcodes": [
+            "BS2",
+            "BS5",
+            "BS9",
+            "BS10"
+          ]
+        }
+      ],
+      "prepMinutes": {
+        "collection": 15,
+        "delivery": 30
+      },
+      "hours": [
+        {
+          "days": "Mon–Thu",
+          "dayIndexes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "days": "Fri–Sat",
+          "dayIndexes": [
+            5,
+            6
+          ],
+          "open": "12:00",
+          "close": "00:00"
+        },
+        {
+          "days": "Sun",
+          "dayIndexes": [
+            0
+          ],
+          "open": "12:00",
+          "close": "22:30"
+        }
+      ],
+      "closedDates": [
+        "12-25"
+      ]
+    },
+    {
+      "id": "north-street",
+      "name": "North Street",
+      "short": "North St",
+      "area": "Bedminster",
+      "city": "Bristol",
+      "address": [
+        "141 North Street",
+        "Bedminster, Bristol",
+        "BS3 1EZ"
+      ],
+      "telephone": "0117 496 0141",
+      "telephoneHref": "+441174960141",
+      "collection": true,
+      "delivery": true,
+      "opened": 2018,
+      "photo": "neon",
+      "seats": 0,
+      "note": "South of the river, between the bakery and the bike shop. Collection and delivery only.",
+      "deliveryZones": [
+        {
+          "id": "ns-near",
+          "label": "Bedminster and Southville",
+          "fee": 1.49,
+          "minOrder": 15,
+          "etaMin": 25,
+          "etaMax": 35,
+          "postcodes": [
+            "BS3"
+          ]
+        },
+        {
+          "id": "ns-far",
+          "label": "City centre, Clifton, Knowle and Bishopsworth",
+          "fee": 2.49,
+          "minOrder": 18,
+          "etaMin": 35,
+          "etaMax": 50,
+          "postcodes": [
+            "BS1",
+            "BS4",
+            "BS8",
+            "BS13"
+          ]
+        }
+      ],
+      "prepMinutes": {
+        "collection": 15,
+        "delivery": 30
+      },
+      "hours": [
+        {
+          "days": "Mon–Thu",
+          "dayIndexes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "16:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Fri–Sat",
+          "dayIndexes": [
+            5,
+            6
+          ],
+          "open": "12:00",
+          "close": "23:30"
+        },
+        {
+          "days": "Sun",
+          "dayIndexes": [
+            0
+          ],
+          "open": "12:00",
+          "close": "22:00"
+        }
+      ],
+      "closedDates": [
+        "12-25"
+      ]
+    },
+    {
+      "id": "fishponds",
+      "name": "Fishponds Road",
+      "short": "Fishponds",
+      "area": "Fishponds",
+      "city": "Bristol",
+      "address": [
+        "702 Fishponds Road",
+        "Fishponds, Bristol",
+        "BS16 3UH"
+      ],
+      "telephone": "0117 496 0702",
+      "telephoneHref": "+441174960702",
+      "collection": true,
+      "delivery": true,
+      "opened": 2022,
+      "photo": "bristol",
+      "seats": 0,
+      "note": "The newest shop and the biggest oven, which bakes for all the Big Night In orders on the east side.",
+      "deliveryZones": [
+        {
+          "id": "fp-near",
+          "label": "Fishponds and Staple Hill",
+          "fee": 1.49,
+          "minOrder": 15,
+          "etaMin": 25,
+          "etaMax": 35,
+          "postcodes": [
+            "BS16"
+          ]
+        },
+        {
+          "id": "fp-far",
+          "label": "Easton, Eastville and Kingswood",
+          "fee": 2.49,
+          "minOrder": 18,
+          "etaMin": 35,
+          "etaMax": 50,
+          "postcodes": [
+            "BS5",
+            "BS15"
+          ]
+        }
+      ],
+      "prepMinutes": {
+        "collection": 15,
+        "delivery": 30
+      },
+      "hours": [
+        {
+          "days": "Mon–Thu",
+          "dayIndexes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "16:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Fri–Sat",
+          "dayIndexes": [
+            5,
+            6
+          ],
+          "open": "12:00",
+          "close": "23:30"
+        },
+        {
+          "days": "Sun",
+          "dayIndexes": [
+            0
+          ],
+          "open": "12:00",
+          "close": "22:00"
+        }
+      ],
+      "closedDates": [
+        "12-25"
+      ]
+    }
+  ]
+}

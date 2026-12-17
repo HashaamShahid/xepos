@@ -1,0 +1,179 @@
+{
+  "sample": "All shops, offers, reviews and business details on this demo website are sample content.",
+  "offers": [
+    {
+      "id": "tuesday",
+      "kicker": "Every Tuesday",
+      "title": "Two for Tuesday",
+      "body": "Any two 14\" pizzas for £16.49. Premium pizzas are £1.50 more each.",
+      "productId": "deal-tuesday",
+      "href": "deals.html?deal=deal-tuesday",
+      "cta": "Build your two",
+      "days": [
+        2
+      ],
+      "schedule": {
+        "days": [
+          2
+        ]
+      },
+      "bar": "Two for Tuesday: any two large pizzas £16.49",
+      "when": "Tuesdays"
+    },
+    {
+      "id": "collect",
+      "kicker": "Every day",
+      "title": "15% off when you collect",
+      "body": "Order online and collect from any shop: 15% off every order over £15, deals included.",
+      "href": "order.html?mode=collection",
+      "cta": "Order for collection",
+      "bar": "Collect it yourself: 15% off orders over £15",
+      "when": "Every day"
+    },
+    {
+      "id": "garlic",
+      "kicker": "Every day",
+      "title": "Free garlic bread over £30",
+      "body": "Spend £30 or more and we add a garlic bread to your order.",
+      "href": "order.html",
+      "cta": "Start your order",
+      "bar": "Free garlic bread on orders over £30",
+      "when": "Every day"
+    },
+    {
+      "id": "first",
+      "kicker": "First online order",
+      "title": "10% off with BRISTOL10",
+      "body": "Enter BRISTOL10 at checkout. One use per customer.",
+      "href": "order.html",
+      "cta": "Order now",
+      "code": "BRISTOL10",
+      "bar": "First online order? 10% off with BRISTOL10",
+      "when": "Any day"
+    },
+    {
+      "id": "christmas",
+      "kicker": "Christmas",
+      "title": "Closed on Christmas Day",
+      "body": "All three shops are closed on 25 December and open again on Boxing Day from noon.",
+      "href": "locations.html",
+      "bar": "Christmas Day: all shops closed. Back on Boxing Day from noon.",
+      "showUntil": "2026-12-25",
+      "when": "25 December"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Hannah",
+      "area": "Bishopston",
+      "stars": 5,
+      "text": "The 16 inch Big Night In fed four of us with two slices left for breakfast. Crust stays crisp even after the ride up the hill."
+    },
+    {
+      "name": "Dev",
+      "area": "Bedminster",
+      "stars": 5,
+      "text": "Half and half is how my partner and I stopped arguing. Scorcher on my side, margherita on hers."
+    },
+    {
+      "name": "Ollie",
+      "area": "Fishponds",
+      "stars": 4,
+      "text": "Two for Tuesday is the best deal in east Bristol. Knocked a star off because the wings could be hotter."
+    },
+    {
+      "name": "Priya",
+      "area": "Redland",
+      "stars": 5,
+      "text": "Vegan garden with the plant mozzarella is properly good, not a sad afterthought."
+    },
+    {
+      "name": "Marcus",
+      "area": "Southville",
+      "stars": 5,
+      "text": "Collected from North Street, 15% off and it was ready in twelve minutes."
+    },
+    {
+      "name": "Ellie",
+      "area": "Horfield",
+      "stars": 4,
+      "text": "Hot honey pepperoni is dangerous. Delivery was 40 minutes on a Friday, which is fair."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does half and half work?",
+      "a": "Pick any two pizzas for one base. The price is the classic price for your size plus half of each half’s upgrade, so you pay half of each pizza."
+    },
+    {
+      "q": "Can I get a gluten-free pizza?",
+      "a": "Yes, on a 10\" or 12\" gluten-free base. It is made in a kitchen that handles wheat flour all day, so we can’t say it is safe for coeliacs."
+    },
+    {
+      "q": "Where do you deliver?",
+      "a": "From three shops across Bristol: Bishopston and Redland (BS6, BS7), Bedminster (BS3), Fishponds (BS16) and the areas around them. Put your postcode in on the order page to see your fee and time."
+    },
+    {
+      "q": "Do deals and offers stack?",
+      "a": "The collection discount and free garlic bread work with deals. Discount codes work with everything too, one code per order."
+    },
+    {
+      "q": "How hot is The Scorcher?",
+      "a": "Three chillies: spiced beef, jalapeños and chilli flakes. If you want it milder, leave off the jalapeños when you order."
+    }
+  ],
+  "story": {
+    "opened": 2014,
+    "proof": 48,
+    "oven": 300,
+    "bake": "6 minutes",
+    "steps": [
+      {
+        "id": "dough",
+        "title": "Dough on Monday for Wednesday",
+        "body": "Flour from a mill in Wiltshire, water, salt and a little yeast. Each ball proves cold for 48 hours, which is where the flavour and the blistered crust come from.",
+        "photo": "dough-hands"
+      },
+      {
+        "id": "stretch",
+        "title": "Stretched by hand, never rolled",
+        "body": "Rolling pins push the air out. Hands keep it in the edge, so the crust puffs up and stays light.",
+        "photo": "stretching"
+      },
+      {
+        "id": "sauce",
+        "title": "One ladle of sauce",
+        "body": "Crushed Italian tomatoes, salt and basil. Nothing cooked, nothing added, and only one ladle so the base stays crisp.",
+        "photo": "saucing"
+      },
+      {
+        "id": "bake",
+        "title": "Six minutes at 300°C",
+        "body": "Stone deck ovens, turned halfway. Long enough for leopard spots on the crust, short enough for the cheese to stay soft.",
+        "photo": "oven"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "n": "48",
+      "u": "hours",
+      "l": "every dough ball proves"
+    },
+    {
+      "n": "300",
+      "u": "°C",
+      "l": "stone deck ovens"
+    },
+    {
+      "n": "3",
+      "u": "shops",
+      "l": "across Bristol"
+    },
+    {
+      "n": "0%",
+      "u": "",
+      "l": "app commission: our own drivers"
+    }
+  ]
+}

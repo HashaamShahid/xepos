@@ -1,0 +1,458 @@
+{
+  "note": "Photography from Unsplash under the Unsplash licence (free for commercial use), self-hosted as WebP in assets/images/photos/<id>-<width>.webp. 'unsplashId' records the original. Pizza photos are cropped square, tight to the crust.",
+  "media": [
+    {
+      "id": "shopfront",
+      "src": "assets/images/photos/shopfront",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 1067,
+      "alt": "A pizza shop front lit up at night",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1767713362918-d6db856570ba",
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "neon",
+      "src": "assets/images/photos/neon",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 2413,
+      "alt": "A neon delivery and collection sign in a pizza shop window",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1761208159045-6f4aa74a312e",
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "bristol",
+      "src": "assets/images/photos/bristol",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 1067,
+      "alt": "A Bristol lane covered in street art",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1712960327998-64f5604b086f",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "id": "oven",
+      "src": "assets/images/photos/oven",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 978,
+      "alt": "Pizzas baking beside the flames of an oven",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1763647836753-e06fe1f8707b",
+      "tags": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "dough-hands",
+      "src": "assets/images/photos/dough-hands",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 2416,
+      "alt": "Floury hands holding a ball of pizza dough",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1537734796389-e1fc293cf856",
+      "tags": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "stretching",
+      "src": "assets/images/photos/stretching",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 1067,
+      "alt": "Hands stretching a pizza base on a floured worktop",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1716237388087-4e47595a6615",
+      "tags": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "saucing",
+      "src": "assets/images/photos/saucing",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 2400,
+      "alt": "A ladle spreading tomato sauce over a pizza base",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1664309688303-ec6625cf4296",
+      "tags": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "src": "assets/images/photos/kitchen",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 1007,
+      "alt": "A cook at the mouth of a big pizza oven in an open kitchen",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1757621788643-395dc581dc6d",
+      "tags": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "chef-cut",
+      "src": "assets/images/photos/chef-cut",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 2400,
+      "alt": "A cook slicing a pizza on the pass",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1558138838-76294be30005",
+      "tags": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "box-held",
+      "src": "assets/images/photos/box-held",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 2400,
+      "alt": "An open pizza box held out on a dark street",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1708649542298-2dff7da597ef",
+      "tags": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "box-stack",
+      "src": "assets/images/photos/box-stack",
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "width": 1600,
+      "height": 1067,
+      "alt": "Pizza boxes stacked up with a pizza on top",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1605960224189-e0010ea15ca0",
+      "tags": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "margherita",
+      "src": "assets/images/photos/margherita",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Margherita pizza with basil leaves and tomato on a dark floured worktop",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1595854341625-f33ee10dbf94",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "pepperoni",
+      "src": "assets/images/photos/pepperoni",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Pepperoni pizza seen from above on a wooden board",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1692737580547-b45bb4a02356",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "ham-onion",
+      "src": "assets/images/photos/ham-onion",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Ham and red onion pizza on a white plate",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1592229005296-735b0f6c0722",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "four-cheese",
+      "src": "assets/images/photos/four-cheese",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "White four cheese pizza with basil, seen from above",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1669490883041-2d0ac48bc4c8",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "bbq-chicken",
+      "src": "assets/images/photos/bbq-chicken",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "BBQ chicken pizza with red onion and coriander, cut into slices",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1565299624946-b28f40a0ae38",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "tikka",
+      "src": "assets/images/photos/tikka",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Chicken tikka pizza on a wooden board",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1594007654729-407eedc4be65",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "scorcher",
+      "src": "assets/images/photos/scorcher",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Spicy beef pizza with red onion and peppers on a dark table",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1655673654158-9f7285b7d1ea",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "veg-supreme",
+      "src": "assets/images/photos/veg-supreme",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Vegetable pizza loaded with sweetcorn, peppers and olives",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1552539618-7eec9b4d1796",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "vegan-garden",
+      "src": "assets/images/photos/vegan-garden",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Vegan pizza with sweetcorn, red onion and green pepper",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1739643815373-72444e14c54b",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "fiorentina",
+      "src": "assets/images/photos/fiorentina",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Spinach and ricotta pizza with cherry tomatoes",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1587085416963-22efba033dd5",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "gloucester",
+      "src": "assets/images/photos/gloucester",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Sausage, olive and mushroom pizza on a white peel",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1604382354936-07c5d9983bd3",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "meat-feast",
+      "src": "assets/images/photos/meat-feast",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Meat feast pizza with salami, sausage and olives",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1700760934249-93efbb574d23",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "hot-honey",
+      "src": "assets/images/photos/hot-honey",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Double pepperoni pizza in a dark pan",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1777891257674-36c5532e6654",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "goats-cheese",
+      "src": "assets/images/photos/goats-cheese",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Goat's cheese and spinach pizza on a dark tray",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1593560708920-61dd98c46a4e",
+      "tags": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "buffalo",
+      "src": "assets/images/photos/buffalo",
+      "widths": [
+        360,
+        720,
+        1080
+      ],
+      "width": 1080,
+      "height": 1080,
+      "alt": "Margherita with buffalo mozzarella and basil on a white plate",
+      "credit": "Unsplash",
+      "unsplashId": "photo-1564936281291-294551497d81",
+      "tags": [
+        "pizza"
+      ]
+    }
+  ]
+}

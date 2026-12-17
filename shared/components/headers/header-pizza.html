@@ -1,0 +1,29 @@
+<header class="hdr hdr--pizza" data-header>
+  <div class="hdr__inner wrap">
+    <a class="brand" href="index.html" aria-label="{{config.business.name}} home">
+      <img class="brand__mark" src="{{config.business.logo}}" alt="" width="46" height="46">
+      <span class="brand__text"><span class="brand__name">{{config.business.name}}</span><small class="brand__strap">{{config.business.strapline}}</small></span>
+    </a>
+    <nav class="hdr__nav" id="site-nav" aria-label="Main" data-nav>
+      <ul>{{{nav}}}</ul>
+      <a class="btn btn--primary hdr__navcta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+    </nav>
+    <div class="hdr__actions">
+      <!-- Pizza takeaway: how the order is getting to you (delivery postcode or the shop you collect from).
+           The template fills it in and opens its delivery-or-collection sheet. -->
+      <button class="ochip" type="button" data-order-chip aria-haspopup="dialog">
+        <span class="ochip__mode" data-chip-mode>Delivery or collection?</span>
+        <span class="ochip__where" data-chip-where>Choose</span>
+      </button>
+      <a class="hdr__basket" href="order.html#basket" aria-label="Basket" data-basket-link>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3.5 9.5h17l-2 11h-13z"/><path d="M8 9.5 12 4l4 5.5"/></svg>
+        <b class="hdr__count" data-basket-count hidden>0</b>
+        <span class="hdr__total" data-basket-total hidden></span>
+      </a>
+      <a class="btn btn--primary hdr__cta" href="{{config.primaryCta.href}}">{{config.primaryCta.label}}</a>
+      <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Menu</span><i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,55 @@
+<!--page {"id":"menu","title":"Menu and prices","description":"The Pizzeria's full menu with prices for every size: 15 pizzas in 10, 12, 14 and 16 inch, half and half, sides, dips, desserts, drinks and allergens.","active":"menu"} -->
+<section class="pagehead">
+  <div class="wrap pagehead__inner">
+    <div>
+      <p class="stamp">Menu and prices</p>
+      <h1>Fifteen pizzas, four sizes</h1>
+      <p class="lede">Every price on the board opens that pizza in that size. Collection orders are 15% off, deals included.</p>
+    </div>
+    <ul class="sizekey" role="list" data-size-key></ul>
+  </div>
+</section>
+
+<div class="wrap menu-page">
+  <div class="mtools" role="group" aria-label="Filter pizzas">
+    <span class="mtools__label">Show</span>
+    <div class="chips" data-menu-filters>
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="chip" data-filter="vegetarian" aria-pressed="false">Vegetarian</button>
+      <button type="button" class="chip" data-filter="vegan" aria-pressed="false">Vegan</button>
+      <button type="button" class="chip" data-filter="spicy" aria-pressed="false">Spicy</button>
+      <button type="button" class="chip" data-filter="meat" aria-pressed="false">Meat</button>
+    </div>
+  </div>
+
+  <section class="board" aria-labelledby="pz-h">
+    <h2 class="sr-only" id="pz-h">Pizzas</h2>
+    <div class="board__scroll">
+      <table class="board__table" data-board>
+        <caption class="sr-only">Pizza prices by size. Each price is a button that opens the pizza in that size.</caption>
+        <thead><tr><th scope="col">Pizza</th><th scope="col">10"</th><th scope="col">12"</th><th scope="col">14"</th><th scope="col">16"</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="board__empty" data-board-empty hidden>No pizzas match that filter.</p>
+  </section>
+
+  <section class="yours lid" aria-labelledby="yours-h">
+    <h2 class="h3" id="yours-h">Make it yours</h2>
+    <p class="muted">Crusts and toppings cost a little more on a bigger pizza, because there's more of them.</p>
+    <div class="yours__grid">
+      <div class="table-scroll"><table class="ptable" data-crust-table><caption class="sr-only">Crust prices by size</caption></table></div>
+      <div class="table-scroll"><table class="ptable" data-topping-table><caption class="sr-only">Topping prices by size</caption></table></div>
+    </div>
+    <p class="small muted" data-topping-list></p>
+  </section>
+
+  <div class="others" data-other-menus></div>
+
+  <section class="allergens" id="allergens" aria-labelledby="al-h">
+    <h2 class="h3" id="al-h">Allergens</h2>
+    <p class="muted">All pizzas are made in one kitchen with flour in the air, and the same ovens and cutters are used for every pizza. If you have an allergy, call the shop before you order. Sample data for a demo website.</p>
+    <div class="table-scroll" data-allergen-table></div>
+  </section>
+  <p class="small muted" style="margin:28px 0 64px">Menu, prices, calories and allergen information are sample content for this demo website. Photos show the kind of pizza, not this shop's own. Adults need around 2,000 kcal a day.</p>
+</div>

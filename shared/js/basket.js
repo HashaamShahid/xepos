@@ -32,13 +32,23 @@ export const count = (lines = getLines()) => lines.reduce((n, l) => n + l.qty, 0
 
 /* ---------- pricing ---------- */
 
+/** One option's price. A group with priceBy names another group (say "size"): its options carry
+ *  prices keyed by that group's chosen option ({ s10: 0.9, s14: 1.4 }), so a topping costs more on a bigger pizza. */
+export function optionPrice(group, opt, selections = {}) {
+  if (group.priceBy && opt.prices) {
+    const by = Object.keys(selections[group.priceBy] || {})[0];
+    if (by && opt.prices[by] != null) return opt.prices[by];
+  }
+  return opt.price || 0;
+}
+
 /** Price of one unit of a product with the chosen modifiers.
  *  selections: { [groupId]: { [optionId]: qty } } */
 export function unitPrice(product, selections = {}) {
   let total = product.promoPrice ?? product.price;
   for (const group of product.modifierGroups || []) {
     const chosen = selections[group.id] || {};
-    for (const opt of group.options) total += (chosen[opt.id] || 0) * (opt.price || 0);
+    for (const opt of group.options) total += (chosen[opt.id] || 0) * optionPrice(group, opt, selections);
   }
   return round(total);
 }
@@ -64,8 +74,11 @@ export function describeSelections(product, selections = {}) {
       const q = chosen[opt.id] || 0;
       if (!q) continue;
       // "Single", "Regular" etc. go unsaid; a weight (qty) is always said, and so is every choice in a group marked alwaysSay (a built meal)
-      if (opt.default && !opt.price && g.maxSelections === 1 && opt.qty == null && !g.alwaysSay) continue;
-      out.push({ name: q > 1 ? `${q} × ${opt.name}` : opt.name, price: round((opt.price || 0) * q) });
+      const price = optionPrice(g, opt, selections);
+      if (opt.default && !price && g.maxSelections === 1 && opt.qty == null && !g.alwaysSay) continue;
+      // prefix: "Left half: " names the slot a choice fills (half and half pizzas, meal deals)
+      const name = `${g.prefix || ''}${opt.name}`;
+      out.push({ name: q > 1 ? `${q} × ${name}` : name, price: round(price * q) });
     }
   }
   return out;

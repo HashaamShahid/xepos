@@ -1,0 +1,61 @@
+<!--page {"id":"order","title":"Order online","description":"Order pizza online from The Pizzeria in Bristol for delivery or collection. 15% off collection orders over £15.","active":"order"} -->
+<div class="wrap order-page">
+  <h1 class="sr-only">Order online</h1>
+  <div class="order">
+    <div class="order__main">
+      <section class="setup" id="order-setup" aria-label="Delivery or collection">
+        <div class="setup__top">
+          <p class="setup__summary" data-setup-summary>How are you getting your pizza?</p>
+          <div class="seg" role="group" aria-label="Order type">
+            <button type="button" data-mode="delivery" aria-pressed="false">Delivery</button>
+            <button type="button" data-mode="collection" aria-pressed="false">Collection <small>15% off</small></button>
+          </div>
+        </div>
+        <div class="setup__pane" data-pane="collection" hidden>
+          <label class="field"><span>Collect from</span><select class="select" name="location"></select></label>
+        </div>
+        <div class="setup__pane" data-pane="delivery" hidden>
+          <form class="field" data-postcode-form novalidate>
+            <label for="pc">Delivery postcode</label>
+            <div class="pcrow">
+              <input class="input" id="pc" name="postcode" autocomplete="postal-code" placeholder="e.g. BS7 8NU" aria-describedby="pc-result pc-hint">
+              <button class="btn" type="submit">Check</button>
+            </div>
+            <p class="field__hint" id="pc-hint">We deliver from the nearest of our three shops. Demo areas: BS1 to BS10, BS13, BS15 and BS16.</p>
+            <p class="setup__result" id="pc-result" data-postcode-result aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="setup__time" data-time hidden>
+          <label class="field"><span>When?</span><select class="select" name="time"></select></label>
+          <p data-time-status></p>
+        </div>
+      </section>
+
+      <div class="catbar">
+        <nav class="catbar__nav" aria-label="Menu categories" data-catnav></nav>
+        <div class="tools">
+          <label class="search"><span class="sr-only">Search the menu</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input class="input" type="search" placeholder="Search pepperoni, vegan, wings…" data-search></label>
+          <div class="tools" role="group" aria-label="Dietary filters" data-diet-filters style="margin:0"></div>
+        </div>
+      </div>
+
+      <div id="order-menu" aria-live="polite"></div>
+      <div class="empty" data-empty hidden>
+        <p class="h3">Nothing matches that.</p>
+        <p class="muted">Try another word or remove a filter.</p>
+        <p style="margin-top:14px"><button class="btn" type="button" data-clear-filters>Clear search and filters</button></p>
+      </div>
+      <p class="small muted" style="margin-top:32px">Prices, menu and allergen information are sample content for this demo. Photos show the kind of pizza, not this shop's own. <a href="menu.html#allergens">See the allergen chart</a>.</p>
+    </div>
+
+    <aside class="basket" id="basket" data-basket aria-label="Your basket">
+      <div class="basket__sheethead"><button type="button" data-basket-close aria-label="Close basket">×</button></div>
+      <div class="basket__body" data-basket-body></div>
+    </aside>
+  </div>
+</div>
+<button class="basket-bar" type="button" data-basket-bar aria-controls="basket" aria-expanded="false" hidden>
+  <span>View basket · <span data-bar-count>0 items</span></span><b data-bar-total>£0.00</b>
+</button>

@@ -142,6 +142,16 @@ The Food Market uses `header-retail` (brand with a strapline, a `[data-search-fo
 - `config.ordering.shopHref` is where the checkout's "Add more" link goes (default `order.html`). `config.business.schemaType` (`GroceryStore`) and `menuHref` set the JSON-LD type and menu link.
 - Template data the pages read: `content.delivery` (methods, van windows and cut-off, courier dispatch and delivery days, the Christmas blackout), `content.christmas` (pre-order window and dates), `content.planner` (occasions with date windows, guest limits and item rules: `size` by guest count, `perHead` and `pack`, `per`, `fixed`), `content.makers` and `content.gifting` (volume tiers).
 
+## Pizza takeaway family
+
+The Pizzeria uses `header-pizza` (`[data-order-chip]` with `[data-chip-mode]` and `[data-chip-where]`; the basket link also has `[data-basket-total]`, hidden while the basket is empty) and `footer-pizza` (`[data-footer-shops]`, filled with every shop, its status and number). On phones the chip drops into a strip under the header.
+
+- Prices by size: a modifier option can carry `prices` keyed by another group's option ids, with the group's `priceBy` naming that group (`{ id: 'extras', priceBy: 'size' }` and `{ id: 'mushrooms', prices: { s10: 0.9, s12: 1.2, s14: 1.4, s16: 1.6 } }`). `Basket.optionPrice(group, option, selections)` returns the price for the current choice; `unitPrice`, `describeSelections` and the shared product modal all use it. An option with `sizes` (gluten-free: `['s10', 's12']`) is only offered at those sizes; the builder disables it at the others.
+- A group's `prefix` goes in front of each chosen option in the basket ("No onion", "Left: Pepperoni", "Pizza 2: Margherita").
+- `configureOrdering({ customModal })`: a function `(product, { line, preset })` that returns `true` when the template opens its own dialog instead of the shared product modal. The Pizzeria uses it for pizzas (its builder) and deals (the deal builder on deals.html, `?deal=<id>&line=<lineId>` to edit a basket line).
+- Pizza data: `menu.sizes` lists each size (`id`, `name`, `inches`, `price` added to the base, `slices`, `feeds`); `menu.tiers` lists the price tiers. A pizza has `kind: 'pizza'`, `tier` and a `photo` that is a square crop tight to the crust. Half and half is `kind: 'half'` with `half-1` and `half-2` groups whose options cost half of each pizza's upgrade.
+- Deals: `kind: 'deal'`, `dealSize`, `pizzas` (how many), and groups with `slot` (`pizza`, `side`, `dip` or `drink`), `size` for pizza slots and `drink` for the drink's product. `days: [2]` with `daysLabel` limits a deal to some weekdays; the template marks it unavailable on the others.
+
 ## Meal prep family
 
 Fuel Kitchen uses `header-prep` (`[data-drop-chip]` with `[data-drop-k]` and `[data-drop-v]`, and `[data-week-link]` with `[data-week-count]`) and `footer-prep` (static drop cards, plus two `<dialog class="sheet">` elements: `[data-meal-dialog]` for a meal and `[data-pick-dialog]` for the planner's picker).

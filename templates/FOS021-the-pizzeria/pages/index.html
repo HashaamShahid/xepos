@@ -1,0 +1,123 @@
+<!--page {"id":"home","title":"Pizza delivery and collection in Bristol","description":"Hand-stretched pizza from three Bristol shops. Compare sizes by the square inch, build half and half pizzas and see what every meal deal saves.","active":"home","jsonld":true} -->
+<section class="dial" aria-labelledby="dial-h">
+  <div class="wrap dial__grid">
+    <div class="dial__copy">
+      <p class="stamp">Hand-stretched · 48-hour dough · Bristol</p>
+      <h1 class="dial__h" id="dial-h">Go bigger. <span>It's better value.</span></h1>
+      <p class="dial__lede">A 16" pizza is more than two and a half times a 10", for £7.50 more. Try the sizes and see the price per square inch.</p>
+
+      <div class="dial__pick" role="group" aria-label="Pizza">
+        <div class="discpick" data-dial-pizzas></div>
+      </div>
+
+      <div class="dial__sizes" role="radiogroup" aria-label="Size" data-dial-sizes></div>
+
+      <div class="readout" aria-live="polite">
+        <p class="readout__price"><b data-dial-price>£14.99</b> <span data-dial-name>14" large pepperoni</span></p>
+        <dl class="readout__facts">
+          <div><dt>Pizza</dt><dd data-dial-area>154 sq in</dd></div>
+          <div><dt>Slices</dt><dd data-dial-slices>8</dd></div>
+          <div><dt>Feeds</dt><dd data-dial-feeds>2 to 3</dd></div>
+        </dl>
+        <div class="ppsi" data-dial-ppsi aria-label="Price per square inch by size"></div>
+      </div>
+
+      <p class="dial__cta">
+        <button class="btn btn--primary btn--lg" type="button" data-dial-order>Order this pizza</button>
+        <a class="btn btn--ghost btn--lg" href="deals.html">See the meal deals</a>
+      </p>
+    </div>
+
+    <div class="dial__stage" aria-hidden="true">
+      <div class="stage" data-dial-stage>
+        <span class="stage__ring" style="--in:16"><i>16"</i></span>
+        <span class="stage__ring" style="--in:14"><i>14"</i></span>
+        <span class="stage__ring" style="--in:12"><i>12"</i></span>
+        <span class="stage__ring" style="--in:10"><i>10"</i></span>
+        <span class="stage__pizza" data-dial-disc style="--in:14"></span>
+      </div>
+      <p class="stage__note">Drawn to scale against a 16" box.</p>
+    </div>
+  </div>
+</section>
+
+<section class="where" aria-labelledby="where-h">
+  <div class="wrap where__inner">
+    <h2 class="where__h" id="where-h">Delivery or collection?</h2>
+    <form class="where__form" data-where-form novalidate>
+      <label class="sr-only" for="where-pc">Your postcode</label>
+      <input class="input" id="where-pc" name="postcode" autocomplete="postal-code" placeholder="Postcode, e.g. BS7 8NU" aria-describedby="where-result">
+      <button class="btn btn--dark" type="submit">Check delivery</button>
+    </form>
+    <p class="where__or">or <a class="link" href="order.html?mode=collection">collect from a shop and save 15%</a></p>
+    <p class="where__result" id="where-result" data-where-result aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sec sec--deals" aria-labelledby="deals-h">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="stamp">Meal deals</p><h2 id="deals-h">Every deal shows what you save</h2></div>
+      <a class="link" href="deals.html">Build a deal</a>
+    </div>
+    <div class="tickets" data-home-deals></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="pop-h">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="stamp">Most ordered this month</p><h2 id="pop-h">The pizzas Bristol orders</h2></div>
+      <a class="link" href="menu.html">All 15 pizzas</a>
+    </div>
+    <div class="discs" data-home-pizzas></div>
+  </div>
+</section>
+
+<section class="sec sec--half" aria-labelledby="half-h">
+  <div class="wrap half">
+    <div class="half__art" aria-hidden="true">
+      <div class="halfdisc" data-half-art></div>
+    </div>
+    <div class="half__copy lid">
+      <p class="stamp">Half and half</p>
+      <h2 id="half-h">Can't agree? Have both.</h2>
+      <p>Any two pizzas on one base, in any size. You pay half of each: the classic price for your size, plus half of each half's upgrade.</p>
+      <div class="half__swap" data-half-swap></div>
+      <p style="margin-top:20px"><button class="btn btn--primary" type="button" data-half-order>Build a half and half</button></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--made" aria-labelledby="made-h">
+  <div class="wrap made">
+    <div class="made__photo">[[img oven sizes="(min-width: 900px) 46vw, 100vw" class="made__img"]]</div>
+    <div class="made__copy lid">
+      <p class="stamp">How we make it</p>
+      <h2 id="made-h">Slow dough, fast oven</h2>
+      <p>Every dough ball proves in the fridge for 48 hours. Then it's stretched by hand, sauced with one ladle and baked for six minutes on stone at 300°C.</p>
+      <ul class="stats" role="list" data-stats></ul>
+      <p><a class="link" href="about.html">How a pizza gets made</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="shops-h">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="stamp">Our shops</p><h2 id="shops-h">Three shops across Bristol</h2></div>
+      <a class="link" href="locations.html">Delivery areas and hours</a>
+    </div>
+    <div class="shops" data-home-shops></div>
+  </div>
+</section>
+
+<section class="sec sec--reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="stamp">Sample reviews</p><h2 id="rev-h">What people say</h2></div>
+    </div>
+    <div class="reviews" data-reviews></div>
+    <p class="small muted" style="margin-top:16px">Reviews on this demo website are sample content.</p>
+  </div>
+</section>

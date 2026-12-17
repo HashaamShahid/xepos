@@ -1,0 +1,50 @@
+<!--page {"id":"contact","title":"Contact and parties","description":"Contact The Pizzeria in Bristol about an order, a big order for a party or office, feedback or jobs. Phone numbers for all three shops.","active":"contact"} -->
+<section class="pagehead">
+  <div class="wrap pagehead__inner">
+    <div>
+      <p class="stamp">Contact</p>
+      <h1>Talk to a shop</h1>
+      <p class="lede">About tonight's order? Call the shop that made it, it's the quickest way. For anything else, send us a message.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap contact-page">
+  <section class="calls" aria-labelledby="call-h">
+    <h2 class="h3" id="call-h">Call a shop</h2>
+    <ul class="callist" role="list" data-call-list></ul>
+    <p class="small muted">Not sure which shop made it? It's on your order confirmation.</p>
+  </section>
+
+  <section class="cform-wrap lid" aria-labelledby="msg-h">
+    <h2 class="h3" id="msg-h">Send a message</h2>
+    <form class="form-grid" data-contact-form novalidate>
+      <div class="error-summary" data-error-summary hidden></div>
+      <fieldset class="field topic">
+        <legend>What's it about? <em aria-hidden="true">*</em></legend>
+        <div class="topic__opts">
+          <label class="chipopt"><input type="radio" name="topic" value="order" checked><span>An order</span></label>
+          <label class="chipopt"><input type="radio" name="topic" value="party"><span>A big order or party</span></label>
+          <label class="chipopt"><input type="radio" name="topic" value="feedback"><span>Feedback</span></label>
+          <label class="chipopt"><input type="radio" name="topic" value="jobs"><span>Jobs</span></label>
+        </div>
+      </fieldset>
+      <div class="form-grid form-grid--2">
+        <div class="field"><label for="c-name">Name <em aria-hidden="true">*</em></label><input class="input" id="c-name" name="name" autocomplete="name" data-rules="required name" data-label="your name"></div>
+        <div class="field"><label for="c-email">Email <em aria-hidden="true">*</em></label><input class="input" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" data-label="your email address"></div>
+        <div class="field"><label for="c-shop">Shop</label><select class="select" id="c-shop" name="shop" data-shop-select><option value="">Any shop</option></select></div>
+        <div class="field" data-topic-field="order"><label for="c-ref">Order number <small class="muted">(if you have it)</small></label><input class="input" id="c-ref" name="ref" inputmode="numeric" placeholder="e.g. 1042" data-rules="orderRef"></div>
+        <div class="field" data-topic-field="party" hidden><label for="c-date">Date <em aria-hidden="true">*</em></label><input class="input" id="c-date" name="date" type="date" data-rules="required future" data-label="the date"></div>
+        <div class="field" data-topic-field="party" hidden><label for="c-n">How many people? <em aria-hidden="true">*</em></label><input class="input" id="c-n" name="people" type="number" inputmode="numeric" min="10" max="300" data-rules="required range" data-label="how many people"><small class="field__hint">For 10 to 300. We'll suggest how many pizzas.</small></div>
+        <div class="field span-2"><label for="c-msg">Message <em aria-hidden="true">*</em></label><textarea class="textarea" id="c-msg" name="message" rows="5" maxlength="1000" data-rules="required" data-label="a message"></textarea><small class="field__hint" data-count-for="message"></small></div>
+      </div>
+      <div><button class="btn btn--primary" type="submit">Send message</button></div>
+    </form>
+    <div class="success" data-success hidden tabindex="-1"><h3 class="h4">Message sent</h3><p data-success-text>We'd reply within a day on the live site. Demo: nothing was sent.</p></div>
+  </section>
+
+  <section class="sec" aria-labelledby="faq-h">
+    <h2 class="h3" id="faq-h">Questions people ask</h2>
+    <div class="faqs" data-faqs></div>
+  </section>
+</div>

@@ -1,0 +1,25 @@
+<!--page {"id":"locations","title":"Our shops and delivery areas","description":"The Pizzeria's three Bristol shops on Gloucester Road, North Street and Fishponds Road: opening hours, phone numbers and the postcodes each one delivers to.","active":"locations","jsonld":true} -->
+<section class="pagehead">
+  <div class="wrap pagehead__inner">
+    <div>
+      <p class="stamp">Our shops</p>
+      <h1>Three shops across Bristol</h1>
+      <p class="lede">Collect from any of them for 15% off, or put in your postcode and we'll send it from the nearest.</p>
+    </div>
+    <form class="pccheck lid" data-loc-form novalidate>
+      <label class="h4" for="loc-pc">Do you deliver to me?</label>
+      <div class="pcrow"><input class="input" id="loc-pc" name="postcode" autocomplete="postal-code" placeholder="e.g. BS3 1EZ" aria-describedby="loc-result"><button class="btn btn--primary" type="submit">Check</button></div>
+      <p class="pccheck__result" id="loc-result" data-loc-result aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<div class="wrap shops-page">
+  <div class="shopcards" data-shop-cards></div>
+  <section class="sec" aria-labelledby="areas-h">
+    <h2 class="h3" id="areas-h">Delivery areas, fees and times</h2>
+    <p class="muted">Delivery is free on orders over £25. Times are what we aim for on a normal evening; Friday and Saturday can be ten minutes longer.</p>
+    <div class="table-scroll"><table class="ptable areas" data-area-table><caption class="sr-only">Delivery areas by shop</caption></table></div>
+  </section>
+  <p class="small muted" style="margin:28px 0 64px">Shop addresses, phone numbers and hours are sample content for this demo website. Phone numbers are from the range Ofcom keeps for drama.</p>
+</div>
